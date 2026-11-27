@@ -216,7 +216,7 @@
   <aside class="cta">
     <h2>Mit dem eigenen Buch ausprobieren</h2>
     <p>Öffne eine EPUB-, PDF- oder TXT-Datei oder füge einen Text ein. Tippe auf ein Wort, sieh seine Bedeutung in diesem Satz, speichere es und wiederhole es später.</p>
-    <div class="store-badges"><a href="https://play.google.com/store/apps/details?id=com.biblyx.app&referrer=utm_source%3Dbiblyx.com%26utm_medium%3Dwebsite%26utm_campaign%3Dguide_english_books_for_beginners_de" target="_blank" rel="noopener"><img src="/assets/badges/google-play-de.png" alt="Biblyx bei Google Play laden" width="148" height="44"></a><a href="https://apps.apple.com/app/id6835505938" target="_blank" rel="noopener"><img src="/assets/badges/app-store-de.svg" alt="Biblyx im App Store laden" width="132" height="44"></a></div>
+    <div class="store-badges" data-page="guide"><a href="https://play.google.com/store/apps/details?id=com.biblyx.app&referrer=utm_source%3Dbiblyx.com%26utm_medium%3Dwebsite%26utm_campaign%3Dguide_english_books_for_beginners_de%26utm_content%3Dend" target="_blank" rel="noopener" data-store="play" data-placement="end"><img src="/assets/badges/google-play-de.png" alt="Biblyx bei Google Play laden" width="148" height="44"></a><a href="https://apps.apple.com/app/apple-store/id6835505938?pt=129813313&ct=guide_de_end&mt=8" target="_blank" rel="noopener" data-store="apple" data-placement="end"><img src="/assets/badges/app-store-de.svg" alt="Biblyx im App Store laden" width="132" height="44"></a></div>
   </aside>
   <aside class="also"><h2>Weiterlesen</h2><ul><li><a href="/de/franzoesische-buecher-fuer-anfaenger/">Französische Bücher für Anfänger: vom Schulfranzösisch zum ersten Roman, Niveau für Niveau</a></li><li><a href="/de/italienische-buecher-fuer-anfaenger/">Italienische Bücher für Anfänger: Lektüren, Erzählungen und Romane nach Niveau, und wie du sie liest</a></li><li><a href="/de/spanische-buecher-fuer-anfaenger/">Spanische Bücher für Anfänger: Lektüren, Erzählungen und Romane nach Niveau, und wie du sie liest</a></li><li><a href="/de/lingq-alternativen/">Die besten LingQ-Alternativen zum Sprachenlernen durch Lesen (2026)</a></li><li><a href="/de/ebook-reader-mit-uebersetzung/">E-Book-Reader mit Übersetzung: eigene EPUB-, PDF- und TXT-Bücher lesen und die Wörter darin lernen</a></li><li><a href="/de/neuigkeiten/">Neu in Biblyx</a></li></ul></aside>
 </main>
@@ -290,23 +290,48 @@
 </footer>
 
 <script>
-  // Forward this page's utm_* query params to the Google Play link as Play's
-  // "referrer" param, so Play Console's Acquisition report (Tracked channels
-  // > UTM) can attribute installs to the social bio link that sent the click.
+  // Forward this page's utm_* query params to the store links (since 2026-11,
+  // merged, not replaced): on the Google Play referrer the incoming source and
+  // medium replace the site's, the site's own campaign and placement
+  // (utm_campaign, utm_content) stay, and an incoming campaign goes to
+  // utm_term; the App Store link's campaign token (ct) gets the incoming source
+  // appended. Play Console (Tracked channels > UTM) and App Store Connect
+  // (Campaigns) then show both the outside source and the page. Also one
+  // store_click event per tap on a store badge (store, placement, page_type,
+  // lang), apart from GA4's automatic outbound click.
   (function () {
-    var pageParams = new URLSearchParams(window.location.search);
-    var utmKeys = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term'];
-    var refParts = [];
-    utmKeys.forEach(function (key) {
-      var value = pageParams.get(key);
-      if (value) refParts.push(key + '=' + value);
-    });
-    if (!refParts.length) return;
-    var referrer = refParts.join('&');
-    document.querySelectorAll('a[href*="play.google.com/store/apps/details"]').forEach(function (link) {
-      var url = new URL(link.href);
-      url.searchParams.set('referrer', referrer);
-      link.href = url.toString();
+    var page = new URLSearchParams(window.location.search);
+    var src = page.get('utm_source'), med = page.get('utm_medium'), camp = page.get('utm_campaign');
+    if (src || camp) {
+      document.querySelectorAll('a[href*="play.google.com/store/apps/details"]').forEach(function (link) {
+        var url = new URL(link.href);
+        var ref = new URLSearchParams(url.searchParams.get('referrer') || '');
+        if (src) ref.set('utm_source', src);
+        if (med) ref.set('utm_medium', med);
+        if (camp) ref.set('utm_term', camp);
+        url.searchParams.set('referrer', ref.toString());
+        link.href = url.toString();
+      });
+    }
+    if (src) {
+      var tag = src.toLowerCase().replace(/[^a-z0-9.]+/g, '').slice(0, 14);
+      document.querySelectorAll('a[href*="apps.apple.com"][href*="ct="]').forEach(function (link) {
+        var url = new URL(link.href);
+        url.searchParams.set('ct', (url.searchParams.get('ct') + '_' + tag).slice(0, 40));
+        link.href = url.toString();
+      });
+    }
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest ? e.target.closest('.store-badges a[data-store]') : null;
+      if (!a || typeof gtag !== 'function') return;
+      var box = a.closest('.store-badges');
+      gtag('event', 'store_click', {
+        store: a.getAttribute('data-store'),
+        placement: a.getAttribute('data-placement') || '',
+        page_type: (box && box.getAttribute('data-page')) || '',
+        lang: document.documentElement.lang || '',
+        transport_type: 'beacon'
+      });
     });
   })();
 </script>

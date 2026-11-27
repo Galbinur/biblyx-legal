@@ -32,7 +32,7 @@
   "shelf": "More stories",
   "source": "Text: {link}, public domain.",
   "mid": "<b>Read your own books the same way.</b> In Biblyx you open an EPUB, PDF or TXT book and tap any word for its meaning in the sentence; saved words become flashcards.",
-  "cta_line": "{slogan}. Biblyx is free on Android, with no ads.",
+  "cta_line": "{slogan}. Biblyx is free on Android and iPhone, with no ads.",
   "read": "Read",
   "pos": {
    "noun": "noun",
@@ -90,7 +90,7 @@
   "shelf": "Diğer hikayeler",
   "source": "Metin: {link}, kamu malı.",
   "mid": "<b>Kendi kitaplarını da böyle oku.</b> Biblyx'te EPUB, PDF veya TXT kitabını açıp herhangi bir kelimeye dokunursun; cümleye uygun anlamı gelir, kaydettiğin kelimeler karta dönüşür.",
-  "cta_line": "{slogan}: Biblyx Android'de ücretsiz ve reklamsız.",
+  "cta_line": "{slogan}: Biblyx Android ve iPhone'da ücretsiz ve reklamsız.",
   "read": "Oku",
   "pos": {
    "noun": "isim",
@@ -148,7 +148,7 @@
   "shelf": "Weitere Geschichten",
   "source": "Text: {link}, gemeinfrei.",
   "mid": "<b>So liest du auch deine eigenen Bücher.</b> In Biblyx öffnest du ein EPUB-, PDF- oder TXT-Buch und tippst auf ein Wort: Du bekommst die Bedeutung im Satz, gespeicherte Wörter werden zu Karteikarten.",
-  "cta_line": "{slogan}: Biblyx ist für Android kostenlos und ohne Werbung.",
+  "cta_line": "{slogan}: Biblyx ist für Android und iPhone kostenlos und ohne Werbung.",
   "read": "Lesen",
   "pos": {
    "noun": "Nomen",
@@ -206,7 +206,7 @@
   "shelf": "Outras histórias",
   "source": "Texto: {link}, domínio público.",
   "mid": "<b>Leia seus próprios livros do mesmo jeito.</b> No Biblyx você abre um livro EPUB, PDF ou TXT e toca em qualquer palavra: vem o sentido na frase, e as palavras salvas viram flashcards.",
-  "cta_line": "{slogan}: o Biblyx é gratuito no Android e sem anúncios.",
+  "cta_line": "{slogan}: o Biblyx é gratuito no Android e no iPhone, sem anúncios.",
   "read": "Ler",
   "pos": {
    "noun": "substantivo",
@@ -264,7 +264,7 @@
   "shelf": "Más cuentos",
   "source": "Texto: {link}, dominio público.",
   "mid": "<b>Lee tus propios libros de la misma manera.</b> En Biblyx abres un libro EPUB, PDF o TXT y tocas cualquier palabra: ves su significado en la frase, y las palabras guardadas se convierten en tarjetas.",
-  "cta_line": "{slogan}: Biblyx es gratis en Android y sin anuncios.",
+  "cta_line": "{slogan}: Biblyx es gratis en Android y iPhone, sin anuncios.",
   "read": "Leer",
   "pos": {
    "noun": "sustantivo",
@@ -322,7 +322,7 @@
   "shelf": "Altre storie",
   "source": "Testo: {link}, pubblico dominio.",
   "mid": "<b>Leggi così anche i tuoi libri.</b> In Biblyx apri un libro EPUB, PDF o TXT e tocchi una parola: vedi il significato nella frase, e le parole salvate diventano flashcard.",
-  "cta_line": "{slogan}: Biblyx è gratuito su Android e senza pubblicità.",
+  "cta_line": "{slogan}: Biblyx è gratuito su Android e iPhone, senza pubblicità.",
   "read": "Leggi",
   "pos": {
    "noun": "sostantivo",
@@ -380,7 +380,7 @@
   "shelf": "Więcej opowiadań",
   "source": "Tekst: {link}, domena publiczna.",
   "mid": "<b>Czytaj własne książki w ten sam sposób.</b> W Biblyx otwierasz książkę EPUB, PDF lub TXT i dotykasz dowolnego słowa: widzisz jego znaczenie w zdaniu, a zapisane słowa stają się fiszkami.",
-  "cta_line": "{slogan}: Biblyx jest darmowy na Androida i bez reklam.",
+  "cta_line": "{slogan}: Biblyx jest darmowy na Androida i iPhone'a, bez reklam.",
   "read": "Czytaj",
   "pos": {
    "noun": "rzeczownik",
@@ -438,7 +438,7 @@
   "shelf": "Autres histoires",
   "source": "Texte : {link}, domaine public.",
   "mid": "<b>Lisez vos propres livres de la même façon.</b> Dans Biblyx, vous ouvrez un livre EPUB, PDF ou TXT et touchez un mot : vous voyez son sens dans la phrase, et les mots enregistrés deviennent des cartes mémoire.",
-  "cta_line": "{slogan} : Biblyx est gratuit sur Android et sans publicité.",
+  "cta_line": "{slogan} : Biblyx est gratuit sur Android et iPhone, sans publicité.",
   "read": "Lire",
   "pos": {
    "noun": "nom",
@@ -496,7 +496,7 @@
   "shelf": "Другие рассказы",
   "source": "Текст: {link}, общественное достояние.",
   "mid": "<b>Так же читайте свои книги.</b> В Biblyx вы открываете книгу EPUB, PDF или TXT и нажимаете на любое слово: видите его значение в предложении, а сохранённые слова становятся карточками.",
-  "cta_line": "{slogan}: Biblyx бесплатен на Android и без рекламы.",
+  "cta_line": "{slogan}: Biblyx бесплатен на Android и iPhone, без рекламы.",
   "read": "Читать",
   "pos": {
    "noun": "существительное",

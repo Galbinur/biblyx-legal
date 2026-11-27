@@ -45,20 +45,42 @@ OG_LOCALE = {"en": "en_US", "tr": "tr_TR", "az": "az_AZ", "de": "de_DE", "es": "
              "it": "it_IT", "ru": "ru_RU", "pl": "pl_PL", "pt": "pt_BR"}
 PLAY = "https://play.google.com/store/apps/details?id=com.biblyx.app"
 APP_STORE = "https://apps.apple.com/app/id6835505938"
+# App Store Connect's provider token (Analytics > Acquisition > Campaigns; the
+# same for every campaign, not a secret: it is part of every public campaign
+# link). The badges link with it and a short campaign token `ct`, so App Store
+# Connect can count downloads by page and place (owner, 2026-11-27; Apple
+# counts only users who share data with developers, a day or two late).
+APP_STORE_PT = "129813313"
+
+
+def app_store_link(ct: str) -> str:
+    """The App Store badge's link: Apple's campaign link form, `ct` at most
+    40 characters."""
+    return f"https://apps.apple.com/app/apple-store/id6835505938?pt={APP_STORE_PT}&ct={ct[:40]}&mt=8"
 # Official store badges (assets/badges/): Apple's SVGs as downloaded, Google's
 # PNGs cropped to the badge edge so both show at the same height.
 APP_STORE_W = {"az": 156.07779, "tr": 151.29018, "fr": 126.50751}  # others 119.66407
 
 
-def store_badges(lang, play, h=44):
-    """The two official store badges side by side, in the page's language."""
+def store_badges(lang, play, h=44, *, page, placement):
+    """The two official store badges side by side, in the page's language.
+
+    [page] (guide, story, library) and [placement] (top, mid, end) mark where
+    they are: Google Play's referrer gets `utm_content=<placement>` after the
+    page's campaign, the App Store link the campaign token
+    `<page>_<lang>_<placement>`, and both links carry them as data attributes
+    for the `store_click` event (the page script, utm_script())."""
     a_w = round(APP_STORE_W.get(lang, 119.66407) * h / 40)
     g_w = round(404 * h / 120)
     ui = UI[lang]
-    return (f'<div class="store-badges">'
-            f'<a href="{play}" target="_blank" rel="noopener"><img src="/assets/badges/google-play-{lang}.png" '
+    play = f"{play}%26utm_content%3D{placement}"
+    apple = app_store_link(f"{page}_{lang}_{placement}")
+    return (f'<div class="store-badges" data-page="{page}">'
+            f'<a href="{play}" target="_blank" rel="noopener" data-store="play" data-placement="{placement}">'
+            f'<img src="/assets/badges/google-play-{lang}.png" '
             f'alt="{esc(ui["button"])}" width="{g_w}" height="{h}"></a>'
-            f'<a href="{APP_STORE}" target="_blank" rel="noopener"><img src="/assets/badges/app-store-{lang}.svg" '
+            f'<a href="{apple}" target="_blank" rel="noopener" data-store="apple" data-placement="{placement}">'
+            f'<img src="/assets/badges/app-store-{lang}.svg" '
             f'alt="{esc(ui["appstore"])}" width="{a_w}" height="{h}"></a></div>')
 
 # Short interface strings of the guide pages. Draft translations; a native
@@ -372,7 +394,7 @@ def render_guide(slug: str, lang: str, meta: dict, body: str, siblings: dict, al
   <aside class="cta">
     <h2>{ui["cta"]}</h2>
     <p>{esc(meta.get("cta", ""))}</p>
-    {store_badges(lang, play)}
+    {store_badges(lang, play, page="guide", placement="end")}
   </aside>
   {also}
 </main>"""
@@ -762,7 +784,14 @@ STORY_JS = """<script>
       light(au.currentTime > 0 ? paraAt(au.currentTime) : -1);
     }
     play.addEventListener('click', function () { if (au.paused) au.play(); else au.pause(); });
-    au.addEventListener('play', function () { play.setAttribute('aria-pressed', 'true'); if (typeof gtag === 'function') gtag('event', 'story_listen'); });
+    var listened = false;
+    au.addEventListener('play', function () {
+      play.setAttribute('aria-pressed', 'true');
+      // Once per page view (since 2026-11, marketing.md), with the story and the page's language.
+      if (listened || typeof gtag !== 'function') return;
+      listened = true;
+      gtag('event', 'story_listen', { story: au.dataset.story || '', lang: document.documentElement.lang || '' });
+    });
     au.addEventListener('pause', function () { play.setAttribute('aria-pressed', 'false'); });
     au.addEventListener('timeupdate', sync);
     au.addEventListener('ended', function () { light(-1); });
@@ -824,7 +853,7 @@ def audio_bar(lang: str, story: dict) -> str:
       <span class="listen-time" id="listen-time">0:00 / {m}:{sec:02d}</span>
       <label class="listen-speed">{esc(lib["speed"])} <select id="listen-speed">{speeds}</select></label>
       <p class="listen-note">{esc(lib["listen_note"])}</p>
-      <audio id="story-audio" preload="none" src="{au["src"]}"></audio>
+      <audio id="story-audio" preload="none" src="{au["src"]}" data-story="{esc(story["slug"])}"></audio>
     </div>"""
 
 
@@ -865,7 +894,7 @@ def render_story(lang: str, story: dict, stories: dict) -> str:
             paras.append(f'<p class="tr" id="t{i + 1}" lang="{lang}" hidden>{html.escape(tr[i], quote=False)}</p>')
         if i + 1 == half:
             paras.append(f'<div class="mid-cta" lang="{lang}"><p>{lib["mid"]}</p>'
-                         f'{store_badges(lang, play, 40)}</div>')
+                         f'{store_badges(lang, play, 40, page="story", placement="mid")}</div>')
     vocab = "".join(
         f'<tr id="w{k}"><td><span lang="{src}">{esc(r["w"])}</span> <small>{esc(r["p"])}</small></td>'
         f'<td>{esc(r["m"])}{f"<br><small>{esc(r["n"])}</small>" if r["n"] else ""}</td><td>{esc(r["l"])}</td></tr>'
@@ -911,7 +940,7 @@ def render_story(lang: str, story: dict, stories: dict) -> str:
         <ul>{"".join(f"<li>{esc(t)}</li>" for t in lib["app_points"])}</ul>
         <p class="app-how">{esc(lib["app_how"])}</p>
         <p class="app-line">{esc(lib["cta_line"].format(slogan=SLOGAN[lang]))}</p>
-        {store_badges(lang, play)}
+        {store_badges(lang, play, page="story", placement="end")}
       </div>
     </section>
     <section class="vocab">
@@ -985,7 +1014,7 @@ def render_library(lang: str, stories: dict, src: str = "en") -> str:
   <aside class="cta">
     <h2>{UI[lang]["cta"]}</h2>
     <p>{esc(lib["cta_line"].format(slogan=SLOGAN[lang]))}</p>
-    {store_badges(lang, play)}
+    {store_badges(lang, play, page="library", placement="end")}
   </aside>
 </main>"""
     alternates = {l: url_for(l, libof(src, l)["path"]) for l in CTX["colls"][src][0]}
