@@ -39,7 +39,7 @@
 
   <a class="back-link" href="/">← Biblyx</a>
   <h1>Biblyx — Delete Your Account</h1>
-  <div class="meta">Last updated: October 21, 2026</div>
+  <div class="meta">Last updated: November 28, 2026</div>
 
   <h2>1. Delete your account in the app (fastest way)</h2>
   <div class="steps">
@@ -60,25 +60,26 @@
   <ul>
     <li>Your account itself (email address, user ID, sign-in credentials)</li>
     <li>Sign-in session records (IP address and device type)</li>
-    <li>Cloud Sync data: app settings, WordLab (saved words and their translations), reading progress and metadata for imported books, bookmarks, highlights</li>
+    <li>Cloud Sync data: app settings, WordLab (saved words, their translations and the meanings and grammar you corrected), reading progress and metadata for imported books, bookmarks, highlights</li>
+    <li>Translation error reports you sent</li>
     <li>Your premium subscription entitlement record (this does not cancel any active subscription billing — see note below)</li>
     <li>Daily AI-translation usage counters tied to your account</li>
     <li>Abuse-prevention records linked to your user ID (phone-model hash records and recent request times)</li>
   </ul>
-  <p>This is a permanent, one-time deletion — there is no grace period or recovery option afterward. Copies may remain for a limited time in backups kept by our database provider under its own retention rules; we never restore deleted accounts from them.</p>
+  <p>This is a permanent, one-time deletion — there is no grace period or recovery option afterward. Copies may remain for a limited time in backups kept by our database provider under its own retention rules; we never use these backups to restore individual accounts.</p>
 
   <h2>4. What isn't affected by in-app deletion</h2>
   <ul>
-    <li><b>Data stored on your device</b>: your imported books (PDF/EPUB/TXT) and the app's local copy of your library, WordLab words, bookmarks, highlights and settings stay on this device — deleting your account removes only the copy on our server. To remove them, uninstall the app or clear its storage in your device's Settings.</li>
-    <li><b>An active Premium subscription's billing</b>: deleting your account removes our record that you're entitled to Premium, but it does <b>not</b> cancel the underlying Google Play subscription itself — Google Play would keep charging you on its normal renewal schedule until you separately cancel it. If you don't want to keep being charged, cancel it first in Google Play's subscription settings, or via <b>Manage subscription</b> on the app's Premium screen, before deleting your account. Google Play and RevenueCat (our subscription service) keep their own purchase records under their own policies.</li>
-    <li><b>Device-level abuse-prevention counts</b>: our server keeps a daily translation count keyed to your device's Android ID, not to your account, so it can't be matched to your account when you delete it. These counts are deleted automatically after 90 days.</li>
+    <li><b>Data on your devices</b>: When you delete your account in the app, Biblyx 1.6.0 or later also deletes that account's data from that device: saved words and their translations, your corrections, highlights, bookmarks and the list of deleted items. Your books, their reading positions, your reading statistics and your app settings stay. On your other devices, and on a device restored from a backup, Biblyx 1.6.0 or later removes that account's data once our server has confirmed the deletion (it checks when the app opens with an internet connection), keeps your books, and tells you. Until then, and whenever it can't tell which account the data belongs to (for example a backup made before version 1.6.0), it never uploads that data to the account you sign in with unless you choose to: it pauses sync and asks whether to add the data to that account, remove it from the device, or keep it only on the device. Older versions of the app do none of this, so update or uninstall the app on each device. If you later sign into or create an account on a device, your library there (book titles and reading positions) syncs to that account like any book on the device. A backup keeps its copy until it is replaced by a newer backup or deleted under Google's or Apple's backup rules; you can delete it in your Google or iCloud backup settings. To remove everything on a device, including your books, uninstall the app or clear its storage in the device's Settings.</li>
+    <li><b>An active Premium subscription's billing</b>: deleting your account removes our record that you're entitled to Premium, but it does <b>not</b> cancel the subscription itself. Google Play or Apple would keep charging you on the normal renewal schedule until you cancel it. If you don't want to keep being charged, cancel it first in Google Play's subscription settings or, on iPhone, in your App Store account settings (or via <b>Manage subscription</b> on the app's Premium screen), before deleting your account. Google Play and Apple keep their own purchase records under their own policies; RevenueCat (our subscription service) keeps the record of your user ID until we delete it (see the <a href="privacy-policy.html">Privacy Policy</a>).</li>
+    <li><b>Device-level abuse-prevention counts</b>: our server keeps a daily translation count keyed to your device (on Android its Android ID, on iPhone a random ID the app keeps in the iPhone's Keychain), not to your account, so it can't be matched to your account when you delete it. These counts are deleted automatically after 90 days.</li>
   </ul>
 
   <h2 id="delete-data">5. Delete some of your data without deleting your account</h2>
   <p>You can delete single items in the app at any time. If you're signed in, each deletion is also removed from our server at the next sync, and from your other signed-in devices.</p>
   <div class="steps">
     <ul>
-      <li><b>A saved word:</b> Word Lab → open the word's page → <b>Delete</b> (during a review: the card's ⋮ menu → <b>Delete</b>).</li>
+      <li><b>A saved word:</b> Word Lab → open the word's page → <b>Delete</b> (during a review: the card's ⋮ menu → <b>Delete</b>). From app version 1.6.0, deleting a word also deletes the meaning and grammar corrections you typed for it, on this device and, at the next sync, on our server.</li>
       <li><b>All saved words, or all words from one book:</b> Word Lab → <b>Manage Vocabulary</b> (the settings icon) → <b>Delete all saved words</b> or <b>Delete words from a book</b>.</li>
       <li><b>A book:</b> Library → the book's menu → <b>Delete</b>. The book file is removed from your device and its reading progress from our server.</li>
       <li><b>A highlight:</b> in the book, tap the highlighted text → <b>Remove highlight</b>.</li>
@@ -86,7 +87,7 @@
     </ul>
   </div>
   <p>To delete anything else without deleting your account (for example your saved translations or your settings), or if you can't use the app, email <b>support@biblyx.com</b> and tell us what to delete. We'll delete it from our server and confirm by email within one month.</p>
-  <p>What stays: your account and the data you didn't delete. So that your other devices remove a deleted item too, our server keeps a deletion record with the item's internal ID only (no content) until you delete your account. Abuse-prevention records are kept as described in our <a href="privacy-policy.html">Privacy Policy</a> (up to 90 days).</p>
+  <p>What stays: your account and the data you didn't delete. So that your other devices remove a deleted item too, our server keeps a deletion record with the item's internal ID (for a book, a fingerprint of its file) and the time of deletion, without content, until you delete your account. Abuse-prevention records are kept as described in our <a href="privacy-policy.html">Privacy Policy</a> (up to 90 days).</p>
 
   <h2>6. Questions</h2>
   <p>support@biblyx.com — see also our <a href="privacy-policy.html">Privacy Policy</a> for how your data is used before deletion.</p>
@@ -94,7 +95,7 @@
   <div class="lang-divider"><b>Azərbaycan dilində</b> — aşağıda</div>
 
   <h1>Biblyx — Hesabınızı Silin</h1>
-  <div class="meta">Son yenilənmə: 21 oktyabr 2026</div>
+  <div class="meta">Son yenilənmə: 28 noyabr 2026</div>
 
   <h2>1. Tətbiqdə hesabı silin (ən sürətli yol)</h2>
   <div class="steps">
@@ -115,25 +116,26 @@
   <ul>
     <li>Hesabın özü (e-poçt ünvanı, istifadəçi ID-si, giriş məlumatları)</li>
     <li>Giriş sessiyası qeydləri (IP ünvanı və cihaz növü)</li>
-    <li>Cloud Sync məlumatları: tətbiq ayarları, WordLab (saxladığınız sözlər və onların tərcümələri), idxal edilmiş kitabların oxuma irəliləyişi və məlumatları, əlfəcinlər, vurğulamalar</li>
+    <li>Cloud Sync məlumatları: tətbiq ayarları, WordLab (saxlanılmış sözlər, onların tərcümələri və düzəltdiyiniz mənalar və qrammatika), idxal edilmiş kitabların oxuma irəliləyişi və məlumatları, əlfəcinlər, vurğulamalar</li>
+    <li>Göndərdiyiniz tərcümə xətası bildirişləri</li>
     <li>Premium abunəlik hüququ qeydi (bu, aktiv abunəliyin özünü LƏĞV ETMİR — aşağıdakı qeydə baxın)</li>
     <li>Hesabınıza bağlı gündəlik AI tərcümə istifadə sayları</li>
     <li>İstifadəçi ID-nizə bağlı sui-istifadədən qorunma qeydləri (telefon modeli hash-i qeydləri və son sorğu vaxtları)</li>
   </ul>
-  <p>Bu, birdəfəlik, qalıcı silinmədir — gözləmə müddəti və ya sonradan bərpa imkanı yoxdur. Nüsxələr verilənlər bazası təminatçımızın öz qaydaları ilə saxladığı ehtiyat nüsxələrdə məhdud müddət qala bilər; silinmiş hesabları onlardan heç vaxt bərpa etmirik.</p>
+  <p>Bu, birdəfəlik, qalıcı silinmədir — gözləmə müddəti və ya sonradan bərpa imkanı yoxdur. Nüsxələr verilənlər bazası təminatçımızın öz qaydaları ilə saxladığı ehtiyat nüsxələrdə məhdud müddət qala bilər; bu ehtiyat nüsxələrdən ayrı-ayrı hesabları bərpa etmək üçün heç vaxt istifadə etmirik.</p>
 
   <h2>4. Tətbiqdaxili silinmənin toxunmadığı şeylər</h2>
   <ul>
-    <li><b>Cihazınızda saxlanılan məlumatlar</b>: idxal etdiyiniz kitablar (PDF/EPUB/TXT) və tətbiqin kitabxananızın, WordLab sözlərinizin, əlfəcinlərinizin, vurğulamalarınızın və ayarlarınızın lokal nüsxəsi bu cihazda qalır — hesabı silmək yalnız serverimizdəki nüsxəni silir. Onları silmək üçün tətbiqi cihazınızdan silin və ya cihazın Ayarlarından tətbiqin yaddaşını təmizləyin.</li>
-    <li><b>Aktiv Premium abunəliyinin ödənişi</b>: hesabı silmək bizim tərəfimizdəki "Premium hüququ var" qeydini silir, amma Google Play-dəki əsl abunəliyi <b>ləğv etmir</b> — ayrıca ləğv etməsəniz, Google Play adi yeniləmə cədvəli üzrə sizdən ödəniş almağa davam edəcək. Ödənişin davam etməməsini istəyirsinizsə, hesabı silməzdən əvvəl abunəliyi Google Play-in abunəlik ayarlarından və ya tətbiqin Premium ekranındakı <b>Abunəliyi idarə et</b> düyməsi ilə ləğv edin. Google Play və RevenueCat (abunəlik xidmətimiz) öz satınalma qeydlərini öz siyasətlərinə uyğun saxlayır.</li>
-    <li><b>Cihaz səviyyəsində sui-istifadədən qorunma sayları</b>: serverimiz hesabınıza deyil, cihazınızın Android ID-sinə bağlı gündəlik tərcümə sayı saxlayır, ona görə hesabı silərkən onu hesabınızla əlaqələndirmək mümkün olmur. Bu saylar 90 gündən sonra avtomatik silinir.</li>
+    <li><b>Cihazlarınızdakı məlumatlar</b>: Tətbiqdə hesabınızı sildikdə Biblyx-in 1.6.0 və daha yeni versiyası həmin hesabın məlumatlarını o cihazdan da silir: saxlanılmış sözlər və onların tərcümələri, düzəlişləriniz, vurğulamalar, əlfəcinlər və silinmiş elementlərin siyahısı. Kitablarınız, onların oxuma yerləri, oxuma statistikanız və tətbiq ayarlarınız qalır. Digər cihazlarınızda və ehtiyat nüsxədən bərpa olunmuş cihazda Biblyx-in 1.6.0 və daha yeni versiyası serverimiz silinməni təsdiqlədikdən sonra (tətbiq internetlə açılanda yoxlayır) həmin hesabın məlumatlarını silir, kitablarınızı saxlayır və sizə xəbər verir. O vaxta qədər, həmçinin məlumatların hansı hesaba aid olduğunu bilmədikdə (məsələn, 1.6.0-dan əvvəl çıxarılmış ehtiyat nüsxə), siz seçməsəniz həmin məlumatları daxil olduğunuz hesaba heç vaxt yükləmir: sinxronizasiyanı dayandırır və onları həmin hesaba əlavə etmək, cihazdan silmək və ya yalnız cihazda saxlamaq barədə soruşur. Tətbiqin köhnə versiyaları bunların heç birini etmir, ona görə də tətbiqi hər cihazda yeniləyin və ya silin. Sonradan cihazda hesaba daxil olsanız və ya yeni hesab yaratsanız, oradakı kitabxananız (kitab adları və oxuma yerləri) cihazdakı hər kitab kimi həmin hesabla sinxronlaşır. Ehtiyat nüsxə daha yenisi ilə əvəz olunana və ya Google-un ya da Apple-ın ehtiyat nüsxə qaydalarına əsasən silinənə qədər öz surətini saxlayır; onu Google və ya iCloud ehtiyat nüsxə ayarlarınızda silə bilərsiniz. Cihazdakı hər şeyi, kitablarınız daxil olmaqla, silmək üçün tətbiqi silin və ya cihazın Ayarlarında onun yaddaşını təmizləyin.</li>
+    <li><b>Aktiv Premium abunəliyinin ödənişi</b>: hesabınızı silmək Premium hüququnuz barədə qeydimizi silir, amma abunəliyin özünü <b>ləğv etmir</b>. Google Play və ya Apple siz onu ləğv edənədək adi yenilənmə qrafiki ilə ödəniş almağa davam edəcək. Ödəniş alınmasını istəmirsinizsə, hesabınızı silməzdən əvvəl abunəliyi Google Play-in abunəlik ayarlarında və ya iPhone-da App Store hesab ayarlarında (yaxud tətbiqin Premium ekranında <b>Abunəliyi idarə et</b> vasitəsilə) ləğv edin. Google Play və Apple öz satınalma qeydlərini öz siyasətlərinə əsasən saxlayır; RevenueCat (abunəlik xidmətimiz) istifadəçi ID-nizin qeydini biz silənədək saxlayır (baxın: <a href="privacy-policy.html">Məxfilik Siyasəti</a>).</li>
+    <li><b>Cihaz səviyyəsində sui-istifadədən qorunma sayları</b>: serverimiz gündəlik tərcümə sayını hesabınıza deyil, cihazınıza (Android-də Android ID, iPhone-da isə tətbiqin iPhone-un Keychain-ində saxladığı təsadüfi ID) bağlı saxlayır, ona görə də hesabınızı sildikdə onu hesabınızla əlaqələndirmək mümkün deyil. Bu saylar 90 gündən sonra avtomatik silinir.</li>
   </ul>
 
   <h2 id="melumati-sil">5. Hesabı silmədən məlumatlarınızın bir hissəsini silmək</h2>
   <p>Tətbiqdə istənilən vaxt ayrı-ayrı məlumatları silə bilərsiniz. Hesabınıza daxil olmusunuzsa, hər silinmə növbəti sinxronizasiyada serverimizdən və hesabınıza daxil olduğunuz digər cihazlardan da silinir.</p>
   <div class="steps">
     <ul>
-      <li><b>Saxlanmış söz:</b> Word Lab → sözün səhifəsini açın → <b>Sil</b> (təkrar zamanı: kartın ⋮ menyusu → <b>Sil</b>).</li>
+      <li><b>Saxlanmış söz:</b> Word Lab → sözün səhifəsini açın → <b>Sil</b> (təkrar zamanı: kartın ⋮ menyusu → <b>Sil</b>). Tətbiqin 1.6.0 versiyasından etibarən sözü sildikdə onun üçün yazdığınız məna və qrammatika düzəlişləri də bu cihazda və növbəti sinxronizasiyada serverimizdə silinir.</li>
       <li><b>Bütün sözlər və ya bir kitabın bütün sözləri:</b> Word Lab → <b>Lüğəti idarə et</b> (ayarlar işarəsi) → <b>Bütün saxlanmış sözləri sil</b> və ya <b>Bir kitabdakı sözləri sil</b>.</li>
       <li><b>Kitab:</b> Kitabxana → kitabın menyusu → <b>Sil</b>. Kitab faylı cihazınızdan, oxuma irəliləyişi isə serverimizdən silinir.</li>
       <li><b>Vurğulama:</b> kitabda vurğulanmış mətnə toxunun → <b>Vurğunu sil</b>.</li>
@@ -141,7 +143,7 @@
     </ul>
   </div>
   <p>Hesabı silmədən başqa bir şeyi (məsələn, saxlanmış tərcümələrinizi və ya ayarlarınızı) silmək istəyirsinizsə, ya da tətbiqdən istifadə edə bilmirsinizsə, <b>support@biblyx.com</b> ünvanına nəyin silinməsini istədiyinizi yazın. Bir ay ərzində serverimizdən siləcək və e-poçtla təsdiq edəcəyik.</p>
-  <p>Nə qalır: hesabınız və silmədiyiniz məlumatlar. Silinmiş elementin digər cihazlarınızdan da silinməsi üçün serverimiz hesabınızı silənə qədər yalnız elementin daxili ID-si olan silinmə qeydi saxlayır (məzmun olmadan). Sui-istifadədən qorunma qeydləri <a href="privacy-policy.html">Məxfilik Siyasətində</a> yazıldığı kimi saxlanılır (90 günə qədər).</p>
+  <p>Nə qalır: hesabınız və silmədiyiniz məlumatlar. Silinmiş elementin digər cihazlarınızdan da silinməsi üçün serverimiz elementin daxili ID-si (kitab üçün faylının barmaq izi) və silinmə vaxtı ilə, məzmunsuz silinmə qeydini hesabınızı silənə qədər saxlayır. Sui-istifadədən qorunma qeydləri <a href="privacy-policy.html">Məxfilik Siyasətində</a> yazıldığı kimi saxlanılır (90 günə qədər).</p>
 
   <h2>6. Suallar</h2>
   <p>support@biblyx.com — silinmədən əvvəl məlumatlarınızın necə istifadə olunduğunu bilmək üçün <a href="privacy-policy.html">Məxfilik Siyasətimizə</a> də baxa bilərsiniz.</p>
