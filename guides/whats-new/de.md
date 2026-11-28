@@ -1,7 +1,7 @@
 ---
 title: Neu in Biblyx: alle Versionen
 h1: Neu in Biblyx
-description: Jedes Biblyx-Update seit 1.1.0 im Wortlaut der Google-Play-Versionshinweise, mit dem Tag, an dem es die Nutzer erreicht hat. Aktuell: 1.4.0 (11. November 2026).
+description: Jedes Biblyx-Update seit 1.1.0 im Wortlaut der Google-Play-Versionshinweise, mit dem Tag, an dem es die Nutzer erreicht hat. Aktuell: 1.6.0 (28. November 2026).
 path: neuigkeiten
 date: 2026-11-09
 slogan: Sprachen lernen beim Lesen deiner eigenen Bücher
@@ -9,7 +9,21 @@ cta: Öffne eine EPUB-, PDF- oder TXT-Datei oder füge einen Text ein. Tippe auf
 short: yes
 ---
 
-Biblyx bekommt etwa einmal im Monat eine neue Version. Diese Seite listet, was jede Version gebracht hat, im Wortlaut der Versionshinweise bei Google Play und mit dem Tag, an dem sie alle Nutzer erreicht hat. Die aktuelle Version ist **1.4.0**, in Produktion seit dem 11. November 2026. Wozu die App da ist, ändert sich von Version zu Version nicht: **Sprachen lernen beim Lesen deiner eigenen Bücher**.
+Biblyx bekommt etwa einmal im Monat eine neue Version. Diese Seite listet, was jede Version gebracht hat, im Wortlaut der Versionshinweise bei Google Play und mit dem Tag, an dem sie alle Nutzer erreicht hat. Die aktuelle Version ist **1.6.0**, in Produktion seit dem 28. November 2026. Wozu die App da ist, ändert sich von Version zu Version nicht: **Sprachen lernen beim Lesen deiner eigenen Bücher**.
+
+## Version 1.6.0, 28. November 2026
+
+- Japanisch, Chinesisch, Koreanisch und Arabisch: die App in diesen Sprachen und 12 neue Geschichten zum Start mit Vorlesestimme
+- Schnellere, genauere Wortübersetzungen
+- Korrigiere eine Übersetzung beim Lesen und melde uns den Fehler, wenn du möchtest
+- Korrekturen bei EPUB-Lesezeichen, TXT-Import und der Word-Lab-Zusammenfassung
+
+## Version 1.5.0, 19. November 2026
+
+- Hör dir die Geschichten zum Start an: Eine natürliche Stimme liest, die gelesene Stelle wird hervorgehoben und die Seite läuft mit
+- Lange Sätze werden Stück für Stück hervorgehoben; Tempo 0,75×–1,25×; nach dem ersten Anhören auch offline
+- Öffne eine Geschichte zum Start und tippe rechts in der Leiste auf 🎧
+- Korrektur: Wer „Backup & Sync“ während einer Synchronisierung verlässt, schließt die App nicht mehr
 
 ## Version 1.4.0, 11. November 2026
 

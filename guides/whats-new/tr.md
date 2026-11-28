@@ -1,7 +1,7 @@
 ---
 title: Biblyx'teki yenilikler: sürüm geçmişi
 h1: Biblyx'teki yenilikler
-description: 1.1.0'dan bu yana her Biblyx güncellemesi, Google Play sürüm notlarının kendi sözleriyle ve kullanıcılara ulaştığı günle. Güncel sürüm: 1.4.0 (11 Kasım 2026).
+description: 1.1.0'dan bu yana her Biblyx güncellemesi, Google Play sürüm notlarının kendi sözleriyle ve kullanıcılara ulaştığı günle. Güncel sürüm: 1.6.0 (28 Kasım 2026).
 path: yenilikler
 date: 2026-11-09
 slogan: Kendi kitaplarını okuyarak dil öğren
@@ -9,7 +9,21 @@ cta: EPUB, PDF ya da TXT dosyanı aç veya bir metin yapıştır. Kelimeye dokun
 short: yes
 ---
 
-Biblyx yaklaşık ayda bir yeni sürüm çıkarır. Bu sayfa her sürümün ne getirdiğini Google Play sürüm notlarının kendi sözleriyle, herkese ulaştığı günle birlikte listeler. Güncel sürüm **1.4.0**, 11 Kasım 2026 tarihinden beri yayında. Uygulamanın amacı sürümden sürüme değişmez: **Kendi kitaplarını okuyarak dil öğren**.
+Biblyx yaklaşık ayda bir yeni sürüm çıkarır. Bu sayfa her sürümün ne getirdiğini Google Play sürüm notlarının kendi sözleriyle, herkese ulaştığı günle birlikte listeler. Güncel sürüm **1.6.0**, 28 Kasım 2026 tarihinden beri yayında. Uygulamanın amacı sürümden sürüme değişmez: **Kendi kitaplarını okuyarak dil öğren**.
+
+## Sürüm 1.6.0, 28 Kasım 2026
+
+- Japonca, Çince, Korece ve Arapça: uygulama bu dillerde ve seslendirmeli 12 yeni başlangıç hikâyesi
+- Daha hızlı ve daha doğru kelime çevirileri
+- Okurken bir çeviriyi düzelt ve istersen hatayı bize bildir
+- EPUB yer imleri, TXT içe aktarma ve Kelime Laboratuvarı özeti için düzeltmeler
+
+## Sürüm 1.5.0, 19 Kasım 2026
+
+- Hazır hikâyeleri dinle: doğal bir ses okur, okunan yer vurgulanır ve sayfa onunla ilerler
+- Uzun cümleler parça parça vurgulanır; hız 0.75×–1.25×; ilk dinlemeden sonra internetsiz de çalışır
+- Bir hazır hikâye aç ve sağdaki paneldeki 🎧 simgesine dokun
+- Düzeltme: senkronizasyon sürerken «Yedekleme ve Senkronizasyon» ekranından çıkmak artık uygulamayı kapatmıyor
 
 ## Sürüm 1.4.0, 11 Kasım 2026
 

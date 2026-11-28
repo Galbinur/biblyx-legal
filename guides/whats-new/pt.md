@@ -1,7 +1,7 @@
 ---
 title: Novidades do Biblyx: histórico de versões
 h1: Novidades do Biblyx
-description: Cada atualização do Biblyx desde a 1.1.0, com as notas do Google Play e o dia em que chegou. Versão atual: 1.4.0 (11 de novembro de 2026).
+description: Cada atualização do Biblyx desde a 1.1.0, com as notas do Google Play e o dia em que chegou. Versão atual: 1.6.0 (28 de novembro de 2026).
 path: novidades
 date: 2026-11-09
 slogan: Aprenda idiomas lendo seus próprios livros
@@ -9,7 +9,21 @@ cta: Abra um EPUB, PDF ou TXT, ou cole um texto. Toque em uma palavra, veja o qu
 short: yes
 ---
 
-O Biblyx lança uma versão nova mais ou menos uma vez por mês. Esta página lista o que cada versão trouxe, nas palavras das notas de lançamento do Google Play, com o dia em que chegou a todo mundo. A versão atual é a **1.4.0**, em produção desde 11 de novembro de 2026. A finalidade do app não muda de uma versão para outra: **Aprenda idiomas lendo seus próprios livros**.
+O Biblyx lança uma versão nova mais ou menos uma vez por mês. Esta página lista o que cada versão trouxe, nas palavras das notas de lançamento do Google Play, com o dia em que chegou a todo mundo. A versão atual é a **1.6.0**, em produção desde 28 de novembro de 2026. A finalidade do app não muda de uma versão para outra: **Aprenda idiomas lendo seus próprios livros**.
+
+## Versão 1.6.0, 28 de novembro de 2026
+
+- Japonês, chinês, coreano e árabe: o app nesses idiomas e 12 novas histórias para começar, com narração
+- Traduções de palavras mais rápidas e precisas
+- Corrija uma tradução durante a leitura e, se quiser, informe-nos o erro
+- Correções nos marcadores EPUB, na importação de TXT e no resumo do Word Lab
+
+## Versão 1.5.0, 19 de novembro de 2026
+
+- Ouça as histórias para começar: uma voz natural lê, o trecho lido fica destacado e a página acompanha
+- Frases longas são destacadas por partes; velocidade 0,75×–1,25×; funciona offline depois da primeira vez
+- Abra uma história para começar e toque em 🎧 no painel à direita
+- Correção: sair de "Backup e Sincronização" durante uma sincronização não fecha mais o app
 
 ## Versão 1.4.0, 11 de novembro de 2026
 

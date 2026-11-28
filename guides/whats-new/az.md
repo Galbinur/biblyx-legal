@@ -1,7 +1,7 @@
 ---
 title: Biblyx-də yeniliklər: versiya tarixçəsi
 h1: Biblyx-də yeniliklər
-description: 1.1.0-dan bəri hər Biblyx yeniləməsi, Google Play buraxılış qeydlərinin öz sözləri ilə və istifadəçilərə çatdığı günlə. Hazırkı versiya: 1.4.0 (11 noyabr 2026).
+description: 1.1.0-dan bəri hər Biblyx yeniləməsi, Google Play buraxılış qeydlərinin öz sözləri ilə və istifadəçilərə çatdığı günlə. Hazırkı versiya: 1.6.0 (28 noyabr 2026).
 path: yenilikler
 date: 2026-11-09
 slogan: Öz kitablarını oxuyaraq dil öyrən
@@ -9,7 +9,21 @@ cta: EPUB, PDF və ya TXT faylını aç, ya da bir mətni yapışdır. Sözə to
 short: yes
 ---
 
-Biblyx təxminən ayda bir dəfə yeni versiya çıxarır. Bu səhifədə hər versiyanın nə gətirdiyi Google Play buraxılış qeydlərinin öz sözləri ilə, hamıya çatdığı günlə birlikdə yazılıb. Hazırkı versiya **1.4.0**-dır, 11 noyabr 2026 tarixindən istehsaldadır. Tətbiqin məqsədi versiyadan versiyaya dəyişmir: **Öz kitablarını oxuyaraq dil öyrən**.
+Biblyx təxminən ayda bir dəfə yeni versiya çıxarır. Bu səhifədə hər versiyanın nə gətirdiyi Google Play buraxılış qeydlərinin öz sözləri ilə, hamıya çatdığı günlə birlikdə yazılıb. Hazırkı versiya **1.6.0**-dır, 28 noyabr 2026 tarixindən istehsaldadır. Tətbiqin məqsədi versiyadan versiyaya dəyişmir: **Öz kitablarını oxuyaraq dil öyrən**.
+
+## Versiya 1.6.0, 28 noyabr 2026
+
+- Yapon, çin, koreya və ərəb dilləri: tətbiq bu dillərdə və səsləndirilmiş 12 yeni hazır hekayə
+- Daha sürətli və daha dəqiq söz tərcümələri
+- Oxuyarkən tərcüməni düzəlt və istəsən səhvi bizə bildir
+- EPUB əlfəcinləri, TXT idxalı və Söz Laboratoriyasının yekunu üçün düzəlişlər
+
+## Versiya 1.5.0, 19 noyabr 2026
+
+- Hazır hekayələri dinlə: təbii səs oxuyur, oxunan yer işıqlanır və səhifə özü irəliləyir
+- Uzun cümlələr hissə-hissə işıqlanır; sürət 0.75×–1.25×; ilk dinləmədən sonra internetsiz də işləyir
+- Hazır hekayəni aç və sağdakı paneldə 🎧 düyməsinə toxun
+- Düzəliş: sinxronizasiya gedərkən «Ehtiyat nüsxə və sinxronizasiya» ekranından çıxanda tətbiq artıq bağlanmır
 
 ## Versiya 1.4.0, 11 noyabr 2026
 

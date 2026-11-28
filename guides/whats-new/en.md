@@ -1,7 +1,7 @@
 ---
 title: What's new in Biblyx: version history
 h1: What's new in Biblyx
-description: Every Biblyx update since 1.1.0, in the words of its Google Play release notes, with the day it reached users. Current version: 1.4.0 (11 November 2026).
+description: Every Biblyx update since 1.1.0, in the words of its Google Play release notes, with the day it reached users. Current version: 1.6.0 (28 November 2026).
 path: whats-new
 date: 2026-11-09
 slogan: Learn languages by reading your own books
@@ -9,7 +9,21 @@ cta: Open an EPUB, PDF or TXT, or paste a text. Tap a word, see what it means in
 short: yes
 ---
 
-Biblyx ships a new version about once a month. This page lists what each version brought, in the words of its Google Play release notes, with the day it reached everyone. The current version is **1.4.0**, in production since 11 November 2026. What the app is for doesn't change between versions: **Learn languages by reading your own books**.
+Biblyx ships a new version about once a month. This page lists what each version brought, in the words of its Google Play release notes, with the day it reached everyone. The current version is **1.6.0**, in production since 28 November 2026. What the app is for doesn't change between versions: **Learn languages by reading your own books**.
+
+## Version 1.6.0, 28 November 2026
+
+- Japanese, Chinese, Korean and Arabic: the app in these languages and 12 new starter stories with narration
+- Faster, more accurate word translations
+- Correct a translation while reading and, if you wish, report the error to us
+- Fixes for EPUB bookmarks, TXT import and the Word Lab summary
+
+## Version 1.5.0, 19 November 2026
+
+- Listen to the starter stories: a natural voice reads them, the part being read is highlighted and the page follows
+- Long sentences are highlighted phrase by phrase; speed 0.75×–1.25×; works offline after the first listen
+- Open a starter story and tap 🎧 on the panel on the right
+- Fix: leaving Backup & Sync during a sync no longer closes the app
 
 ## Version 1.4.0, 11 November 2026
 

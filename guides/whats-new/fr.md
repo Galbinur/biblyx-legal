@@ -1,7 +1,7 @@
 ---
 title: Nouveautés de Biblyx : historique des versions
 h1: Nouveautés de Biblyx
-description: Chaque mise à jour de Biblyx depuis la 1.1.0, avec ses notes Google Play et sa date de sortie. Version actuelle : 1.4.0 (11 novembre 2026).
+description: Chaque mise à jour de Biblyx depuis la 1.1.0, avec ses notes Google Play et sa date de sortie. Version actuelle : 1.6.0 (28 novembre 2026).
 path: nouveautes
 date: 2026-11-09
 slogan: Apprenez les langues en lisant vos propres livres
@@ -9,7 +9,21 @@ cta: Ouvrez un EPUB, un PDF ou un TXT, ou collez un texte. Touchez un mot, voyez
 short: yes
 ---
 
-Biblyx sort une nouvelle version environ une fois par mois. Cette page liste ce que chaque version a apporté, dans les mots de ses notes de version sur Google Play, avec le jour où elle a atteint tout le monde. La version actuelle est la **1.4.0**, en production depuis le 11 novembre 2026. Ce à quoi sert l'application ne change pas d'une version à l'autre : **Apprenez les langues en lisant vos propres livres**.
+Biblyx sort une nouvelle version environ une fois par mois. Cette page liste ce que chaque version a apporté, dans les mots de ses notes de version sur Google Play, avec le jour où elle a atteint tout le monde. La version actuelle est la **1.6.0**, en production depuis le 28 novembre 2026. Ce à quoi sert l'application ne change pas d'une version à l'autre : **Apprenez les langues en lisant vos propres livres**.
+
+## Version 1.6.0, 28 novembre 2026
+
+- Japonais, chinois, coréen et arabe : l'app dans ces langues et 12 nouvelles histoires pour débuter, avec narration
+- Traductions de mots plus rapides et plus précises
+- Corrigez une traduction pendant la lecture et, si vous le souhaitez, signalez-nous l'erreur
+- Corrections des marque-pages EPUB, de l'import TXT et du résumé de Word Lab
+
+## Version 1.5.0, 19 novembre 2026
+
+- Écoutez les histoires pour débuter : une voix naturelle les lit, le passage lu est surligné et la page suit
+- Les phrases longues sont surlignées par morceaux ; vitesse 0,75×–1,25× ; hors ligne après la première écoute
+- Ouvrez une histoire pour débuter et touchez 🎧 dans le panneau de droite
+- Correction : quitter « Sauvegarde et synchronisation » pendant une synchronisation ne ferme plus l'app
 
 ## Version 1.4.0, 11 novembre 2026
 

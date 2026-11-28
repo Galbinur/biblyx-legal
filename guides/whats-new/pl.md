@@ -1,7 +1,7 @@
 ---
 title: Nowości w Biblyx: historia wersji
 h1: Nowości w Biblyx
-description: Każda aktualizacja Biblyx od wersji 1.1.0, słowami opisu z Google Play i z dniem, w którym dotarła do użytkowników. Aktualna: 1.4.0 (11 listopada 2026).
+description: Każda aktualizacja Biblyx od wersji 1.1.0, słowami opisu z Google Play i z dniem, w którym dotarła do użytkowników. Aktualna: 1.6.0 (28 listopada 2026).
 path: nowosci
 date: 2026-11-09
 slogan: Ucz się języków, czytając własne książki
@@ -9,7 +9,21 @@ cta: Otwórz plik EPUB, PDF lub TXT albo wklej tekst. Dotknij słowa, zobacz jeg
 short: yes
 ---
 
-Nowa wersja Biblyx wychodzi mniej więcej raz w miesiącu. Ta strona wymienia, co przyniosła każda wersja, słowami jej opisu w Google Play i z dniem, w którym dotarła do wszystkich. Aktualna wersja to **1.4.0**, w produkcji od 11 listopada 2026. To, do czego służy aplikacja, nie zmienia się z wersji na wersję: **Ucz się języków, czytając własne książki**.
+Nowa wersja Biblyx wychodzi mniej więcej raz w miesiącu. Ta strona wymienia, co przyniosła każda wersja, słowami jej opisu w Google Play i z dniem, w którym dotarła do wszystkich. Aktualna wersja to **1.6.0**, w produkcji od 28 listopada 2026. To, do czego służy aplikacja, nie zmienia się z wersji na wersję: **Ucz się języków, czytając własne książki**.
+
+## Wersja 1.6.0, 28 listopada 2026
+
+- Japoński, chiński, koreański i arabski: aplikacja w tych językach i 12 nowych historii na start z narracją
+- Szybsze i dokładniejsze tłumaczenia słów
+- Popraw tłumaczenie podczas czytania i, jeśli chcesz, zgłoś nam błąd
+- Poprawki zakładek EPUB, importu TXT i podsumowania Word Lab
+
+## Wersja 1.5.0, 19 listopada 2026
+
+- Posłuchaj opowiadań na start: czyta je naturalny głos, czytany fragment jest podświetlony, a strona przesuwa się sama
+- Długie zdania są podświetlane fragmentami; tempo 0,75×–1,25×; po pierwszym odsłuchaniu działa też offline
+- Otwórz opowiadanie na start i dotknij 🎧 na panelu po prawej
+- Poprawka: wyjście z „Kopii zapasowej i synchronizacji” w trakcie synchronizacji nie zamyka już aplikacji
 
 ## Wersja 1.4.0, 11 listopada 2026
 

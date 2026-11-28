@@ -1,7 +1,7 @@
 ---
 title: Novedades de Biblyx: historial de versiones
 h1: Novedades de Biblyx
-description: Cada actualización de Biblyx desde la 1.1.0, con sus notas de Google Play y el día en que llegó. Versión actual: 1.4.0 (11 de noviembre de 2026).
+description: Cada actualización de Biblyx desde la 1.1.0, con sus notas de Google Play y el día en que llegó. Versión actual: 1.6.0 (28 de noviembre de 2026).
 path: novedades
 date: 2026-11-09
 slogan: Aprende idiomas leyendo tus propios libros
@@ -9,7 +9,21 @@ cta: Abre un EPUB, PDF o TXT, o pega un texto. Toca una palabra, mira qué signi
 short: yes
 ---
 
-Biblyx publica una versión nueva aproximadamente una vez al mes. Esta página recoge lo que trajo cada versión, con las palabras de sus notas en Google Play y el día en que llegó a todo el mundo. La versión actual es la **1.4.0**, en producción desde el 11 de noviembre de 2026. Para qué sirve la app no cambia de una versión a otra: **Aprende idiomas leyendo tus propios libros**.
+Biblyx publica una versión nueva aproximadamente una vez al mes. Esta página recoge lo que trajo cada versión, con las palabras de sus notas en Google Play y el día en que llegó a todo el mundo. La versión actual es la **1.6.0**, en producción desde el 28 de noviembre de 2026. Para qué sirve la app no cambia de una versión a otra: **Aprende idiomas leyendo tus propios libros**.
+
+## Versión 1.6.0, 28 de noviembre de 2026
+
+- Japonés, chino, coreano y árabe: la app en estos idiomas y 12 nuevas historias para empezar con narración
+- Traducciones de palabras más rápidas y precisas
+- Corrige una traducción mientras lees y, si quieres, avísanos del error
+- Correcciones en marcadores EPUB, importación de TXT y el resumen de Word Lab
+
+## Versión 1.5.0, 19 de noviembre de 2026
+
+- Escucha las historias para empezar: una voz natural las lee, la parte que se lee se resalta y la página avanza con ella
+- Las frases largas se resaltan por partes; velocidad 0,75×–1,25×; funciona sin conexión tras la primera escucha
+- Abre una historia para empezar y toca 🎧 en el panel de la derecha
+- Corrección: salir de «Copia de seguridad y sincronización» durante una sincronización ya no cierra la app
 
 ## Versión 1.4.0, 11 de noviembre de 2026
 
