@@ -379,7 +379,18 @@
     var cues = JSON.parse(cuesEl.textContent), play = document.getElementById('listen-play'),
         seek = document.getElementById('listen-seek'), time = document.getElementById('listen-time'),
         speed = document.getElementById('listen-speed'), lit = null, dragging = false,
-        calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches,
+        // a narration in several files (data-parts: [[src, start second], ...]) plays as one: T = part start + currentTime
+        parts = au.dataset.parts ? JSON.parse(au.dataset.parts) : null, part = 0, total = +seek.max;
+    function now() { return (parts ? parts[part][1] : 0) + au.currentTime; }
+    function goTo(t, resume) {
+      if (!parts) { au.currentTime = t; return; }
+      var k = 0; while (k + 1 < parts.length && parts[k + 1][1] <= t) k++;
+      if (k === part) { au.currentTime = t - parts[k][1]; return; }
+      part = k; au.src = parts[k][0];
+      au.addEventListener('loadedmetadata', function f() { au.removeEventListener('loadedmetadata', f); au.currentTime = t - parts[k][1]; if (resume) au.play(); });
+      au.load();
+    }
     function fmt(t) { t = Math.max(0, Math.floor(t || 0)); return Math.floor(t / 60) + ':' + ('0' + t % 60).slice(-2); }
     function paraAt(t) { var p = -1; for (var i = 0; i < cues.length && cues[i][0] <= t + 0.05; i++) p = cues[i][1]; return p; }
     function light(p) {
@@ -394,9 +405,10 @@
         el.scrollIntoView({ block: 'center', behavior: calm ? 'auto' : 'smooth' });
     }
     function sync() {
-      if (!dragging) seek.value = au.currentTime;
-      time.textContent = fmt(au.currentTime) + ' / ' + fmt(au.duration || +seek.max);
-      light(au.currentTime > 0 ? paraAt(au.currentTime) : -1);
+      var t = now();
+      if (!dragging) seek.value = t;
+      time.textContent = fmt(t) + ' / ' + fmt(parts ? total : au.duration || total);
+      light(t > 0 ? paraAt(t) : -1);
     }
     play.addEventListener('click', function () { if (au.paused) au.play(); else au.pause(); });
     var listened = false;
@@ -409,9 +421,12 @@
     });
     au.addEventListener('pause', function () { play.setAttribute('aria-pressed', 'false'); });
     au.addEventListener('timeupdate', sync);
-    au.addEventListener('ended', function () { light(-1); });
-    seek.addEventListener('input', function () { dragging = true; time.textContent = fmt(+seek.value) + ' / ' + fmt(au.duration || +seek.max); });
-    seek.addEventListener('change', function () { dragging = false; au.currentTime = +seek.value; sync(); });
+    au.addEventListener('ended', function () {
+      if (parts && part + 1 < parts.length) { goTo(parts[part + 1][1], true); return; }
+      light(-1);
+    });
+    seek.addEventListener('input', function () { dragging = true; time.textContent = fmt(+seek.value) + ' / ' + fmt(parts ? total : au.duration || total); });
+    seek.addEventListener('change', function () { dragging = false; goTo(+seek.value, !au.paused); sync(); });
     speed.addEventListener('change', function () { au.playbackRate = +speed.value; });
     au.addEventListener('ratechange', function () { if (+speed.value !== au.playbackRate) au.playbackRate = +speed.value; });
   }

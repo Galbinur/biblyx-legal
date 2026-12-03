@@ -41,9 +41,6 @@ def main(audio_root: str) -> None:
     for folder, slug, af in jobs:
             story = json.load(open(os.path.join(here, folder, slug, "story.json"), encoding="utf-8"))
             timing = json.load(open(os.path.join(audio_root, af, "timing.json"), encoding="utf-8"))
-            if len(timing["files"]) != 1:
-                print(f"{folder}/{slug}: SKIPPED, {len(timing['files'])} audio parts (the page player plays one file)")
-                continue
             text, spans, pos = timing["text"], [], 0
             for i, p in enumerate(story["paragraphs"]):
                 k = text.find(p, pos)
@@ -59,7 +56,9 @@ def main(audio_root: str) -> None:
                     last = para
             f = timing["files"][0]
             out = {"src": f"{BASE}/{af}/{f['file']}", "duration": round(float(timing["duration_s"]), 1),
-                   "bytes": f["bytes"], "cues": cues}
+                   "bytes": sum(x["bytes"] for x in timing["files"]), "cues": cues}
+            if len(timing["files"]) > 1:  # several MP3 files: the page player plays them as one (build.py parts_attr)
+                out["parts"] = [[f"{BASE}/{af}/{x['file']}", round(float(x["start_s"]), 3)] for x in timing["files"]]
             path = os.path.join(here, folder, slug, "audio.json")
             with open(path, "w", encoding="utf-8") as fh:
                 fh.write(json.dumps(out, ensure_ascii=False) + "\n")
