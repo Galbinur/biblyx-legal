@@ -64,6 +64,20 @@ Seja qual for o app, o hábito é o mesmo:
 4. Salve as formas verbais com a frase; só a frase mostra qual tempo está em jogo.
 5. Termine os livros. Um livro fácil terminado rende mais que um difícil abandonado.
 
+## Nossos livros grátis em espanhol
+
+Na [biblioteca gratuita do Biblyx](/library/) há livros em espanhol em EPUB, e alguns têm audiolivro completo. A interface da biblioteca é em inglês. Todos os títulos em espanhol estão na página [livros em espanhol](/library/spanish/); estes são bons para começar:
+
+- [Cuentos africanos 1](/library/spanish/es-a1-cuentos-africanos-faciles-1/), A1, com audiolivro.
+- [Don Quijote de la Mancha](/library/spanish/es-a1-don-quijote-muy-facil/), A1, versão muito facilitada de Cervantes, com audiolivro.
+- [Lazarillo de Tormes – fácil](/library/spanish/es-a2-lazarillo-de-tormes-facil/), A2, versão facilitada, com audiolivro.
+- [Leyendas de Bécquer – fáciles](/library/spanish/es-a2-leyendas-de-becquer-faciles/), A2, versão facilitada, com audiolivro.
+- [Ratón Pérez](/library/spanish/es-b1-raton-perez/), B1, Luis Coloma.
+- [Marianela](/library/spanish/es-b2-marianela/), B2, Benito Pérez Galdós.
+- [El sombrero de tres picos](/library/spanish/es-b2-el-sombrero-de-tres-picos/), B2, Pedro Antonio de Alarcón.
+
+Vale notar que a versão facilitada de *Don Quijote* é outra coisa que o original de 1605: ela serve para conhecer a história e treinar a leitura, e o texto completo fica para o C1, como diz o guia acima. Contos curtos em espanhol para começar estão em [Spanish short stories](/spanish-short-stories/).
+
 ## Perguntas frequentes
 
 ### Dá para aprender espanhol com livros?

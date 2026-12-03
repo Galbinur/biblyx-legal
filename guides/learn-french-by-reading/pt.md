@@ -58,6 +58,20 @@ Seja qual for o app, o hábito é o mesmo:
 4. Salve os verbos com a frase; só a frase mostra se é passé composé, imparfait ou passé simple.
 5. Termine os livros. Um livro fácil concluído rende mais que um difícil abandonado.
 
+## Nossos livros grátis em francês
+
+Na [biblioteca gratuita do Biblyx](/library/) há livros em francês em EPUB, e alguns têm audiolivro completo. A interface da biblioteca é em inglês. Todos os títulos em francês estão na página [livros em francês](/library/french/); estes são bons para começar:
+
+- [Contes de Perrault – très faciles](/library/french/fr-a1-contes-de-perrault-tres-faciles/), A1, versão simplificada, com audiolivro.
+- [Fables de La Fontaine – en prose facile](/library/french/fr-a1-fables-de-la-fontaine-en-prose-facile/), A1, com audiolivro.
+- [Le Tour du monde en 80 jours – facile](/library/french/fr-a2-le-tour-du-monde-en-80-jours-facile/), A2, versão simplificada de Verne, com audiolivro.
+- [Lettres de mon moulin](/library/french/fr-b1-lettres-de-mon-moulin-la-derniere-classe/), B1, Alphonse Daudet.
+- [Mateo Falcone](/library/french/fr-b1-mateo-falcone/), B1, Prosper Mérimée.
+- [Boule de suif](/library/french/fr-b2-boule-de-suif/), B2, Guy de Maupassant.
+- [Candide, ou l'Optimisme](/library/french/fr-c1-candide-ou-l-optimisme/), C1, Voltaire.
+
+A lógica é a mesma da lista acima: primeiro uma versão simplificada de histórias que você já conhece em português, depois o original. Para ouvir a pronúncia que a escrita esconde, escolha os títulos com audiolivro e leia acompanhando o texto. Contos curtos em francês para começar também estão em [French short stories](/french-short-stories/).
+
 ## Perguntas frequentes
 
 ### Dá para aprender francês lendo livros?

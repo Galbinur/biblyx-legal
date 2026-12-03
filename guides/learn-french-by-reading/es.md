@@ -59,6 +59,17 @@ Uses la app que uses, el hábito es el mismo:
 4. Guarda las formas verbales con su frase; solo la frase te dice qué tiempo es, sobre todo con el *passé simple* y el *imparfait*.
 5. Termina los libros. Un libro fácil terminado enseña más que uno difícil abandonado.
 
+## Libros gratis en francés en la biblioteca de Biblyx
+
+En la biblioteca gratuita de Biblyx hay libros en francés que puedes leer en EPUB o abrir directamente en la app. Las ediciones simplificadas tienen audiolibro completo.
+
+- **A1:** [Contes de Perrault – très faciles](/library/french/fr-a1-contes-de-perrault-tres-faciles/) (Cendrillon, Le Chat botté, Le Petit Poucet), simplificado, con audiolibro. [Fables de La Fontaine – en prose facile](/library/french/fr-a1-fables-de-la-fontaine-en-prose-facile/), con audiolibro.
+- **A2:** [Le Tour du monde en 80 jours – facile](/library/french/fr-a2-le-tour-du-monde-en-80-jours-facile/) de Jules Verne y [Les Misérables : Cosette – facile](/library/french/fr-a2-les-miserables-cosette-facile/) de Victor Hugo, ambos con audiolibro.
+- **B1:** [La Belle et la Bête](/library/french/fr-b1-la-belle-et-la-bete/), [Mateo Falcone](/library/french/fr-b1-mateo-falcone/) de Prosper Mérimée y [Lettres de mon moulin](/library/french/fr-b1-lettres-de-mon-moulin-la-derniere-classe/) de Alphonse Daudet.
+- **B2 y más:** [Boule de suif](/library/french/fr-b2-boule-de-suif/) de Guy de Maupassant y [Candide, ou l'Optimisme](/library/french/fr-c1-candide-ou-l-optimisme/) de Voltaire.
+
+Una buena forma de avanzar: escucha primero la versión simplificada de una historia que conoces y lee después el original. *La Chèvre de M. Seguin* y *La Parure* están además en la página [French short stories](/french-short-stories/). Todos los libros en francés están en [/library/french/](/library/french/); las páginas de la biblioteca están en inglés.
+
 ## Preguntas frecuentes
 
 ### ¿Se puede aprender francés con libros?

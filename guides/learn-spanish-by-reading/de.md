@@ -57,6 +57,17 @@ Welche App du auch nutzt, die Gewohnheit ist dieselbe:
 4. Speichere Verbformen mit ihrem Satz; erst der Satz zeigt, welche Zeit gemeint ist.
 5. Lies Bücher zu Ende. Ein beendetes leichtes Buch bringt mehr als ein abgebrochenes schweres.
 
+## Kostenlose spanische Bücher in der Biblyx-Bibliothek
+
+In der kostenlosen Bibliothek von Biblyx liegen spanische Bücher, die du als EPUB lesen oder direkt in der App öffnen kannst. Bei den vereinfachten Ausgaben gibt es ein vollständiges Hörbuch.
+
+- **A1:** [Cuentos africanos 1](/library/spanish/es-a1-cuentos-africanos-faciles-1/), sehr kurze Geschichten, mit Hörbuch. [Don Quijote de la Mancha](/library/spanish/es-a1-don-quijote-muy-facil/) in sehr leichter Fassung, mit Hörbuch.
+- **A2:** [Lazarillo de Tormes – fácil](/library/spanish/es-a2-lazarillo-de-tormes-facil/) und [Leyendas de Bécquer – fáciles](/library/spanish/es-a2-leyendas-de-becquer-faciles/), beide vereinfacht und mit Hörbuch.
+- **B1:** [Ratón Pérez](/library/spanish/es-b1-raton-perez/) von Luis Coloma, ein kurzes Kindermärchen, und [La Edad de Oro](/library/spanish/es-b1-la-edad-de-oro-menique-la-muneca-negra-bebe-y-el/) von José Martí.
+- **B2 und höher:** [Marianela](/library/spanish/es-b2-marianela/) von Benito Pérez Galdós, [El sombrero de tres picos](/library/spanish/es-b2-el-sombrero-de-tres-picos/) und [La gitanilla](/library/spanish/es-c1-la-gitanilla/) von Cervantes.
+
+Das schwere Spanisch von 1605 musst du dir für *Don Quijote* nicht antun: Die leichte Fassung mit Hörbuch ist ein Einstieg, ohne dass du den Faden verlierst. Claríns *¡Adiós, Cordera!* und Bécquers *El monte de las ánimas* findest du auf der Seite [Spanish short stories](/spanish-short-stories/). Alle spanischen Bücher stehen unter [/library/spanish/](/library/spanish/); die Seiten der Bibliothek sind auf Englisch.
+
 ## Häufige Fragen
 
 ### Kann man Spanisch mit Büchern lernen?

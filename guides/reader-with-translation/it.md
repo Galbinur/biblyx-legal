@@ -51,6 +51,20 @@ Un lettore con traduzione è uno strumento per chi legge già o vuole leggere. N
 4. Il giorno dopo ripassa le carte in scadenza: sono due o tre minuti.
 5. Continua a leggere. L'idea è tutta qui: **Impara le lingue leggendo i tuoi libri**.
 
+## Al posto dei libri bilingui: l'originale, con la traduzione al tocco
+
+Un'edizione bilingue mette l'originale da una parte e la traduzione dall'altra. Nelle prime settimane aiuta, ma lo sguardo scivola quasi da solo verso la colonna che già capisci, e la lettura nella lingua che studi ne soffre. In Biblyx leggi solo l'originale: la seconda lingua compare quando ti serve.
+
+Hai due misure. Toccare una parola ti mostra cosa significa in quella frase precisa, con parte del discorso e forma base. Se non basta, selezioni una frase o un paragrafo e lo traduci in blocco. Così la traduzione resta uno strumento per i punti in cui ti blocchi, e non il testo che finisci per leggere. Le parole salvate conservano la frase del libro e tornano come flashcard.
+
+Quali edizioni esistono, quanto valgono e quando un'edizione a fronte resta utile lo trovi nella guida [Libri bilingui](/it/libri-bilingui/).
+
+## Libri gratuiti per provare
+
+Se non hai ancora un libro tuo, la biblioteca gratuita è su [/library/](/library/): EPUB e audiolibri, 130 libri in 12 lingue, 40 dei quali con audiolibro completo. Le sue pagine sono in inglese. Puoi scaricare lì un libro in EPUB e aprirlo in Biblyx come qualsiasi altro file.
+
+Per testi più brevi ci sono le storie con la traduzione di ogni paragrafo: comincia dalle [storie in inglese](/it/storie-in-inglese/), per esempio *Cappuccetto Rosso* o *Pinocchio* in inglese.
+
 ## Domande frequenti
 
 ### Traduce la pagina intera?

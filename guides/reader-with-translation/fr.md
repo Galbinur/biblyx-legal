@@ -51,6 +51,20 @@ Une liseuse avec traduction est un outil pour ceux qui lisent déjà, ou qui veu
 4. Le lendemain, révisez les cartes du jour ; cela prend deux ou trois minutes.
 5. Continuez à lire. C'est toute l'idée : **Apprenez les langues en lisant vos propres livres**.
 
+## Plutôt qu'un livre bilingue : l'original, avec la traduction au toucher
+
+Une édition bilingue place l'original d'un côté et la traduction de l'autre. C'est utile les premières semaines, mais l'œil glisse presque automatiquement vers la colonne que vous comprenez déjà, et la lecture dans la langue apprise en pâtit. Dans Biblyx, vous ne lisez que l'original ; la seconde langue n'apparaît que quand vous en avez besoin.
+
+Vous avez deux échelles. Toucher un mot montre ce qu'il veut dire dans cette phrase précise, avec sa nature et sa forme de base. Si cela ne suffit pas, sélectionnez une phrase ou un paragraphe et traduisez-le d'un bloc. La traduction reste ainsi un outil pour les passages où vous butez, et non le texte que vous finissez par lire. Les mots enregistrés gardent leur phrase du livre et reviennent sous forme de carte.
+
+Quelles éditions existent, ce qu'elles valent et quand une édition parallèle reste utile, c'est expliqué dans le guide [Livres bilingues](/fr/livres-bilingues/).
+
+## Des livres gratuits pour essayer
+
+Si vous n'avez pas encore de livre à vous, la bibliothèque gratuite est sur [/library/](/library/) : des EPUB et des livres audio, 130 livres en 12 langues, dont 40 avec un livre audio complet. Ses pages sont en anglais. Vous pouvez y télécharger un livre en EPUB et l'ouvrir dans Biblyx comme n'importe quel fichier.
+
+Pour des textes plus courts, il y a les histoires avec traduction de chaque paragraphe : commencez par les [histoires en anglais](/fr/histoires-en-anglais/), par exemple *Le Petit Chaperon rouge* ou *Les Trois Petits Cochons* en anglais.
+
 ## Questions fréquentes
 
 ### Biblyx traduit-il la page entière ?

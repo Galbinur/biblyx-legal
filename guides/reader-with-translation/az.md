@@ -51,6 +51,18 @@ Tərcüməli oxuyucu onsuz da oxuyan və ya oxumaq istəyən adamın alətidir. 
 4. Ertəsi gün vaxtı çatan kartları təkrar et; iki-üç dəqiqə çəkir.
 5. Oxumağa davam et. Bütün fikir budur: **Öz kitablarını oxuyaraq dil öyrən**.
 
+## İkidilli kitabların əvəzinə
+
+İkidilli kitab orijinal mətni və onun tərcüməsini yan-yana qoyur; iki sütunda və ya qarşılıqlı səhifələrdə. Əvvəldə etibarlı görünür, amma əksər öyrənənlər bir neçə səhifədən sonra bir yan təsir hiss edir: göz öz dilindəki sütuna sürüşür və öyrənmək istədiyin dil yalnız yoxladığın dilə çevrilir. Orijinal mətni toxunaraq tərcümə ilə oxumaq bunu tərsinə çevirir. Səhifədə yalnız öyrəndiyin dilin mətni qalır. Bir söz səni saxlayanda ona toxunursan və həmin cümləyə uyğun tək bir məna görürsən; problem bütöv cümlədirsə, onu seçib blok kimi tərcümə edirsən. Sonra tərcümə yox olur və oxumağa davam edirsən.
+
+Bunun qarşılıqlı tərcümənin vermədiyi üç faydası var. Nə qədər kömək alacağına özün qərar verirsən: tək söz, tək cümlə, ya da asan səhifədə heç; ehtiyacın olsun-olmasın tam tərcümə gəlmir. Naşirin paralel nəşr buraxdığı kitablarla məhdud qalmırsan: oxuya bildiyin dildə istənilən EPUB, TXT və ya mətnli PDF olar, keçən həftə bir dostunun tövsiyə etdiyi kitab da daxil. Toxunduğun sözlər gəldikləri cümləni saxlayan kartlara çevrilir; hər təkrar sözü ilk gördüyün konteksti geri qaytarır.
+
+Qarşılıqlı tərcümənin də yeri var: tamamilə yeni dildə ilk səhifə üçün və ya iki variantı sətir-sətir müqayisə etmək üçün. Vəziyyətin belədirsə, ilk fəsildə ondan istifadə et, sonra toxunaraq orijinal mətnə keç; oxumağın sənə dili öyrətməyə başladığı yer elə oradır.
+
+## Başlamaq üçün pulsuz kitablar
+
+Hələ kitabın yoxdursa, tətbiqdəki başlanğıc rəfində qısa hekayələr var; [/library/](/library/) ünvanındakı pulsuz e-kitabxanamızda isə daha çoxu: pulsuz EPUB-lar və audiokitablar, 12 dildə 130 kitab, 40-ının tam audiokitabı var. Kitabxana səhifələri ingiliscədir.
+
 ## Tez-tez verilən suallar
 
 ### Bütöv səhifəni tərcümə edirmi?

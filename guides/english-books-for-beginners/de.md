@@ -75,6 +75,17 @@ Welche App du auch nutzt, die Gewohnheit ist dieselbe:
 4. Lies Bücher zu Ende. Ein beendetes leichtes Buch lehrt mehr als ein abgebrochenes schweres.
 5. Lies noch einmal. Beim zweiten Durchgang eines Kapitels setzen sich die Wörter fest.
 
+## Unsere kostenlosen englischen Bücher nach Niveau
+
+Neben den Kurzgeschichten gibt es in der kostenlosen Biblyx-Bibliothek ganze englische Bücher, die du als EPUB lesen oder direkt in der App öffnen kannst. Hier eine Auswahl, nach Niveau geordnet. Wo ein vollständiges Hörbuch dabei ist, steht es dazu.
+
+- **A1:** [Aesop's Fables](/library/english/en-a1-aesop-s-fables/), vereinfacht, mit Hörbuch. [The Happy Prince and Other Tales](/library/english/en-a1-the-happy-prince-and-other-tales/) von Oscar Wilde, vereinfacht, mit Hörbuch. [Aladdin and the Wonderful Lamp](/library/english/en-a1-aladdin/), vereinfacht, mit Hörbuch.
+- **A2:** [A Christmas Carol](/library/english/en-a2-a-christmas-carol/) von Charles Dickens, vereinfacht, mit Hörbuch. [Treasure Island](/library/english/en-a2-treasure-island/) von Robert Louis Stevenson, vereinfacht, mit Hörbuch.
+- **B1:** [The Wonderful Wizard of Oz](/library/english/en-b1-the-wonderful-wizard-of-oz/) von L. Frank Baum, im Originaltext.
+- **B2:** [The Picture of Dorian Gray](/library/english/en-b2-the-picture-of-dorian-gray/) von Oscar Wilde, im Originaltext.
+
+Die vereinfachten Ausgaben sind für die Stufe A1–A2 gedacht, die Originaltexte ab B1 sind deutlich länger. Wenn du ein Buch mit Hörbuch wählst, hör beim Lesen mit: Das hilft bei der Aussprache und hält dich im Text, wenn ein Absatz zäh wird. Die Seiten der Bibliothek sind auf Englisch; alle Bücher findest du unter [/library/](/library/).
+
 ## Häufige Fragen
 
 ### Kann ich Englisch nur durch Lesen lernen?

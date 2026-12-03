@@ -56,6 +56,17 @@ Welche App du auch nutzt, die Gewohnheit ist dieselbe:
 4. Speichere jedes Substantiv mit seinem Artikel; das Geschlecht lernt man im Französischen Wort für Wort.
 5. Lies ab und zu laut. Das ist die Brücke zwischen dem Französisch, das du liest, und dem, das du hörst.
 
+## Kostenlose französische Bücher in der Biblyx-Bibliothek
+
+Zu den Büchern oben kommen französische Titel, die du ohne Anmeldung als EPUB lesen oder in der App öffnen kannst. Die vereinfachten Ausgaben haben ein vollständiges Hörbuch.
+
+- **A1:** [Contes de Perrault – très faciles](/library/french/fr-a1-contes-de-perrault-tres-faciles/) (Cendrillon, Le Chat botté, Le Petit Poucet), vereinfacht, mit Hörbuch. [Fables de La Fontaine – en prose facile](/library/french/fr-a1-fables-de-la-fontaine-en-prose-facile/), vereinfacht, mit Hörbuch.
+- **A2:** [Le Tour du monde en 80 jours – facile](/library/french/fr-a2-le-tour-du-monde-en-80-jours-facile/) von Jules Verne, mit Hörbuch. [Les Misérables : Cosette – facile](/library/french/fr-a2-les-miserables-cosette-facile/) von Victor Hugo, mit Hörbuch.
+- **B1:** [La Belle et la Bête](/library/french/fr-b1-la-belle-et-la-bete/), [Mateo Falcone](/library/french/fr-b1-mateo-falcone/) von Prosper Mérimée und [Lettres de mon moulin](/library/french/fr-b1-lettres-de-mon-moulin-la-derniere-classe/) von Alphonse Daudet.
+- **B2 und höher:** [Boule de suif](/library/french/fr-b2-boule-de-suif/) von Guy de Maupassant und [Candide, ou l'Optimisme](/library/french/fr-c1-candide-ou-l-optimisme/) von Voltaire.
+
+Ein guter Weg: Hör zuerst die vereinfachte Fassung eines Stoffes, den du kennst, und lies danach das Original. Die Geschichten von Daudet und Maupassant findest du außerdem auf der Seite [French short stories](/french-short-stories/). Alle französischen Bücher stehen unter [/library/french/](/library/french/), die Seiten der Bibliothek sind auf Englisch.
+
 ## Häufige Fragen
 
 ### Kann man Französisch mit Büchern lernen?

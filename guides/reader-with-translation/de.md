@@ -51,6 +51,20 @@ Ein Reader mit Übersetzung ist ein Werkzeug für Leute, die lesen oder lesen wo
 4. Am nächsten Tag die fälligen Karten wiederholen; das dauert zwei, drei Minuten.
 5. Weiterlesen. Mehr ist die Idee nicht: **Sprachen lernen beim Lesen deiner eigenen Bücher**.
 
+## Statt zweisprachiger Bücher: das Original lesen, die Übersetzung per Tipp
+
+Eine zweisprachige Ausgabe stellt links den Originaltext und rechts die Übersetzung nebeneinander. Das hilft in den ersten Wochen, hat aber einen Nachteil: Dein Blick wandert fast automatisch zur Seite, die du schon verstehst, und das fremdsprachige Lesen kommt zu kurz. In Biblyx liest du dagegen nur das Original. Die zweite Sprache erscheint erst, wenn du sie brauchst.
+
+Du hast dabei zwei Größen. Ein Tipp auf ein Wort zeigt dir, was es in genau diesem Satz bedeutet, mit Wortart und Grundform. Reicht das nicht, markierst du einen Satz oder einen Absatz und übersetzt ihn am Stück. So bleibt die Übersetzung ein Werkzeug für die Stellen, an denen du hängst, und nicht der Text, den du am Ende liest. Gespeicherte Wörter behalten ihren Satz aus dem Buch und kommen als Karteikarte wieder.
+
+Welche Ausgaben es gibt, was sie taugen und wann eine Parallelausgabe trotzdem sinnvoll ist, steht im Ratgeber [Zweisprachige Bücher](/de/zweisprachige-buecher/).
+
+## Kostenlose Bücher zum Ausprobieren
+
+Wenn du noch kein eigenes Buch hast, schau in die kostenlose Bibliothek unter [/library/](/library/): EPUBs und Hörbücher, 130 Bücher in 12 Sprachen, 40 davon mit vollständigem Hörbuch. Die Seiten der Bibliothek sind auf Englisch. Du kannst ein Buch dort als EPUB laden und in Biblyx öffnen, genau wie jede andere Datei.
+
+Für kürzere Texte gibt es die Geschichten mit Übersetzung für jeden Absatz: Fang bei den [englischen Kurzgeschichten](/de/englische-kurzgeschichten/) an, etwa mit *Rotkäppchen* oder *Das hässliche Entlein* auf Englisch.
+
 ## Häufige Fragen
 
 ### Übersetzt die App auch ganze Seiten?

@@ -58,6 +58,21 @@ Whatever app you use, the habit is the same:
 4. Notice the article of every noun you save; it is half the work of German grammar.
 5. Reread a chapter you found hard a week later. It will feel easier, and that is the vocabulary sticking.
 
+## Free German books in our library
+
+Our free library has German books from A1 to C1, as EPUBs you can read on the site and open in the app. The titles marked "easy" are simplified, and some come with a full audiobook, so you can listen while you follow the text. A selection:
+
+- **A1:** [Grimms Märchen – ganz leicht](/library/german/de-a1-grimms-marchen-ganz-leicht/), with audiobook.
+- **A1:** [Afrikanische Geschichten 1](/library/german/de-a1-afrikanische-geschichten-leicht-1/), with audiobook.
+- **A2:** [Die Verwandlung – leicht](/library/german/de-a2-die-verwandlung-leicht/) by Franz Kafka, with audiobook.
+- **A2:** [Der Struwwelpeter](/library/german/de-a2-der-struwwelpeter/) by Heinrich Hoffmann.
+- **B1:** [Die Geschichte von Kalif Storch](/library/german/de-b1-die-geschichte-von-kalif-storch/) by Wilhelm Hauff.
+- **B1:** [Grimms Märchen](/library/german/de-b1-grimms-marchen/), the original text.
+- **B2:** [Immensee](/library/german/de-b2-immensee/) by Theodor Storm.
+- **C1:** [Der Schimmelreiter](/library/german/de-c1-der-schimmelreiter/) by Theodor Storm.
+
+A sensible path: the easy Grimm at A1, the simplified *Verwandlung* at A2, then Hauff's tales at B1 before the original Kafka and Storm. All of it is at [/library/german/](/library/german/). If you want short stories to read right now, the [German short stories](/german-short-stories/) include *Hänsel und Gretel* and *Vor dem Gesetz*.
+
 ## Frequently asked questions
 
 ### Can you learn German by reading?

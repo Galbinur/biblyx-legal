@@ -51,6 +51,18 @@ Okuma, Word Lab, dışa aktarma, hatırlatıcı ve eşitleme için abonelik gere
 4. Ertesi gün sırası gelen kartları tekrar et; iki üç dakika sürer.
 5. Okumaya devam et. Bütün fikir bu: **Kendi kitaplarını okuyarak dil öğren**.
 
+## İki dilli kitapların yerine
+
+İki dilli bir kitap özgün metni ve çevirisini yan yana koyar; iki sütun ya da karşılıklı sayfalar. Başta güvenli hissettirir, ama çoğu öğrenen birkaç sayfa içinde bir yan etki fark eder: göz kendi dilindeki sütuna kayar ve öğrenmek istediğin dil, yalnızca kontrol ettiğin dil olur. Özgün metni dokunarak çeviriyle okumak bunu tersine çevirir. Sayfada yalnızca öğrendiğin dilin metni durur. Bir kelime seni durdurduğunda dokunursun ve o cümleye uyan tek bir anlamı görürsün; sorun bütün bir cümleyse onu seçip blok olarak çevirirsin. Sonra çeviri kaybolur ve okumaya devam edersin.
+
+Bunun, karşılıklı çevirinin vermediği üç yararı var. Ne kadar yardım alacağına sen karar verirsin: tek kelime, tek cümle, ya da kolay bir sayfada hiç; ihtiyacın olsun olmasın tam çeviri gelmez. Bir yayınevinin paralel baskı çıkardığı kitaplarla sınırlı kalmazsın: okuyabildiğin dilde herhangi bir EPUB, TXT ya da metin içeren PDF olur, geçen hafta bir arkadaşının önerdiği kitap da dahil. Dokunduğun kelimeler geldikleri cümleyi saklayan kartlara dönüşür; her tekrar, kelimeyi ilk gördüğün bağlamı geri getirir.
+
+Karşılıklı çeviri yine de işe yarar: tamamen yeni bir dildeki ilk sayfa için ya da iki sürümü satır satır karşılaştırmak için. Durumun buysa ilk bölümde onu kullan, sonra dokunarak özgün metne geç; okumanın sana dili öğretmeye başladığı yer orasıdır.
+
+## Başlamak için ücretsiz kitaplar ve hikâyeler
+
+Henüz bir kitabın yoksa uygulamadaki başlangıç rafında kısa hikâyeler var; [/library/](/library/) adresindeki ücretsiz e-kütüphanemizde ise daha fazlası: ücretsiz EPUB'lar ve sesli kitaplar, 12 dilde 130 kitap, 40'ının tam sesli kitabı var. Kütüphane sayfaları İngilizce. Sitede okuyabileceğin kısa hikâyeler için [İngilizce hikayeler](/tr/ingilizce-hikayeler/) sayfasına bak; her paragrafın Türkçe çevirisi orada.
+
 ## Sık sorulan sorular
 
 ### Bütün sayfayı çevirir mi?

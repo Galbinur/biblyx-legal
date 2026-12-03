@@ -57,6 +57,17 @@ Uses la aplicación que uses, el hábito es el mismo:
 4. Guarda las formas verbales con su frase; solo la frase te muestra si el auxiliar es *essere* o *avere* y qué tiempo se usa.
 5. Termina los libros. Un libro fácil acabado enseña más que uno difícil abandonado.
 
+## Libros gratis en italiano en la biblioteca de Biblyx
+
+La biblioteca gratuita de Biblyx tiene una pequeña selección de libros en italiano que puedes leer en EPUB o abrir directamente en la app.
+
+- **A1:** [Cuore – racconti facili](/library/italian/it-a1-cuore-racconti-facili/) de Edmondo De Amicis, simplificado, con audiolibro. [Racconti africani 1](/library/italian/it-a1-racconti-africani-facili-1/), relatos muy cortos, también con audiolibro.
+- **A2:** [Racconti africani 2](/library/italian/it-a2-racconti-africani-2/), relatos algo más largos.
+- **B1:** [Le avventure di Pinocchio](/library/italian/it-b1-le-avventure-di-pinocchio/) de Carlo Collodi, [C'era una volta… Fiabe](/library/italian/it-b1-c-era-una-volta-fiabe/) de Luigi Capuana, [Storie allegre](/library/italian/it-b1-storie-allegre/) de Collodi y [Dagli Appennini alle Ande](/library/italian/it-b1-dagli-appennini-alle-ande/) de De Amicis.
+- **B2 y más:** [Nedda](/library/italian/it-b2-nedda/) de Giovanni Verga y [Cavalleria rusticana, La Lupa, Rosso Malpelo](/library/italian/it-c1-cavalleria-rusticana-la-lupa-rosso-malpelo/).
+
+Si empiezas con la versión fácil de *Cuore*, después reconocerás nombres y escenas en el original. Relatos breves como *La piccola vedetta lombarda* y *La roba* están además en la página [Italian short stories](/italian-short-stories/). Todos los libros en italiano están en [/library/italian/](/library/italian/); las páginas de la biblioteca están en inglés.
+
 ## Preguntas frecuentes
 
 ### ¿Se puede aprender italiano con libros?

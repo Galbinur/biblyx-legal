@@ -76,6 +76,22 @@ Niezależnie od aplikacji nawyk jest ten sam:
 4. Kończ książki. Skończona łatwa książka uczy więcej niż porzucona trudna.
 5. Czytaj ponownie. Przy drugim przejściu przez rozdział słowa się utrwalają.
 
+## Nasze darmowe książki po angielsku według poziomu
+
+W [darmowej bibliotece Biblyx](/library/) są angielskie książki w EPUB, a część z nich ma pełny audiobook. Interfejs biblioteki jest po angielsku. Oto od czego można zacząć, od najłatwiejszych:
+
+- [Aesop's Fables](/library/english/en-a1-aesop-s-fables/), A1, wersja uproszczona, z audiobookiem.
+- [Alice in Wonderland](/library/english/en-a1-alice-in-wonderland/), A1, wersja uproszczona, z audiobookiem.
+- [Aladdin and the Wonderful Lamp](/library/english/en-a1-aladdin/), A1, wersja uproszczona, z audiobookiem.
+- [Treasure Island](/library/english/en-a2-treasure-island/), A2, wersja uproszczona, z audiobookiem.
+- [A Christmas Carol](/library/english/en-a2-a-christmas-carol/), A2, wersja uproszczona, z audiobookiem.
+- [The Secret Garden](/library/english/en-a2-the-secret-garden/), A2, wersja uproszczona, z audiobookiem.
+- [The Wonderful Wizard of Oz](/library/english/en-b1-the-wonderful-wizard-of-oz/), B1, oryginalny tekst.
+- [A Little Princess](/library/english/en-b1-a-little-princess/), B1, oryginalny tekst.
+- [The Picture of Dorian Gray](/library/english/en-b2-the-picture-of-dorian-gray/), B2, oryginalny tekst.
+
+Najłatwiej wybrać tak: otwórz pierwszą stronę i policz nieznane słowa według reguły z początku poradnika. Jeśli jest ich więcej niż pięć, zejdź poziom niżej; jeśli mniej niż dwa, wejdź wyżej. Audiobook przydaje się na A1–A2: słuchasz i jednocześnie czytasz tekst, więc słowa zapamiętujesz i na słuch, i na piśmie.
+
 ## Częste pytania
 
 ### Czy da się nauczyć angielskiego samym czytaniem?

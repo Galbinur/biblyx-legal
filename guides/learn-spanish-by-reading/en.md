@@ -56,6 +56,21 @@ Whatever app you use, the habit is the same:
 4. Save verb forms with their sentence; the sentence shows which tense it is.
 5. Finish books. A finished easy book teaches more than an abandoned hard one.
 
+## Free Spanish books in our library
+
+Our free library has Spanish books from A1 to C1, as EPUBs you can read on the site and open in the app. The A1 and A2 titles are simplified editions, and most come with a full audiobook, so you can listen while you follow the text. A selection:
+
+- **A1:** [Cuentos africanos 1](/library/spanish/es-a1-cuentos-africanos-faciles-1/), with audiobook.
+- **A1:** [Don Quijote de la Mancha](/library/spanish/es-a1-don-quijote-muy-facil/) in a very easy version, with audiobook.
+- **A2:** [Lazarillo de Tormes – fácil](/library/spanish/es-a2-lazarillo-de-tormes-facil/), with audiobook.
+- **A2:** [Leyendas de Bécquer – fáciles](/library/spanish/es-a2-leyendas-de-becquer-faciles/), with audiobook.
+- **B1:** [Ratón Pérez](/library/spanish/es-b1-raton-perez/) by Luis Coloma.
+- **B1:** [La Edad de Oro](/library/spanish/es-b1-la-edad-de-oro-menique-la-muneca-negra-bebe-y-el/) by José Martí.
+- **B2:** [Marianela](/library/spanish/es-b2-marianela/) by Benito Pérez Galdós.
+- **B2:** [El sombrero de tres picos](/library/spanish/es-b2-el-sombrero-de-tres-picos/) by Pedro Antonio de Alarcón.
+
+If you have read the simplified *Don Quijote* at A1, you will meet the same story again later in its original form; the easy version gives you the plot in advance. Bécquer appears twice: first the easy legends at A2, then the original ones at B2. Browse the whole shelf at [/library/spanish/](/library/spanish/), and find short stories to read straight away in the [Spanish short stories](/spanish-short-stories/).
+
 ## Frequently asked questions
 
 ### Can you learn Spanish by reading books?

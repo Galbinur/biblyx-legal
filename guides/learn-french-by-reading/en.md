@@ -56,6 +56,21 @@ Whatever app you use, the habit is the same:
 4. Save every noun with its article; French gender is learned word by word.
 5. Read aloud now and then. It is the bridge between the French you read and the French you hear.
 
+## Free French books in our library
+
+Our free library has French books from A1 to C1, as EPUBs you can read on the site and open in the app. The A1 and A2 titles are simplified editions, and several come with a full audiobook, so you can listen while you follow the text. A selection:
+
+- **A1:** [Contes de Perrault – très faciles](/library/french/fr-a1-contes-de-perrault-tres-faciles/) (*Cendrillon*, *Le Chat botté*, *Le Petit Poucet*), with audiobook.
+- **A1:** [Fables de La Fontaine – en prose facile](/library/french/fr-a1-fables-de-la-fontaine-en-prose-facile/), with audiobook.
+- **A2:** [Le Tour du monde en 80 jours – facile](/library/french/fr-a2-le-tour-du-monde-en-80-jours-facile/) by Jules Verne, with audiobook.
+- **A2:** [Les Misérables : Cosette – facile](/library/french/fr-a2-les-miserables-cosette-facile/) by Victor Hugo, with audiobook.
+- **B1:** [Contes de Perrault](/library/french/fr-b1-contes-de-perrault/), the original text.
+- **B1:** [Lettres de mon moulin](/library/french/fr-b1-lettres-de-mon-moulin-la-derniere-classe/) by Alphonse Daudet.
+- **B1:** [Nouvelles de Maupassant](/library/french/fr-b1-nouvelles-de-maupassant-pierrot-aux-champs-mon-o/).
+- **B2:** [Boule de suif](/library/french/fr-b2-boule-de-suif/) by Guy de Maupassant.
+
+A good order: start with the simplified Perrault or La Fontaine at A1, move to Verne at A2, and go to the originals once the *passé simple* looks familiar. You can browse everything at [/library/french/](/library/french/). For short stories you can read straight away, see the [French short stories](/french-short-stories/), which include *La Chèvre de M. Seguin*, *La Parure* and *Le Horla*.
+
 ## Frequently asked questions
 
 ### Can you learn French by reading books?

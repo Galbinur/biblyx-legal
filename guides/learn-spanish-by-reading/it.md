@@ -60,6 +60,17 @@ Qualunque app tu usi, l'abitudine è la stessa:
 4. Salva i verbi con la loro frase: solo la frase ti dice di quale tempo si tratta.
 5. Finisci i libri che inizi. Un libro facile finito rende più di uno difficile abbandonato.
 
+## Libri gratuiti in spagnolo nella biblioteca di Biblyx
+
+Nella biblioteca gratuita di Biblyx trovi libri in spagnolo che puoi leggere in EPUB o aprire direttamente nell'app. Per le edizioni semplificate c'è un audiolibro completo.
+
+- **A1:** [Cuentos africanos 1](/library/spanish/es-a1-cuentos-africanos-faciles-1/), racconti molto brevi, con audiolibro. [Don Quijote de la Mancha](/library/spanish/es-a1-don-quijote-muy-facil/) in versione molto facile, con audiolibro.
+- **A2:** [Lazarillo de Tormes – fácil](/library/spanish/es-a2-lazarillo-de-tormes-facil/) e [Leyendas de Bécquer – fáciles](/library/spanish/es-a2-leyendas-de-becquer-faciles/), entrambi semplificati e con audiolibro.
+- **B1:** [Ratón Pérez](/library/spanish/es-b1-raton-perez/) di Luis Coloma, una breve fiaba per bambini, e [La Edad de Oro](/library/spanish/es-b1-la-edad-de-oro-menique-la-muneca-negra-bebe-y-el/) di José Martí.
+- **B2 e oltre:** [Marianela](/library/spanish/es-b2-marianela/) di Benito Pérez Galdós, [El sombrero de tres picos](/library/spanish/es-b2-el-sombrero-de-tres-picos/) e [La gitanilla](/library/spanish/es-c1-la-gitanilla/) di Cervantes.
+
+Il castigliano del 1605 non devi affrontarlo subito: la versione facile del *Quijote* con audiolibro è un modo per entrare nella storia senza perdere il filo. *¡Adiós, Cordera!* di Clarín e *El monte de las ánimas* di Bécquer si trovano nella pagina [Spanish short stories](/spanish-short-stories/). Tutti i libri in spagnolo sono su [/library/spanish/](/library/spanish/); le pagine della biblioteca sono in inglese.
+
 ## Domande frequenti
 
 ### Si può imparare lo spagnolo con i libri?

@@ -51,6 +51,18 @@ A reader with translation is a tool for people who already read, or want to. It 
 4. The next day, review the cards that are due; it takes two or three minutes.
 5. Keep reading. That is the whole idea: **Learn languages by reading your own books**.
 
+## Instead of bilingual books
+
+A bilingual book puts the original and its translation side by side, in two columns or on facing pages. It feels safe at the start, and it has a side effect most learners notice within a few pages: the eye slides to the column in your own language, and the language you wanted to learn becomes the one you only check. Reading the original with tap translation turns that around. The page holds only the text you are learning. When a word stops you, you tap it and get one meaning for that sentence; when a whole sentence is the problem, you select it and translate it as a block. Then the translation goes away and you keep reading.
+
+That gives you three things a facing translation does not. You decide how much help you get, one word at a time, one sentence at a time, or none on an easy page, instead of receiving a full translation whether you need it or not. You are not limited to titles that a publisher has issued as parallel editions: any EPUB, TXT or text-based PDF in a language you read will do, including the book a friend recommended last week. And the words you tap become cards that keep the sentence they came from, so each review brings back the context in which you first met the word.
+
+A facing translation still has its place, for example for the first page in a language that is completely new, or for comparing two versions line by line. If that is your case, use one for the first chapter and then move to the original with taps, which is the point where reading starts to teach you the language.
+
+## Free books and stories to start with
+
+If you have no book yet, the starter shelf inside the app has short stories, and our free e-library at [/library/](/library/) has more: free EPUBs and audiobooks, 130 books in 12 languages, 40 of them with a full audiobook. The library pages are in English. For short beginner stories you can read on the site, see [English short stories](/english-short-stories/).
+
 ## Frequently asked questions
 
 ### Can it translate a whole page?

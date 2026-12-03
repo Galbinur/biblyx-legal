@@ -69,6 +69,20 @@ cta: Откройте немецкий EPUB, PDF или TXT либо встав�
 4. Сохраняйте каждое существительное с артиклем; русский род здесь не подскажет.
 5. Через неделю перечитайте трудную главу. Она покажется легче — значит, слова закрепились.
 
+## Наши бесплатные книги на немецком
+
+В [бесплатной библиотеке Biblyx](/library/) есть немецкие книги в EPUB, и у некоторых есть полная аудиокнига. Интерфейс библиотеки английский. Все немецкие книги собраны на странице [книг на немецком](/library/german/); вот те, с которых удобно начать:
+
+- [Grimms Märchen – ganz leicht](/library/german/de-a1-grimms-marchen-ganz-leicht/), A1, упрощённая версия, есть аудиокнига.
+- [Afrikanische Geschichten 1](/library/german/de-a1-afrikanische-geschichten-leicht-1/), A1, есть аудиокнига.
+- [Die Verwandlung – leicht](/library/german/de-a2-die-verwandlung-leicht/), A2, упрощённая версия Кафки, есть аудиокнига.
+- [Die Geschichte von dem kleinen Muck](/library/german/de-b1-die-geschichte-von-dem-kleinen-muck/), B1, Вильгельм Гауф.
+- [Immensee](/library/german/de-b2-immensee/), B2, Теодор Шторм.
+- [Die Verwandlung](/library/german/de-b2-die-verwandlung/), B2, оригинал Кафки.
+- [Der Schimmelreiter](/library/german/de-c1-der-schimmelreiter/), C1, Теодор Шторм.
+
+Логика такая же, как в списках выше: сначала упрощённая версия того, что вы уже знаете по-русски, потом оригинал. Для «Превращения» это значит, что можно прочитать лёгкий вариант, а через несколько недель вернуться к настоящему тексту и увидеть, сколько вы теперь понимаете. Короткие рассказы на немецком, с которых можно начать, собраны на странице [German short stories](/german-short-stories/).
+
 ## Частые вопросы
 
 ### Можно ли выучить немецкий, читая книги?

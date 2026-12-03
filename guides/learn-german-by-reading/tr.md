@@ -71,6 +71,21 @@ Hangi uygulamayı kullanırsan kullan, alışkanlık aynı:
 4. Kaydettiğin her ismin artikeline bak; Almanca dil bilgisinin yarısı budur.
 5. Zor gelen bir bölümü bir hafta sonra yeniden oku. Daha kolay gelecek; kelimelerin oturduğunu böyle anlarsın.
 
+## Kütüphanemizdeki ücretsiz Almanca kitaplar
+
+Ücretsiz kütüphanemizde A1'den C1'e Almanca kitaplar var; sitede okuyabilir, uygulamada da açabilirsin. Adında "leicht" (kolay) geçenler sadeleştirilmiştir ve bazılarının tam sesli kitabı var, yani metni takip ederken dinleyebilirsin. Bir seçki:
+
+- **A1:** [Grimms Märchen – ganz leicht](/library/german/de-a1-grimms-marchen-ganz-leicht/); sesli kitabı var.
+- **A1:** [Afrikanische Geschichten 1](/library/german/de-a1-afrikanische-geschichten-leicht-1/); sesli kitabı var.
+- **A2:** [Die Verwandlung – leicht](/library/german/de-a2-die-verwandlung-leicht/), Franz Kafka; sesli kitabı var.
+- **A2:** [Der Struwwelpeter](/library/german/de-a2-der-struwwelpeter/), Heinrich Hoffmann.
+- **B1:** [Die Geschichte von Kalif Storch](/library/german/de-b1-die-geschichte-von-kalif-storch/), Wilhelm Hauff.
+- **B1:** [Grimms Märchen](/library/german/de-b1-grimms-marchen/), özgün metin.
+- **B2:** [Immensee](/library/german/de-b2-immensee/), Theodor Storm.
+- **C1:** [Der Schimmelreiter](/library/german/de-c1-der-schimmelreiter/), Theodor Storm.
+
+Makul bir sıra: A1'de kolay Grimm, A2'de sadeleştirilmiş *Die Verwandlung*, B1'de Hauff'un masalları, ardından Kafka'nın ve Storm'un özgün metinleri. Hepsi [/library/german/](/library/german/) adresinde; kütüphane sayfaları İngilizce. Hemen okuyabileceğin kısa hikâyeler için [Almanca hikayeler](/tr/almanca-hikayeler/) sayfasına bak; orada her paragrafın Türkçe çevirisi de var.
+
 ## Sık sorulan sorular
 
 ### Kitap okuyarak Almanca öğrenilir mi?

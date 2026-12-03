@@ -58,6 +58,19 @@ Seja qual for o app, o hábito é o mesmo:
 4. Salve as formas verbais com a frase; só a frase mostra qual tempo foi usado.
 5. Termine os livros. Um livro fácil terminado vale mais que um difícil abandonado.
 
+## Nossos livros grátis em italiano
+
+Na [biblioteca gratuita do Biblyx](/library/) há livros em italiano em EPUB, e alguns têm audiolivro completo. A interface da biblioteca é em inglês. Todos os títulos em italiano estão na página [livros em italiano](/library/italian/); estes são bons para começar:
+
+- [Racconti africani 1](/library/italian/it-a1-racconti-africani-facili-1/), A1, com audiolivro.
+- [Cuore – racconti facili](/library/italian/it-a1-cuore-racconti-facili/), A1, versão simplificada de De Amicis, com audiolivro.
+- [Le avventure di Pinocchio](/library/italian/it-b1-le-avventure-di-pinocchio/), B1, Carlo Collodi.
+- [Dagli Appennini alle Ande](/library/italian/it-b1-dagli-appennini-alle-ande/), B1, Edmondo De Amicis.
+- [Nedda](/library/italian/it-b2-nedda/), B2, Giovanni Verga.
+- [Cavalleria rusticana, La Lupa, Rosso Malpelo](/library/italian/it-c1-cavalleria-rusticana-la-lupa-rosso-malpelo/), C1, Giovanni Verga.
+
+Se você começar pela versão simplificada de *Cuore*, o salto para os episódios originais de De Amicis e depois para *Pinocchio* fica bem mais curto. Contos curtos em italiano para os primeiros dias também estão em [Italian short stories](/italian-short-stories/).
+
 ## Perguntas frequentes
 
 ### Dá para aprender italiano lendo livros?

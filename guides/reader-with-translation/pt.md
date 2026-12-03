@@ -51,6 +51,18 @@ Um leitor com tradução é uma ferramenta para quem já lê ou quer ler. Ele n�
 4. No dia seguinte, revise os cards do dia; leva dois ou três minutos.
 5. Continue lendo. A ideia é só essa: **Aprenda idiomas lendo seus próprios livros**.
 
+## Em vez de livros bilíngues
+
+Um livro bilíngue coloca o original e a tradução lado a lado: parágrafo à esquerda, parágrafo à direita, ou página por página. Nas primeiras semanas isso ajuda, mas o olhar logo aprende a escapar para a coluna em português, e você passa a ler a tradução, não o livro no idioma que está aprendendo. Um leitor com tradução ao toque funciona ao contrário: o texto principal continua sendo o original, e a tradução só aparece onde você tropeçou.
+
+Se não entende uma palavra, toque nela e veja o significado naquela frase. Se não entende a frase inteira, selecione e traduza em bloco. Você traduz exatamente uma palavra ou uma frase de cada vez, e o resto da página fica no idioma que você estuda. Além disso, dá para ler qualquer livro em EPUB, TXT ou PDF com texto de verdade, e não só os títulos que saíram em edição paralela.
+
+Para saber que edições bilíngues existem, para que servem e para que servem menos, veja o guia [livros bilíngues inglês português](/pt/livros-bilingues/).
+
+## Livros grátis para começar
+
+Se você ainda não tem um livro, dê uma olhada na [biblioteca gratuita do Biblyx](/library/): EPUBs e audiolivros grátis, 130 livros em 12 idiomas, 40 deles com audiolivro completo. A interface da biblioteca é em inglês. Os livros em português estão na página [livros em português](/library/portuguese/), e os contos curtos em inglês com tradução ficam em [histórias em inglês](/pt/historias-em-ingles/).
+
 ## Perguntas frequentes
 
 ### Ele traduz a página inteira?

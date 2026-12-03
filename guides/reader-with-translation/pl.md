@@ -51,6 +51,18 @@ Czytnik z tłumaczeniem to narzędzie dla ludzi, którzy już czytają albo chc�
 4. Następnego dnia powtórz fiszki, które są do powtórki; to dwie, trzy minuty.
 5. Czytaj dalej. Na tym polega cały pomysł: **Ucz się języków, czytając własne książki**.
 
+## Zamiast książek dwujęzycznych
+
+Książka dwujęzyczna kładzie obok siebie oryginał i tłumaczenie: akapit po lewej, akapit po prawej albo strona za stroną. Przez pierwsze tygodnie to wygodne, ale oko szybko uczy się uciekać do polskiej kolumny i w końcu czytasz już nie książkę w języku, którego się uczysz, tylko jej przekład. Czytnik z tłumaczeniem po dotknięciu działa odwrotnie: tekstem głównym zostaje oryginał, a tłumaczenie pojawia się tylko tam, gdzie się potkniesz.
+
+Jeśli nie rozumiesz słowa, dotknij go i zobacz znaczenie w tym zdaniu. Jeśli nie rozumiesz całego zdania, zaznacz je i przetłumacz w całości. Tłumaczysz więc dokładnie jedno słowo albo jedno zdanie naraz, a reszta strony zostaje w języku, którego się uczysz. Do tego możesz czytać dowolną książkę w EPUB, TXT lub PDF z prawdziwym tekstem, a nie tylko te tytuły, które wyszły w wydaniu równoległym.
+
+Więcej o tym, jakie wydania dwujęzyczne istnieją, do czego się nadają i do czego mniej, znajdziesz w poradniku [książki dwujęzyczne angielsko-polskie](/pl/ksiazki-dwujezyczne/).
+
+## Darmowe książki na początek
+
+Jeśli nie masz jeszcze własnej książki, zajrzyj do [darmowej biblioteki Biblyx](/library/): bezpłatne EPUB-y i audiobooki, 130 książek w 12 językach, a 40 z nich ma pełny audiobook. Interfejs biblioteki jest po angielsku. Książki po polsku są na stronie [książki po polsku](/library/polish/), a krótkie opowiadania po angielsku z tłumaczeniem zebraliśmy w dziale [opowiadania po angielsku](/pl/opowiadania-po-angielsku/).
+
 ## Częste pytania
 
 ### Czy tłumaczy całą stronę?

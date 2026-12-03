@@ -76,6 +76,17 @@ Qualunque app tu usi, l'abitudine è la stessa:
 4. Finisci i libri. Un libro facile finito insegna più di uno difficile abbandonato.
 5. Rileggi. La seconda lettura di un capitolo è dove le parole si fissano.
 
+## I nostri libri gratuiti in inglese, per livello
+
+Oltre ai racconti, la biblioteca gratuita di Biblyx contiene libri interi in inglese, che puoi leggere in EPUB o aprire direttamente nell'app. Ecco una selezione, divisa per livello. Dove esiste un audiolibro completo, è indicato.
+
+- **A1:** [Aesop's Fables](/library/english/en-a1-aesop-s-fables/), edizione semplificata, con audiolibro. [The Happy Prince and Other Tales](/library/english/en-a1-the-happy-prince-and-other-tales/) di Oscar Wilde, semplificato, con audiolibro. [Aladdin and the Wonderful Lamp](/library/english/en-a1-aladdin/), semplificato, con audiolibro.
+- **A2:** [A Christmas Carol](/library/english/en-a2-a-christmas-carol/) di Charles Dickens, semplificato, con audiolibro. [Treasure Island](/library/english/en-a2-treasure-island/) di Robert Louis Stevenson, semplificato, con audiolibro.
+- **B1:** [The Wonderful Wizard of Oz](/library/english/en-b1-the-wonderful-wizard-of-oz/) di L. Frank Baum, testo originale.
+- **B2:** [The Picture of Dorian Gray](/library/english/en-b2-the-picture-of-dorian-gray/) di Oscar Wilde, testo originale.
+
+Le edizioni semplificate sono pensate per A1–A2; i testi originali da B1 in su sono molto più lunghi. Se scegli un libro con audiolibro, ascoltalo mentre leggi: aiuta con la pronuncia e ti tiene nel testo quando un passaggio si fa pesante. Le pagine della biblioteca sono in inglese; tutti i libri sono su [/library/](/library/).
+
 ## Domande frequenti
 
 ### Si può imparare l'inglese solo leggendo?

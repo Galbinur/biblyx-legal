@@ -76,6 +76,22 @@ Seja qual for o app, o hábito é o mesmo:
 4. Termine os livros. Um livro fácil terminado ensina mais do que um difícil abandonado.
 5. Releia. A segunda passada por um capítulo é onde as palavras se fixam.
 
+## Nossos livros grátis em inglês por nível
+
+Na [biblioteca gratuita do Biblyx](/library/) há livros em inglês em EPUB, e alguns têm audiolivro completo. A interface da biblioteca é em inglês. Estes são bons pontos de partida, do mais fácil ao mais difícil:
+
+- [Aesop's Fables](/library/english/en-a1-aesop-s-fables/), A1, versão simplificada, com audiolivro.
+- [Alice in Wonderland](/library/english/en-a1-alice-in-wonderland/), A1, versão simplificada, com audiolivro.
+- [Aladdin and the Wonderful Lamp](/library/english/en-a1-aladdin/), A1, versão simplificada, com audiolivro.
+- [Treasure Island](/library/english/en-a2-treasure-island/), A2, versão simplificada, com audiolivro.
+- [A Christmas Carol](/library/english/en-a2-a-christmas-carol/), A2, versão simplificada, com audiolivro.
+- [The Secret Garden](/library/english/en-a2-the-secret-garden/), A2, versão simplificada, com audiolivro.
+- [The Wonderful Wizard of Oz](/library/english/en-b1-the-wonderful-wizard-of-oz/), B1, texto original.
+- [A Little Princess](/library/english/en-b1-a-little-princess/), B1, texto original.
+- [The Picture of Dorian Gray](/library/english/en-b2-the-picture-of-dorian-gray/), B2, texto original.
+
+Para escolher, abra a primeira página e conte as palavras desconhecidas pela regra do início do guia. Se passar de cinco, desça um nível; se for menos de duas, suba. O audiolivro ajuda em A1–A2: você ouve e lê o texto ao mesmo tempo, e as palavras se fixam no ouvido e na escrita. Se você prefere ter a tradução ao lado do texto, veja também o guia de [livros bilíngues inglês português](/pt/livros-bilingues/).
+
 ## Perguntas frequentes
 
 ### Dá para aprender inglês só lendo?

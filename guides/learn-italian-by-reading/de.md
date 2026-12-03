@@ -57,6 +57,17 @@ Welche App du auch nutzt, die Gewohnheit ist dieselbe:
 4. Speichere Verbformen mit ihrem Satz; erst der Satz zeigt, welche Zeit gemeint ist, etwa ob *andò* ein *passato remoto* ist und *è andato* ein *passato prossimo*.
 5. Lies Bücher zu Ende. Ein beendetes leichtes Buch bringt mehr als ein abgebrochenes schweres.
 
+## Kostenlose italienische Bücher in der Biblyx-Bibliothek
+
+Die Biblyx-Bibliothek hat eine kleine, sorgfältig gewählte Reihe italienischer Bücher, die du kostenlos als EPUB lesen oder in der App öffnen kannst.
+
+- **A1:** [Cuore – racconti facili](/library/italian/it-a1-cuore-racconti-facili/) von Edmondo De Amicis, vereinfacht, mit Hörbuch. [Racconti africani 1](/library/italian/it-a1-racconti-africani-facili-1/), sehr kurze Geschichten, ebenfalls mit Hörbuch.
+- **A2:** [Racconti africani 2](/library/italian/it-a2-racconti-africani-2/), etwas längere Geschichten.
+- **B1:** [Le avventure di Pinocchio](/library/italian/it-b1-le-avventure-di-pinocchio/) von Carlo Collodi, [C'era una volta… Fiabe](/library/italian/it-b1-c-era-una-volta-fiabe/) von Luigi Capuana, [Storie allegre](/library/italian/it-b1-storie-allegre/) von Collodi und [Dagli Appennini alle Ande](/library/italian/it-b1-dagli-appennini-alle-ande/) von De Amicis.
+- **B2 und höher:** [Nedda](/library/italian/it-b2-nedda/) von Giovanni Verga und [Cavalleria rusticana, La Lupa, Rosso Malpelo](/library/italian/it-c1-cavalleria-rusticana-la-lupa-rosso-malpelo/).
+
+Wer mit *Cuore* in der leichten Fassung anfängt, erkennt später im Original Namen und Szenen wieder. Kurze Erzählungen wie *La piccola vedetta lombarda* und *La roba* stehen zusätzlich auf der Seite [Italian short stories](/italian-short-stories/). Alle italienischen Bücher findest du unter [/library/italian/](/library/italian/); die Seiten der Bibliothek sind auf Englisch.
+
 ## Häufige Fragen
 
 ### Kann man Italienisch mit Büchern lernen?

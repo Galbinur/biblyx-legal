@@ -51,6 +51,20 @@ Un lector con traducción es una herramienta para quien ya lee o quiere leer. No
 4. Al día siguiente, repasa las tarjetas que toquen; son dos o tres minutos.
 5. Sigue leyendo. Esa es toda la idea: **Aprende idiomas leyendo tus propios libros**.
 
+## En lugar de libros bilingües: el original, con traducción al tocar
+
+Una edición bilingüe pone el original a un lado y la traducción al otro. En las primeras semanas ayuda, pero la vista se va casi sola hacia la columna que ya entiendes, y la lectura en el idioma que aprendes sale perdiendo. En Biblyx lees solo el original: el segundo idioma aparece cuando lo necesitas.
+
+Tienes dos medidas. Tocar una palabra te muestra qué significa en esa frase exacta, con su categoría gramatical y su forma base. Si no basta, seleccionas una frase o un párrafo y lo traduces en bloque. Así la traducción sigue siendo una herramienta para los puntos donde te atascas, y no el texto que acabas leyendo. Las palabras guardadas conservan su frase del libro y vuelven como tarjeta.
+
+Qué ediciones existen, cuánto valen y cuándo una edición paralela sigue siendo útil lo explica la guía [Libros bilingües](/es/libros-bilingues/).
+
+## Libros gratis para probar
+
+Si aún no tienes un libro propio, la biblioteca gratuita está en [/library/](/library/): EPUB y audiolibros, 130 libros en 12 idiomas, 40 de ellos con audiolibro completo. Sus páginas están en inglés. Puedes descargar allí un libro en EPUB y abrirlo en Biblyx como cualquier otro archivo.
+
+Para textos más cortos están las historias con traducción de cada párrafo: empieza por los [cuentos en inglés](/es/cuentos-en-ingles/), por ejemplo *Caperucita Roja* o *El patito feo* en inglés.
+
 ## Preguntas frecuentes
 
 ### ¿Traduce la página entera?

@@ -72,6 +72,21 @@ Hansı tətbiqi işlətsən də, vərdiş eynidir:
 4. Kitabları bitir. Bitmiş asan kitab yarımçıq qalmış çətin kitabdan çox öyrədir.
 5. Yenidən oxu. Bir fəslin ikinci oxunuşu sözlərin oturduğu yerdir.
 
+## Kitabxanamızdan pulsuz ingiliscə kitablar, səviyyəyə görə
+
+Siyahıdan əvvəl birbaşa kitabla başlamaq istəyirsənsə, pulsuz kitabxanamızda saytda oxuya biləcəyin ingiliscə EPUB-lar var; bir çoxunun tam audiokitabı da var. A1 və A2 kitabları tanınmış hekayələrin sadələşdirilmiş danışığıdır; B1-dən etibarən orijinal mətnlərdir. Başlamaq üçün səkkiz kitab:
+
+- **A1:** [Aesop's Fables](/library/english/en-a1-aesop-s-fables/), sadə ingiliscə qısa təmsillər; audiokitabı var.
+- **A1:** [Alice in Wonderland](/library/english/en-a1-alice-in-wonderland/), Lyuis Kerroll, sadələşdirilmiş; audiokitabı var.
+- **A1:** [The Happy Prince and Other Tales](/library/english/en-a1-the-happy-prince-and-other-tales/), Oskar Uayld, sadələşdirilmiş; audiokitabı var.
+- **A2:** [A Christmas Carol](/library/english/en-a2-a-christmas-carol/), Çarlz Dikkens, sadələşdirilmiş; audiokitabı var.
+- **A2:** [Treasure Island](/library/english/en-a2-treasure-island/), Robert Lui Stivenson, sadələşdirilmiş; audiokitabı var.
+- **B1:** [The Wonderful Wizard of Oz](/library/english/en-b1-the-wonderful-wizard-of-oz/), L. Frank Baum, orijinal mətn.
+- **B2:** [The Canterville Ghost and Other Stories](/library/english/en-b2-the-canterville-ghost-and-other-stories/), Oskar Uayld, orijinal mətn.
+- **B2:** [The Picture of Dorian Gray](/library/english/en-b2-the-picture-of-dorian-gray/), Oskar Uayld, orijinal mətn.
+
+Audiokitabı olan kitabda mətni izləyərkən səsi də aç: sözü həm görmək, həm eşitmək yeni sözün yadda qalmasının ən tez yollarından biridir. Rəfdəki bütün kitablar [/library/english/](/library/english/) ünvanındadır; kitabxana səhifələri ingiliscədir. Kitab iki səhifədən sonra çox çətin gəlirsə, bir səviyyə aşağı en; səviyyə etiketləri bunun üçündür.
+
 ## Tez-tez verilən suallar
 
 ### Kitab oxuyaraq ingilis dili öyrənmək olarmı?

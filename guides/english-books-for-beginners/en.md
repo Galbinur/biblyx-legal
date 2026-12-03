@@ -75,6 +75,21 @@ Whatever app you use, the habit is the same:
 4. Finish books. A finished easy book teaches more than an abandoned hard one.
 5. Reread. The second pass of a chapter is where the words settle.
 
+## Free English books from our library, by level
+
+If you would rather start with a book than with a list, our free library has English EPUBs you can read in the browser, many with a full audiobook. The A1 and A2 titles are simplified retellings of well-known stories; from B1 on they are the original texts. Here are eight to begin with:
+
+- **A1:** [Aesop's Fables](/library/english/en-a1-aesop-s-fables/), short fables in simple English, with audiobook.
+- **A1:** [Alice in Wonderland](/library/english/en-a1-alice-in-wonderland/) by Lewis Carroll, simplified, with audiobook.
+- **A1:** [The Happy Prince and Other Tales](/library/english/en-a1-the-happy-prince-and-other-tales/) by Oscar Wilde, simplified, with audiobook.
+- **A2:** [A Christmas Carol](/library/english/en-a2-a-christmas-carol/) by Charles Dickens, simplified, with audiobook.
+- **A2:** [Treasure Island](/library/english/en-a2-treasure-island/) by Robert Louis Stevenson, simplified, with audiobook.
+- **B1:** [The Wonderful Wizard of Oz](/library/english/en-b1-the-wonderful-wizard-of-oz/) by L. Frank Baum, the original text.
+- **B2:** [The Canterville Ghost and Other Stories](/library/english/en-b2-the-canterville-ghost-and-other-stories/) by Oscar Wilde, the original text.
+- **B2:** [The Picture of Dorian Gray](/library/english/en-b2-the-picture-of-dorian-gray/) by Oscar Wilde, the original text.
+
+Where a book has an audiobook, play it while you follow the text: hearing the words as you see them is one of the quickest ways to make a new word stick. The whole shelf is at [/library/english/](/library/english/), and the library pages are in English. If a book feels too hard after two pages, go one level down; that is what the level labels are for.
+
 ## Frequently asked questions
 
 ### Can I learn English just by reading?

@@ -76,6 +76,21 @@ Hangi uygulamayı kullanırsan kullan, alışkanlık aynı:
 4. Kitapları bitir. Bitmiş kolay bir kitap, yarım kalmış zor bir kitaptan çok öğretir.
 5. Yeniden oku. Bir bölümün ikinci okunuşu kelimelerin oturduğu yerdir.
 
+## Kütüphanemizden ücretsiz İngilizce kitaplar, seviyeye göre
+
+Listeden önce doğrudan bir kitapla başlamak istersen, ücretsiz kütüphanemizde sitede okuyabileceğin İngilizce EPUB'lar var; birçoğunun tam sesli kitabı da var. A1 ve A2 kitapları tanınmış hikâyelerin sadeleştirilmiş anlatımıdır; B1'den itibaren özgün metinlerdir. Başlamak için sekiz kitap:
+
+- **A1:** [Aesop's Fables](/library/english/en-a1-aesop-s-fables/), sade İngilizceyle kısa masallar; sesli kitabı var.
+- **A1:** [Alice in Wonderland](/library/english/en-a1-alice-in-wonderland/), Lewis Carroll, sadeleştirilmiş; sesli kitabı var.
+- **A1:** [The Happy Prince and Other Tales](/library/english/en-a1-the-happy-prince-and-other-tales/), Oscar Wilde, sadeleştirilmiş; sesli kitabı var.
+- **A2:** [A Christmas Carol](/library/english/en-a2-a-christmas-carol/), Charles Dickens, sadeleştirilmiş; sesli kitabı var.
+- **A2:** [Treasure Island](/library/english/en-a2-treasure-island/), Robert Louis Stevenson, sadeleştirilmiş; sesli kitabı var.
+- **B1:** [The Wonderful Wizard of Oz](/library/english/en-b1-the-wonderful-wizard-of-oz/), L. Frank Baum, özgün metin.
+- **B2:** [The Canterville Ghost and Other Stories](/library/english/en-b2-the-canterville-ghost-and-other-stories/), Oscar Wilde, özgün metin.
+- **B2:** [The Picture of Dorian Gray](/library/english/en-b2-the-picture-of-dorian-gray/), Oscar Wilde, özgün metin.
+
+Sesli kitabı olan bir kitapta metni takip ederken sesi de aç: kelimeyi hem görüp hem duymak, yeni bir kelimenin akılda kalmasının en hızlı yollarından biri. Raftaki bütün kitaplar [/library/english/](/library/english/) adresinde; kütüphane sayfaları İngilizce. Seviye seviye daha geniş bir liste için [seviyeye göre İngilizce kitaplar](/tr/seviyeye-gore-ingilizce-kitaplar/) rehberine de bak. Bir kitap iki sayfada fazla zor geliyorsa bir seviye aşağı in; seviye etiketleri bunun için var.
+
 ## Sık sorulan sorular
 
 ### Kitap okuyarak İngilizce öğrenilir mi?

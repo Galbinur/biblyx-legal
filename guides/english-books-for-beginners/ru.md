@@ -76,6 +76,22 @@ cta: Откройте свой EPUB, PDF или TXT или вставьте те
 4. Дочитывайте книги. Дочитанная лёгкая книга учит больше, чем брошенная трудная.
 5. Перечитывайте. На втором проходе по главе слова закрепляются.
 
+## Наши бесплатные английские книги по уровням
+
+В [бесплатной библиотеке Biblyx](/library/) лежат английские книги в EPUB, и у части из них есть полная аудиокнига. Интерфейс библиотеки английский. Вот с чего можно начать, от простого к сложному:
+
+- [Aesop's Fables](/library/english/en-a1-aesop-s-fables/), A1, адаптированная версия, есть аудиокнига.
+- [Alice in Wonderland](/library/english/en-a1-alice-in-wonderland/), A1, адаптированная версия, есть аудиокнига.
+- [Aladdin and the Wonderful Lamp](/library/english/en-a1-aladdin/), A1, адаптированная версия, есть аудиокнига.
+- [Treasure Island](/library/english/en-a2-treasure-island/), A2, адаптированная версия, есть аудиокнига.
+- [A Christmas Carol](/library/english/en-a2-a-christmas-carol/), A2, адаптированная версия, есть аудиокнига.
+- [The Secret Garden](/library/english/en-a2-the-secret-garden/), A2, адаптированная версия, есть аудиокнига.
+- [The Wonderful Wizard of Oz](/library/english/en-b1-the-wonderful-wizard-of-oz/), B1, оригинальный текст.
+- [A Little Princess](/library/english/en-b1-a-little-princess/), B1, оригинальный текст.
+- [The Picture of Dorian Gray](/library/english/en-b2-the-picture-of-dorian-gray/), B2, оригинальный текст.
+
+Самый простой способ выбрать: возьмите первую страницу и посчитайте незнакомые слова по правилу выше. Если на странице больше пяти, спуститесь на уровень ниже; если меньше двух, поднимитесь. Аудиокнига полезна на уровнях A1–A2: слушайте и читайте текст одновременно, так слова запоминаются и на слух, и на письме.
+
 ## Частые вопросы
 
 ### Можно ли выучить английский, просто читая?
