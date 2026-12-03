@@ -66,6 +66,9 @@
   "popular": "Popular Japanese stories",
   "in_src": "in Japanese",
   "answers": "Answers",
-  "print_line": "Listen to this story in the Biblyx app"
+  "print_line": "Listen to this story in the Biblyx app",
+  "library_more": "Free Japanese books and audiobooks →",
+  "library_shelf": "japanese",
+  "library_book": "Read the whole book: {title} →"
  }
 }

@@ -167,5 +167,11 @@
    "q": "Why could Pinocchio become a real boy?",
    "a": "He worked hard, went to school, took care of his father and always told the truth."
   }
- ]
+ ],
+ "library_book": [
+  "it-b1-le-avventure-di-pinocchio",
+  "/library/italian/it-b1-le-avventure-di-pinocchio/",
+  "Le avventure di Pinocchio (Italian original, B1)"
+ ],
+ "library_shelf": "/library/english/"
 }

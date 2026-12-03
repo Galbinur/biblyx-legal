@@ -67,6 +67,9 @@
   "popular": "Popular Turkish stories",
   "in_src": "in Turkish",
   "answers": "Answers",
-  "print_line": "Listen to this story in the Biblyx app"
+  "print_line": "Listen to this story in the Biblyx app",
+  "library_more": "Free Turkish books and audiobooks →",
+  "library_shelf": "turkish",
+  "library_book": "Read the whole book: {title} →"
  }
 }

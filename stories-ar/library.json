@@ -66,6 +66,9 @@
   "popular": "Popular Arabic stories",
   "in_src": "in Arabic",
   "answers": "Answers",
-  "print_line": "Listen to this story in the Biblyx app"
+  "print_line": "Listen to this story in the Biblyx app",
+  "library_more": "Free Arabic books and audiobooks →",
+  "library_shelf": "arabic",
+  "library_book": "Read the whole book: {title} →"
  }
 }

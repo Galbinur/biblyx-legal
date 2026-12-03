@@ -66,6 +66,9 @@
   "popular": "Popular Korean stories",
   "in_src": "in Korean",
   "answers": "Answers",
-  "print_line": "Listen to this story in the Biblyx app"
+  "print_line": "Listen to this story in the Biblyx app",
+  "library_more": "Free Korean books and audiobooks →",
+  "library_shelf": "korean",
+  "library_book": "Read the whole book: {title} →"
  }
 }

@@ -66,6 +66,9 @@
   "popular": "Popular Russian stories",
   "in_src": "in Russian",
   "answers": "Answers",
-  "print_line": "Listen to this story in the Biblyx app"
+  "print_line": "Listen to this story in the Biblyx app",
+  "library_more": "Free Russian books and audiobooks →",
+  "library_shelf": "russian",
+  "library_book": "Read the whole book: {title} →"
  }
 }

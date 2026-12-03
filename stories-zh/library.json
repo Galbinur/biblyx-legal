@@ -66,6 +66,9 @@
   "popular": "Popular Chinese stories",
   "in_src": "in Chinese",
   "answers": "Answers",
-  "print_line": "Listen to this story in the Biblyx app"
+  "print_line": "Listen to this story in the Biblyx app",
+  "library_more": "Free Chinese books and audiobooks →",
+  "library_shelf": "chinese",
+  "library_book": "Read the whole book: {title} →"
  }
 }

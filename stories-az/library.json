@@ -66,6 +66,9 @@
   "popular": "Popular Azerbaijani stories",
   "in_src": "in Azerbaijani",
   "answers": "Answers",
-  "print_line": "Listen to this story in the Biblyx app"
+  "print_line": "Listen to this story in the Biblyx app",
+  "library_more": "Free Azerbaijani books and audiobooks →",
+  "library_shelf": "azerbaijani",
+  "library_book": "Read the whole book: {title} →"
  }
 }

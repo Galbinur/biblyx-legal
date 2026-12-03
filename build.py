@@ -906,6 +906,23 @@ def print_end(lang: str, story: dict, url: str) -> str:
     return key + f'<p class="print-only print-source">{esc(url.replace("https://", ""))} · {esc(lib["print_line"])}</p>'
 
 
+def library_links(lang: str, story: dict) -> str:
+    """With --library only: a link to the free-books shelf of the story's language and, where the library has the
+    same work, to that book (story.json "library_book": [id, url, title]). Texts come from the collection's
+    library.json ("library_more", "library_book"); a collection without them gets no link."""
+    lib = libof(story, lang)
+    if not CTX.get("library_on") or "library_more" not in lib:
+        return ""
+    out = []
+    if story.get("library_book") and "library_book" in lib:
+        _, url, title = story["library_book"]
+        out.append(f'<p class="lib-link"><a href="{url}">{esc(lib["library_book"].format(title=title))}</a></p>')
+    shelf = story.get("library_shelf") or f"/library/{lib.get('library_shelf', '')}/"
+    if shelf != "/library//":
+        out.append(f'<p class="lib-link"><a href="{shelf}">{esc(lib["library_more"])}</a></p>')
+    return "".join(out)
+
+
 def render_story(lang: str, story: dict, stories: dict) -> str:
     lib = libof(story, lang)
     src = story["src"]
@@ -981,7 +998,7 @@ def render_story(lang: str, story: dict, stories: dict) -> str:
   </article>
   <aside class="also">
     <h2>{esc(lib["shelf"])}</h2>
-    <div class="shelf">{shelf}</div>
+    <div class="shelf">{shelf}</div>{library_links(lang, story)}
   </aside>
 </main>
 <script type="application/json" id="gloss-data">{data}</script>""" + (
@@ -1162,6 +1179,7 @@ def main():
     out_root = Path(args.out).resolve() if args.out else ROOT
     guides = load_guides(args.drafts)
     CTX["colls"] = {src: load_stories(folder, src) for src, folder in STORY_FOLDERS.items()}
+    CTX["library_on"] = bool(args.library)
     if not args.library:  # shelf collections (pt, pl, tr, az) exist only together with the e-library
         CTX["colls"] = {src: c for src, c in CTX["colls"].items()
                         if not any(l.get("in_library") for l in c[0].values())}

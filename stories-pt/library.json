@@ -67,6 +67,9 @@
   "popular": "Popular Portuguese stories",
   "in_src": "in Portuguese",
   "answers": "Answers",
-  "print_line": "Listen to this story in the Biblyx app"
+  "print_line": "Listen to this story in the Biblyx app",
+  "library_more": "Free Portuguese books and audiobooks →",
+  "library_shelf": "portuguese",
+  "library_book": "Read the whole book: {title} →"
  }
 }

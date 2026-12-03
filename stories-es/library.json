@@ -66,6 +66,9 @@
   "popular": "Popular Spanish stories",
   "in_src": "in Spanish",
   "answers": "Answers",
-  "print_line": "Listen to this story in the Biblyx app"
+  "print_line": "Listen to this story in the Biblyx app",
+  "library_more": "Free Spanish books and audiobooks →",
+  "library_shelf": "spanish",
+  "library_book": "Read the whole book: {title} →"
  }
 }

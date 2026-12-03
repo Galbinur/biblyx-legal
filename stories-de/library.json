@@ -127,6 +127,9 @@
   "popular": "Popular German stories",
   "in_src": "in German",
   "answers": "Answers",
-  "print_line": "Listen to this story in the Biblyx app"
+  "print_line": "Listen to this story in the Biblyx app",
+  "library_more": "Free German books and audiobooks →",
+  "library_shelf": "german",
+  "library_book": "Read the whole book: {title} →"
  }
 }
