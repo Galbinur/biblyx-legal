@@ -1,0 +1,152 @@
+{
+ "title": "Cırtdan",
+ "author": "Azərbaycan xalq nağılı",
+ "year": null,
+ "level": "A2",
+ "license": "own",
+ "minutes": 3,
+ "words": 363,
+ "cover": "/assets/stories/cirtdan.jpg",
+ "narration": "az/az_cirtdan",
+ "paragraphs": [
+  "Biri vardı, biri yoxdu, bir kənddə balaca bir oğlan vardı. O, elə balaca idi ki, hamı ona \"Cırtdan\" deyirdi. Amma Cırtdan boyca balaca olsa da, ağılca hamıdan böyük idi.",
+  "Bir gün kəndin uşaqları meşəyə odun yığmağa getdilər. Cırtdan da onlarla getmək istədi. Uşaqlar güldülər: \"Sən hara, meşə hara? Odunun altında qalarsan!\" Amma Cırtdan əl çəkmədi və onların arxasınca getdi.",
+  "Uşaqlar odun yığa-yığa meşənin dərinliyinə getdilər. Birdən hava qaraldı. Yolu itirdilər. Hamı qorxdu, bəziləri ağlamağa başladı. Cırtdan isə hündür bir ağaca çıxdı və uzaqda bir işıq gördü. \"Qorxmayın,\" dedi, \"o tərəfdə bir ev var. Gedək.\"",
+  "Ev böyük idi, qapısı da elə hündür idi ki, uşaqlar başlarını qaldırıb baxırdılar. Qapını yaşlı bir qadın açdı. \"Ay balalar, burada nə gəzirsiniz?\" dedi. \"Bu, divin evidir. Div gəlsə, sizi yeyər!\" Amma uşaqlar yorğun və ac idilər. Qadının ürəyi yumşaldı; onları içəri buraxdı, yemək verdi və bir küncdə gizlətdi.",
+  "Bir azdan yer titrədi. Div evə gəldi. Burnunu çəkib dedi: \"Bu evdən insan iyi gəlir!\" Qadın nə qədər \"yox\" desə də, div küncdəki uşaqları tapdı. Gülüb dedi: \"Lap yaxşı! Səhər tezdən hamınızı yeyəcəyəm. İndi yatın!\"",
+  "Gecə hamı yatdı, amma Cırtdan yatmadı. Div bir gözünü açıb soruşdu: \"Ay uşaq, niyə yatmırsan?\"",
+  "\"Mən evdə yatanda,\" dedi Cırtdan, \"anam mənə həmişə ələklə su gətirərdi. Su içməsəm, yata bilmirəm.\"",
+  "Div durdu, ələyi götürdü və bulağa getdi. Amma ələklə su daşımaq olarmı? Su ələkdən axıb gedirdi. Div dəfələrlə doldurdu, amma bir damcı da gətirə bilmədi.",
+  "Div bulağın başında əlləşəndə Cırtdan uşaqları oyatdı: \"Tez olun, qaçırıq!\" Uşaqlar səssizcə evdən çıxdılar və meşənin içi ilə qaçmağa başladılar.",
+  "Səhər div evə qayıtdı və gördü ki, uşaqlar yoxdur. Qəzəblə onların arxasınca düşdü. Uşaqlar artıq böyük bir çayın o biri sahilində idilər. Cırtdan onları dayaz yerdən, daşların üstü ilə keçirmişdi.",
+  "Div çayın qırağında dayanıb qışqırdı: \"Ay Cırtdan! Siz bu çayı necə keçdiniz?\"",
+  "Cırtdan cavab verdi: \"Boynumuza böyük daş bağladıq və suya atıldıq!\"",
+  "Div fikirləşmədən boynuna böyük bir daş bağladı və suya atıldı. Güclü çay onu götürüb uzaqlara apardı və o, bir daha o meşəyə qayıtmadı.",
+  "Uşaqlar sevinə-sevinə kəndə qayıtdılar. Analar uşaqlarını qucaqladılar. O gündən sonra heç kim Cırtdana gülmədi. Hamı bildi ki, insanın böyüklüyü boyunda yox, ağlındadır.",
+  "Göydən üç alma düşdü: biri mənim, biri nağılı danışanın, biri də qulaq asanın."
+ ],
+ "glosses": [
+  {
+   "p": 0,
+   "text": "ağılca",
+   "nth": 1,
+   "head": "ağıl",
+   "pos": "noun",
+   "level": "B1"
+  },
+  {
+   "p": 1,
+   "text": "əl çəkmədi",
+   "nth": 1,
+   "head": "əl çəkmək",
+   "pos": "phrase",
+   "level": "B2"
+  },
+  {
+   "p": 2,
+   "text": "hündür",
+   "nth": 1,
+   "head": "hündür",
+   "pos": "adjective",
+   "level": "A2"
+  },
+  {
+   "p": 3,
+   "text": "divin",
+   "nth": 1,
+   "head": "div",
+   "pos": "noun",
+   "level": "A2"
+  },
+  {
+   "p": 3,
+   "text": "yumşaldı",
+   "nth": 1,
+   "head": "yumşalmaq",
+   "pos": "verb",
+   "level": "B1"
+  },
+  {
+   "p": 3,
+   "text": "gizlətdi",
+   "nth": 1,
+   "head": "gizlətmək",
+   "pos": "verb",
+   "level": "B1"
+  },
+  {
+   "p": 4,
+   "text": "Burnunu çəkib",
+   "nth": 1,
+   "head": "burnunu çəkmək",
+   "pos": "phrase",
+   "level": "B1"
+  },
+  {
+   "p": 6,
+   "text": "ələklə",
+   "nth": 1,
+   "head": "ələk",
+   "pos": "noun",
+   "level": "B2"
+  },
+  {
+   "p": 8,
+   "text": "əlləşəndə",
+   "nth": 1,
+   "head": "əlləşmək",
+   "pos": "verb",
+   "level": "B2"
+  },
+  {
+   "p": 9,
+   "text": "dayaz",
+   "nth": 1,
+   "head": "dayaz",
+   "pos": "adjective",
+   "level": "B1"
+  },
+  {
+   "p": 9,
+   "text": "Qəzəblə",
+   "nth": 1,
+   "head": "qəzəb",
+   "pos": "noun",
+   "level": "B1"
+  },
+  {
+   "p": 10,
+   "text": "qırağında",
+   "nth": 1,
+   "head": "qıraq",
+   "pos": "noun",
+   "level": "B1"
+  },
+  {
+   "p": 13,
+   "text": "qucaqladılar",
+   "nth": 1,
+   "head": "qucaqlamaq",
+   "pos": "verb",
+   "level": "B1"
+  }
+ ],
+ "questions": [
+  {
+   "q": "Hamı ona niyə \"Cırtdan\" deyirdi?",
+   "a": "Çünki o, çox balaca idi."
+  },
+  {
+   "q": "Uşaqlar meşədə nə etdilər?",
+   "a": "Yolu itirdilər."
+  },
+  {
+   "q": "Cırtdan divdən ələklə nə istəyir?",
+   "a": "Su gətirməsini."
+  },
+  {
+   "q": "Div sonda nə edir?",
+   "a": "Boynuna daş bağlayıb suya atılır."
+  }
+ ]
+}

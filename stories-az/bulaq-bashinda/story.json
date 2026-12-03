@@ -1,0 +1,147 @@
+{
+ "title": "Bulaq Başında",
+ "author": "Galbinur Guliyev",
+ "year": null,
+ "level": "A2",
+ "license": "own",
+ "minutes": 3,
+ "words": 351,
+ "cover": "/assets/stories/bulaq-bashinda.jpg",
+ "written_for_biblyx": true,
+ "narration": "az/az_bulaq_bashinda",
+ "paragraphs": [
+  "Kənd hər səhər eyni səslə oyanırdı — quşların cikkiltisi, uzaqdan gələn it hürüşü və Nənəxanımın həyət qapısını açan taxta cırıltısı. Bu səhər də fərqli deyildi, təkcə bir şey istisna olmaqla: Aygün ilk dəfə bulağa tək gedirdi.",
+  "On bir yaşlı qız hər zaman anası ilə gedərdi bulağa, amma bu gün anası xəstələnmişdi, yataqda uzanmışdı, alnına isladılmış dəsmal qoyulmuşdu. Aygün böyük mis səhəngi götürüb evdən çıxanda ürəyi bir az sıxıldı. Yol uzun deyildi — kəndin o başına qədər, cəmi on beş dəqiqə — amma tək getmək başqa şey idi.",
+  "Yolda gedərkən qonşu uşaqları görmədi, sadəcə tarlada işləyən bir neçə kişi əli ilə salam verdi. Aygün başını əydi, addımlarını sürətləndirdi. Bulağa çatanda gördü ki, daş kürsüdə kimsə oturub — kənd ağsaqqallarından biri, gözlərini yumub günəşin altında.",
+  "\"Sən Sarvanın qızısan, elə deyilmi?\" — qoca danışmadan əvvəl gözlərini açdı.",
+  "Aygün başını tərpətdi, cavab verməyə çəkindi.",
+  "\"Anan xəstədir deyəsən. Bu gün onu görmədim bazarda.\"",
+  "\"Bəli,\" dedi Aygün, səsi asta çıxdı. \"Bu gün özüm gəldim.\"",
+  "Qoca gülümsədi, amma heç nə demədi. Aygün səhəngi bulağın altına qoydu, suyun səs çıxara-çıxara dolmasına baxdı. Bu vaxt qocanın ayaqları altında bir şey diqqətini çəkdi — kiçik, yaşıl bir tısbağa, yavaş-yavaş daşların arasından irəliləyirdi.",
+  "\"Görürsən?\" — qoca aşağı əyildi, tısbağaya işarə etdi. \"Bu heyvan heç vaxt tələsmir. Amma hara getmək istəyirsə, oraya çatır.\"",
+  "Aygün tısbağaya baxdı, sonra qocaya. Nə demək istədiyini tam anlamadı, amma nədənsə sözlər yadında qaldı.",
+  "Səhəng dolanda Aygün onu qaldırmağa çalışdı, amma su ilə dolu mis çox ağır gəldi. Bir addım atdı, sürüşdü, az qala yıxılırdı ki, qoca yerindən qalxıb köməyə tələsdi.",
+  "\"Ehtiyatlı ol,\" dedi, səhəngi bir əli ilə tutub. \"Tələsmə. Tısbağa kimi.\"",
+  "Aygün ilk dəfə gülümsədi. Birlikdə, yavaş-yavaş, kəndə tərəf yola düşdülər — qoca bir əli ilə səhəngi saxlayır, Aygün isə o biri əlindən tuturdu.",
+  "Evə çatanda anası pəncərədən onları gördü və yataqdan qalxmağa çalışdı, amma Aygün əli ilə işarə etdi ki, tərpənməsin.",
+  "\"Mən özüm bacardım, ana,\" dedi qapıdan içəri girərkən. \"Az qala yıxılırdım, amma bacardım.\"",
+  "Anası gülümsədi, gözlərini yumdu. \"Bilirdim ki, bacararsan.\"",
+  "O axşam Aygün yatağına uzanaraq bulaqdaki tısbağanı düşündü — necə yavaş, necə səbirli irəliləyirdi. Və ilk dəfə fikirləşdi ki, bəlkə də tələsmədən getmək, düşməkdən daha yaxşıdır."
+ ],
+ "glosses": [
+  {
+   "p": 0,
+   "text": "cırıltısı",
+   "nth": 1,
+   "head": "cırıltı",
+   "pos": "noun",
+   "level": "B2"
+  },
+  {
+   "p": 0,
+   "text": "hürüşü",
+   "nth": 1,
+   "head": "hürüş",
+   "pos": "noun",
+   "level": "B2"
+  },
+  {
+   "p": 1,
+   "text": "isladılmış",
+   "nth": 1,
+   "head": "isladılmaq",
+   "pos": "verb",
+   "level": "B2"
+  },
+  {
+   "p": 1,
+   "text": "səhəngi",
+   "nth": 1,
+   "head": "səhəng",
+   "pos": "noun",
+   "level": "B2"
+  },
+  {
+   "p": 1,
+   "text": "ürəyi bir az sıxıldı",
+   "nth": 1,
+   "head": "ürəyi sıxılmaq",
+   "pos": "phrase",
+   "level": "B2"
+  },
+  {
+   "p": 2,
+   "text": "ağsaqqallarından",
+   "nth": 1,
+   "head": "ağsaqqal",
+   "pos": "noun",
+   "level": "B1"
+  },
+  {
+   "p": 2,
+   "text": "kürsüdə",
+   "nth": 1,
+   "head": "kürsü",
+   "pos": "noun",
+   "level": "B1"
+  },
+  {
+   "p": 4,
+   "text": "çəkindi",
+   "nth": 1,
+   "head": "çəkinmək",
+   "pos": "verb",
+   "level": "B1"
+  },
+  {
+   "p": 7,
+   "text": "tısbağa",
+   "nth": 1,
+   "head": "tısbağa",
+   "pos": "noun",
+   "level": "A2"
+  },
+  {
+   "p": 10,
+   "text": "sürüşdü",
+   "nth": 1,
+   "head": "sürüşmək",
+   "pos": "verb",
+   "level": "B1"
+  },
+  {
+   "p": 10,
+   "text": "az qala yıxılırdı",
+   "nth": 1,
+   "head": "az qala yıxılmaq",
+   "pos": "phrase",
+   "level": "B1"
+  },
+  {
+   "p": 16,
+   "text": "səbirli",
+   "nth": 1,
+   "head": "səbirli",
+   "pos": "adjective",
+   "level": "B1"
+  }
+ ],
+ "questions": [
+  {
+   "q": "Aygün bu səhər bulağa kiminlə gedir?",
+   "a": "Tək gedir."
+  },
+  {
+   "q": "Aygünün anası niyə bulağa getmir?",
+   "a": "Çünki xəstədir."
+  },
+  {
+   "q": "Bulaqda qoca Aygünə nəyi göstərir?",
+   "a": "Kiçik, yaşıl bir tısbağanı."
+  },
+  {
+   "q": "Qoca \"tısbağa kimi\" deyəndə nə demək istəyir?",
+   "a": "Tələsmə, yavaş get."
+  }
+ ]
+}

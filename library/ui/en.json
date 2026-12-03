@@ -48,5 +48,17 @@
  "related_head": "More {Language} books",
  "about_head": "About this book",
  "content_note_label": "Content note",
- "noscript": ""
+ "noscript": "",
+ "shelf_title_stories": "Free {Language} short stories with audio",
+ "shelf_h1_stories": "{Language} short stories with English meanings",
+ "shelf_description_stories": "{n} free {Language} short stories ({levels}), complete, with English word meanings, questions and a natural-voice narration for every story.",
+ "shelf_intro_stories": "{n} short stories in {Language}, complete and free to read here, each with English word meanings and a narration.",
+ "stories_head": "{Language} short stories",
+ "stories_nav": "Short stories",
+ "stories_intro": "Short texts with English word meanings, questions and a narration you can play while you read.",
+ "stories_all": "All {Language} stories →",
+ "story_audio_label": "Audio",
+ "count_books": "{n} books",
+ "count_audiobooks": "{n} audiobooks",
+ "count_stories": "{n} stories"
 }

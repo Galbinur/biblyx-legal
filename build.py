@@ -399,7 +399,17 @@ def render_guide(slug: str, lang: str, meta: dict, body: str, siblings: dict, al
   {also}
 </main>"""
     return page_shell(lang, title=meta["title"], description=meta["description"], url=url, alternates=alternates,
-                      og_type="article", image=meta["image"], ld=ld, main=main)
+                      og_type="article", image=meta["image"], ld=ld, main=main, x_default=guide_x_default(siblings, alternates))
+
+
+def guide_x_default(pages: dict, alternates: dict) -> str:
+    """x-default of a guide's language versions: English, unless a page of the folder names another language with
+    `x_default:` in its front matter, which keeps an older set's x-default when an English page is added later
+    (owner's decision 2, 2026-12-03: existing hreflang values stay as they are)."""
+    named = next((m.get("x_default") for m, _ in pages.values() if m.get("x_default")), None)
+    if named and named in alternates:
+        return alternates[named]
+    return alternates.get("en", alternates[sorted(alternates)[0]])
 
 
 def esc(s) -> str:
@@ -436,8 +446,8 @@ def nav_html(lang: str, alternates: dict) -> str:
 
 
 def page_shell(lang: str, *, title: str, description: str, url: str, alternates: dict, og_type: str,
-               image: str, ld: list, main: str, scripts: str = "") -> str:
-    x_default = alternates.get("en", alternates[sorted(alternates)[0]])
+               image: str, ld: list, main: str, scripts: str = "", x_default: str = "") -> str:
+    x_default = x_default or alternates.get("en", alternates[sorted(alternates)[0]])
     hreflangs = "\n".join(f'<link rel="alternate" hreflang="{l}" href="{u}">' for l, u in sorted(alternates.items()))
     hreflangs += f'\n<link rel="alternate" hreflang="x-default" href="{x_default}">'
     ld_json = json.dumps({"@context": "https://schema.org", "@graph": ld}, ensure_ascii=False, indent=1).replace("</", "<\\/")
@@ -551,7 +561,7 @@ def home_with_rows(lang: str) -> str:
         foot.append(f'<a href="{rel(url_for(lang, lib["path"]))}">{esc(lib["crumb"])}</a>')
         more.append(f'<a class="btn btn-primary" href="{rel(url_for(lang, lib["path"]))}">{esc(lib["h1"])} →</a>')
     for src, (libs, _) in CTX["colls"].items():
-        if src != "en" and lang in libs:
+        if src != "en" and lang in libs and libs[lang].get("home") != "no":
             foot.append(f'<a href="{rel(url_for(lang, libs[lang]["path"]))}">{esc(libs[lang]["crumb"])}</a>')
             more.append(f'<a class="btn btn-secondary" href="{rel(url_for(lang, libs[lang]["path"]))}">{esc(libs[lang]["crumb"])} →</a>')
     foot_html = f'  <nav class="foot-langs foot-hub" aria-label="{UI[lang]["guides"]}">\n    ' + "\n    ".join(foot) + "\n  </nav>"
@@ -593,7 +603,7 @@ def render_hub(lang: str, guides: dict) -> str:
         cards.insert(0, f'<a class="hub-card hub-stories" href="{rel(u)}"><h2>{esc(lib["h1"])}</h2><p>{esc(lib["description"])}</p></a>')
         items.insert(0, u)
     for src, (libs, _) in CTX["colls"].items():
-        if src != "en" and lang in libs:
+        if src != "en" and lang in libs and not libs[lang].get("in_library"):
             u = url_for(lang, libs[lang]["path"])
             cards.insert(1, f'<a class="hub-card hub-stories" href="{rel(u)}"><h2>{esc(libs[lang]["h1"])}</h2><p>{esc(libs[lang]["description"])}</p></a>')
             items.insert(1, u)
@@ -656,12 +666,26 @@ def load_stories(folder: str = "stories", src: str = "en"):
 # One collection per story language: CTX["colls"]["en"] = (library, stories) from stories/,
 # CTX["colls"]["de"] from stories-de/ (German stories for Turkish readers). CTX["library"] and
 # CTX["stories"] stay the English collection, which the nav, footer and home pages link to.
-STORY_FOLDERS = {"en": "stories", "de": "stories-de"}
+RTL = {"ar"}  # story languages written right to left
+NO_WORD_BOUNDARY = {"ja", "zh", "ko"}  # no spaces between words (ja, zh) or particles glued to nouns (ko): match glosses as plain text
+STORY_FOLDERS = {"en": "stories", "de": "stories-de", "es": "stories-es", "fr": "stories-fr", "it": "stories-it",
+                 "ja": "stories-ja", "ko": "stories-ko", "ru": "stories-ru", "zh": "stories-zh", "ar": "stories-ar",
+                 "pt": "stories-pt", "pl": "stories-pl", "tr": "stories-tr", "az": "stories-az"}
+# A collection whose library entry says "in_library" lives on an e-library shelf (/library/<language>/<story>/):
+# it has no hub page of its own and is built only with --library. "home": "no" keeps a collection off the home
+# pages until the navigation is decided (owner, 2026-12-03).
 
 
 def libof(src_or_story, lang: str) -> dict:
     src = src_or_story if isinstance(src_or_story, str) else src_or_story["src"]
     return CTX["colls"][src][0][lang]
+
+
+def coll_x_default(src: str, alternates: dict) -> str:
+    """x-default of a story collection's pages: its first interface language (library.json order), so adding an
+    English interface to an older collection (German stories, Turkish first) leaves the existing x-default as it was."""
+    first = next(l for l in CTX["colls"][src][0] if l in alternates)
+    return alternates[first]
 
 
 def story_url(lang: str, story: dict) -> str:
@@ -680,7 +704,9 @@ def gloss_spans(story: dict):
     spans = {}
     for k, g in enumerate(story["glosses"]):
         text = story["paragraphs"][g["p"]]
-        hits = [m.span() for m in re.finditer(r"(?<![^\W\d_])" + re.escape(g["text"]) + r"(?![^\W\d_])", text)]
+        pat = (re.escape(g["text"]) if story["src"] in NO_WORD_BOUNDARY
+               else r"(?<![^\W\d_])" + re.escape(g["text"]) + r"(?![^\W\d_])")
+        hits = [m.span() for m in re.finditer(pat, text)]
         if len(hits) < g.get("nth", 1):
             raise RuntimeError(f'{story["slug"]}: gloss {g["text"]!r} not found in paragraph {g["p"]}')
         a, b = hits[g.get("nth", 1) - 1]
@@ -810,9 +836,12 @@ def is_own(story: dict) -> bool:
 
 def byline(lang: str, story: dict) -> str:
     """'Oscar Wilde · 1888' for public-domain texts, 'Brothers Grimm · retold in simple English' for our retellings."""
+    lib = libof(story, lang)
     if is_own(story):
-        return f'{esc(story["author"])} · {esc(libof(story, lang)["retold"])}'
-    return f'{esc(story["author"])} · {story["year"]}'
+        # an original story written for Biblyx is not a retelling
+        tag = lib.get("written", lib["retold"]) if story.get("written_for_biblyx") else lib["retold"]
+        return f'{esc(story["author"])} · {esc(tag)}'
+    return f'{esc(story["author"])} · {story["year"]}' if story.get("year") else esc(story["author"])
 
 
 def level_band(story: dict) -> str:
@@ -862,8 +891,9 @@ def questions_html(lang: str, story: dict) -> str:
     if not qs:
         return ""
     lib, src = libof(story, lang), story["src"]
-    items = "".join(f'<li><p lang="{src}">{esc(q["q"])}</p><details><summary>{esc(lib["answer"])}</summary>'
-                    f'<p lang="{src}">{esc(q["a"])}</p></details></li>' for q in qs)
+    rtl = ' dir="rtl"' if src in RTL else ""
+    items = "".join(f'<li><p lang="{src}"{rtl}>{esc(q["q"])}</p><details><summary>{esc(lib["answer"])}</summary>'
+                    f'<p lang="{src}"{rtl}>{esc(q["a"])}</p></details></li>' for q in qs)
     return f'<section class="questions"><h2>{esc(lib["questions"])}</h2><ol>{items}</ol></section>'
 
 
@@ -906,9 +936,9 @@ def render_story(lang: str, story: dict, stories: dict) -> str:
         f'<span><span lang="{s["src"]}">{esc(s["title"])}</span><small>{esc(s["author"])} · {esc(s["level"])}</small></span></a>'
         for s in others)
     local_h = local_heading(lang, story)
-    h1 = f'<span lang="{src}">{esc(story["title"])}</span>' + (f'<span class="h1-local">{esc(local_h)}</span>' if local_h else "")
+    h1 = f'<span lang="{src}"{" dir=\"rtl\"" if src in RTL else ""}>{esc(story["title"])}</span>' + (f'<span class="h1-local">{esc(local_h)}</span>' if local_h else "")
     if is_own(story):
-        source = esc(lib["source_own"])
+        source = esc(lib.get("source_written", lib["source_own"]) if story.get("written_for_biblyx") else lib["source_own"])
     else:
         source = lib["source"].format(link=f'<a href="{story["source"]}" rel="noopener">{esc(story["source_name"])}</a>')
     show_all = (f'<button class="show-all" id="tr-all" type="button" aria-pressed="false">{esc(lib["show_all"])}</button>'
@@ -928,7 +958,7 @@ def render_story(lang: str, story: dict, stories: dict) -> str:
     <p class="lede">{esc(loc["intro"])}</p>
     {audio_bar(lang, story)}
     <div class="howto"><p>{lib["howto"]}</p><div class="howto-actions">{show_all}<button class="print-btn" id="print-btn" type="button">{esc(lib["print"])}</button></div></div>
-    <div class="story" lang="{src}">
+    <div class="story" lang="{src}"{' dir="rtl"' if src in RTL else ""}>
 {chr(10).join(paras)}
     </div>
     <p class="source">{source}</p>
@@ -975,7 +1005,8 @@ def render_story(lang: str, story: dict, stories: dict) -> str:
               {"@type": "ListItem", "position": 3, "name": story["title"], "item": url}]}]
     image = "/og-image.png" if lang == "en" else f"/og-image-{lang}.png"
     return page_shell(lang, title=loc["title"], description=loc["description"], url=url, alternates=alternates,
-                      og_type="article", image=image, ld=ld, main=main, scripts=STORY_JS)
+                      og_type="article", image=image, ld=ld, main=main, scripts=STORY_JS,
+                      x_default=coll_x_default(src, alternates))
 
 
 def render_library(lang: str, stories: dict, src: str = "en") -> str:
@@ -1027,7 +1058,7 @@ def render_library(lang: str, stories: dict, src: str = "en") -> str:
               {"@type": "ListItem", "position": 2, "name": lib["crumb"], "item": url}]}]
     image = "/og-image.png" if lang == "en" else f"/og-image-{lang}.png"
     return page_shell(lang, title=lib["title"], description=lib["description"], url=url, alternates=alternates,
-                      og_type="website", image=image, ld=ld, main=main)
+                      og_type="website", image=image, ld=ld, main=main, x_default=coll_x_default(src, alternates))
 
 
 # ----------------------------------------------------------------------------- sitemap
@@ -1045,7 +1076,7 @@ def build_sitemap(guides: dict) -> str:
         blocks.append(url_block(homes[l], git_date(src), homes, homes["en"]))
     for slug, pages in guides.items():
         alts = {l: url_for(l, m["path"]) for l, (m, _) in pages.items()}
-        x_default = alts.get("en", alts[sorted(alts)[0]])
+        x_default = guide_x_default(pages, alts)
         for l, (m, _) in pages.items():
             blocks.append(url_block(alts[l], m["updated"], alts, x_default))
     hubs = {l: hub_url(l) for l in LANGS}
@@ -1057,11 +1088,13 @@ def build_sitemap(guides: dict) -> str:
             continue
         libs = {l: url_for(l, lib[l]["path"]) for l in lib}
         for l in lib:
-            blocks.append(url_block(libs[l], lib[l]["updated"], libs, libs.get("en", libs[sorted(libs)[0]])))
+            if lib[l].get("in_library"):
+                continue  # the shelf page belongs to the e-library and is listed in sitemap-library.xml
+            blocks.append(url_block(libs[l], lib[l]["updated"], libs, libs[next(iter(lib))]))
         for story in stories.values():
             alts = {l: story_url(l, story) for l in story["langs"]}
             for l, loc in story["langs"].items():
-                blocks.append(url_block(alts[l], loc["updated"], alts, alts.get("en", alts[sorted(alts)[0]])))
+                blocks.append(url_block(alts[l], loc["updated"], alts, coll_x_default(story["src"], alts)))
     for page in ("privacy-policy", "terms", "account-deletion"):
         blocks.append(f"  <url>\n    <loc>{SITE}/{page}</loc>\n    <lastmod>{git_date(ROOT / (page + '.html'))}</lastmod>\n  </url>")
     return ('<?xml version="1.0" encoding="UTF-8"?>\n'
@@ -1129,6 +1162,9 @@ def main():
     out_root = Path(args.out).resolve() if args.out else ROOT
     guides = load_guides(args.drafts)
     CTX["colls"] = {src: load_stories(folder, src) for src, folder in STORY_FOLDERS.items()}
+    if not args.library:  # shelf collections (pt, pl, tr, az) exist only together with the e-library
+        CTX["colls"] = {src: c for src, c in CTX["colls"].items()
+                        if not any(l.get("in_library") for l in c[0].values())}
     CTX["library"], CTX["stories"] = CTX["colls"]["en"]
     CTX["guides"] = guides
     warnings, written = [], []
@@ -1152,9 +1188,10 @@ def main():
         emit(hub_url(lang), page)
     for src, (libs, stories) in CTX["colls"].items():
       for lang, lib in libs.items():
-        page = render_library(lang, stories, src)
-        check_html(f"{lib['folder']}/library.json:{lang}", page, lib["title"], lib["description"], warnings)
-        emit(url_for(lang, lib["path"]), page)
+        if not lib.get("in_library"):  # a shelf collection's index is the e-library shelf page
+            page = render_library(lang, stories, src)
+            check_html(f"{lib['folder']}/library.json:{lang}", page, lib["title"], lib["description"], warnings)
+            emit(url_for(lang, lib["path"]), page)
         for story in stories.values():
             if lang in story["langs"]:
                 loc = story["langs"][lang]

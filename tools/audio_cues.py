@@ -28,12 +28,22 @@ MAP = {
 
 def main(audio_root: str) -> None:
     here = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-    for folder, stories in MAP.items():
-        for slug, af in stories.items():
+    jobs = [(folder, slug, af) for folder, stories in MAP.items() for slug, af in stories.items()]
+    # stories added by tools/import_stories.py name their narration in story.json ("narration": "es/es_adios_cordera")
+    for d in sorted(os.listdir(here)):
+        if d.startswith("stories-") and d not in MAP and os.path.isdir(os.path.join(here, d)):
+            for slug in sorted(os.listdir(os.path.join(here, d))):
+                f = os.path.join(here, d, slug, "story.json")
+                if os.path.exists(f):
+                    af = json.load(open(f, encoding="utf-8")).get("narration")
+                    if af:
+                        jobs.append((d, slug, af))
+    for folder, slug, af in jobs:
             story = json.load(open(os.path.join(here, folder, slug, "story.json"), encoding="utf-8"))
             timing = json.load(open(os.path.join(audio_root, af, "timing.json"), encoding="utf-8"))
             if len(timing["files"]) != 1:
-                sys.exit(f"{slug}: {len(timing['files'])} audio parts; the page player plays one file")
+                print(f"{folder}/{slug}: SKIPPED, {len(timing['files'])} audio parts (the page player plays one file)")
+                continue
             text, spans, pos = timing["text"], [], 0
             for i, p in enumerate(story["paragraphs"]):
                 k = text.find(p, pos)

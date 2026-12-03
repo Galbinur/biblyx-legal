@@ -1,0 +1,154 @@
+{
+ "title": "Nasreddin Hoca'dan Fıkralar",
+ "author": "Halk fıkraları",
+ "year": null,
+ "level": "A2",
+ "license": "own",
+ "minutes": 3,
+ "words": 396,
+ "cover": "/assets/stories/nasreddin-hocadan-fikralar.jpg",
+ "narration": "tr/tr_hoca_fikralari",
+ "paragraphs": [
+  "Kazan Doğurdu.",
+  "Bir gün Nasreddin Hoca komşusundan büyük bir kazan ödünç alır. Birkaç gün sonra kazanı geri götürür; kazanın içinde de küçük bir tencere vardır. Komşu şaşırır: \"Hoca, bu tencere ne?\" Hoca ciddi bir yüzle cevap verir: \"Senin kazan doğurdu. Bu da onun yavrusu.\" Komşu çok sevinir ve tencereyi hemen alır.",
+  "Bir süre sonra Hoca kazanı yine ister. Bu sefer günler geçer, haftalar geçer, ama kazan geri gelmez. Sonunda komşu Hoca'nın kapısını çalar: \"Hoca, kazanım nerede?\" Hoca üzgün üzgün başını sallar: \"Başın sağ olsun, komşu. Kazan öldü.\" Komşu bağırır: \"Kazan ölür mü hiç?\" Hoca gülümser: \"Doğurduğuna inandın da öldüğüne neden inanmıyorsun?\"",
+  "Ye Kürküm Ye.",
+  "Hoca bir gün eski elbiseleriyle bir düğüne gider. Kimse onunla ilgilenmez, kimse ona yer göstermez. Hoca sessizce evine döner, en güzel kürkünü giyer ve tekrar düğüne gelir. Bu sefer herkes ayağa kalkar: \"Buyurun Hocam, şöyle başa geçin!\"",
+  "Yemek gelince Hoca kürkünün yenini çorbaya batırır: \"Ye kürküm, ye!\" Herkes şaşırır: \"Hocam, ne yapıyorsunuz?\" Hoca sakin sakin cevap verir: \"Bu saygı bana değil, kürküme. O hâlde yemeği de o yesin.\"",
+  "Göle Maya Çalmak.",
+  "Bir gün Hoca'yı göl kenarında görürler. Elindeki kaptan göle biraz yoğurt döker, sonra suyu bir kaşıkla karıştırır. \"Hoca, ne yapıyorsun?\" diye sorarlar. \"Göle maya çalıyorum,\" der Hoca. \"Hoca, hiç göl maya tutar mı?\" Hoca omuz silker: \"Biliyorum, tutmaz. Ama ya tutarsa?\"",
+  "Ters Binmek.",
+  "Hoca bir gün öğrencileriyle birlikte yola çıkar. Eşeğine biner, ama ters biner; yüzü eşeğin kuyruğuna doğrudur. Yoldaki insanlar gülmeye başlar: \"Hoca, eşeğe ters bindin!\"",
+  "Hoca hiç bozulmaz: \"Ben ters binmedim. Düz binsem öğrencilerim arkamda kalır, ben onlara sırtımı dönmüş olurum. Onlar önümden yürüse, bu sefer onlar bana sırtlarını döner. En iyisi böyle: eşek yolu biliyor, biz de birbirimizin yüzünü görüyoruz.\"",
+  "Kavuk.",
+  "Bir gün köye bir mektup gelir. Mektup Arapça yazılmıştır ve köyde kimse okuyamaz. Köylüler mektubu Hoca'ya getirir. Hoca mektuba uzun uzun bakar, ama o da okuyamaz. \"Bunu ben okuyamam,\" der.",
+  "Köylülerden biri kızar: \"Başında bu kadar büyük bir kavuk taşıyorsun da bir mektup okuyamıyor musun?\" Hoca hemen kavuğunu çıkarır ve adamın başına koyar: \"Buyur! Eğer bilgi kavuktaysa, şimdi sen oku!\"",
+  "Damdan Düşen.",
+  "Hoca bir gün damını tamir ederken ayağı kayar ve aşağı düşer. Komşular koşup gelir. Biri \"Nasıl düştün, Hoca?\" diye sorar, öbürü \"Neren ağrıyor?\" diye. Herkes bir şey söyler, ama kimse Hoca'nın acısını anlamaz.",
+  "Hoca inleyerek der ki: \"Bana bu soruları sormayın. İçinizde damdan düşen biri var mı? Onu getirin. Benim hâlimden ancak damdan düşen anlar.\""
+ ],
+ "glosses": [
+  {
+   "p": 1,
+   "text": "ödünç alır",
+   "nth": 1,
+   "head": "ödünç almak",
+   "pos": "verb",
+   "level": "B1"
+  },
+  {
+   "p": 1,
+   "text": "tencere",
+   "nth": 1,
+   "head": "tencere",
+   "pos": "noun",
+   "level": "A2"
+  },
+  {
+   "p": 1,
+   "text": "yavrusu",
+   "nth": 1,
+   "head": "yavru",
+   "pos": "noun",
+   "level": "A2"
+  },
+  {
+   "p": 2,
+   "text": "Başın sağ olsun",
+   "nth": 1,
+   "head": "başın sağ olsun",
+   "pos": "phrase",
+   "level": "B1"
+  },
+  {
+   "p": 4,
+   "text": "kürkünü",
+   "nth": 1,
+   "head": "kürk",
+   "pos": "noun",
+   "level": "B1"
+  },
+  {
+   "p": 5,
+   "text": "yenini",
+   "nth": 1,
+   "head": "yen",
+   "pos": "noun",
+   "level": "B2"
+  },
+  {
+   "p": 7,
+   "text": "maya",
+   "nth": 1,
+   "head": "maya",
+   "pos": "noun",
+   "level": "B1"
+  },
+  {
+   "p": 9,
+   "text": "ters biner",
+   "nth": 1,
+   "head": "ters binmek",
+   "pos": "phrase",
+   "level": "B1"
+  },
+  {
+   "p": 10,
+   "text": "bozulmaz",
+   "nth": 1,
+   "head": "bozulmak",
+   "pos": "verb",
+   "level": "B1"
+  },
+  {
+   "p": 13,
+   "text": "kavuğunu",
+   "nth": 1,
+   "head": "kavuk",
+   "pos": "noun",
+   "level": "B2"
+  },
+  {
+   "p": 15,
+   "text": "damını",
+   "nth": 1,
+   "head": "dam",
+   "pos": "noun",
+   "level": "B1"
+  },
+  {
+   "p": 15,
+   "text": "acısını",
+   "nth": 1,
+   "head": "acı",
+   "pos": "noun",
+   "level": "A2"
+  },
+  {
+   "p": 16,
+   "text": "inleyerek",
+   "nth": 1,
+   "head": "inlemek",
+   "pos": "verb",
+   "level": "B2"
+  }
+ ],
+ "questions": [
+  {
+   "q": "Hoca komşusundan ne ödünç alır?",
+   "a": "Büyük bir kazan."
+  },
+  {
+   "q": "Hoca düğünde kürkünü neden çorbaya batırır?",
+   "a": "Çünkü herkes ona değil, kürküne saygı gösterdi."
+  },
+  {
+   "q": "Hoca göle ne döker?",
+   "a": "Biraz yoğurt."
+  },
+  {
+   "q": "Hoca eşeğe neden ters biner?",
+   "a": "Öğrencileriyle yüz yüze olmak için."
+  }
+ ]
+}

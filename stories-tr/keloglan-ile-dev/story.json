@@ -1,0 +1,156 @@
+{
+ "title": "Keloğlan ile Dev",
+ "author": "Türk halk masalı",
+ "year": null,
+ "level": "A2",
+ "license": "own",
+ "minutes": 3,
+ "words": 403,
+ "cover": "/assets/stories/keloglan-ile-dev.jpg",
+ "narration": "tr/tr_keloglan_dev",
+ "paragraphs": [
+  "Evvel zaman içinde, bir köyde Keloğlan adında bir çocuk annesiyle birlikte yaşarmış. Çok fakirlermiş. Bir sabah annesi demiş ki: \"Oğlum, evde odun kalmadı. Ormana git, biraz odun topla.\"",
+  "Keloğlan çantasına bir parça peynir ile bir dilim ekmek koymuş ve yola çıkmış. Yolda, bir çalının içinde sıkışmış küçük bir serçe bulmuş ve onu da çantasına koymuş. Ormanın derinlerine gitmiş, odun toplamaya başlamış. Tam o sırada yer sallanmış, ağaçlar eğilmiş ve karşısına kocaman bir dev çıkmış.",
+  "\"Kimsin sen?\" diye gürlemiş dev. \"Benim ormanımda ne arıyorsun? Seni hemen yerim!\"",
+  "Keloğlan çok korkmuş, ama korkusunu göstermemiş. \"Beni yiyemezsin,\" demiş. \"Ben senden de güçlüyüm.\"",
+  "Dev kahkahayla gülmüş: \"Sen mi? Sen benim parmağım kadarsın!\"",
+  "\"Öyle mi? Bak o zaman.\" Keloğlan yerden bir taş alıyormuş gibi yapmış, ama aslında çantasından peyniri çıkarmış ve avucunda sıkmış. Peynirden sular damlamış. \"Gördün mü? Ben taşı sıkınca taştan su çıkar.\"",
+  "Dev de bir taş alıp sıkmış, sıkmış, ama taştan bir damla bile su çıkmamış. Dev biraz şaşırmış.",
+  "\"Bir de taş atalım,\" demiş dev ve bir taşı öyle uzağa atmış ki taş ancak tepenin arkasına düşmüş.",
+  "Keloğlan bu sefer çantasından serçeyi çıkarmış, ama dev görmesin diye elini kapalı tutmuş. \"Benim attığım taş hiç yere düşmez,\" demiş ve serçeyi havaya atmış. Serçe uçmuş, uçmuş ve bulutların arasında gözden kaybolmuş.",
+  "Dev artık iyice korkmuş. \"Bu çocuk çok güçlü,\" diye düşünmüş. \"Onu evime götüreyim, gece uyurken işini bitiririm.\" Sonra gülümsemiş: \"Gel, bu gece benim evimde misafir ol.\"",
+  "Devin evi büyük bir mağaraymış. Akşam yemeğinden sonra dev Keloğlan'a bir yatak göstermiş. Keloğlan duvardaki kocaman sopayı görünce her şeyi anlamış. Dev uyuyunca yatağına büyük bir kabak koymuş, üstünü yorganla örtmüş, kendisi de bir köşeye saklanmış.",
+  "Gece yarısı dev yavaşça kalkmış, sopasını almış ve yatağa var gücüyle vurmuş. Kabak paramparça olmuş. \"Bu iş de bitti,\" diye sevinmiş dev ve yine uyumuş.",
+  "Sabah olunca Keloğlan esneyerek köşeden çıkmış: \"Günaydın! Gece bir sinek beni ısırdı galiba, biraz uyandım.\"",
+  "Devin gözleri fal taşı gibi açılmış. \"O sopa ona sinek ısırığı gibi mi geldi?\" diye düşünmüş ve titremeye başlamış. \"Ne istersen vereyim,\" demiş, \"yeter ki buradan git ve bir daha gelme.\"",
+  "Keloğlan biraz düşünüyormuş gibi yapmış. \"Bir çuval altın verirsen giderim.\"",
+  "Dev hemen bir çuval altın getirmiş. Keloğlan çuvalı da, odunları da sırtına almış ve evine dönmüş. Annesi kapıda onu bekliyormuş.",
+  "\"Oğlum, neden bu kadar geç kaldın?\"",
+  "Keloğlan gülmüş: \"Anneciğim, odun almaya gittim, altınla döndüm.\"",
+  "Ondan sonra ana oğul mutlu mesut yaşamışlar. Gökten üç elma düşmüş: biri bana, biri sana, biri de bu masalı okuyana."
+ ],
+ "glosses": [
+  {
+   "p": 0,
+   "text": "Evvel zaman içinde",
+   "nth": 1,
+   "head": "evvel zaman içinde",
+   "pos": "phrase",
+   "level": "B2"
+  },
+  {
+   "p": 1,
+   "text": "serçe",
+   "nth": 1,
+   "head": "serçe",
+   "pos": "noun",
+   "level": "A2"
+  },
+  {
+   "p": 1,
+   "text": "sıkışmış",
+   "nth": 1,
+   "head": "sıkışmak",
+   "pos": "verb",
+   "level": "B1"
+  },
+  {
+   "p": 2,
+   "text": "gürlemiş",
+   "nth": 1,
+   "head": "gürlemek",
+   "pos": "verb",
+   "level": "B2"
+  },
+  {
+   "p": 4,
+   "text": "kahkahayla",
+   "nth": 1,
+   "head": "kahkaha",
+   "pos": "noun",
+   "level": "B1"
+  },
+  {
+   "p": 5,
+   "text": "damlamış",
+   "nth": 1,
+   "head": "damlamak",
+   "pos": "verb",
+   "level": "B1"
+  },
+  {
+   "p": 10,
+   "text": "mağaraymış",
+   "nth": 1,
+   "head": "mağara",
+   "pos": "noun",
+   "level": "A2"
+  },
+  {
+   "p": 10,
+   "text": "kabak",
+   "nth": 1,
+   "head": "kabak",
+   "pos": "noun",
+   "level": "B1"
+  },
+  {
+   "p": 10,
+   "text": "yorganla",
+   "nth": 1,
+   "head": "yorgan",
+   "pos": "noun",
+   "level": "A2"
+  },
+  {
+   "p": 11,
+   "text": "paramparça",
+   "nth": 1,
+   "head": "paramparça",
+   "pos": "adjective",
+   "level": "B2"
+  },
+  {
+   "p": 13,
+   "text": "fal taşı gibi",
+   "nth": 1,
+   "head": "fal taşı gibi",
+   "pos": "phrase",
+   "level": "C1"
+  },
+  {
+   "p": 14,
+   "text": "çuval",
+   "nth": 1,
+   "head": "çuval",
+   "pos": "noun",
+   "level": "B1"
+  },
+  {
+   "p": 18,
+   "text": "mutlu mesut",
+   "nth": 1,
+   "head": "mutlu mesut",
+   "pos": "phrase",
+   "level": "B1"
+  }
+ ],
+ "questions": [
+  {
+   "q": "Keloğlan çantasına ne koyar?",
+   "a": "Peynir, ekmek ve bir serçe."
+  },
+  {
+   "q": "Keloğlan taş yerine neyi sıkar?",
+   "a": "Peyniri."
+  },
+  {
+   "q": "Keloğlan geceleyin yatağına ne koyar?",
+   "a": "Büyük bir kabak."
+  },
+  {
+   "q": "Dev Keloğlan'a ne verir?",
+   "a": "Bir çuval altın."
+  }
+ ]
+}

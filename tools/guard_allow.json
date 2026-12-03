@@ -1,0 +1,86 @@
+[
+ {
+  "file": "de/italienische-buecher-fuer-anfaenger/index.html",
+  "field": "hreflang",
+  "to": "[[\"de\", \"https://biblyx.com/de/italienische-buecher-fuer-anfaenger/\"], [\"en\", \"https://biblyx.com/learn-italian-by-reading/\"], [\"es\", \"https://biblyx.com/es/libros-en-italiano-para-principiantes/\"], [\"fr\", \"https://biblyx.com/fr/livres-en-italien-pour-debutants/\"], [\"pt\", \"https://biblyx.com/pt/livros-em-italiano-para-iniciantes/\"], [\"x-default\", \"https://biblyx.com/de/italienische-buecher-fuer-anfaenger/\"]]",
+  "why": "owner 2026-12-03 decision 2: hreflang additions for real counterparts only; adds ['en', 'fr']"
+ },
+ {
+  "file": "de/spanische-buecher-fuer-anfaenger/index.html",
+  "field": "hreflang",
+  "to": "[[\"de\", \"https://biblyx.com/de/spanische-buecher-fuer-anfaenger/\"], [\"en\", \"https://biblyx.com/learn-spanish-by-reading/\"], [\"fr\", \"https://biblyx.com/fr/livres-en-espagnol-pour-debutants/\"], [\"it\", \"https://biblyx.com/it/libri-in-spagnolo-per-principianti/\"], [\"pt\", \"https://biblyx.com/pt/livros-em-espanhol-para-iniciantes/\"], [\"x-default\", \"https://biblyx.com/learn-spanish-by-reading/\"]]",
+  "why": "owner 2026-12-03 decision 2: hreflang additions for real counterparts only; adds ['fr']"
+ },
+ {
+  "file": "es/libros-en-italiano-para-principiantes/index.html",
+  "field": "hreflang",
+  "to": "[[\"de\", \"https://biblyx.com/de/italienische-buecher-fuer-anfaenger/\"], [\"en\", \"https://biblyx.com/learn-italian-by-reading/\"], [\"es\", \"https://biblyx.com/es/libros-en-italiano-para-principiantes/\"], [\"fr\", \"https://biblyx.com/fr/livres-en-italien-pour-debutants/\"], [\"pt\", \"https://biblyx.com/pt/livros-em-italiano-para-iniciantes/\"], [\"x-default\", \"https://biblyx.com/de/italienische-buecher-fuer-anfaenger/\"]]",
+  "why": "owner 2026-12-03 decision 2: hreflang additions for real counterparts only; adds ['en', 'fr']"
+ },
+ {
+  "file": "it/libri-in-spagnolo-per-principianti/index.html",
+  "field": "hreflang",
+  "to": "[[\"de\", \"https://biblyx.com/de/spanische-buecher-fuer-anfaenger/\"], [\"en\", \"https://biblyx.com/learn-spanish-by-reading/\"], [\"fr\", \"https://biblyx.com/fr/livres-en-espagnol-pour-debutants/\"], [\"it\", \"https://biblyx.com/it/libri-in-spagnolo-per-principianti/\"], [\"pt\", \"https://biblyx.com/pt/livros-em-espanhol-para-iniciantes/\"], [\"x-default\", \"https://biblyx.com/learn-spanish-by-reading/\"]]",
+  "why": "owner 2026-12-03 decision 2: hreflang additions for real counterparts only; adds ['fr']"
+ },
+ {
+  "file": "learn-spanish-by-reading/index.html",
+  "field": "hreflang",
+  "to": "[[\"de\", \"https://biblyx.com/de/spanische-buecher-fuer-anfaenger/\"], [\"en\", \"https://biblyx.com/learn-spanish-by-reading/\"], [\"fr\", \"https://biblyx.com/fr/livres-en-espagnol-pour-debutants/\"], [\"it\", \"https://biblyx.com/it/libri-in-spagnolo-per-principianti/\"], [\"pt\", \"https://biblyx.com/pt/livros-em-espanhol-para-iniciantes/\"], [\"x-default\", \"https://biblyx.com/learn-spanish-by-reading/\"]]",
+  "why": "owner 2026-12-03 decision 2: hreflang additions for real counterparts only; adds ['fr']"
+ },
+ {
+  "file": "pt/livros-em-espanhol-para-iniciantes/index.html",
+  "field": "hreflang",
+  "to": "[[\"de\", \"https://biblyx.com/de/spanische-buecher-fuer-anfaenger/\"], [\"en\", \"https://biblyx.com/learn-spanish-by-reading/\"], [\"fr\", \"https://biblyx.com/fr/livres-en-espagnol-pour-debutants/\"], [\"it\", \"https://biblyx.com/it/libri-in-spagnolo-per-principianti/\"], [\"pt\", \"https://biblyx.com/pt/livros-em-espanhol-para-iniciantes/\"], [\"x-default\", \"https://biblyx.com/learn-spanish-by-reading/\"]]",
+  "why": "owner 2026-12-03 decision 2: hreflang additions for real counterparts only; adds ['fr']"
+ },
+ {
+  "file": "pt/livros-em-italiano-para-iniciantes/index.html",
+  "field": "hreflang",
+  "to": "[[\"de\", \"https://biblyx.com/de/italienische-buecher-fuer-anfaenger/\"], [\"en\", \"https://biblyx.com/learn-italian-by-reading/\"], [\"es\", \"https://biblyx.com/es/libros-en-italiano-para-principiantes/\"], [\"fr\", \"https://biblyx.com/fr/livres-en-italien-pour-debutants/\"], [\"pt\", \"https://biblyx.com/pt/livros-em-italiano-para-iniciantes/\"], [\"x-default\", \"https://biblyx.com/de/italienische-buecher-fuer-anfaenger/\"]]",
+  "why": "owner 2026-12-03 decision 2: hreflang additions for real counterparts only; adds ['en', 'fr']"
+ },
+ {
+  "file": "tr/almanca-hikayeler/bremen-mizikacilari/index.html",
+  "field": "hreflang",
+  "to": "[[\"en\", \"https://biblyx.com/german-short-stories/the-bremen-town-musicians/\"], [\"tr\", \"https://biblyx.com/tr/almanca-hikayeler/bremen-mizikacilari/\"], [\"x-default\", \"https://biblyx.com/tr/almanca-hikayeler/bremen-mizikacilari/\"]]",
+  "why": "owner 2026-12-03 decision 2: hreflang additions for real counterparts only; adds ['en']"
+ },
+ {
+  "file": "tr/almanca-hikayeler/hansel-ile-gretel/index.html",
+  "field": "hreflang",
+  "to": "[[\"en\", \"https://biblyx.com/german-short-stories/hansel-and-gretel/\"], [\"tr\", \"https://biblyx.com/tr/almanca-hikayeler/hansel-ile-gretel/\"], [\"x-default\", \"https://biblyx.com/tr/almanca-hikayeler/hansel-ile-gretel/\"]]",
+  "why": "owner 2026-12-03 decision 2: hreflang additions for real counterparts only; adds ['en']"
+ },
+ {
+  "file": "tr/almanca-hikayeler/index.html",
+  "field": "hreflang",
+  "to": "[[\"en\", \"https://biblyx.com/german-short-stories/\"], [\"tr\", \"https://biblyx.com/tr/almanca-hikayeler/\"], [\"x-default\", \"https://biblyx.com/tr/almanca-hikayeler/\"]]",
+  "why": "owner 2026-12-03 decision 2: hreflang additions for real counterparts only; adds ['en']"
+ },
+ {
+  "file": "tr/almanca-hikayeler/kanun-onunde/index.html",
+  "field": "hreflang",
+  "to": "[[\"en\", \"https://biblyx.com/german-short-stories/before-the-law/\"], [\"tr\", \"https://biblyx.com/tr/almanca-hikayeler/kanun-onunde/\"], [\"x-default\", \"https://biblyx.com/tr/almanca-hikayeler/kanun-onunde/\"]]",
+  "why": "owner 2026-12-03 decision 2: hreflang additions for real counterparts only; adds ['en']"
+ },
+ {
+  "file": "tr/almanca-hikayeler/kirmizi-baslikli-kiz/index.html",
+  "field": "hreflang",
+  "to": "[[\"en\", \"https://biblyx.com/german-short-stories/little-red-riding-hood/\"], [\"tr\", \"https://biblyx.com/tr/almanca-hikayeler/kirmizi-baslikli-kiz/\"], [\"x-default\", \"https://biblyx.com/tr/almanca-hikayeler/kirmizi-baslikli-kiz/\"]]",
+  "why": "owner 2026-12-03 decision 2: hreflang additions for real counterparts only; adds ['en']"
+ },
+ {
+  "file": "tr/almanca-hikayeler/kurt-ile-yedi-oglak/index.html",
+  "field": "hreflang",
+  "to": "[[\"en\", \"https://biblyx.com/german-short-stories/the-wolf-and-the-seven-young-kids/\"], [\"tr\", \"https://biblyx.com/tr/almanca-hikayeler/kurt-ile-yedi-oglak/\"], [\"x-default\", \"https://biblyx.com/tr/almanca-hikayeler/kurt-ile-yedi-oglak/\"]]",
+  "why": "owner 2026-12-03 decision 2: hreflang additions for real counterparts only; adds ['en']"
+ },
+ {
+  "file": "tr/almanca-hikayeler/tavsan-ile-kirpi/index.html",
+  "field": "hreflang",
+  "to": "[[\"en\", \"https://biblyx.com/german-short-stories/the-hare-and-the-hedgehog/\"], [\"tr\", \"https://biblyx.com/tr/almanca-hikayeler/tavsan-ile-kirpi/\"], [\"x-default\", \"https://biblyx.com/tr/almanca-hikayeler/tavsan-ile-kirpi/\"]]",
+  "why": "owner 2026-12-03 decision 2: hreflang additions for real counterparts only; adds ['en']"
+ }
+]

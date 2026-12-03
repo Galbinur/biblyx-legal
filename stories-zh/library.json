@@ -1,0 +1,71 @@
+{
+ "order": [
+  "nian-de-gushi",
+  "hu-jia-hu-wei",
+  "yu-gong-yi-shan"
+ ],
+ "en": {
+  "path": "chinese-short-stories",
+  "home": "no",
+  "title": "Chinese short stories for beginners, with English meanings",
+  "h1": "Chinese short stories with English meanings",
+  "crumb": "Chinese stories",
+  "description": "3 Chinese short stories, complete and free (A1–B1): tap an underlined word for its English meaning, check yourself with questions, listen to the narration.",
+  "intro": "Short stories in Chinese, complete and free to read here: 3 texts at level A1–B1, about 11 minutes of reading in all. Underlined words open a short meaning in English, each story ends with its word list and a few questions, and every story has a natural-voice narration you can play while you read.",
+  "howto": "<b>How to read:</b> tap an underlined word to see what it means in English here. Read each paragraph through first and look words up only when they stop you.",
+  "toggle": "",
+  "show_all": "",
+  "minutes": "{n} min read",
+  "words": "{n} words",
+  "pd": "Public domain",
+  "vocab": "Words from this story",
+  "cols": [
+   "Word",
+   "Meaning",
+   "Level"
+  ],
+  "shelf": "More Chinese stories",
+  "source": "Text: {link}, public domain.",
+  "mid": "<b>Read your own books the same way.</b> In Biblyx you open an EPUB, PDF or TXT book and tap any word for its meaning in the sentence; saved words become flashcards.",
+  "cta_line": "{slogan}. Biblyx is free on Android and iPhone, with no ads.",
+  "read": "Read",
+  "pos": {
+   "noun": "noun",
+   "verb": "verb",
+   "adjective": "adjective",
+   "adverb": "adverb",
+   "phrase": "phrase",
+   "phrasal verb": "phrasal verb",
+   "idiom": "idiom",
+   "pronoun": "pronoun",
+   "preposition": "preposition",
+   "conjunction": "conjunction",
+   "interjection": "interjection"
+  },
+  "level_head": "Level {lv}",
+  "retold": "retold in simple Chinese",
+  "free": "Free",
+  "source_own": "Text: our own retelling of the traditional story.",
+  "source_written": "Text: written for Biblyx.",
+  "written": "written for Biblyx",
+  "app_h": "This story is waiting for you in the Biblyx app",
+  "app_points": [
+   "Tap any word: you get its meaning in this sentence, in your language",
+   "Save the words you don't know and review them as flashcards",
+   "Listen to it in a natural voice, with the part being read highlighted",
+   "50 short stories in 14 languages, plus your own EPUB, PDF and TXT books"
+  ],
+  "app_how": "In the app: tap + and choose “Starter stories”.",
+  "app_shot_alt": "Starter stories in the Biblyx app",
+  "listen": "Listen to the story",
+  "listen_note": "A natural voice reads it; the paragraph being read is highlighted.",
+  "questions": "Check your understanding",
+  "answer": "Show answer",
+  "print": "Print or save as PDF",
+  "speed": "Speed",
+  "popular": "Popular Chinese stories",
+  "in_src": "in Chinese",
+  "answers": "Answers",
+  "print_line": "Listen to this story in the Biblyx app"
+ }
+}

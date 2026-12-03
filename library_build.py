@@ -17,7 +17,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 LIB = ROOT / "library"
 LANGUAGE = {"en": "English", "fr": "French", "es": "Spanish", "de": "German", "it": "Italian", "pt": "Portuguese",
-            "ru": "Russian", "pl": "Polish", "ja": "Japanese", "ko": "Korean", "zh": "Chinese", "ar": "Arabic"}
+            "ru": "Russian", "pl": "Polish", "ja": "Japanese", "ko": "Korean", "zh": "Chinese", "ar": "Arabic",
+            "tr": "Turkish", "az": "Azerbaijani"}
 LEVELS = ["A1", "A2", "B1", "B2", "C1"]
 CSS = "/assets/library.css"
 
@@ -68,6 +69,28 @@ def run(B, emit, warnings, ui_lang="en"):
         by_lang.setdefault(b["lang"], []).append(b)
     for l in by_lang:
         by_lang[l].sort(key=lambda b: (LEVELS.index(b["level"]), b["title"]))
+    # the app's starter stories with an English page (build.py story collections): shown on their language's shelf;
+    # tr and az have stories but no e-books, so their shelves promise stories only
+    stories_by = {}
+    for src, (libs, sts) in B.CTX["colls"].items():
+        if src == "en" or "en" not in libs:
+            continue
+        for st in sts.values():
+            if "en" in st["langs"]:
+                stories_by.setdefault(src, []).append(st)
+    hub_of = {src: (None if libs["en"].get("in_library") else f"/{libs['en']['path']}/")
+              for src, (libs, _) in B.CTX["colls"].items() if src != "en" and "en" in libs}
+    shelf_langs = [l for l in LANGUAGE if l in by_lang or l in stories_by]
+    slug_of = {l: (by_lang[l][0]["lang_slug"] if l in by_lang else LANGUAGE[l].lower()) for l in shelf_langs}
+
+    def story_card(st):
+        lv = re.findall(r"[ABC][12]", st["level"])[0]
+        return (f'<a class="book-card" href="{rel(B.story_url("en", st))}" data-lang="{st["src"]}" data-level="{lv}" data-audio="1">'
+                f'<img src="{st["cover"]}" alt="" width="120" height="180" loading="lazy">'
+                f'<span class="bc-title" lang="{st["src"]}">{esc(st["title"])}</span>'
+                f'<span class="bc-author">{esc(st["langs"]["en"]["local_title"])}</span>'
+                f'<span class="chips"><span class="chip level">{esc(st["level"])}</span>'
+                f'<span class="chip audio">{esc(ui["story_audio_label"])}</span></span></a>')
     hub_url = f"{SITE}/library/"
     pages, sitemap = [], []
 
@@ -196,38 +219,55 @@ def run(B, emit, warnings, ui_lang="en"):
             sitemap.append(url)
 
     # ---------------------------------------------------------------- shelves
-    for lang, bl in sorted(by_lang.items(), key=lambda kv: list(LANGUAGE).index(kv[0])):
+    for lang in shelf_langs:
+        bl, sl = by_lang.get(lang, []), stories_by.get(lang, [])
         L = LANGUAGE[lang]
-        url = f"{SITE}/library/{bl[0]['lang_slug']}/"
+        url = f"{SITE}/library/{slug_of[lang]}/"
         na = sum(1 for b in bl if b["audio"])
         levels = [lv for lv in LEVELS if any(b["level"] == lv for b in bl)]
-        lv_txt = f"{levels[0]}–{levels[-1]}" if len(levels) > 1 else levels[0]
-        title = fit([ui["shelf_title" if na else "shelf_title_noaudio"].format(Language=L), ui["shelf_title_noaudio"].format(Language=L)])
-        h1 = ui["shelf_h1" if na else "shelf_h1_noaudio"].format(Language=L)
-        d = ui["shelf_description"].format(n=len(bl), Language=L, levels=lv_txt, audio=ui["shelf_audio_part"].format(a=na) if na else "")
-        description = pick([d + " " + ui["shelf_description_more"], d])
+        if bl:
+            lv_txt = f"{levels[0]}–{levels[-1]}" if len(levels) > 1 else levels[0]
+            title = fit([ui["shelf_title" if na else "shelf_title_noaudio"].format(Language=L), ui["shelf_title_noaudio"].format(Language=L)])
+            h1 = ui["shelf_h1" if na else "shelf_h1_noaudio"].format(Language=L)
+            d = ui["shelf_description"].format(n=len(bl), Language=L, levels=lv_txt, audio=ui["shelf_audio_part"].format(a=na) if na else "")
+            description = pick([d + " " + ui["shelf_description_more"], d])
+        else:  # stories only (tr, az): never promise e-books
+            lvs = sorted({m for st in sl for m in re.findall(r"[ABC][12]", st["level"])}, key=LEVELS.index)
+            lv_txt = f"{lvs[0]}–{lvs[-1]}" if len(lvs) > 1 else lvs[0]
+            title = ui["shelf_title_stories"].format(Language=L)
+            h1 = ui["shelf_h1_stories"].format(Language=L)
+            description = pick([ui["shelf_description_stories"].format(n=len(sl), Language=L, levels=lv_txt)])
         sections = []
         for lv in levels:
             sections.append(f'<h2 id="{lv.lower()}">{esc(ui["level_head"].format(lv=lv))}</h2><div class="book-grid">'
                             + "".join(card(b) for b in bl if b["level"] == lv) + "</div>")
+        if sl:
+            more = (f' <a href="{hub_of[lang]}">{esc(ui["stories_all"].format(Language=L))}</a>' if hub_of.get(lang) else "")
+            sections.append(f'<h2 id="stories">{esc(ui["stories_head"].format(Language=L))}</h2><p>{esc(ui["stories_intro"])}{more}</p>'
+                            '<div class="book-grid">' + "".join(story_card(st) for st in sl) + "</div>")
         if na:
             sections.append(f'<h2 id="audiobooks">{esc(ui["audiobooks_head"])}</h2><p>{esc(ui["audiobooks_intro"])}</p><div class="book-grid">'
                             + "".join(card(b) for b in bl if b["audio"]) + "</div>")
-        nav = "".join(f'<a class="chip level" href="#{lv.lower()}">{lv}</a>' for lv in levels) + (f'<a class="chip audio" href="#audiobooks">{esc(ui["audiobooks_head"])}</a>' if na else "")
+        nav = ("".join(f'<a class="chip level" href="#{lv.lower()}">{lv}</a>' for lv in levels)
+               + (f'<a class="chip" href="#stories">{esc(ui["stories_nav"])}</a>' if sl else "")
+               + (f'<a class="chip audio" href="#audiobooks">{esc(ui["audiobooks_head"])}</a>' if na else ""))
         main = f"""<main class="wrap article library-shelf">
   <article>
     {crumbs([(ui["crumb_library"], hub_url), (L, None)])}
     <h1>{esc(h1)}</h1>
-    <p class="lede">{esc(ui["shelf_intro"].format(n=len(bl), Language=L))}</p>
+    <p class="lede">{esc(ui["shelf_intro"].format(n=len(bl), Language=L) if bl else ui["shelf_intro_stories"].format(n=len(sl), Language=L))}</p>
     <nav class="level-nav">{nav}</nav>
     {"".join(sections)}
   </article>
 </main>"""
         ld = [{"@type": "CollectionPage", "@id": url, "name": title, "description": description, "inLanguage": "en",
-               "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": f"{SITE}{b['url']}"} for i, b in enumerate(bl)]}},
+               "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": u} for i, u in enumerate(
+                   [f"{SITE}{b['url']}" for b in bl] + [B.story_url("en", st) for st in sl])]}},
               crumbs_ld([(ui["crumb_library"], hub_url), (L, url)])]
         page = shell(title, description, url, main, ld)
         B.check_html(f"library-shelf:{lang}", page, title, description, warnings)
+        if not bl and re.search(r"\b(e-?books?|EPUB)\b", title + description + h1, re.I):
+            warnings.append(f"library-shelf:{lang}: a stories-only shelf promises e-books")
         emit(url, page)
         sitemap.append(url)
 
@@ -235,9 +275,17 @@ def run(B, emit, warnings, ui_lang="en"):
     n, na = len(books), sum(1 for b in books.values() if b["audio"])
     title = ui["hub_title"]
     description = ui["hub_description"].format(n=n, k=len(by_lang), a=na)
-    shelves = "".join(f'<a class="shelf-card" href="/library/{bl[0]["lang_slug"]}/"><span class="sc-lang">{LANGUAGE[l]}</span>'
-                      f'<span class="small">{len(bl)} books · {sum(1 for b in bl if b["audio"])} audiobooks</span></a>'
-                      for l, bl in sorted(by_lang.items(), key=lambda kv: list(LANGUAGE).index(kv[0])))
+    def shelf_counts(l):
+        bl, sl = by_lang.get(l, []), stories_by.get(l, [])
+        parts = []
+        if bl:
+            parts.append(ui["count_books"].format(n=len(bl)))
+            parts.append(ui["count_audiobooks"].format(n=sum(1 for b in bl if b["audio"])))
+        if sl:
+            parts.append(ui["count_stories"].format(n=len(sl)))
+        return " · ".join(parts)
+    shelves = "".join(f'<a class="shelf-card" href="/library/{slug_of[l]}/"><span class="sc-lang">{LANGUAGE[l]}</span>'
+                      f'<span class="small">{esc(shelf_counts(l))}</span></a>' for l in shelf_langs)
     main = f"""<main class="wrap article library-hub">
   <article>
     {crumbs([(ui["crumb_library"], None)])}
@@ -251,7 +299,7 @@ def run(B, emit, warnings, ui_lang="en"):
     B.check_html("library-hub", page, title, description, warnings)
     emit(hub_url, page)
     sitemap.append(hub_url)
-    return {"pages": len(pages) + len(by_lang) + 1, "books": len(pages), "indexable_books": sum(ok for _, ok in pages), "sitemap": sitemap}
+    return {"pages": len(pages) + len(shelf_langs) + 1, "books": len(pages), "indexable_books": sum(ok for _, ok in pages), "sitemap": sitemap}
 
 
 def sitemap_xml(urls, lastmod):
