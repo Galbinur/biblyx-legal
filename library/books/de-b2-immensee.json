@@ -30,9 +30,17 @@
    {
     "kind": "p",
     "text": "Der Alte."
+   },
+   {
+    "kind": "p",
+    "text": "An einem Spätherbstnachmittage ging ein alter wohlgekleideter Mann langsam die Straße hinab. Er schien von einem Spaziergange nach Hause zurückzukehren; denn seine Schnallenschuhe, die einer vorübergegangenen Mode angehörten, waren bestäubt. Den langen Rohrstock mit goldenem Knopf trug er unter dem Arm; mit seinen dunkeln Augen, in welche sich die ganze verlorene Jugend gerettet zu haben schien, und welche eigenthümlich von den schneeweißen Haaren abstachen, sah er ruhig umher oder in die Stadt hinab, welche im Abendsonnendufte vor ihm lag. – Er schien fast ein Fremder; denn von den Vorübergehenden grüßten ihn nur wenige, obgleich Mancher unwillkürlich in diese ernsten Augen zu sehen gezwungen wurde. Endlich stand er vor einem hohen Giebelhause still, sah noch einmal in die Stadt hinaus, und trat dann in die Hausdiele. …"
+   },
+   {
+    "kind": "p",
+    "text": "Die Kinder."
    }
   ],
-  "words": 2
+  "words": 130
  },
  "epub": {
   "url": "https://library.biblyx.com/epub/de/de-b2-immensee.epub",

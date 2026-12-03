@@ -171,24 +171,28 @@ def run(B, emit, warnings, ui_lang="en"):
         if dfile.exists():
             demo = json.loads(dfile.read_text(encoding="utf-8"))
             paras = [p["text"] for p in ex["paragraphs"]]
-            pi = demo.get("p", 0)
-            spans, txt = [], paras[pi]
+            spans = {}  # paragraph index -> [(start, end, word index)]
             for i, w in enumerate(demo["words"]):
+                pi = w.get("p", demo.get("p", 0))
+                txt = paras[pi] if pi < len(paras) else ""
                 pat = re.escape(w["text"]) if b["lang"] in ("ja", "zh", "ko") else r"(?<![^\W\d_])" + re.escape(w["text"]) + r"(?![^\W\d_])"
                 ms = list(re.finditer(pat, txt))
                 if len(ms) < w.get("nth", 1):
                     warnings.append(f"library:{b['id']}: demo word {w['text']!r} not in excerpt paragraph {pi}")
                     continue
                 m = ms[w.get("nth", 1) - 1]
-                spans.append((m.start(), m.end(), i))
-            spans.sort()
-            out, pos = [], 0
-            for st, en, i in spans:
-                out.append(esc(txt[pos:st]) + f'<span class="g" role="button" tabindex="0" data-i="{i}">{esc(txt[st:en])}</span>')
-                pos = en
-            out.append(esc(txt[pos:]))
-            demo_html = "".join(out).replace("\n", "<br>")
-            ex_html = "".join((f'<p>{demo_html}</p>' if k == pi else f'<p class="{"verse" if p["kind"] == "verse" else ""}">' + esc(p["text"]).replace("\n", "<br>") + "</p>")
+                spans.setdefault(pi, []).append((m.start(), m.end(), i))
+
+            def marked(k, txt):
+                out, pos = [], 0
+                for st, en, i in sorted(spans.get(k, [])):
+                    if st < pos:
+                        continue  # two demo words overlap: keep the first
+                    out.append(esc(txt[pos:st]) + f'<span class="g" role="button" tabindex="0" data-i="{i}">{esc(txt[st:en])}</span>')
+                    pos = en
+                out.append(esc(txt[pos:]))
+                return "".join(out).replace("\n", "<br>")
+            ex_html = "".join(f'<p class="{"verse" if p["kind"] == "verse" else ""}">' + marked(k, p["text"]) + "</p>"
                               for k, p in enumerate(ex["paragraphs"]))
             langs = {**{l: B.LANG_NAMES[l] for l in B.LANG_NAMES}, "zh": "中文"}
             order = ["en", "tr", "az", "de", "es", "fr", "it", "ru", "pl", "pt", "ja", "ko", "zh", "ar"]
