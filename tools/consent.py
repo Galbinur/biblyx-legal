@@ -10,10 +10,12 @@ Basic Consent Mode: before the visitor accepts, no Google script is loaded and n
 defaults are "denied". "Accept" loads gtag.js and grants analytics_storage; "Decline" keeps everything off.
 The choice lives in localStorage ("bx-consent"), so it is asked once per browser. assets/consent.js draws the bar.
 Only the exact tag block below is swapped, in every tracked or built *.html file; nothing else in a page changes,
-so titles, descriptions, canonicals, hreflang and JSON-LD stay byte-identical (site_guard sees only body/head
+plus one footer link ("Cookie settings", data-consent-open, after the support e-mail), so titles, descriptions,
+canonicals, hreflang and JSON-LD stay byte-identical (site_guard sees only body/head
 script changes). Measurement effect: visitors who decline are not counted in GA4 (Basic mode has no modelling),
 so GA4 numbers drop; compare trends before/after with Cloudflare and Search Console (plan §5.1).
 """
+import re
 import sys
 from pathlib import Path
 
@@ -43,6 +45,19 @@ CONSENT = f"""<!-- Google tag (gtag.js), loaded only after consent (Basic Consen
 <script defer src="/assets/consent.js"></script>"""
 
 
+COOKIE = {"en": "Cookie settings", "tr": "Çerez ayarları", "az": "Kuki ayarları", "de": "Cookie-Einstellungen",
+          "es": "Configuración de cookies", "fr": "Paramètres des cookies", "it": "Impostazioni dei cookie",
+          "ru": "Настройки cookie", "pl": "Ustawienia cookie", "pt": "Configurações de cookies", "ja": "Cookie設定",
+          "ko": "쿠키 설정", "ar": "إعدادات ملفات تعريف الارتباط"}
+EMAIL = '<a href="mailto:support@biblyx.com" id="contact" class="js-copy-email">support@biblyx.com</a>'
+
+
+def link(t: str) -> str:
+    """The footer link that shows the bar again (privacy text: "Cookie settings" at the bottom of every page)."""
+    m = re.search(r'<html lang="([a-z]{2})', t)
+    return f'\n      <a href="#cookie-settings" data-consent-open>{COOKIE.get(m.group(1) if m else "en", COOKIE["en"])}</a>'
+
+
 def pages():
     root = Path(sys.argv[sys.argv.index("--root") + 1]).resolve() if "--root" in sys.argv else ROOT
     skip = {"tools", "guides", "data", "__pycache__", ".git", "node_modules"}
@@ -58,9 +73,14 @@ def main():
         kind = "consent" if CONSENT in t else "plain" if PLAIN in t else "none"
         counts[kind] += 1
         if mode == "apply" and kind == "plain":
-            p.write_text(t.replace(PLAIN, CONSENT, 1), encoding="utf-8"); changed += 1
+            t = t.replace(PLAIN, CONSENT, 1)
+            if t.count(EMAIL) == 1:  # the footer's link row; pages without the standard footer get only the bar
+                t = t.replace(EMAIL, EMAIL + link(t), 1)
+            p.write_text(t, encoding="utf-8"); changed += 1
         elif mode == "revert" and kind == "consent":
-            p.write_text(t.replace(CONSENT, PLAIN, 1), encoding="utf-8"); changed += 1
+            t = t.replace(CONSENT, PLAIN, 1)
+            t = re.sub(r'\n      <a href="#cookie-settings" data-consent-open>[^<]*</a>', "", t, count=1)
+            p.write_text(t, encoding="utf-8"); changed += 1
     print(f"pages: {counts}; changed: {changed}")
     if mode == "check" and counts["plain"] and counts["consent"]:
         print("WARNING: mixed — some pages have the plain tag, some the consent version")

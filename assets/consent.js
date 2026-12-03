@@ -14,7 +14,10 @@
     it: ["Usiamo i cookie di Google Analytics per capire quali pagine sono utili. Senza il tuo consenso non viene caricato nulla.", "Accetta", "Rifiuta", "Privacy"],
     ru: ["Мы используем файлы cookie Google Analytics, чтобы понимать, какие страницы полезны. Без вашего согласия ничего не загружается.", "Принять", "Отклонить", "Конфиденциальность"],
     pl: ["Używamy plików cookie Google Analytics, aby wiedzieć, które strony pomagają. Bez twojej zgody nic nie jest ładowane.", "Akceptuję", "Odrzucam", "Prywatność"],
-    pt: ["Usamos cookies do Google Analytics para ver quais páginas ajudam. Nada é carregado se você não aceitar.", "Aceitar", "Recusar", "Privacidade"]
+    pt: ["Usamos cookies do Google Analytics para ver quais páginas ajudam. Nada é carregado se você não aceitar.", "Aceitar", "Recusar", "Privacidade"],
+    ja: ["どのページが役に立っているかを知るために、Google アナリティクスの Cookie を使用しています。同意しない限り、何も読み込まれません。", "同意する", "拒否する", "プライバシー"],
+    ko: ["어떤 페이지가 도움이 되는지 알기 위해 Google 애널리틱스 쿠키를 사용합니다. 동의하지 않으면 아무것도 불러오지 않습니다.", "동의", "거부", "개인정보"],
+    ar: ["نستخدم ملفات تعريف الارتباط من Google Analytics لنعرف أي الصفحات تفيد القراء. لا يُحمَّل شيء إلا إذا وافقت.", "موافقة", "رفض", "الخصوصية"]
   };
   function get() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
   function set(v) { try { localStorage.setItem(KEY, v); } catch (e) {} }
@@ -39,6 +42,7 @@
     var t = T[lang] || T.en;
     var bar = document.createElement("div");
     bar.id = "bx-consent";
+    if (lang === "ar") bar.setAttribute("dir", "rtl");
     bar.setAttribute("role", "region");
     bar.setAttribute("aria-label", t[3]);
     bar.innerHTML = '<p></p><div class="bx-c-actions"><a href="/privacy-policy"></a><button type="button" data-v="n"></button><button type="button" data-v="y"></button></div>';
