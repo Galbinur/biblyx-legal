@@ -1,0 +1,116 @@
+{
+ "book": "en-b1-black-beauty",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 0,
+   "text": "meadow",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "a field of grass",
+    "tr": "çayır",
+    "az": "çəmənlik",
+    "de": "die Wiese",
+    "es": "el prado",
+    "fr": "le pré",
+    "it": "il prato",
+    "ru": "луг",
+    "pl": "łąka",
+    "pt": "o prado",
+    "ja": "牧草地",
+    "ko": "목초지",
+    "zh": "草地",
+    "ar": "المرج"
+   }
+  },
+  {
+   "p": 0,
+   "text": "hedge",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "a line of bushes around a field or garden",
+    "tr": "çalı çit",
+    "az": "kolluq hasar",
+    "de": "die Hecke",
+    "es": "el seto",
+    "fr": "la haie",
+    "it": "la siepe",
+    "ru": "живая изгородь",
+    "pl": "żywopłot",
+    "pt": "a cerca viva",
+    "ja": "生け垣",
+    "ko": "산울타리",
+    "zh": "树篱",
+    "ar": "السياج النباتي"
+   }
+  },
+  {
+   "p": 0,
+   "text": "plowed",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "with the soil turned over, ready for planting",
+    "tr": "sürülmüş",
+    "az": "şumlanmış",
+    "de": "gepflügt",
+    "es": "arado",
+    "fr": "labouré",
+    "it": "arato",
+    "ru": "вспаханный",
+    "pl": "zaorany",
+    "pt": "arado",
+    "ja": "耕された",
+    "ko": "갈아엎은",
+    "zh": "耕过的",
+    "ar": "محروث"
+   }
+  },
+  {
+   "p": 0,
+   "text": "grove",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "a small group of trees",
+    "tr": "ağaçlık",
+    "az": "ağaclıq",
+    "de": "das Wäldchen",
+    "es": "la arboleda",
+    "fr": "le bosquet",
+    "it": "il boschetto",
+    "ru": "роща",
+    "pl": "gaj",
+    "pt": "o bosque",
+    "ja": "木立",
+    "ko": "작은 숲",
+    "zh": "树林",
+    "ar": "البستان"
+   }
+  },
+  {
+   "p": 0,
+   "text": "brook",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "a small stream of water",
+    "tr": "dere",
+    "az": "kiçik çay",
+    "de": "der Bach",
+    "es": "el arroyo",
+    "fr": "le ruisseau",
+    "it": "il ruscello",
+    "ru": "ручей",
+    "pl": "strumyk",
+    "pt": "o riacho",
+    "ja": "小川",
+    "ko": "시내",
+    "zh": "小溪",
+    "ar": "الجدول"
+   }
+  }
+ ]
+}

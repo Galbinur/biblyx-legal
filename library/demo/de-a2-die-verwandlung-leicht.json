@@ -1,0 +1,116 @@
+{
+ "book": "de-a2-die-verwandlung-leicht",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 0,
+   "text": "Ungeziefer",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "vermin, bug",
+    "tr": "haşere",
+    "az": "həşərat",
+    "de": "kleine, unangenehme Tiere wie Käfer oder Läuse",
+    "es": "la sabandija, el bicho",
+    "fr": "la vermine",
+    "it": "il parassita",
+    "ru": "насекомое, паразит",
+    "pl": "robactwo",
+    "pt": "a praga, o inseto nojento",
+    "ja": "害虫",
+    "ko": "해충, 벌레",
+    "zh": "害虫",
+    "ar": "حشرة مؤذية"
+   }
+  },
+  {
+   "p": 1,
+   "text": "Schale",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "shell",
+    "tr": "kabuk",
+    "az": "qabıq",
+    "de": "die harte Hülle außen um etwas",
+    "es": "el caparazón",
+    "fr": "la carapace",
+    "it": "il guscio",
+    "ru": "панцирь",
+    "pl": "skorupa, pancerz",
+    "pt": "a casca, a carapaça",
+    "ja": "殻",
+    "ko": "껍데기, 등껍질",
+    "zh": "硬壳",
+    "ar": "القشرة"
+   }
+  },
+  {
+   "p": 3,
+   "text": "Handelsreisender",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "traveling salesman",
+    "tr": "gezici satıcı",
+    "az": "gəzərgi satıcı",
+    "de": "ein Mann, der für eine Firma reist und Waren verkauft",
+    "es": "el viajante de comercio",
+    "fr": "le voyageur de commerce",
+    "it": "il commesso viaggiatore",
+    "ru": "коммивояжёр",
+    "pl": "komiwojażer",
+    "pt": "o caixeiro-viajante",
+    "ja": "外回りの営業マン",
+    "ko": "외판원",
+    "zh": "旅行推销员",
+    "ar": "مندوب مبيعات متجول"
+   }
+  },
+  {
+   "p": 4,
+   "text": "Pelz",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "fur",
+    "tr": "kürk",
+    "az": "xəz",
+    "de": "das weiche Fell von Tieren, das man als Kleidung trägt",
+    "es": "la piel (de animal)",
+    "fr": "la fourrure",
+    "it": "la pelliccia",
+    "ru": "мех",
+    "pl": "futro",
+    "pt": "a pele de animal",
+    "ja": "毛皮",
+    "ko": "모피",
+    "zh": "皮草",
+    "ar": "الفرو"
+   }
+  },
+  {
+   "p": 5,
+   "text": "Fensterbrett",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "windowsill",
+    "tr": "pencere pervazı",
+    "az": "pəncərə altlığı",
+    "de": "das Brett unter dem Fenster",
+    "es": "el alféizar",
+    "fr": "le rebord de fenêtre",
+    "it": "il davanzale",
+    "ru": "подоконник",
+    "pl": "parapet okienny",
+    "pt": "o peitoril",
+    "ja": "窓枠",
+    "ko": "창턱",
+    "zh": "窗台",
+    "ar": "حافة النافذة"
+   }
+  }
+ ]
+}

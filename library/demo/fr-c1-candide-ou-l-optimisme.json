@@ -1,0 +1,116 @@
+{
+ "book": "fr-c1-candide-ou-l-optimisme",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 0,
+   "text": "mœurs",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "character, manners",
+    "tr": "huy, davranışlar",
+    "az": "xasiyyət, davranış",
+    "de": "das Wesen, die Sitten",
+    "es": "el carácter, las costumbres",
+    "fr": "les habitudes et le comportement d'une personne",
+    "it": "il carattere, i costumi",
+    "ru": "нравы, характер",
+    "pl": "obyczaje, usposobienie",
+    "pt": "o caráter, os costumes",
+    "ja": "気質、振る舞い",
+    "ko": "성품, 품행",
+    "zh": "品性，举止",
+    "ar": "الطباع، السلوك"
+   }
+  },
+  {
+   "p": 0,
+   "text": "physionomie",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "facial expression, face",
+    "tr": "yüz ifadesi, çehre",
+    "az": "sifət ifadəsi, üz cizgiləri",
+    "de": "der Gesichtsausdruck",
+    "es": "la fisonomía, el rostro",
+    "fr": "l'expression et les traits du visage",
+    "it": "la fisionomia, il volto",
+    "ru": "облик, выражение лица",
+    "pl": "wyraz twarzy, fizjonomia",
+    "pt": "a fisionomia, o semblante",
+    "ja": "顔つき、表情",
+    "ko": "얼굴 생김새, 인상",
+    "zh": "面相，神态",
+    "ar": "ملامح الوجه"
+   }
+  },
+  {
+   "p": 0,
+   "text": "jugement",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "judgment, common sense",
+    "tr": "muhakeme, sağduyu",
+    "az": "mühakimə, sağlam düşüncə",
+    "de": "das Urteilsvermögen",
+    "es": "el juicio, el criterio",
+    "fr": "la capacité de bien juger les choses",
+    "it": "il giudizio, il buonsenso",
+    "ru": "рассудок, здравый смысл",
+    "pl": "rozsądek, osąd",
+    "pt": "o julgamento, o bom senso",
+    "ja": "判断力",
+    "ko": "판단력, 분별력",
+    "zh": "判断力",
+    "ar": "الحكم، رجاحة العقل"
+   }
+  },
+  {
+   "p": 0,
+   "text": "soupçonnaient",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "to suspect",
+    "tr": "şüphelenmek",
+    "az": "şübhələnmək",
+    "de": "vermuten, argwöhnen",
+    "es": "sospechar",
+    "fr": "penser qu'une chose est probable sans en être sûr",
+    "it": "sospettare",
+    "ru": "подозревать",
+    "pl": "podejrzewać",
+    "pt": "suspeitar",
+    "ja": "疑う、うすうす思う",
+    "ko": "의심하다, 짐작하다",
+    "zh": "怀疑，猜想",
+    "ar": "يشك، يظن"
+   }
+  },
+  {
+   "p": 0,
+   "text": "quartiers",
+   "nth": 1,
+   "level": "C2",
+   "m": {
+    "en": "generations of noble ancestry",
+    "tr": "soylu atalar kuşakları",
+    "az": "nəcib nəsil pillələri",
+    "de": "die adligen Ahnen",
+    "es": "los linajes nobles",
+    "fr": "les générations de noblesse prouvées d'une famille",
+    "it": "i quarti di nobiltà",
+    "ru": "поколения дворянских предков",
+    "pl": "pokolenia szlacheckich przodków",
+    "pt": "as linhagens nobres",
+    "ja": "貴族の家系の代数",
+    "ko": "귀족 가문의 대수",
+    "zh": "贵族世系",
+    "ar": "أجيال النسب النبيل"
+   }
+  }
+ ]
+}

@@ -1,0 +1,116 @@
+{
+ "book": "en-b1-the-princess-and-the-goblin",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 0,
+   "text": "valleys",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "low areas of land between hills or mountains",
+    "tr": "vadiler",
+    "az": "vadilər",
+    "de": "die Täler",
+    "es": "los valles",
+    "fr": "les vallées",
+    "it": "le valli",
+    "ru": "долины",
+    "pl": "doliny",
+    "pt": "os vales",
+    "ja": "谷",
+    "ko": "계곡",
+    "zh": "山谷",
+    "ar": "الوديان"
+   }
+  },
+  {
+   "p": 0,
+   "text": "palace",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "a very large, grand house where a king or queen lives",
+    "tr": "saray",
+    "az": "saray",
+    "de": "der Palast",
+    "es": "el palacio",
+    "fr": "le palais",
+    "it": "il palazzo",
+    "ru": "дворец",
+    "pl": "pałac",
+    "pt": "o palácio",
+    "ja": "宮殿",
+    "ko": "궁전",
+    "zh": "宫殿",
+    "ar": "قصر"
+   }
+  },
+  {
+   "p": 0,
+   "text": "grand",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "large and impressive",
+    "tr": "görkemli, ihtişamlı",
+    "az": "təntənəli, möhtəşəm",
+    "de": "prächtig, großartig",
+    "es": "grandioso, imponente",
+    "fr": "grandiose, imposant",
+    "it": "grandioso, imponente",
+    "ru": "величественный",
+    "pl": "okazały, wspaniały",
+    "pt": "grandioso, imponente",
+    "ja": "壮大な",
+    "ko": "웅장한",
+    "zh": "宏伟的",
+    "ar": "فخم"
+   }
+  },
+  {
+   "p": 0,
+   "text": "brought up",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "raised and cared for until grown up",
+    "tr": "büyütülmek, yetiştirilmek",
+    "az": "böyüdülmək, tərbiyə olunmaq",
+    "de": "aufgezogen werden",
+    "es": "criar, educar",
+    "fr": "élever",
+    "it": "essere allevato, crescere",
+    "ru": "воспитываться",
+    "pl": "wychowywać",
+    "pt": "criar",
+    "ja": "育てる",
+    "ko": "키우다, 기르다",
+    "zh": "抚养",
+    "ar": "ربّى"
+   }
+  },
+  {
+   "p": 0,
+   "text": "peak",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "the pointed top of a mountain",
+    "tr": "zirve, tepe",
+    "az": "zirvə",
+    "de": "der Gipfel",
+    "es": "la cima, el pico",
+    "fr": "le sommet, le pic",
+    "it": "la vetta, la cima",
+    "ru": "вершина",
+    "pl": "szczyt",
+    "pt": "o pico, o cume",
+    "ja": "頂上",
+    "ko": "정상, 봉우리",
+    "zh": "山顶, 山峰",
+    "ar": "قمة"
+   }
+  }
+ ]
+}

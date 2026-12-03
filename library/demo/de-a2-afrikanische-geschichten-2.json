@@ -1,0 +1,116 @@
+{
+ "book": "de-a2-afrikanische-geschichten-2",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 0,
+   "text": "kümmerte",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "to take care of",
+    "tr": "ilgilenmek",
+    "az": "qayğısına qalmaq",
+    "de": "für jemanden sorgen und ihm helfen",
+    "es": "ocuparse de",
+    "fr": "s'occuper de",
+    "it": "occuparsi di",
+    "ru": "заботиться",
+    "pl": "opiekować się",
+    "pt": "cuidar de",
+    "ja": "世話をする",
+    "ko": "돌보다",
+    "zh": "照顾",
+    "ar": "اعتنى بـ"
+   }
+  },
+  {
+   "p": 0,
+   "text": "Abwasch",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "washing the dishes",
+    "tr": "bulaşık yıkama",
+    "az": "qab-qacaq yuma",
+    "de": "das Reinigen von Geschirr nach dem Essen",
+    "es": "fregar los platos",
+    "fr": "la vaisselle",
+    "it": "il lavaggio dei piatti",
+    "ru": "мытьё посуды",
+    "pl": "zmywanie",
+    "pt": "lavar a louça",
+    "ja": "皿洗い",
+    "ko": "설거지",
+    "zh": "洗碗",
+    "ar": "غسل الأطباق"
+   }
+  },
+  {
+   "p": 1,
+   "text": "üblich",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "usual",
+    "tr": "olağan, her zamanki",
+    "az": "adət olan",
+    "de": "so wie immer, normal",
+    "es": "habitual",
+    "fr": "habituel",
+    "it": "solito",
+    "ru": "обычный",
+    "pl": "zwykły",
+    "pt": "habitual",
+    "ja": "いつもの、通常の",
+    "ko": "평소의",
+    "zh": "通常的",
+    "ar": "المعتاد"
+   }
+  },
+  {
+   "p": 1,
+   "text": "vorstellen",
+   "nth": 1,
+   "level": "A2",
+   "m": {
+    "en": "to introduce",
+    "tr": "tanıştırmak",
+    "az": "tanış etmək",
+    "de": "jemanden mit einer anderen Person bekannt machen",
+    "es": "presentar",
+    "fr": "présenter",
+    "it": "presentare",
+    "ru": "представить",
+    "pl": "przedstawić",
+    "pt": "apresentar",
+    "ja": "紹介する",
+    "ko": "소개하다",
+    "zh": "介绍",
+    "ar": "قدّم"
+   }
+  },
+  {
+   "p": 1,
+   "text": "lächelnd",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "smiling",
+    "tr": "gülümseyerek",
+    "az": "gülümsəyərək",
+    "de": "mit einem Lächeln im Gesicht",
+    "es": "sonriendo",
+    "fr": "en souriant",
+    "it": "sorridendo",
+    "ru": "улыбаясь",
+    "pl": "uśmiechając się",
+    "pt": "sorrindo",
+    "ja": "ほほえみながら",
+    "ko": "미소 지으며",
+    "zh": "微笑着",
+    "ar": "مبتسما"
+   }
+  }
+ ]
+}

@@ -1,0 +1,116 @@
+{
+ "book": "de-b2-die-verwandlung",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 0,
+   "text": "ungeheueren",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "monstrous",
+    "tr": "dev gibi, korkunç",
+    "az": "nəhəng, dəhşətli",
+    "de": "sehr groß und furchterregend",
+    "es": "monstruoso",
+    "fr": "monstrueux",
+    "it": "mostruoso",
+    "ru": "огромный, чудовищный",
+    "pl": "potworny",
+    "pt": "monstruoso",
+    "ja": "怪物のような",
+    "ko": "거대하고 끔찍한",
+    "zh": "巨大可怕的",
+    "ar": "ضخم مخيف"
+   }
+  },
+  {
+   "p": 0,
+   "text": "panzerartig",
+   "nth": 1,
+   "level": "C2",
+   "m": {
+    "en": "armor-like",
+    "tr": "zırh gibi",
+    "az": "zirehə bənzər",
+    "de": "hart wie ein Panzer",
+    "es": "como una coraza",
+    "fr": "comme une cuirasse",
+    "it": "simile a corazza",
+    "ru": "словно панцирь",
+    "pl": "pancerny",
+    "pt": "como uma armadura",
+    "ja": "甲羅のような",
+    "ko": "갑옷 같은",
+    "zh": "如铠甲般的",
+    "ar": "كالدرع"
+   }
+  },
+  {
+   "p": 0,
+   "text": "gewölbten",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "domed, curved",
+    "tr": "kubbeli, şişkin",
+    "az": "qabarıq",
+    "de": "nach außen gebogen, rund",
+    "es": "abombado",
+    "fr": "bombé",
+    "it": "convesso",
+    "ru": "выпуклый",
+    "pl": "wypukły",
+    "pt": "abaulado",
+    "ja": "丸く盛り上がった",
+    "ko": "볼록한",
+    "zh": "隆起的",
+    "ar": "محدّب"
+   }
+  },
+  {
+   "p": 0,
+   "text": "kläglich",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "pitifully",
+    "tr": "acınacak biçimde",
+    "az": "yazıq halda",
+    "de": "so schwach und traurig, dass man Mitleid hat",
+    "es": "lamentablemente",
+    "fr": "pitoyablement",
+    "it": "miseramente",
+    "ru": "жалкий",
+    "pl": "żałośnie",
+    "pt": "lamentavelmente",
+    "ja": "情けないほど",
+    "ko": "한심할 정도로",
+    "zh": "可怜地",
+    "ar": "بشكل مثير للشفقة"
+   }
+  },
+  {
+   "p": 0,
+   "text": "flimmerten",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "to flicker",
+    "tr": "titremek",
+    "az": "titrəmək",
+    "de": "sich schnell und unruhig bewegen, sodass man es kaum klar sieht",
+    "es": "parpadear",
+    "fr": "vaciller",
+    "it": "tremolare",
+    "ru": "мелькать",
+    "pl": "migotać",
+    "pt": "tremeluzir",
+    "ja": "ちらつく",
+    "ko": "아른거리다",
+    "zh": "闪动",
+    "ar": "ارتجف"
+   }
+  }
+ ]
+}

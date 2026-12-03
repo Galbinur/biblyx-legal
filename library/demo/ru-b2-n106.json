@@ -1,0 +1,116 @@
+{
+ "book": "ru-b2-n106",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 0,
+   "text": "метелица",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "snowstorm, blizzard",
+    "tr": "kar fırtınası",
+    "az": "boran",
+    "de": "der Schneesturm",
+    "es": "la ventisca",
+    "fr": "la tempête de neige",
+    "it": "la bufera di neve",
+    "ru": "сильный ветер со снегом (поэт.)",
+    "pl": "zamieć",
+    "pt": "a nevasca",
+    "ja": "吹雪",
+    "ko": "눈보라",
+    "zh": "暴风雪",
+    "ar": "عاصفة ثلجية"
+   }
+  },
+  {
+   "p": 0,
+   "text": "вран",
+   "nth": 1,
+   "level": "C2",
+   "m": {
+    "en": "raven (poetic)",
+    "tr": "kuzgun (şiirsel)",
+    "az": "qarğa (poetik)",
+    "de": "der Rabe (dichterisch)",
+    "es": "el cuervo (poético)",
+    "fr": "le corbeau (poétique)",
+    "it": "il corvo (poetico)",
+    "ru": "ворон (устар.)",
+    "pl": "kruk (poet.)",
+    "pt": "o corvo (poético)",
+    "ja": "大ガラス（詩語）",
+    "ko": "까마귀 (시어)",
+    "zh": "乌鸦（诗语）",
+    "ar": "الغراب (شعري)"
+   }
+  },
+  {
+   "p": 2,
+   "text": "достопамятную",
+   "nth": 1,
+   "level": "C2",
+   "m": {
+    "en": "memorable, unforgettable",
+    "tr": "unutulmaz",
+    "az": "yaddaqalan",
+    "de": "denkwürdig",
+    "es": "memorable",
+    "fr": "mémorable",
+    "it": "memorabile",
+    "ru": "такую, которую стоит помнить (устар.)",
+    "pl": "pamiętny",
+    "pt": "memorável",
+    "ja": "記憶に残る",
+    "ko": "기억할 만한",
+    "zh": "难忘的",
+    "ar": "جدير بالذكر"
+   }
+  },
+  {
+   "p": 2,
+   "text": "поминутно",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "every minute, constantly",
+    "tr": "sürekli, her an",
+    "az": "tez-tez, hər an",
+    "de": "ständig",
+    "es": "a cada rato",
+    "fr": "sans cesse",
+    "it": "continuamente",
+    "ru": "очень часто, каждую минуту",
+    "pl": "co chwila",
+    "pt": "a todo momento",
+    "ja": "しょっちゅう",
+    "ko": "끊임없이",
+    "zh": "不断地",
+    "ar": "باستمرار"
+   }
+  },
+  {
+   "p": 2,
+   "text": "прочили",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "to destine (as a bride)",
+    "tr": "gelin olarak düşünmek",
+    "az": "gəlin kimi nəzərdə tutmaq",
+    "de": "vorsehen (als Braut)",
+    "es": "destinar (como esposa)",
+    "fr": "destiner (en mariage)",
+    "it": "destinare (in sposa)",
+    "ru": "намечать в жёны, предназначать",
+    "pl": "wyznaczać na żonę",
+    "pt": "destinar (como noiva)",
+    "ja": "（嫁に）と考える",
+    "ko": "신붓감으로 점찍다",
+    "zh": "指望娶她",
+    "ar": "خصّصها زوجة"
+   }
+  }
+ ]
+}

@@ -1,0 +1,116 @@
+{
+ "book": "de-b1-die-geschichte-von-dem-kleinen-muck",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 0,
+   "text": "Vaterstadt",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "hometown",
+    "tr": "memleket şehri",
+    "az": "doğma şəhər",
+    "de": "die Stadt, in der man geboren und aufgewachsen ist",
+    "es": "la ciudad natal",
+    "fr": "la ville natale",
+    "it": "la città natale",
+    "ru": "родной город",
+    "pl": "rodzinne miasto",
+    "pt": "a cidade natal",
+    "ja": "故郷の町",
+    "ko": "고향 도시",
+    "zh": "故乡城市",
+    "ar": "مسقط الرأس"
+   }
+  },
+  {
+   "p": 0,
+   "text": "geprügelt",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "to beat up",
+    "tr": "dövmek",
+    "az": "döymək",
+    "de": "mit Schlägen bestraft oder verletzt",
+    "es": "golpear, apalear",
+    "fr": "rouer de coups",
+    "it": "picchiare",
+    "ru": "избить",
+    "pl": "pobić",
+    "pt": "espancar",
+    "ja": "殴る",
+    "ko": "때리다",
+    "zh": "殴打",
+    "ar": "ضرب"
+   }
+  },
+  {
+   "p": 0,
+   "text": "sonderbare",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "strange",
+    "tr": "tuhaf",
+    "az": "qəribə",
+    "de": "seltsam, nicht wie andere",
+    "es": "extraño",
+    "fr": "étrange",
+    "it": "strano",
+    "ru": "странный",
+    "pl": "dziwny",
+    "pt": "estranho",
+    "ja": "奇妙な",
+    "ko": "이상한",
+    "zh": "奇怪的",
+    "ar": "غريب"
+   }
+  },
+  {
+   "p": 0,
+   "text": "neckten",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "to tease",
+    "tr": "alay etmek, takılmak",
+    "az": "ələ salmaq",
+    "de": "jemanden zum Spaß ein wenig ärgern",
+    "es": "burlarse de",
+    "fr": "taquiner",
+    "it": "prendere in giro",
+    "ru": "дразнить",
+    "pl": "drażnić się",
+    "pt": "provocar, zombar",
+    "ja": "からかう",
+    "ko": "놀리다",
+    "zh": "取笑",
+    "ar": "يغيظ، يسخر من"
+   }
+  },
+  {
+   "p": 0,
+   "text": "Pantoffeln",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "slippers",
+    "tr": "terlik",
+    "az": "başmaq",
+    "de": "weiche Schuhe, die man im Haus trägt",
+    "es": "las zapatillas",
+    "fr": "les pantoufles",
+    "it": "le pantofole",
+    "ru": "тапочки",
+    "pl": "kapcie",
+    "pt": "os chinelos",
+    "ja": "スリッパ",
+    "ko": "슬리퍼",
+    "zh": "拖鞋",
+    "ar": "الشباشب"
+   }
+  }
+ ]
+}

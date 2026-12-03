@@ -1,0 +1,116 @@
+{
+ "book": "es-b2-el-sombrero-de-tres-picos",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 0,
+   "text": "historieta",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "short tale, anecdote",
+    "tr": "kısa hikâye",
+    "az": "qısa hekayə",
+    "de": "die kleine Geschichte",
+    "es": "relato breve y sencillo de un suceso",
+    "fr": "la petite histoire",
+    "it": "la storiella",
+    "ru": "небольшая история, анекдот",
+    "pl": "historyjka",
+    "pt": "a historieta, o conto curto",
+    "ja": "小話",
+    "ko": "짧은 이야기",
+    "zh": "小故事",
+    "ar": "حكاية قصيرة"
+   }
+  },
+  {
+   "p": 1,
+   "text": "zafio",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "coarse, uncouth",
+    "tr": "kaba, hödük",
+    "az": "kobud, nadan",
+    "de": "ungehobelt, grob",
+    "es": "grosero y poco educado",
+    "fr": "grossier, fruste",
+    "it": "rozzo, zotico",
+    "ru": "грубый, неотёсанный",
+    "pl": "prostacki, gburowaty",
+    "pt": "grosseiro, rude",
+    "ja": "粗野な",
+    "ko": "무례한, 투박한",
+    "zh": "粗鲁的，粗俗的",
+    "ar": "فظّ، جلف"
+   }
+  },
+  {
+   "p": 1,
+   "text": "cortijada",
+   "nth": 1,
+   "level": "C2",
+   "m": {
+    "en": "farmstead, hamlet",
+    "tr": "çiftlik köyü",
+    "az": "kiçik ferma kəndi",
+    "de": "der Gutshof, die Hofgruppe",
+    "es": "grupo de casas de labranza, típico del sur de España",
+    "fr": "le hameau de fermes",
+    "it": "il casolare",
+    "ru": "хутор, усадьба",
+    "pl": "osada rolnicza",
+    "pt": "o sítio, a fazenda",
+    "ja": "農家の集落",
+    "ko": "농가 마을",
+    "zh": "农庄",
+    "ar": "مزرعة، ضيعة"
+   }
+  },
+  {
+   "p": 1,
+   "text": "ladinos",
+   "nth": 1,
+   "level": "C2",
+   "m": {
+    "en": "cunning, sly",
+    "tr": "kurnaz",
+    "az": "hiyləgər",
+    "de": "gerissen, schlau",
+    "es": "astuto y que sabe aprovechar las ocasiones",
+    "fr": "rusé, futé",
+    "it": "astuto, scaltro",
+    "ru": "хитрый, пронырливый",
+    "pl": "przebiegły",
+    "pt": "astuto, esperto",
+    "ja": "ずる賢い",
+    "ko": "교활한",
+    "zh": "狡猾的，机灵的",
+    "ar": "ماكر، داهية"
+   }
+  },
+  {
+   "p": 1,
+   "text": "payasadas",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "clowning, antics",
+    "tr": "soytarılık, maskaralık",
+    "az": "məzhəkəbazlıq",
+    "de": "die Possen",
+    "es": "gestos o actos graciosos para hacer reír",
+    "fr": "les pitreries",
+    "it": "le buffonate",
+    "ru": "клоунада, дурачества",
+    "pl": "błazenada, wygłupy",
+    "pt": "as palhaçadas",
+    "ja": "おどけ",
+    "ko": "광대짓",
+    "zh": "滑稽举动",
+    "ar": "مهازل، تهريج"
+   }
+  }
+ ]
+}

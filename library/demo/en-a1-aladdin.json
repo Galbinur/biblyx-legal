@@ -1,0 +1,116 @@
+{
+ "book": "en-a1-aladdin",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 0,
+   "text": "tailor",
+   "nth": 1,
+   "level": "A2",
+   "m": {
+    "en": "a person who makes clothes",
+    "tr": "terzi",
+    "az": "dərzi",
+    "de": "der Schneider",
+    "es": "el sastre",
+    "fr": "le tailleur",
+    "it": "il sarto",
+    "ru": "портной",
+    "pl": "krawiec",
+    "pt": "o alfaiate",
+    "ja": "仕立て屋",
+    "ko": "재단사",
+    "zh": "裁缝",
+    "ar": "الخياط"
+   }
+  },
+  {
+   "p": 1,
+   "text": "lazy",
+   "nth": 1,
+   "level": "A2",
+   "m": {
+    "en": "not wanting to work or try hard",
+    "tr": "tembel",
+    "az": "tənbəl",
+    "de": "faul",
+    "es": "perezoso",
+    "fr": "paresseux",
+    "it": "pigro",
+    "ru": "ленивый",
+    "pl": "leniwy",
+    "pt": "preguiçoso",
+    "ja": "怠け者の",
+    "ko": "게으른",
+    "zh": "懒惰的",
+    "ar": "كسول"
+   }
+  },
+  {
+   "p": 3,
+   "text": "stranger",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "a person you do not know",
+    "tr": "yabancı",
+    "az": "yad adam",
+    "de": "der Fremde",
+    "es": "el desconocido",
+    "fr": "l'inconnu",
+    "it": "lo sconosciuto",
+    "ru": "незнакомец",
+    "pl": "nieznajomy",
+    "pt": "o estranho",
+    "ja": "見知らぬ人",
+    "ko": "낯선 사람",
+    "zh": "陌生人",
+    "ar": "الغريب"
+   }
+  },
+  {
+   "p": 8,
+   "text": "magician",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "a person who does magic",
+    "tr": "büyücü",
+    "az": "sehrbaz",
+    "de": "der Zauberer",
+    "es": "el mago",
+    "fr": "le magicien",
+    "it": "il mago",
+    "ru": "волшебник",
+    "pl": "czarodziej",
+    "pt": "o mágico",
+    "ja": "魔法使い",
+    "ko": "마법사",
+    "zh": "魔法师",
+    "ar": "الساحر"
+   }
+  },
+  {
+   "p": 11,
+   "text": "kneels",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "goes down on one's knees",
+    "tr": "diz çökmek",
+    "az": "diz çökmək",
+    "de": "knien",
+    "es": "arrodillarse",
+    "fr": "s'agenouiller",
+    "it": "inginocchiarsi",
+    "ru": "становиться на колени",
+    "pl": "klękać",
+    "pt": "ajoelhar-se",
+    "ja": "ひざまずく",
+    "ko": "무릎을 꿇다",
+    "zh": "跪下",
+    "ar": "يركع"
+   }
+  }
+ ]
+}

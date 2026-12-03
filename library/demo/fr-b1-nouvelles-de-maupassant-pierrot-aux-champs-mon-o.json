@@ -1,0 +1,116 @@
+{
+ "book": "fr-b1-nouvelles-de-maupassant-pierrot-aux-champs-mon-o",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 1,
+   "text": "veuve",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "widow",
+    "tr": "dul kadın",
+    "az": "dul qadın",
+    "de": "die Witwe",
+    "es": "la viuda",
+    "fr": "une femme dont le mari est mort",
+    "it": "la vedova",
+    "ru": "вдова",
+    "pl": "wdowa",
+    "pt": "a viúva",
+    "ja": "未亡人",
+    "ko": "과부",
+    "zh": "寡妇",
+    "ar": "أرملة"
+   }
+  },
+  {
+   "p": 2,
+   "text": "servante",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "maid, servant",
+    "tr": "hizmetçi",
+    "az": "xidmətçi qadın",
+    "de": "die Magd, das Dienstmädchen",
+    "es": "la criada",
+    "fr": "une femme qui travaille dans la maison d'une autre personne",
+    "it": "la domestica",
+    "ru": "служанка",
+    "pl": "służąca",
+    "pt": "a empregada",
+    "ja": "お手伝いさん",
+    "ko": "하녀",
+    "zh": "女仆",
+    "ar": "خادمة"
+   }
+  },
+  {
+   "p": 3,
+   "text": "volets",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "shutters",
+    "tr": "panjur",
+    "az": "pəncərə qapaqları",
+    "de": "die Fensterläden",
+    "es": "las contraventanas",
+    "fr": "les panneaux en bois qu'on ferme devant les fenêtres",
+    "it": "le persiane",
+    "ru": "ставни",
+    "pl": "okiennice",
+    "pt": "as venezianas",
+    "ja": "よろい戸",
+    "ko": "덧문",
+    "zh": "百叶窗",
+    "ar": "مصاريع النوافذ"
+   }
+  },
+  {
+   "p": 4,
+   "text": "étroit",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "narrow",
+    "tr": "dar",
+    "az": "dar",
+    "de": "schmal, eng",
+    "es": "estrecho",
+    "fr": "pas large",
+    "it": "stretto",
+    "ru": "узкий",
+    "pl": "wąski",
+    "pt": "estreito",
+    "ja": "狭い",
+    "ko": "좁은",
+    "zh": "狭窄的",
+    "ar": "ضيّق"
+   }
+  },
+  {
+   "p": 5,
+   "text": "oignons",
+   "nth": 1,
+   "level": "A2",
+   "m": {
+    "en": "onions",
+    "tr": "soğan",
+    "az": "soğan",
+    "de": "die Zwiebeln",
+    "es": "las cebollas",
+    "fr": "un légume rond qui fait pleurer quand on le coupe",
+    "it": "le cipolle",
+    "ru": "лук",
+    "pl": "cebula",
+    "pt": "as cebolas",
+    "ja": "玉ねぎ",
+    "ko": "양파",
+    "zh": "洋葱",
+    "ar": "بصل"
+   }
+  }
+ ]
+}

@@ -1,0 +1,116 @@
+{
+ "book": "fr-b2-crainquebille",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 2,
+   "text": "humble",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "humble, lowly",
+    "tr": "alçakgönüllü, mütevazı",
+    "az": "təvazökar, sadə",
+    "de": "bescheiden",
+    "es": "humilde",
+    "fr": "simple, qui n'a pas de richesse ni d'importance",
+    "it": "umile",
+    "ru": "скромный, простой",
+    "pl": "skromny, pokorny",
+    "pt": "humilde",
+    "ja": "つつましい",
+    "ko": "소박한, 겸손한",
+    "zh": "卑微的，朴素的",
+    "ar": "متواضع"
+   }
+  },
+  {
+   "p": 4,
+   "text": "réside",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "lie in, consist in",
+    "tr": "bulunmak, yatmak",
+    "az": "olmaq, yerləşmək",
+    "de": "liegen, bestehen",
+    "es": "residir",
+    "fr": "se trouver, être situé dans quelque chose",
+    "it": "risiedere, consistere",
+    "ru": "заключаться",
+    "pl": "tkwić, polegać",
+    "pt": "residir, estar",
+    "ja": "宿る、ある",
+    "ko": "깃들어 있다",
+    "zh": "在于",
+    "ar": "تكمن"
+   }
+  },
+  {
+   "p": 4,
+   "text": "ambulant",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "traveling, itinerant",
+    "tr": "seyyar",
+    "az": "gəzici",
+    "de": "fliegend, wandernd",
+    "es": "ambulante",
+    "fr": "qui se déplace d'un endroit à l'autre pour vendre",
+    "it": "ambulante",
+    "ru": "разъездной, уличный",
+    "pl": "obnośny, wędrowny",
+    "pt": "ambulante",
+    "ja": "移動販売の",
+    "ko": "행상의",
+    "zh": "流动的",
+    "ar": "متجوّل"
+   }
+  },
+  {
+   "p": 4,
+   "text": "huissier",
+   "nth": 1,
+   "level": "C2",
+   "m": {
+    "en": "court usher, bailiff",
+    "tr": "mübaşir",
+    "az": "məhkəmə icraçısı",
+    "de": "der Gerichtsdiener",
+    "es": "el ujier",
+    "fr": "l'employé du tribunal qui fait entrer les gens et garde l'ordre",
+    "it": "l'usciere",
+    "ru": "судебный пристав",
+    "pl": "woźny sądowy",
+    "pt": "o oficial de justiça",
+    "ja": "廷吏",
+    "ko": "법원 정리",
+    "zh": "法警",
+    "ar": "حاجب المحكمة"
+   }
+  },
+  {
+   "p": 4,
+   "text": "cloison",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "partition, screen",
+    "tr": "bölme",
+    "az": "arakəsmə",
+    "de": "die Trennwand",
+    "es": "el tabique, la mampara",
+    "fr": "un mur mince qui sépare deux espaces dans une pièce",
+    "it": "il tramezzo",
+    "ru": "перегородка",
+    "pl": "przepierzenie, przegroda",
+    "pt": "a divisória",
+    "ja": "仕切り",
+    "ko": "칸막이",
+    "zh": "隔板",
+    "ar": "حاجز"
+   }
+  }
+ ]
+}

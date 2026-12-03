@@ -1,0 +1,116 @@
+{
+ "book": "en-a2-the-adventures-of-tom-sawyer",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 5,
+   "text": "pride",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "something you feel very proud of",
+    "tr": "gurur kaynağı",
+    "az": "qürur mənbəyi",
+    "de": "der Stolz",
+    "es": "el orgullo",
+    "fr": "la fierté",
+    "it": "l'orgoglio",
+    "ru": "гордость",
+    "pl": "duma",
+    "pt": "o orgulho",
+    "ja": "誇り",
+    "ko": "자랑거리",
+    "zh": "骄傲",
+    "ar": "الفخر"
+   }
+  },
+  {
+   "p": 7,
+   "text": "broom",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "a long brush for cleaning the floor",
+    "tr": "süpürge",
+    "az": "süpürgə",
+    "de": "der Besen",
+    "es": "la escoba",
+    "fr": "le balai",
+    "it": "la scopa",
+    "ru": "метла",
+    "pl": "miotła",
+    "pt": "a vassoura",
+    "ja": "ほうき",
+    "ko": "빗자루",
+    "zh": "扫帚",
+    "ar": "المكنسة"
+   }
+  },
+  {
+   "p": 7,
+   "text": "breath",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "the air you take in and let out",
+    "tr": "nefes",
+    "az": "nəfəs",
+    "de": "der Atem",
+    "es": "el aliento",
+    "fr": "le souffle",
+    "it": "il fiato",
+    "ru": "дыхание",
+    "pl": "oddech",
+    "pt": "o fôlego",
+    "ja": "息",
+    "ko": "숨",
+    "zh": "气息",
+    "ar": "النفس"
+   }
+  },
+  {
+   "p": 8,
+   "text": "weeds",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "wild plants that grow where you do not want them",
+    "tr": "yabani otlar",
+    "az": "alaq otları",
+    "de": "das Unkraut",
+    "es": "las malas hierbas",
+    "fr": "les mauvaises herbes",
+    "it": "le erbacce",
+    "ru": "сорняки",
+    "pl": "chwasty",
+    "pt": "as ervas daninhas",
+    "ja": "雑草",
+    "ko": "잡초",
+    "zh": "杂草",
+    "ar": "الأعشاب الضارة"
+   }
+  },
+  {
+   "p": 10,
+   "text": "cupboard",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "furniture with doors, for keeping things",
+    "tr": "dolap",
+    "az": "şkaf",
+    "de": "der Schrank",
+    "es": "el armario",
+    "fr": "le placard",
+    "it": "l'armadio",
+    "ru": "шкаф",
+    "pl": "szafka",
+    "pt": "o armário",
+    "ja": "戸棚",
+    "ko": "찬장",
+    "zh": "橱柜",
+    "ar": "الخزانة"
+   }
+  }
+ ]
+}

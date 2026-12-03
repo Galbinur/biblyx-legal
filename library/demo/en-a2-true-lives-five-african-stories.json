@@ -1,0 +1,116 @@
+{
+ "book": "en-a2-true-lives-five-african-stories",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 0,
+   "text": "slopes",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "the sides of a mountain or hill",
+    "tr": "yamaçlar",
+    "az": "yamaclar",
+    "de": "die Hänge",
+    "es": "las laderas",
+    "fr": "les pentes",
+    "it": "i pendii",
+    "ru": "склоны",
+    "pl": "zbocza",
+    "pt": "as encostas",
+    "ja": "斜面",
+    "ko": "비탈",
+    "zh": "山坡",
+    "ar": "السفوح"
+   }
+  },
+  {
+   "p": 3,
+   "text": "soil",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "the earth in which plants grow",
+    "tr": "toprak",
+    "az": "torpaq",
+    "de": "der Boden",
+    "es": "la tierra",
+    "fr": "le sol",
+    "it": "il terreno",
+    "ru": "почва",
+    "pl": "gleba",
+    "pt": "o solo",
+    "ja": "土",
+    "ko": "흙",
+    "zh": "土壤",
+    "ar": "التربة"
+   }
+  },
+  {
+   "p": 4,
+   "text": "seeds",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "small things from which new plants grow",
+    "tr": "tohumlar",
+    "az": "toxumlar",
+    "de": "die Samen",
+    "es": "las semillas",
+    "fr": "les graines",
+    "it": "i semi",
+    "ru": "семена",
+    "pl": "nasiona",
+    "pt": "as sementes",
+    "ja": "種",
+    "ko": "씨앗",
+    "zh": "种子",
+    "ar": "البذور"
+   }
+  },
+  {
+   "p": 5,
+   "text": "sunset",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "the time in the evening when the sun goes down",
+    "tr": "gün batımı",
+    "az": "gün batımı",
+    "de": "der Sonnenuntergang",
+    "es": "la puesta de sol",
+    "fr": "le coucher du soleil",
+    "it": "il tramonto",
+    "ru": "закат",
+    "pl": "zachód słońca",
+    "pt": "o pôr do sol",
+    "ja": "日没",
+    "ko": "일몰",
+    "zh": "日落",
+    "ar": "الغروب"
+   }
+  },
+  {
+   "p": 8,
+   "text": "persuaded",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "got someone to agree by giving good reasons",
+    "tr": "ikna etmek",
+    "az": "razı salmaq",
+    "de": "überreden",
+    "es": "convencer",
+    "fr": "convaincre",
+    "it": "convincere",
+    "ru": "убедить",
+    "pl": "przekonać",
+    "pt": "convencer",
+    "ja": "説得する",
+    "ko": "설득하다",
+    "zh": "说服",
+    "ar": "يقنع"
+   }
+  }
+ ]
+}

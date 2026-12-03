@@ -1,0 +1,116 @@
+{
+ "book": "fr-a2-les-miserables-cosette-facile",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 0,
+   "text": "auberge",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "inn",
+    "tr": "han, otel",
+    "az": "xan, mehmanxana",
+    "de": "das Gasthaus",
+    "es": "la posada",
+    "fr": "une petite maison où l'on peut manger et dormir en voyage",
+    "it": "la locanda",
+    "ru": "постоялый двор",
+    "pl": "gospoda, zajazd",
+    "pt": "a estalagem",
+    "ja": "宿屋",
+    "ko": "여관",
+    "zh": "客栈",
+    "ar": "نزل"
+   }
+  },
+  {
+   "p": 1,
+   "text": "charrette",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "cart",
+    "tr": "at arabası",
+    "az": "araba",
+    "de": "der Karren",
+    "es": "la carreta",
+    "fr": "une voiture à deux roues tirée par un cheval",
+    "it": "il carretto",
+    "ru": "телега",
+    "pl": "wóz",
+    "pt": "a carroça",
+    "ja": "荷車",
+    "ko": "수레",
+    "zh": "大车",
+    "ar": "عربة"
+   }
+  },
+  {
+   "p": 1,
+   "text": "balançoire",
+   "nth": 1,
+   "level": "A2",
+   "m": {
+    "en": "swing",
+    "tr": "salıncak",
+    "az": "yelləncək",
+    "de": "die Schaukel",
+    "es": "el columpio",
+    "fr": "un jeu où l'on s'assoit et où l'on va d'avant en arrière",
+    "it": "l'altalena",
+    "ru": "качели",
+    "pl": "huśtawka",
+    "pt": "o balanço",
+    "ja": "ブランコ",
+    "ko": "그네",
+    "zh": "秋千",
+    "ar": "أرجوحة"
+   }
+  },
+  {
+   "p": 2,
+   "text": "corde",
+   "nth": 1,
+   "level": "A2",
+   "m": {
+    "en": "rope",
+    "tr": "ip",
+    "az": "ip",
+    "de": "das Seil",
+    "es": "la cuerda",
+    "fr": "un long fil épais pour attacher ou tirer",
+    "it": "la corda",
+    "ru": "верёвка",
+    "pl": "lina, sznur",
+    "pt": "a corda",
+    "ja": "ロープ",
+    "ko": "밧줄",
+    "zh": "绳子",
+    "ar": "حبل"
+   }
+  },
+  {
+   "p": 5,
+   "text": "dentelle",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "lace",
+    "tr": "dantel",
+    "az": "krujeva",
+    "de": "die Spitze",
+    "es": "el encaje",
+    "fr": "un tissu très fin avec de petits trous, comme une broderie",
+    "it": "il pizzo",
+    "ru": "кружево",
+    "pl": "koronka",
+    "pt": "a renda",
+    "ja": "レース",
+    "ko": "레이스",
+    "zh": "蕾丝",
+    "ar": "دانتيل"
+   }
+  }
+ ]
+}

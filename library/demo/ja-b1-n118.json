@@ -1,0 +1,116 @@
+{
+ "book": "ja-b1-n118",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 0,
+   "text": "燕",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "swallow (bird)",
+    "tr": "kırlangıç",
+    "az": "qaranquş",
+    "de": "die Schwalbe",
+    "es": "la golondrina",
+    "fr": "l'hirondelle",
+    "it": "la rondine",
+    "ru": "ласточка",
+    "pl": "jaskółka",
+    "pt": "a andorinha",
+    "ja": "つばめ（燕）：春に日本へ来る、尾のとがった小さな鳥",
+    "ko": "제비",
+    "zh": "燕子",
+    "ar": "السنونو"
+   }
+  },
+  {
+   "p": 0,
+   "text": "おひっこし",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "moving house, relocating",
+    "tr": "taşınma",
+    "az": "köçmə",
+    "de": "der Umzug",
+    "es": "la mudanza",
+    "fr": "le déménagement",
+    "it": "il trasloco",
+    "ru": "переезд",
+    "pl": "przeprowadzka",
+    "pt": "a mudança",
+    "ja": "おひっこし：すむ所をかえること（ていねいな言い方）",
+    "ko": "이사",
+    "zh": "搬家",
+    "ar": "الانتقال، الرحيل"
+   }
+  },
+  {
+   "p": 0,
+   "text": "首巻き",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "scarf, neckerchief",
+    "tr": "atkı, boyun atkısı",
+    "az": "şərf",
+    "de": "der Schal",
+    "es": "la bufanda",
+    "fr": "l'écharpe",
+    "it": "la sciarpa",
+    "ru": "шарф",
+    "pl": "szalik",
+    "pt": "o cachecol",
+    "ja": "くびまき（首巻き）：首にまくもの、マフラー",
+    "ko": "목도리",
+    "zh": "围巾",
+    "ar": "الوشاح"
+   }
+  },
+  {
+   "p": 0,
+   "text": "燕尾服",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "tailcoat",
+    "tr": "frak",
+    "az": "frak",
+    "de": "der Frack",
+    "es": "el frac",
+    "fr": "l'habit, la queue-de-pie",
+    "it": "il frac",
+    "ru": "фрак",
+    "pl": "frak",
+    "pt": "o fraque",
+    "ja": "えんびふく（燕尾服）：うしろが長くて二つにわかれた、正式な男の人の服",
+    "ko": "연미복",
+    "zh": "燕尾服",
+    "ar": "الفراك"
+   }
+  },
+  {
+   "p": 0,
+   "text": "目まぐるしい",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "dizzying, rapid",
+    "tr": "baş döndürücü",
+    "az": "baş gicəlləndirən",
+    "de": "atemberaubend schnell",
+    "es": "vertiginoso, frenético",
+    "fr": "vertigineux, effréné",
+    "it": "vorticoso, frenetico",
+    "ru": "головокружительный",
+    "pl": "zawrotny",
+    "pt": "vertiginoso, frenético",
+    "ja": "めまぐるしい（目まぐるしい）：ものごとがはやく変わって、おちつかない",
+    "ko": "어지러울 만큼 빠른",
+    "zh": "眼花缭乱的",
+    "ar": "مذهل السرعة، محموم"
+   }
+  }
+ ]
+}

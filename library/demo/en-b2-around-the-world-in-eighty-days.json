@@ -1,0 +1,116 @@
+{
+ "book": "en-b2-around-the-world-in-eighty-days",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 0,
+   "text": "accept",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "to agree to take someone in a certain role",
+    "tr": "kabul etmek",
+    "az": "qəbul etmək",
+    "de": "akzeptieren, annehmen",
+    "es": "aceptar",
+    "fr": "accepter",
+    "it": "accettare",
+    "ru": "принимать, соглашаться на",
+    "pl": "akceptować",
+    "pt": "aceitar",
+    "ja": "受け入れる",
+    "ko": "받아들이다",
+    "zh": "接受",
+    "ar": "قبل"
+   }
+  },
+  {
+   "p": 1,
+   "text": "noticeable",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "easy to see, well known and prominent",
+    "tr": "dikkat çekici, göze çarpan",
+    "az": "nəzərə çarpan",
+    "de": "auffällig",
+    "es": "notable, destacado",
+    "fr": "remarquable, en vue",
+    "it": "notevole, in vista",
+    "ru": "заметный, видный",
+    "pl": "zauważalny, widoczny",
+    "pt": "notável, proeminente",
+    "ja": "目立つ",
+    "ko": "눈에 띄는",
+    "zh": "显眼的, 引人注目的",
+    "ar": "بارز"
+   }
+  },
+  {
+   "p": 1,
+   "text": "enigmatical",
+   "nth": 1,
+   "level": "C2",
+   "m": {
+    "en": "mysterious and difficult to understand (old)",
+    "tr": "esrarengiz, muammalı",
+    "az": "müəmmalı, sirli",
+    "de": "rätselhaft",
+    "es": "enigmático",
+    "fr": "énigmatique",
+    "it": "enigmatico",
+    "ru": "загадочный",
+    "pl": "zagadkowy, enigmatyczny",
+    "pt": "enigmático",
+    "ja": "謎めいた",
+    "ko": "수수께끼 같은",
+    "zh": "神秘莫测的",
+    "ar": "غامض"
+   }
+  },
+  {
+   "p": 1,
+   "text": "resembled",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "looked like or was similar to",
+    "tr": "benzemek",
+    "az": "bənzəmək",
+    "de": "ähneln",
+    "es": "parecerse a",
+    "fr": "ressembler à",
+    "it": "assomigliare a",
+    "ru": "быть похожим на",
+    "pl": "przypominać",
+    "pt": "parecer-se com",
+    "ja": "似ている",
+    "ko": "닮다",
+    "zh": "像, 类似",
+    "ar": "شابه"
+   }
+  },
+  {
+   "p": 1,
+   "text": "tranquil",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "calm, quiet and peaceful",
+    "tr": "sakin, dingin",
+    "az": "sakit, dinc",
+    "de": "ruhig, gelassen",
+    "es": "tranquilo, sereno",
+    "fr": "tranquille, serein",
+    "it": "tranquillo, sereno",
+    "ru": "спокойный, безмятежный",
+    "pl": "spokojny",
+    "pt": "tranquilo, sereno",
+    "ja": "穏やかな",
+    "ko": "고요한, 평온한",
+    "zh": "平静的",
+    "ar": "هادئ"
+   }
+  }
+ ]
+}

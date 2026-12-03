@@ -1,0 +1,116 @@
+{
+ "book": "ru-a2-n099",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 0,
+   "text": "ручью",
+   "nth": 1,
+   "level": "A2",
+   "m": {
+    "en": "stream, brook",
+    "tr": "dere, çay",
+    "az": "çay, bulaq",
+    "de": "der Bach",
+    "es": "el arroyo",
+    "fr": "le ruisseau",
+    "it": "il ruscello",
+    "ru": "небольшая речка",
+    "pl": "strumień, potok",
+    "pt": "o riacho",
+    "ja": "小川",
+    "ko": "시내",
+    "zh": "小溪",
+    "ar": "الجدول"
+   }
+  },
+  {
+   "p": 0,
+   "text": "захлестнула",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "to wash over, engulf",
+    "tr": "basmak, sarmak (dalga)",
+    "az": "basmaq (dalğa)",
+    "de": "überspülen",
+    "es": "cubrir de golpe",
+    "fr": "submerger",
+    "it": "travolgere",
+    "ru": "накрыть, залить (о воде)",
+    "pl": "zalać, zmyć",
+    "pt": "cobrir de repente",
+    "ja": "押し寄せて覆う",
+    "ko": "덮치다",
+    "zh": "淹没",
+    "ar": "غمر"
+   }
+  },
+  {
+   "p": 0,
+   "text": "расставил",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "to set up, place",
+    "tr": "kurmak, yerleştirmek",
+    "az": "qurmaq, yerləşdirmək",
+    "de": "aufstellen",
+    "es": "tender, colocar",
+    "fr": "tendre, installer",
+    "it": "tendere, piazzare",
+    "ru": "поставить в разных местах",
+    "pl": "rozstawić",
+    "pt": "armar, colocar",
+    "ja": "仕掛ける",
+    "ko": "설치하다",
+    "zh": "布置，设下",
+    "ar": "نصب"
+   }
+  },
+  {
+   "p": 0,
+   "text": "укусил",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "to bite",
+    "tr": "ısırmak",
+    "az": "dişləmək",
+    "de": "beißen",
+    "es": "morder",
+    "fr": "mordre",
+    "it": "mordere",
+    "ru": "схватить зубами, ужалить",
+    "pl": "ugryźć",
+    "pt": "morder",
+    "ja": "噛む",
+    "ko": "물다",
+    "zh": "咬",
+    "ar": "عضّ"
+   }
+  },
+  {
+   "p": 0,
+   "text": "вспорхнула",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "to flutter up, take off",
+    "tr": "kanat çırpıp havalanmak",
+    "az": "qanad çalıb uçmaq",
+    "de": "auffliegen",
+    "es": "alzar el vuelo",
+    "fr": "s'envoler",
+    "it": "alzarsi in volo",
+    "ru": "быстро взлететь (о птице)",
+    "pl": "zerwać się do lotu",
+    "pt": "levantar voo",
+    "ja": "ぱっと飛び立つ",
+    "ko": "푸드덕 날아오르다",
+    "zh": "扑棱飞起",
+    "ar": "حلّقت فجأة"
+   }
+  }
+ ]
+}

@@ -1,0 +1,116 @@
+{
+ "book": "ar-b2-n132",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 0,
+   "text": "عاتقه",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "shoulder",
+    "tr": "omuz",
+    "az": "çiyin",
+    "de": "die Schulter",
+    "es": "el hombro",
+    "fr": "l'épaule",
+    "it": "la spalla",
+    "ru": "плечо",
+    "pl": "bark, ramię",
+    "pt": "o ombro",
+    "ja": "肩",
+    "ko": "어깨",
+    "zh": "肩膀",
+    "ar": "الجزء الذي بين العنق والكتف (قديم)"
+   }
+  },
+  {
+   "p": 0,
+   "text": "متهللًا",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "beaming with joy",
+    "tr": "sevinçten parlayan",
+    "az": "sevincdən parlayan",
+    "de": "strahlend",
+    "es": "radiante",
+    "fr": "rayonnant",
+    "it": "raggiante",
+    "ru": "сияющий от радости",
+    "pl": "promieniejący",
+    "pt": "radiante",
+    "ja": "喜びに輝く",
+    "ko": "기쁨에 찬",
+    "zh": "喜形于色",
+    "ar": "وجهه مبتهج من شدة الفرح"
+   }
+  },
+  {
+   "p": 0,
+   "text": "يهتدي",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "to find the right way, realize",
+    "tr": "doğru yolu bulmak",
+    "az": "doğru yolu tapmaq",
+    "de": "gelangen, erkennen",
+    "es": "dar con, llegar a",
+    "fr": "parvenir à",
+    "it": "giungere a",
+    "ru": "прийти к пониманию",
+    "pl": "dojść do",
+    "pt": "chegar a, descobrir",
+    "ja": "（正しい理解に）至る",
+    "ko": "깨닫다, 이르다",
+    "zh": "领悟, 找到",
+    "ar": "يصل إلى الصواب أو الطريق الصحيح"
+   }
+  },
+  {
+   "p": 0,
+   "text": "عامِّي",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "common, uneducated",
+    "tr": "sıradan, halktan",
+    "az": "adi, sadə",
+    "de": "einfach, ungebildet",
+    "es": "del pueblo, sencillo",
+    "fr": "simple, du peuple",
+    "it": "popolano",
+    "ru": "простой, из народа",
+    "pl": "prosty, z gminu",
+    "pt": "simples, do povo",
+    "ja": "庶民の",
+    "ko": "평범한, 서민의",
+    "zh": "平民的, 普通的",
+    "ar": "من عامة الناس وليس من المتعلمين"
+   }
+  },
+  {
+   "p": 0,
+   "text": "أشقى",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "unhappiest, most wretched",
+    "tr": "en bahtsız",
+    "az": "ən bədbəxt",
+    "de": "der Unglücklichste",
+    "es": "el más desdichado",
+    "fr": "le plus malheureux",
+    "it": "il più infelice",
+    "ru": "самый несчастный",
+    "pl": "najnieszczęśliwszy",
+    "pt": "o mais infeliz",
+    "ja": "最も不幸な",
+    "ko": "가장 불행한",
+    "zh": "最不幸的",
+    "ar": "الأكثر تعاسة وعناء"
+   }
+  }
+ ]
+}

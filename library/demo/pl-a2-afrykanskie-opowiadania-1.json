@@ -1,0 +1,116 @@
+{
+ "book": "pl-a2-afrykanskie-opowiadania-1",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 0,
+   "text": "motyka",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "hoe",
+    "tr": "çapa",
+    "az": "bel",
+    "de": "die Hacke",
+    "es": "la azada",
+    "fr": "la houe",
+    "it": "la zappa",
+    "ru": "мотыга",
+    "pl": "narzędzie do kopania i spulchniania ziemi",
+    "pt": "a enxada",
+    "ja": "くわ",
+    "ko": "괭이",
+    "zh": "锄头",
+    "ar": "المعزقة"
+   }
+  },
+  {
+   "p": 1,
+   "text": "wejście",
+   "nth": 1,
+   "level": "A2",
+   "m": {
+    "en": "entrance, doorway",
+    "tr": "giriş",
+    "az": "giriş",
+    "de": "der Eingang",
+    "es": "la entrada",
+    "fr": "l'entrée",
+    "it": "l'ingresso",
+    "ru": "вход",
+    "pl": "miejsce, którym się wchodzi do domu",
+    "pt": "a entrada",
+    "ja": "入口",
+    "ko": "입구",
+    "zh": "入口",
+    "ar": "المدخل"
+   }
+  },
+  {
+   "p": 4,
+   "text": "po prostu",
+   "nth": 1,
+   "level": "A2",
+   "m": {
+    "en": "simply, just",
+    "tr": "sadece, düpedüz",
+    "az": "sadəcə",
+    "de": "einfach",
+    "es": "simplemente",
+    "fr": "tout simplement",
+    "it": "semplicemente",
+    "ru": "просто",
+    "pl": "tylko, zwyczajnie, bez niczego więcej",
+    "pt": "simplesmente",
+    "ja": "ただ単に",
+    "ko": "그냥, 단순히",
+    "zh": "简直，就是",
+    "ar": "ببساطة"
+   }
+  },
+  {
+   "p": 9,
+   "text": "widelcem",
+   "nth": 1,
+   "level": "A1",
+   "m": {
+    "en": "fork",
+    "tr": "çatal",
+    "az": "çəngəl",
+    "de": "die Gabel",
+    "es": "el tenedor",
+    "fr": "la fourchette",
+    "it": "la forchetta",
+    "ru": "вилка",
+    "pl": "sztuciec z zębami do jedzenia",
+    "pt": "o garfo",
+    "ja": "フォーク",
+    "ko": "포크",
+    "zh": "叉子",
+    "ar": "الشوكة"
+   }
+  },
+  {
+   "p": 10,
+   "text": "opuścił",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "to leave, abandon",
+    "tr": "terk etmek, ayrılmak",
+    "az": "tərk etmək",
+    "de": "verlassen",
+    "es": "abandonar, dejar",
+    "fr": "quitter",
+    "it": "lasciare, abbandonare",
+    "ru": "покинуть",
+    "pl": "wyjść z miejsca i zostawić je",
+    "pt": "deixar, abandonar",
+    "ja": "去る、離れる",
+    "ko": "떠나다",
+    "zh": "离开",
+    "ar": "غادر، ترك"
+   }
+  }
+ ]
+}

@@ -1,0 +1,116 @@
+{
+ "book": "de-b1-die-geschichte-von-kalif-storch",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 0,
+   "text": "behaglich",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "comfortably, cozily",
+    "tr": "rahat, keyifle",
+    "az": "rahat, xoş",
+    "de": "gemütlich und angenehm, man fühlt sich wohl",
+    "es": "cómodamente",
+    "fr": "confortablement",
+    "it": "comodamente",
+    "ru": "уютно, удобно",
+    "pl": "wygodnie",
+    "pt": "confortavelmente",
+    "ja": "心地よく",
+    "ko": "편안하게",
+    "zh": "舒适地",
+    "ar": "براحة"
+   }
+  },
+  {
+   "p": 0,
+   "text": "Pfeife",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "pipe",
+    "tr": "pipo",
+    "az": "çubuq",
+    "de": "ein Gerät zum Rauchen von Tabak",
+    "es": "la pipa",
+    "fr": "la pipe",
+    "it": "la pipa",
+    "ru": "трубка",
+    "pl": "fajka",
+    "pt": "o cachimbo",
+    "ja": "パイプ",
+    "ko": "파이프, 담뱃대",
+    "zh": "烟斗",
+    "ar": "الغليون"
+   }
+  },
+  {
+   "p": 0,
+   "text": "einschenkte",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "to pour",
+    "tr": "doldurmak, servis etmek",
+    "az": "süzmək",
+    "de": "ein Getränk in eine Tasse oder ein Glas gießen",
+    "es": "servir",
+    "fr": "verser",
+    "it": "versare",
+    "ru": "наливать",
+    "pl": "nalewać",
+    "pt": "servir, despejar",
+    "ja": "注ぐ",
+    "ko": "따르다",
+    "zh": "斟",
+    "ar": "صبّ"
+   }
+  },
+  {
+   "p": 0,
+   "text": "leutselig",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "affable",
+    "tr": "cana yakın",
+    "az": "mehriban",
+    "de": "freundlich und offen zu allen Leuten",
+    "es": "afable",
+    "fr": "affable",
+    "it": "affabile",
+    "ru": "приветливый",
+    "pl": "uprzejmy, życzliwy",
+    "pt": "afável",
+    "ja": "気さくな",
+    "ko": "붙임성 있는",
+    "zh": "和蔼可亲的",
+    "ar": "ودود"
+   }
+  },
+  {
+   "p": 0,
+   "text": "nachdenklich",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "pensive",
+    "tr": "düşünceli",
+    "az": "fikirli",
+    "de": "ernst, weil man über etwas nachdenkt",
+    "es": "pensativo",
+    "fr": "pensif",
+    "it": "pensieroso",
+    "ru": "задумчивый",
+    "pl": "zamyślony",
+    "pt": "pensativo",
+    "ja": "考え込んだ",
+    "ko": "생각에 잠긴",
+    "zh": "沉思的",
+    "ar": "شارد التفكير"
+   }
+  }
+ ]
+}

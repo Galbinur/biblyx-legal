@@ -1,0 +1,116 @@
+{
+ "book": "de-a2-der-struwwelpeter",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 4,
+   "text": "drollige",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "funny, quaint",
+    "tr": "tuhaf ve sevimli",
+    "az": "gülməli, şirin",
+    "de": "komisch auf eine nette, liebe Art",
+    "es": "gracioso, simpático",
+    "fr": "drôle, mignon",
+    "it": "buffo, simpatico",
+    "ru": "забавный, потешный",
+    "pl": "zabawny, uroczy",
+    "pt": "engraçado, fofo",
+    "ja": "愉快でかわいい",
+    "ko": "우스꽝스럽고 귀여운",
+    "zh": "滑稽可爱的",
+    "ar": "طريف"
+   }
+  },
+  {
+   "p": 5,
+   "text": "artig",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "well-behaved",
+    "tr": "uslu, terbiyeli",
+    "az": "tərbiyəli, yaxşı",
+    "de": "brav, höflich und gehorsam",
+    "es": "obediente, formal",
+    "fr": "sage",
+    "it": "ubbidiente, bravo",
+    "ru": "послушный",
+    "pl": "grzeczny",
+    "pt": "bem-comportado",
+    "ja": "お行儀のよい",
+    "ko": "얌전한, 착한",
+    "zh": "乖巧的",
+    "ar": "مطيع"
+   }
+  },
+  {
+   "p": 5,
+   "text": "Lärm",
+   "nth": 1,
+   "level": "A2",
+   "m": {
+    "en": "noise",
+    "tr": "gürültü",
+    "az": "küy",
+    "de": "sehr lauter, unangenehmer Ton",
+    "es": "el ruido",
+    "fr": "le bruit",
+    "it": "il rumore",
+    "ru": "шум",
+    "pl": "hałas",
+    "pt": "o barulho",
+    "ja": "騒音",
+    "ko": "소음",
+    "zh": "噪音",
+    "ar": "الضجيج"
+   }
+  },
+  {
+   "p": 5,
+   "text": "Siebensachen",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "belongings",
+    "tr": "eşyalar",
+    "az": "əşyalar",
+    "de": "die Dinge, die jemandem gehören (veraltet)",
+    "es": "los enseres",
+    "fr": "les affaires",
+    "it": "le proprie cose",
+    "ru": "пожитки, вещи",
+    "pl": "rzeczy, manatki",
+    "pt": "os pertences",
+    "ja": "身の回りの物",
+    "ko": "소지품",
+    "zh": "随身物品",
+    "ar": "الأغراض"
+   }
+  },
+  {
+   "p": 5,
+   "text": "Gassen",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "alleys",
+    "tr": "dar sokaklar",
+    "az": "dar küçələr",
+    "de": "kleine, schmale Straßen in der Stadt",
+    "es": "los callejones",
+    "fr": "les ruelles",
+    "it": "i vicoli",
+    "ru": "переулки",
+    "pl": "uliczki",
+    "pt": "as ruelas",
+    "ja": "路地",
+    "ko": "골목",
+    "zh": "小巷",
+    "ar": "الأزقة"
+   }
+  }
+ ]
+}

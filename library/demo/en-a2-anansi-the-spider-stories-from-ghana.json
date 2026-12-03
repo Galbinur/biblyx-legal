@@ -1,0 +1,116 @@
+{
+ "book": "en-a2-anansi-the-spider-stories-from-ghana",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 0,
+   "text": "yams",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "large sweet roots that people cook and eat",
+    "tr": "yam kökleri",
+    "az": "yam kökləri",
+    "de": "die Yamswurzeln",
+    "es": "los ñames",
+    "fr": "les ignames",
+    "it": "gli igname",
+    "ru": "ямс",
+    "pl": "pochrzyn",
+    "pt": "os inhames",
+    "ja": "ヤムイモ",
+    "ko": "얌",
+    "zh": "山药",
+    "ar": "اليام"
+   }
+  },
+  {
+   "p": 1,
+   "text": "carefully",
+   "nth": 1,
+   "level": "A2",
+   "m": {
+    "en": "in a slow way, so nothing goes wrong",
+    "tr": "dikkatlice",
+    "az": "diqqətlə",
+    "de": "sorgfältig",
+    "es": "con cuidado",
+    "fr": "avec soin",
+    "it": "con attenzione",
+    "ru": "осторожно",
+    "pl": "ostrożnie",
+    "pt": "com cuidado",
+    "ja": "注意深く",
+    "ko": "조심스럽게",
+    "zh": "小心地",
+    "ar": "بعناية"
+   }
+  },
+  {
+   "p": 2,
+   "text": "knock",
+   "nth": 1,
+   "level": "A2",
+   "m": {
+    "en": "to hit a door so someone opens it",
+    "tr": "kapıyı çalmak",
+    "az": "qapını döymək",
+    "de": "klopfen",
+    "es": "llamar a la puerta",
+    "fr": "frapper",
+    "it": "bussare",
+    "ru": "стучать",
+    "pl": "pukać",
+    "pt": "bater",
+    "ja": "ノックする",
+    "ko": "노크하다",
+    "zh": "敲门",
+    "ar": "يطرق"
+   }
+  },
+  {
+   "p": 5,
+   "text": "selfish",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "caring only about yourself",
+    "tr": "bencil",
+    "az": "xudbin",
+    "de": "egoistisch",
+    "es": "egoísta",
+    "fr": "égoïste",
+    "it": "egoista",
+    "ru": "эгоистичный",
+    "pl": "samolubny",
+    "pt": "egoísta",
+    "ja": "わがままな",
+    "ko": "이기적인",
+    "zh": "自私的",
+    "ar": "أناني"
+   }
+  },
+  {
+   "p": 5,
+   "text": "came up with",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "thought of a plan or idea",
+    "tr": "akıl etmek",
+    "az": "fikirləşib tapmaq",
+    "de": "sich ausdenken",
+    "es": "idear",
+    "fr": "imaginer",
+    "it": "ideare",
+    "ru": "придумать",
+    "pl": "wymyślić",
+    "pt": "bolar",
+    "ja": "思いつく",
+    "ko": "생각해 내다",
+    "zh": "想出",
+    "ar": "يبتكر"
+   }
+  }
+ ]
+}

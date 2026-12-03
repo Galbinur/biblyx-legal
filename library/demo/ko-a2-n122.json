@@ -1,0 +1,116 @@
+{
+ "book": "ko-a2-n122",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 0,
+   "text": "양반",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "nobleman (Joseon era)",
+    "tr": "soylu (Joseon dönemi)",
+    "az": "zadəgan (Çoson dövrü)",
+    "de": "der Adlige (Joseon-Zeit)",
+    "es": "el noble (era Joseon)",
+    "fr": "le noble (époque Joseon)",
+    "it": "il nobile (epoca Joseon)",
+    "ru": "дворянин (эпоха Чосон)",
+    "pl": "szlachcic (okres Joseon)",
+    "pt": "o nobre (era Joseon)",
+    "ja": "両班（貴族）",
+    "ko": "옛날 조선 시대의 높은 신분의 사람 또는 그 집안",
+    "zh": "两班（贵族）",
+    "ar": "النبيل (عهد جوسون)"
+   }
+  },
+  {
+   "p": 1,
+   "text": "맹인",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "blind person",
+    "tr": "kör kişi",
+    "az": "kor adam",
+    "de": "der Blinde",
+    "es": "el ciego",
+    "fr": "l'aveugle",
+    "it": "il cieco",
+    "ru": "слепой",
+    "pl": "niewidomy",
+    "pt": "o cego",
+    "ja": "盲人、目の見えない人",
+    "ko": "앞을 못 보는 사람",
+    "zh": "盲人",
+    "ar": "الكفيف"
+   }
+  },
+  {
+   "p": 2,
+   "text": "바느질",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "sewing",
+    "tr": "dikiş",
+    "az": "tikiş",
+    "de": "das Nähen",
+    "es": "la costura",
+    "fr": "la couture",
+    "it": "il cucito",
+    "ru": "шитьё",
+    "pl": "szycie",
+    "pt": "a costura",
+    "ja": "裁縫",
+    "ko": "바늘과 실로 옷을 만들거나 고치는 일",
+    "zh": "缝纫",
+    "ar": "الخياطة"
+   }
+  },
+  {
+   "p": 4,
+   "text": "제사",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "ancestral memorial rite",
+    "tr": "ata anma töreni",
+    "az": "ata-baba anım mərasimi",
+    "de": "das Ahnengedenkritual",
+    "es": "el rito en honor a los antepasados",
+    "fr": "le rite pour les ancêtres",
+    "it": "il rito per gli antenati",
+    "ru": "обряд поминовения предков",
+    "pl": "rytuał ku czci przodków",
+    "pt": "o rito em honra dos antepassados",
+    "ja": "祖先の祭祀",
+    "ko": "돌아가신 조상에게 음식을 차려 올리는 일",
+    "zh": "祭祖仪式",
+    "ar": "طقس إحياء ذكرى الأجداد"
+   }
+  },
+  {
+   "p": 8,
+   "text": "선녀",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "heavenly maiden, fairy",
+    "tr": "gök perisi",
+    "az": "göy pərisi",
+    "de": "die Himmelsfee",
+    "es": "la hada celestial",
+    "fr": "la fée céleste",
+    "it": "la fata celeste",
+    "ru": "небесная фея",
+    "pl": "niebiańska dziewica",
+    "pt": "a fada celestial",
+    "ja": "天女",
+    "ko": "하늘나라에 산다는 아름다운 여자 (옛날이야기에 나옴)",
+    "zh": "仙女",
+    "ar": "حورية السماء"
+   }
+  }
+ ]
+}

@@ -1,0 +1,116 @@
+{
+ "book": "pl-b1-nasza-szkapa",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 10,
+   "text": "sypiali",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "to sleep regularly",
+    "tr": "genelde uyumak",
+    "az": "adətən yatmaq",
+    "de": "zu schlafen pflegen",
+    "es": "dormir habitualmente",
+    "fr": "dormir habituellement",
+    "it": "dormire abitualmente",
+    "ru": "обычно спать",
+    "pl": "spali zwykle, regularnie w jakimś miejscu",
+    "pt": "costumar dormir",
+    "ja": "いつも寝る",
+    "ko": "늘 자다",
+    "zh": "经常睡",
+    "ar": "اعتاد النوم"
+   }
+  },
+  {
+   "p": 11,
+   "text": "siadłszy",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "after sitting down",
+    "tr": "oturduktan sonra",
+    "az": "oturandan sonra",
+    "de": "nachdem er sich gesetzt hatte",
+    "es": "después de sentarse",
+    "fr": "après s'être assis",
+    "it": "dopo essersi seduto",
+    "ru": "усевшись, сев",
+    "pl": "gdy usiadł (przestarz.)",
+    "pt": "depois de se sentar",
+    "ja": "座ってから",
+    "ko": "앉은 뒤에",
+    "zh": "坐下之后",
+    "ar": "بعد أن جلس"
+   }
+  },
+  {
+   "p": 11,
+   "text": "żwiru",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "gravel",
+    "tr": "çakıl",
+    "az": "çınqıl",
+    "de": "der Kies",
+    "es": "la grava",
+    "fr": "le gravier",
+    "it": "la ghiaia",
+    "ru": "гравий",
+    "pl": "drobne kamyki, np. do budowy dróg",
+    "pt": "o cascalho",
+    "ja": "砂利",
+    "ko": "자갈",
+    "zh": "砾石",
+    "ar": "الحصى"
+   }
+  },
+  {
+   "p": 11,
+   "text": "szturchnął",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "to nudge, poke",
+    "tr": "dürtmek",
+    "az": "dürtmək",
+    "de": "anstoßen, stupsen",
+    "es": "dar un codazo",
+    "fr": "pousser du coude",
+    "it": "dare una gomitata",
+    "ru": "толкнуть, пихнуть",
+    "pl": "lekko uderzyć kogoś, np. łokciem",
+    "pt": "cutucar",
+    "ja": "小突く",
+    "ko": "쿡 찌르다",
+    "zh": "用肘轻推",
+    "ar": "نكز"
+   }
+  },
+  {
+   "p": 12,
+   "text": "pozierał",
+   "nth": 1,
+   "level": "C2",
+   "m": {
+    "en": "to glance around",
+    "tr": "göz atmak, bakınmak",
+    "az": "ətrafa baxmaq",
+    "de": "umherblicken",
+    "es": "echar vistazos",
+    "fr": "jeter des regards",
+    "it": "dare occhiate",
+    "ru": "поглядывать",
+    "pl": "zerkał, spoglądał (przestarz.)",
+    "pt": "olhar de relance",
+    "ja": "ちらちら見る",
+    "ko": "흘끔흘끔 보다",
+    "zh": "东张西望",
+    "ar": "نظر خلسة"
+   }
+  }
+ ]
+}

@@ -1,0 +1,116 @@
+{
+ "book": "ru-b1-n101",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 1,
+   "text": "сокола",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "falcon (hunting bird)",
+    "tr": "şahin",
+    "az": "şahin",
+    "de": "der Falke",
+    "es": "el halcón",
+    "fr": "le faucon",
+    "it": "il falco",
+    "ru": "хищная птица, которую берут на охоту",
+    "pl": "sokół",
+    "pt": "o falcão",
+    "ja": "ハヤブサ",
+    "ko": "매",
+    "zh": "猎鹰",
+    "ar": "الصقر"
+   }
+  },
+  {
+   "p": 2,
+   "text": "бугре",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "mound, small hill",
+    "tr": "tümsek",
+    "az": "təpə",
+    "de": "der Hügel",
+    "es": "el montículo",
+    "fr": "la butte",
+    "it": "il poggio",
+    "ru": "небольшой холм",
+    "pl": "pagórek",
+    "pt": "o monte pequeno",
+    "ja": "小さな丘",
+    "ko": "작은 언덕",
+    "zh": "土丘",
+    "ar": "التل"
+   }
+  },
+  {
+   "p": 2,
+   "text": "чашу",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "cup, bowl",
+    "tr": "kâse, kupa",
+    "az": "kasa, piyalə",
+    "de": "die Schale, der Becher",
+    "es": "la copa",
+    "fr": "la coupe",
+    "it": "la coppa",
+    "ru": "большая чашка для питья",
+    "pl": "czasza, kielich",
+    "pt": "a taça",
+    "ja": "杯",
+    "ko": "잔",
+    "zh": "杯子",
+    "ar": "الكأس"
+   }
+  },
+  {
+   "p": 2,
+   "text": "встрепенулся",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "to flutter, give a start",
+    "tr": "silkinmek, çırpınmak",
+    "az": "çırpınmaq",
+    "de": "aufflattern, aufschrecken",
+    "es": "sobresaltarse, agitarse",
+    "fr": "tressaillir, s'ébrouer",
+    "it": "sussultare, riscuotersi",
+    "ru": "вдруг зашевелиться, встрепенуться",
+    "pl": "poderwać się",
+    "pt": "agitar-se de repente",
+    "ja": "ぱっと羽ばたく",
+    "ko": "푸드덕거리다",
+    "zh": "振翅，惊起",
+    "ar": "انتفض"
+   }
+  },
+  {
+   "p": 2,
+   "text": "вровень",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "level with, up to the brim",
+    "tr": "ağzına kadar",
+    "az": "ağzınacan",
+    "de": "bis zum Rand",
+    "es": "al ras",
+    "fr": "à ras bord",
+    "it": "fino all'orlo",
+    "ru": "на одном уровне, до самого края",
+    "pl": "równo, do samego brzegu",
+    "pt": "até a borda",
+    "ja": "縁いっぱいまで",
+    "ko": "가장자리까지 가득",
+    "zh": "齐平，满到边",
+    "ar": "حتى الحافة"
+   }
+  }
+ ]
+}

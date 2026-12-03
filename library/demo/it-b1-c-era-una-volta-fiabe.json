@@ -1,0 +1,116 @@
+{
+ "book": "it-b1-c-era-una-volta-fiabe",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 0,
+   "text": "avea",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "had (old)",
+    "tr": "sahipti (eski)",
+    "az": "var idi (köhnə)",
+    "de": "hatte (veraltet)",
+    "es": "tenía (antiguo)",
+    "fr": "avait (vieux)",
+    "it": "aveva (parola antica)",
+    "ru": "имел (устар.)",
+    "pl": "miał (przestarz.)",
+    "pt": "tinha (antigo)",
+    "ja": "持っていた（古）",
+    "ko": "가지고 있었다 (옛말)",
+    "zh": "有（古旧用法）",
+    "ar": "كان لديه (قديم)"
+   }
+  },
+  {
+   "p": 0,
+   "text": "pregiato",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "valuable, prized",
+    "tr": "kıymetli, değerli",
+    "az": "qiymətli, dəyərli",
+    "de": "wertvoll, kostbar",
+    "es": "valioso, preciado",
+    "fr": "précieux, de valeur",
+    "it": "di grande valore",
+    "ru": "ценный",
+    "pl": "cenny, drogocenny",
+    "pt": "valioso, precioso",
+    "ja": "貴重な",
+    "ko": "귀중한",
+    "zh": "珍贵的",
+    "ar": "ثمين، نفيس"
+   }
+  },
+  {
+   "p": 1,
+   "text": "sentinella",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "guard, sentry",
+    "tr": "nöbetçi",
+    "az": "növbətçi, keşikçi",
+    "de": "der Wachposten",
+    "es": "el centinela",
+    "fr": "la sentinelle",
+    "it": "soldato che fa la guardia",
+    "ru": "часовой",
+    "pl": "wartownik, strażnik",
+    "pt": "a sentinela",
+    "ja": "見張り番",
+    "ko": "보초병",
+    "zh": "哨兵",
+    "ar": "الحارس"
+   }
+  },
+  {
+   "p": 2,
+   "text": "addormentata",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "asleep",
+    "tr": "uyumuş",
+    "az": "yatmış",
+    "de": "eingeschlafen",
+    "es": "dormida",
+    "fr": "endormie",
+    "it": "che dorme",
+    "ru": "спящая, уснувшая",
+    "pl": "śpiąca, uśpiona",
+    "pt": "adormecida",
+    "ja": "眠り込んだ",
+    "ko": "잠든",
+    "zh": "睡着的",
+    "ar": "نائمة"
+   }
+  },
+  {
+   "p": 3,
+   "text": "sciagurata",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "wretched, hapless",
+    "tr": "sefil, bahtsız",
+    "az": "bədbəxt, rəzil",
+    "de": "elend, unselig",
+    "es": "desdichada, miserable",
+    "fr": "misérable, malheureuse",
+    "it": "disgraziata, da rimproverare (letterario)",
+    "ru": "негодный, несчастный",
+    "pl": "nieszczęsny, nikczemny",
+    "pt": "miserável, infeliz",
+    "ja": "情けない、不届きな",
+    "ko": "한심한, 못된",
+    "zh": "可恶的，倒霉的",
+    "ar": "بائس، مهمل"
+   }
+  }
+ ]
+}

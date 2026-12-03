@@ -1,0 +1,116 @@
+{
+ "book": "es-b2-sub-terra-la-compuerta-numero-12-el-chiflon-del-",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 0,
+   "text": "aferró",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "cling, grab tightly",
+    "tr": "sıkıca tutunmak",
+    "az": "bərk yapışmaq",
+    "de": "sich festklammern",
+    "es": "agarrarse con fuerza a algo",
+    "fr": "s'agripper",
+    "it": "aggrapparsi",
+    "ru": "цепляться",
+    "pl": "uczepić się",
+    "pt": "agarrar-se",
+    "ja": "しがみつく",
+    "ko": "매달리다",
+    "zh": "紧紧抓住",
+    "ar": "يتشبّث"
+   }
+  },
+  {
+   "p": 0,
+   "text": "Zumbábanle",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "buzz, ring (ears)",
+    "tr": "vızıldamak, çınlamak",
+    "az": "vızıldamaq, cingildəmək",
+    "de": "summen, dröhnen",
+    "es": "hacer un ruido continuo y agudo, como un insecto",
+    "fr": "bourdonner",
+    "it": "ronzare",
+    "ru": "гудеть, звенеть",
+    "pl": "dzwonić, szumieć",
+    "pt": "zumbir",
+    "ja": "ブンブン鳴る",
+    "ko": "윙윙거리다",
+    "zh": "嗡嗡作响",
+    "ar": "يطنّ"
+   }
+  },
+  {
+   "p": 0,
+   "text": "lóbregas",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "gloomy, dark",
+    "tr": "kasvetli, karanlık",
+    "az": "qaranlıq, qəmgin",
+    "de": "düster",
+    "es": "oscuras y tristes, que dan miedo",
+    "fr": "lugubre, sombre",
+    "it": "tetro, cupo",
+    "ru": "мрачный",
+    "pl": "ponury, mroczny",
+    "pt": "lúgubre, sombrio",
+    "ja": "薄暗い、陰気な",
+    "ko": "음침한",
+    "zh": "阴森的",
+    "ar": "كئيب، مظلم"
+   }
+  },
+  {
+   "p": 0,
+   "text": "techumbre",
+   "nth": 1,
+   "level": "C2",
+   "m": {
+    "en": "roof, ceiling",
+    "tr": "tavan, çatı",
+    "az": "tavan, dam",
+    "de": "das Dach, die Decke",
+    "es": "techo o cubierta de un edificio",
+    "fr": "le toit, la toiture",
+    "it": "il tetto, la copertura",
+    "ru": "кровля, потолок",
+    "pl": "dach, sklepienie",
+    "pt": "o teto, a cobertura",
+    "ja": "天井、屋根",
+    "ko": "지붕, 천장",
+    "zh": "顶篷，屋顶",
+    "ar": "سقف"
+   }
+  },
+  {
+   "p": 0,
+   "text": "saetas",
+   "nth": 1,
+   "level": "C2",
+   "m": {
+    "en": "arrow, dart",
+    "tr": "ok",
+    "az": "ox",
+    "de": "der Pfeil",
+    "es": "flecha, arma que se dispara con arco (literario)",
+    "fr": "la flèche",
+    "it": "la freccia",
+    "ru": "стрела",
+    "pl": "strzała",
+    "pt": "a flecha",
+    "ja": "矢",
+    "ko": "화살",
+    "zh": "箭",
+    "ar": "سهم"
+   }
+  }
+ ]
+}

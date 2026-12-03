@@ -1,0 +1,116 @@
+{
+ "book": "es-b2-marianela",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 1,
+   "text": "crepúsculo",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "twilight, dusk",
+    "tr": "alacakaranlık",
+    "az": "alatoranlıq",
+    "de": "die Dämmerung",
+    "es": "luz tenue que queda después de ponerse el sol",
+    "fr": "le crépuscule",
+    "it": "il crepuscolo",
+    "ru": "сумерки",
+    "pl": "zmierzch",
+    "pt": "o crepúsculo",
+    "ja": "夕暮れ、たそがれ",
+    "ko": "황혼",
+    "zh": "黄昏",
+    "ar": "الغسق"
+   }
+  },
+  {
+   "p": 1,
+   "text": "soñolienta",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "drowsy, sleepy",
+    "tr": "uykulu",
+    "az": "yuxulu",
+    "de": "schläfrig",
+    "es": "que tiene sueño o parece dormida",
+    "fr": "assoupi, somnolent",
+    "it": "assonnato",
+    "ru": "сонный",
+    "pl": "senny",
+    "pt": "sonolenta",
+    "ja": "眠そうな",
+    "ko": "졸린",
+    "zh": "昏昏欲睡的",
+    "ar": "ناعسة"
+   }
+  },
+  {
+   "p": 1,
+   "text": "vereda",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "narrow path, track",
+    "tr": "patika",
+    "az": "cığır",
+    "de": "der Pfad",
+    "es": "camino estrecho",
+    "fr": "le sentier",
+    "it": "il sentiero",
+    "ru": "тропинка",
+    "pl": "ścieżka",
+    "pt": "a trilha, o caminho",
+    "ja": "細道",
+    "ko": "오솔길",
+    "zh": "小路",
+    "ar": "درب ضيّق"
+   }
+  },
+  {
+   "p": 1,
+   "text": "cerro",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "hill",
+    "tr": "tepe",
+    "az": "təpə",
+    "de": "der Hügel",
+    "es": "elevación de terreno, menor que una montaña",
+    "fr": "la colline",
+    "it": "la collina",
+    "ru": "холм",
+    "pl": "wzgórze",
+    "pt": "o morro, a colina",
+    "ja": "丘",
+    "ko": "언덕",
+    "zh": "小山",
+    "ar": "تلّ"
+   }
+  },
+  {
+   "p": 1,
+   "text": "guinderos",
+   "nth": 1,
+   "level": "C2",
+   "m": {
+    "en": "sour cherry trees",
+    "tr": "vişne ağacı",
+    "az": "albalı ağacı",
+    "de": "der Sauerkirschbaum",
+    "es": "árbol parecido al cerezo, que da guindas",
+    "fr": "le griottier",
+    "it": "il visciolo",
+    "ru": "кислая вишня (дерево)",
+    "pl": "wiśnia (drzewo)",
+    "pt": "a ginjeira",
+    "ja": "サワーチェリーの木",
+    "ko": "신맛 체리나무",
+    "zh": "酸樱桃树",
+    "ar": "شجرة الكرز الحامض"
+   }
+  }
+ ]
+}

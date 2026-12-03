@@ -1,0 +1,116 @@
+{
+ "book": "de-b2-das-kalte-herz",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 3,
+   "text": "unermeßliche",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "immense",
+    "tr": "ölçüsüz, sonsuz",
+    "az": "ölçüyəgəlməz",
+    "de": "so groß, dass man es nicht messen kann (alte Schreibweise)",
+    "es": "inmenso",
+    "fr": "immense",
+    "it": "immenso",
+    "ru": "неизмеримый, огромный",
+    "pl": "ogromny",
+    "pt": "imenso",
+    "ja": "計り知れない",
+    "ko": "헤아릴 수 없는",
+    "zh": "无边无际的",
+    "ar": "هائل"
+   }
+  },
+  {
+   "p": 3,
+   "text": "breitschultrig",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "broad-shouldered",
+    "tr": "omuzları geniş",
+    "az": "enlikürəkli",
+    "de": "mit breiten Schultern",
+    "es": "ancho de hombros",
+    "fr": "aux épaules larges",
+    "it": "dalle spalle larghe",
+    "ru": "широкоплечий",
+    "pl": "barczysty",
+    "pt": "de ombros largos",
+    "ja": "肩幅の広い",
+    "ko": "어깨가 넓은",
+    "zh": "肩宽的",
+    "ar": "عريض المنكبين"
+   }
+  },
+  {
+   "p": 3,
+   "text": "rauheren",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "rougher",
+    "tr": "daha sert, kaba",
+    "az": "daha sərt",
+    "de": "härter und weniger weich",
+    "es": "más rudo, áspero",
+    "fr": "plus rude",
+    "it": "più rude",
+    "ru": "более грубый, суровый",
+    "pl": "twardszy, szorstki",
+    "pt": "mais rude",
+    "ja": "荒々しい",
+    "ko": "거친",
+    "zh": "较粗犷的",
+    "ar": "أخشن"
+   }
+  },
+  {
+   "p": 3,
+   "text": "Wuchs",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "stature",
+    "tr": "boy pos, yapı",
+    "az": "boy-buxun",
+    "de": "die Gestalt und Größe des Körpers",
+    "es": "la estatura",
+    "fr": "la stature",
+    "it": "la statura",
+    "ru": "рост, стан",
+    "pl": "postura, wzrost",
+    "pt": "a estatura",
+    "ja": "体格",
+    "ko": "체격",
+    "zh": "身材",
+    "ar": "القامة"
+   }
+  },
+  {
+   "p": 3,
+   "text": "Trachten",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "traditional costumes",
+    "tr": "yöresel kıyafetler",
+    "az": "milli geyimlər",
+    "de": "traditionelle Kleidung einer Gegend",
+    "es": "los trajes típicos",
+    "fr": "les costumes traditionnels",
+    "it": "i costumi tradizionali",
+    "ru": "национальные костюмы",
+    "pl": "stroje ludowe",
+    "pt": "os trajes típicos",
+    "ja": "民族衣装",
+    "ko": "전통 의상",
+    "zh": "传统服饰",
+    "ar": "الأزياء التقليدية"
+   }
+  }
+ ]
+}

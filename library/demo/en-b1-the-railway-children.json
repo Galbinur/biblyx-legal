@@ -1,0 +1,116 @@
+{
+ "book": "en-b1-the-railway-children",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 0,
+   "text": "suburban",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "of the area of houses at the edge of a city",
+    "tr": "banliyö",
+    "az": "şəhər kənarı",
+    "de": "vorstädtisch",
+    "es": "suburbano, de las afueras",
+    "fr": "de banlieue",
+    "it": "di periferia, suburbano",
+    "ru": "пригородный",
+    "pl": "podmiejski",
+    "pt": "suburbano",
+    "ja": "郊外の",
+    "ko": "교외의",
+    "zh": "郊区的",
+    "ar": "من الضواحي"
+   }
+  },
+  {
+   "p": 0,
+   "text": "convenience",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "a useful thing that makes life easier and more comfortable",
+    "tr": "konfor, kolaylık",
+    "az": "rahatlıq, əlverişlilik",
+    "de": "die Annehmlichkeit",
+    "es": "la comodidad",
+    "fr": "le confort, la commodité",
+    "it": "la comodità",
+    "ru": "удобство",
+    "pl": "udogodnienie, wygoda",
+    "pt": "a comodidade",
+    "ja": "便利な設備",
+    "ko": "편의시설",
+    "zh": "便利设施",
+    "ar": "وسائل الراحة"
+   }
+  },
+  {
+   "p": 1,
+   "text": "eldest",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "oldest of the children in a family",
+    "tr": "en büyük",
+    "az": "ən böyük",
+    "de": "der/die Älteste",
+    "es": "el mayor, la mayor",
+    "fr": "l'aîné, l'aînée",
+    "it": "il maggiore, la maggiore",
+    "ru": "старший, старшая",
+    "pl": "najstarszy, najstarsza",
+    "pt": "o mais velho, a mais velha",
+    "ja": "一番上の子",
+    "ko": "맏이, 첫째",
+    "zh": "最年长的, 老大",
+    "ar": "الأكبر"
+   }
+  },
+  {
+   "p": 1,
+   "text": "favourites",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "people liked better than the others",
+    "tr": "en çok sevilenler",
+    "az": "ən çox sevilən uşaqlar",
+    "de": "die Lieblinge",
+    "es": "los preferidos",
+    "fr": "les préférés",
+    "it": "i preferiti",
+    "ru": "любимчики",
+    "pl": "ulubieńcy, faworyci",
+    "pt": "os preferidos",
+    "ja": "お気に入り",
+    "ko": "편애하는 아이",
+    "zh": "宠儿",
+    "ar": "المفضّلون"
+   }
+  },
+  {
+   "p": 1,
+   "text": "engineer",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "a person who designs or builds machines, roads or bridges",
+    "tr": "mühendis",
+    "az": "mühəndis",
+    "de": "der Ingenieur",
+    "es": "el ingeniero",
+    "fr": "l'ingénieur",
+    "it": "l'ingegnere",
+    "ru": "инженер",
+    "pl": "inżynier",
+    "pt": "o engenheiro",
+    "ja": "技師",
+    "ko": "기술자",
+    "zh": "工程师",
+    "ar": "مهندس"
+   }
+  }
+ ]
+}

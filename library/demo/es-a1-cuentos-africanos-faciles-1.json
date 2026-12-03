@@ -1,0 +1,116 @@
+{
+ "book": "es-a1-cuentos-africanos-faciles-1",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 0,
+   "text": "azadón",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "hoe",
+    "tr": "çapa",
+    "az": "çapa",
+    "de": "die Hacke",
+    "es": "herramienta con una pala de metal para trabajar la tierra",
+    "fr": "la houe",
+    "it": "la zappa",
+    "ru": "мотыга",
+    "pl": "motyka",
+    "pt": "a enxada",
+    "ja": "くわ",
+    "ko": "괭이",
+    "zh": "锄头",
+    "ar": "معزقة"
+   }
+  },
+  {
+   "p": 1,
+   "text": "baja",
+   "nth": 1,
+   "level": "A1",
+   "m": {
+    "en": "low",
+    "tr": "alçak",
+    "az": "alçaq",
+    "de": "niedrig",
+    "es": "que tiene poca altura",
+    "fr": "basse",
+    "it": "bassa",
+    "ru": "низкая",
+    "pl": "niska",
+    "pt": "baixa",
+    "ja": "低い",
+    "ko": "낮은",
+    "zh": "矮的",
+    "ar": "منخفضة"
+   }
+  },
+  {
+   "p": 5,
+   "text": "palo",
+   "nth": 1,
+   "level": "A2",
+   "m": {
+    "en": "stick, handle",
+    "tr": "sap, sopa",
+    "az": "sap, çubuq",
+    "de": "der Stock, der Stiel",
+    "es": "trozo largo y delgado de madera",
+    "fr": "le bâton, le manche",
+    "it": "il bastone, il manico",
+    "ru": "палка, черенок",
+    "pl": "kij, trzonek",
+    "pt": "o pau, o cabo",
+    "ja": "棒, 柄",
+    "ko": "막대기, 자루",
+    "zh": "木棍, 柄",
+    "ar": "عصا، مقبض"
+   }
+  },
+  {
+   "p": 6,
+   "text": "marcos",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "door frames",
+    "tr": "kapı kasaları",
+    "az": "qapı çərçivələri",
+    "de": "die Türrahmen",
+    "es": "estructura de madera alrededor de una puerta",
+    "fr": "les cadres de porte",
+    "it": "gli stipiti",
+    "ru": "дверные косяки, рамы",
+    "pl": "futryny",
+    "pt": "os batentes",
+    "ja": "ドアの枠",
+    "ko": "문틀",
+    "zh": "门框",
+    "ar": "إطارات الأبواب"
+   }
+  },
+  {
+   "p": 9,
+   "text": "tenedor",
+   "nth": 1,
+   "level": "A1",
+   "m": {
+    "en": "fork",
+    "tr": "çatal",
+    "az": "çəngəl",
+    "de": "die Gabel",
+    "es": "cubierto con puntas para pinchar la comida",
+    "fr": "la fourchette",
+    "it": "la forchetta",
+    "ru": "вилка",
+    "pl": "widelec",
+    "pt": "o garfo",
+    "ja": "フォーク",
+    "ko": "포크",
+    "zh": "叉子",
+    "ar": "شوكة"
+   }
+  }
+ ]
+}

@@ -1,0 +1,116 @@
+{
+ "book": "pt-a1-historias-africanas-faceis",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 0,
+   "text": "mato",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "the bush, wild countryside",
+    "tr": "çalılık, vahşi doğa",
+    "az": "kol-kos, yabanı təbiət",
+    "de": "der Busch, die Wildnis",
+    "es": "el monte",
+    "fr": "la brousse",
+    "it": "la boscaglia",
+    "ru": "заросли, дикая местность",
+    "pl": "busz, dzika głusza",
+    "pt": "lugar selvagem com muitas plantas e árvores",
+    "ja": "やぶ、野生の茂み",
+    "ko": "덤불, 야생의 숲",
+    "zh": "灌木丛，野外",
+    "ar": "الأحراش"
+   }
+  },
+  {
+   "p": 2,
+   "text": "temer",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "to fear, be afraid",
+    "tr": "korkmak, çekinmek",
+    "az": "qorxmaq",
+    "de": "fürchten",
+    "es": "temer",
+    "fr": "craindre",
+    "it": "temere",
+    "ru": "бояться, опасаться",
+    "pl": "bać się, obawiać się",
+    "pt": "ter medo",
+    "ja": "恐れる",
+    "ko": "두려워하다",
+    "zh": "害怕",
+    "ar": "خاف"
+   }
+  },
+  {
+   "p": 3,
+   "text": "lanças",
+   "nth": 1,
+   "level": "A2",
+   "m": {
+    "en": "spears",
+    "tr": "mızraklar",
+    "az": "nizələr",
+    "de": "die Speere",
+    "es": "las lanzas",
+    "fr": "les lances",
+    "it": "le lance",
+    "ru": "копья",
+    "pl": "włócznie",
+    "pt": "armas compridas com ponta afiada",
+    "ja": "槍",
+    "ko": "창",
+    "zh": "长矛",
+    "ar": "الرماح"
+   }
+  },
+  {
+   "p": 4,
+   "text": "sonhou",
+   "nth": 1,
+   "level": "A2",
+   "m": {
+    "en": "to dream",
+    "tr": "rüya görmek",
+    "az": "yuxu görmək",
+    "de": "träumen",
+    "es": "soñar",
+    "fr": "rêver",
+    "it": "sognare",
+    "ru": "видеть во сне",
+    "pl": "śnić",
+    "pt": "ver imagens e histórias ao dormir",
+    "ja": "夢を見る",
+    "ko": "꿈꾸다",
+    "zh": "做梦",
+    "ar": "حلم"
+   }
+  },
+  {
+   "p": 5,
+   "text": "fugiu",
+   "nth": 1,
+   "level": "A2",
+   "m": {
+    "en": "to run away, flee",
+    "tr": "kaçmak",
+    "az": "qaçmaq",
+    "de": "fliehen",
+    "es": "huir",
+    "fr": "fuir",
+    "it": "fuggire",
+    "ru": "убежать",
+    "pl": "uciec",
+    "pt": "correr para longe por medo",
+    "ja": "逃げる",
+    "ko": "도망치다",
+    "zh": "逃跑",
+    "ar": "هرب"
+   }
+  }
+ ]
+}

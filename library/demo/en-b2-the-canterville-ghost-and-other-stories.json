@@ -1,0 +1,116 @@
+{
+ "book": "en-b2-the-canterville-ghost-and-other-stories",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 0,
+   "text": "reception",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "a formal party to welcome guests",
+    "tr": "resepsiyon",
+    "az": "rəsmi qəbul",
+    "de": "der Empfang",
+    "es": "la recepción",
+    "fr": "la réception",
+    "it": "il ricevimento",
+    "ru": "приём",
+    "pl": "przyjęcie",
+    "pt": "a recepção",
+    "ja": "歓迎会",
+    "ko": "리셉션, 환영회",
+    "zh": "招待会",
+    "ar": "حفل استقبال"
+   }
+  },
+  {
+   "p": 0,
+   "text": "immoderately",
+   "nth": 1,
+   "level": "C2",
+   "m": {
+    "en": "too much, without control",
+    "tr": "aşırı derecede, ölçüsüzce",
+    "az": "həddindən artıq",
+    "de": "maßlos, übermäßig",
+    "es": "inmoderadamente, en exceso",
+    "fr": "à l'excès",
+    "it": "smodatamente, eccessivamente",
+    "ru": "чрезмерно, неумеренно",
+    "pl": "nadmiernie",
+    "pt": "imoderadamente, demais",
+    "ja": "度を越して",
+    "ko": "지나치게",
+    "zh": "过度地",
+    "ar": "بإفراط"
+   }
+  },
+  {
+   "p": 0,
+   "text": "medley",
+   "nth": 1,
+   "level": "C2",
+   "m": {
+    "en": "a mixture of different people or things",
+    "tr": "karışım, karmaşa",
+    "az": "qarışıq",
+    "de": "die bunte Mischung",
+    "es": "la mezcla, la mezcolanza",
+    "fr": "le mélange",
+    "it": "il miscuglio",
+    "ru": "смесь, пёстрая компания",
+    "pl": "mieszanina, zbieranina",
+    "pt": "a mistura",
+    "ja": "寄せ集め",
+    "ko": "잡다한 혼합",
+    "zh": "大杂烩, 混杂",
+    "ar": "مزيج"
+   }
+  },
+  {
+   "p": 0,
+   "text": "affably",
+   "nth": 1,
+   "level": "C2",
+   "m": {
+    "en": "in a friendly, easy and pleasant way",
+    "tr": "güler yüzle, nazikçe",
+    "az": "mehribanlıqla, xoş üzlə",
+    "de": "leutselig, freundlich",
+    "es": "afablemente",
+    "fr": "affablement, aimablement",
+    "it": "affabilmente, cordialmente",
+    "ru": "приветливо, любезно",
+    "pl": "uprzejmie, życzliwie",
+    "pt": "afavelmente, cordialmente",
+    "ja": "愛想よく",
+    "ko": "상냥하게",
+    "zh": "和蔼地",
+    "ar": "بلطف"
+   }
+  },
+  {
+   "p": 0,
+   "text": "crammed",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "filled so full that nothing more fits",
+    "tr": "tıka basa dolu",
+    "az": "ağzına qədər dolu",
+    "de": "vollgestopft",
+    "es": "repleto, atestado",
+    "fr": "bondé, plein à craquer",
+    "it": "stipato, pieno zeppo",
+    "ru": "битком набитый",
+    "pl": "wypchany, zapchany",
+    "pt": "lotado, abarrotado",
+    "ja": "ぎっしり詰まった",
+    "ko": "꽉 찬",
+    "zh": "挤满的",
+    "ar": "مكتظ"
+   }
+  }
+ ]
+}

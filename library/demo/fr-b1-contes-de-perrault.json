@@ -1,0 +1,116 @@
+{
+ "book": "fr-b1-contes-de-perrault",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 1,
+   "text": "carrosses",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "coaches, carriages",
+    "tr": "saray arabası",
+    "az": "karet",
+    "de": "die Kutsche",
+    "es": "la carroza",
+    "fr": "grandes voitures de luxe tirées par des chevaux",
+    "it": "la carrozza",
+    "ru": "карета",
+    "pl": "kareta",
+    "pt": "a carruagem",
+    "ja": "馬車",
+    "ko": "마차",
+    "zh": "马车",
+    "ar": "عربة فاخرة"
+   }
+  },
+  {
+   "p": 1,
+   "text": "laid",
+   "nth": 1,
+   "level": "A2",
+   "m": {
+    "en": "ugly",
+    "tr": "çirkin",
+    "az": "çirkin",
+    "de": "hässlich",
+    "es": "feo",
+    "fr": "pas beau, désagréable à regarder",
+    "it": "brutto",
+    "ru": "уродливый",
+    "pl": "brzydki",
+    "pt": "feio",
+    "ja": "醜い",
+    "ko": "못생긴",
+    "zh": "丑陋的",
+    "ar": "قبيح"
+   }
+  },
+  {
+   "p": 2,
+   "text": "qualité",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "high rank, nobility",
+    "tr": "yüksek zümre, soyluluk",
+    "az": "zadəgan təbəqə",
+    "de": "der hohe Stand",
+    "es": "la nobleza, el rango",
+    "fr": "importance sociale, noblesse (vieux)",
+    "it": "il rango, la nobiltà",
+    "ru": "знатность",
+    "pl": "szlachetne pochodzenie",
+    "pt": "a nobreza",
+    "ja": "高い身分",
+    "ko": "높은 신분",
+    "zh": "高贵的身份",
+    "ar": "علوّ المقام"
+   }
+  },
+  {
+   "p": 2,
+   "text": "résoudre",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "bring oneself to, decide",
+    "tr": "kendini razı etmek",
+    "az": "razılaşmaq, qərar vermək",
+    "de": "sich entschließen",
+    "es": "decidirse",
+    "fr": "se décider à faire quelque chose de difficile",
+    "it": "risolversi, decidersi",
+    "ru": "решиться",
+    "pl": "zdecydować się",
+    "pt": "decidir-se, resignar-se",
+    "ja": "決心する",
+    "ko": "마음먹다",
+    "zh": "下决心",
+    "ar": "يُقدم على"
+   }
+  },
+  {
+   "p": 2,
+   "text": "dégoûtait",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "disgust, repel",
+    "tr": "tiksindirmek",
+    "az": "iyrəndirmək",
+    "de": "anekeln",
+    "es": "repugnar",
+    "fr": "faire ressentir un fort rejet, une répulsion",
+    "it": "disgustare",
+    "ru": "вызывать отвращение",
+    "pl": "napawać wstrętem",
+    "pt": "causar nojo",
+    "ja": "嫌悪感を与える",
+    "ko": "역겹게 하다",
+    "zh": "使厌恶",
+    "ar": "ينفّر"
+   }
+  }
+ ]
+}

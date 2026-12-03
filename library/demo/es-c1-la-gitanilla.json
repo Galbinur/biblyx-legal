@@ -1,0 +1,116 @@
+{
+ "book": "es-c1-la-gitanilla",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 0,
+   "text": "corrientes y molientes",
+   "nth": 1,
+   "level": "C2",
+   "m": {
+    "en": "ordinary, plain",
+    "tr": "sıradan, bildiğimiz",
+    "az": "adi, sadə",
+    "de": "ganz gewöhnlich",
+    "es": "muy corrientes, sin nada especial (expresión antigua)",
+    "fr": "ordinaire, tout simple",
+    "it": "ordinario, semplice",
+    "ru": "самый обычный",
+    "pl": "zwyczajny, pospolity",
+    "pt": "comum, simples",
+    "ja": "ごく普通の",
+    "ko": "평범한",
+    "zh": "普普通通的",
+    "ar": "عاديّ تمامًا"
+   }
+  },
+  {
+   "p": 0,
+   "text": "jubilada",
+   "nth": 1,
+   "level": "C2",
+   "m": {
+    "en": "expert, veteran",
+    "tr": "usta, kıdemli",
+    "az": "mahir, təcrübəli",
+    "de": "erfahren, Veteranin",
+    "es": "experta, que ya domina un oficio (antiguo)",
+    "fr": "experte, chevronnée",
+    "it": "esperta, veterana",
+    "ru": "опытная, умудрённая",
+    "pl": "doświadczona, biegła",
+    "pt": "experiente, veterana",
+    "ja": "熟練した、ベテランの",
+    "ko": "노련한",
+    "zh": "老练的",
+    "ar": "خبيرة، متمرسة"
+   }
+  },
+  {
+   "p": 0,
+   "text": "discreta",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "clever, sensible",
+    "tr": "akıllı, anlayışlı",
+    "az": "ağıllı, tərbiyəli",
+    "de": "klug, verständig",
+    "es": "inteligente y de buen juicio",
+    "fr": "avisée, sensée",
+    "it": "saggia, assennata",
+    "ru": "разумная, умная",
+    "pl": "mądra, rozsądna",
+    "pt": "inteligente, sensata",
+    "ja": "賢い、分別のある",
+    "ko": "슬기로운, 분별 있는",
+    "zh": "聪慧的，明智的",
+    "ar": "رزينة، حكيمة"
+   }
+  },
+  {
+   "p": 0,
+   "text": "deslustrar",
+   "nth": 1,
+   "level": "C2",
+   "m": {
+    "en": "tarnish, dull",
+    "tr": "matlaştırmak, bozmak",
+    "az": "solğunlaşdırmaq, korlamaq",
+    "de": "trüben, beeinträchtigen",
+    "es": "quitar el brillo o la belleza",
+    "fr": "ternir, flétrir",
+    "it": "offuscare, sciupare",
+    "ru": "портить, тускнить",
+    "pl": "zmatowić, zniszczyć",
+    "pt": "embaçar, manchar",
+    "ja": "くすませる、損なう",
+    "ko": "빛을 바래게 하다",
+    "zh": "使失去光泽",
+    "ar": "يُفقد البريق"
+   }
+  },
+  {
+   "p": 0,
+   "text": "taimada",
+   "nth": 1,
+   "level": "C2",
+   "m": {
+    "en": "sly, crafty",
+    "tr": "kurnaz, sinsi",
+    "az": "hiyləgər",
+    "de": "gerissen, verschlagen",
+    "es": "astuta y calculadora",
+    "fr": "rusée, sournoise",
+    "it": "scaltra, furba",
+    "ru": "хитрая",
+    "pl": "przebiegła",
+    "pt": "astuta, matreira",
+    "ja": "ずる賢い",
+    "ko": "교활한",
+    "zh": "狡黠的",
+    "ar": "ماكرة"
+   }
+  }
+ ]
+}

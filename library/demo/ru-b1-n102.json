@@ -1,0 +1,116 @@
+{
+ "book": "ru-b1-n102",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 0,
+   "text": "Юмористический",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "humorous, funny",
+    "tr": "mizahi",
+    "az": "yumoristik",
+    "de": "humoristisch",
+    "es": "humorístico",
+    "fr": "humoristique",
+    "it": "umoristico",
+    "ru": "весёлый, смешной (о произведении)",
+    "pl": "humorystyczny",
+    "pt": "humorístico",
+    "ja": "ユーモラスな",
+    "ko": "유머러스한",
+    "zh": "幽默的",
+    "ar": "فكاهي"
+   }
+  },
+  {
+   "p": 1,
+   "text": "Сборник",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "collection, anthology",
+    "tr": "derleme",
+    "az": "toplu",
+    "de": "der Sammelband",
+    "es": "la antología",
+    "fr": "le recueil",
+    "it": "la raccolta",
+    "ru": "книга, где собраны разные произведения",
+    "pl": "zbiór, antologia",
+    "pt": "a coletânea",
+    "ja": "作品集",
+    "ko": "모음집",
+    "zh": "文集",
+    "ar": "مجموعة"
+   }
+  },
+  {
+   "p": 2,
+   "text": "собрание сочинений",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "collected works",
+    "tr": "toplu eserler",
+    "az": "külliyyat",
+    "de": "gesammelte Werke",
+    "es": "obras completas",
+    "fr": "œuvres complètes",
+    "it": "opere complete",
+    "ru": "все произведения автора в одном издании",
+    "pl": "dzieła zebrane",
+    "pt": "obras completas",
+    "ja": "全集",
+    "ko": "전집",
+    "zh": "全集",
+    "ar": "الأعمال الكاملة"
+   }
+  },
+  {
+   "p": 3,
+   "text": "дореформенной",
+   "nth": 1,
+   "level": "C2",
+   "m": {
+    "en": "pre-reform (old spelling)",
+    "tr": "reform öncesi (eski yazım)",
+    "az": "islahatdan əvvəlki (köhnə orfoqrafiya)",
+    "de": "vorreformiert (alte Schreibung)",
+    "es": "previo a la reforma ortográfica",
+    "fr": "d'avant la réforme (orthographe)",
+    "it": "prima della riforma ortografica",
+    "ru": "существовавшей до реформы 1918 года",
+    "pl": "przedreformowy (dawna pisownia)",
+    "pt": "anterior à reforma ortográfica",
+    "ja": "改革前の（旧綴り）",
+    "ko": "개혁 이전의 (옛 철자)",
+    "zh": "改革前的（旧拼写）",
+    "ar": "ما قبل الإصلاح (إملاء قديم)"
+   }
+  },
+  {
+   "p": 5,
+   "text": "ударениями",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "stress marks, accents",
+    "tr": "vurgu işaretleri",
+    "az": "vurğu işarələri",
+    "de": "die Betonungszeichen",
+    "es": "los acentos",
+    "fr": "les accents toniques",
+    "it": "gli accenti",
+    "ru": "знаки над буквами, показывающие ударный слог",
+    "pl": "znaki akcentu",
+    "pt": "os acentos",
+    "ja": "アクセント記号",
+    "ko": "강세 표시",
+    "zh": "重音符号",
+    "ar": "علامات النبر"
+   }
+  }
+ ]
+}

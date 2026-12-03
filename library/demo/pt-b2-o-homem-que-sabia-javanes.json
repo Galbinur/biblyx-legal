@@ -1,0 +1,116 @@
+{
+ "book": "pt-b2-o-homem-que-sabia-javanes",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 0,
+   "text": "confeitaria",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "pastry shop, café",
+    "tr": "pastane",
+    "az": "qənnadı mağazası, kafe",
+    "de": "die Konditorei",
+    "es": "la confitería",
+    "fr": "la pâtisserie",
+    "it": "la pasticceria",
+    "ru": "кондитерская",
+    "pl": "cukiernia",
+    "pt": "loja onde se vendem doces e bolos",
+    "ja": "菓子店",
+    "ko": "제과점",
+    "zh": "糕点店",
+    "ar": "محل حلويات"
+   }
+  },
+  {
+   "p": 1,
+   "text": "afluíam",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "to flock, come in numbers",
+    "tr": "akın etmek",
+    "az": "axın etmək",
+    "de": "zuströmen",
+    "es": "acudir en masa",
+    "fr": "affluer",
+    "it": "affluire",
+    "ru": "стекаться",
+    "pl": "napływać tłumnie",
+    "pt": "chegar em grande número",
+    "ja": "押し寄せる",
+    "ko": "몰려들다",
+    "zh": "蜂拥而至",
+    "ar": "توافد"
+   }
+  },
+  {
+   "p": 2,
+   "text": "embevecido",
+   "nth": 1,
+   "level": "C2",
+   "m": {
+    "en": "entranced, absorbed",
+    "tr": "büyülenmiş, dalmış",
+    "az": "heyran, məftun",
+    "de": "gebannt, hingerissen",
+    "es": "embelesado",
+    "fr": "captivé, ravi",
+    "it": "incantato",
+    "ru": "заворожённый",
+    "pl": "zachwycony, urzeczony",
+    "pt": "tão encantado que não se mexe nem fala",
+    "ja": "うっとりした",
+    "ko": "넋을 잃은",
+    "zh": "入迷的",
+    "ar": "مفتون"
+   }
+  },
+  {
+   "p": 4,
+   "text": "aborrece",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "to bore, tire out",
+    "tr": "sıkmak, bunaltmak",
+    "az": "bezdirmək",
+    "de": "langweilen",
+    "es": "aburrir",
+    "fr": "ennuyer",
+    "it": "annoiare",
+    "ru": "надоедать, наскучить",
+    "pl": "nudzić",
+    "pt": "cansar, entediar",
+    "ja": "うんざりさせる",
+    "ko": "지루하게 하다",
+    "zh": "使厌烦",
+    "ar": "أضجر"
+   }
+  },
+  {
+   "p": 4,
+   "text": "agüentado",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "to endure, put up with",
+    "tr": "katlanmak, dayanmak",
+    "az": "dözmək",
+    "de": "aushalten",
+    "es": "aguantar",
+    "fr": "supporter",
+    "it": "sopportare",
+    "ru": "выдерживать, терпеть",
+    "pl": "znosić, wytrzymać",
+    "pt": "suportado, resistido (grafia antiga)",
+    "ja": "耐える",
+    "ko": "견디다",
+    "zh": "忍受",
+    "ar": "تحمّل"
+   }
+  }
+ ]
+}

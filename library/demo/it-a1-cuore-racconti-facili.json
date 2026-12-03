@@ -1,0 +1,116 @@
+{
+ "book": "it-a1-cuore-racconti-facili",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 0,
+   "text": "coraggioso",
+   "nth": 1,
+   "level": "A2",
+   "m": {
+    "en": "brave",
+    "tr": "cesur",
+    "az": "cəsarətli",
+    "de": "mutig",
+    "es": "valiente",
+    "fr": "courageux",
+    "it": "che non ha paura del pericolo",
+    "ru": "храбрый",
+    "pl": "odważny",
+    "pt": "corajoso",
+    "ja": "勇敢な",
+    "ko": "용감한",
+    "zh": "勇敢的",
+    "ar": "شجاع"
+   }
+  },
+  {
+   "p": 1,
+   "text": "nave",
+   "nth": 1,
+   "level": "A2",
+   "m": {
+    "en": "ship",
+    "tr": "gemi",
+    "az": "gəmi",
+    "de": "das Schiff",
+    "es": "el barco",
+    "fr": "le bateau, le navire",
+    "it": "un grande mezzo per viaggiare sul mare",
+    "ru": "корабль",
+    "pl": "statek",
+    "pt": "o navio",
+    "ja": "船",
+    "ko": "배",
+    "zh": "船",
+    "ar": "سفينة"
+   }
+  },
+  {
+   "p": 2,
+   "text": "rotti",
+   "nth": 1,
+   "level": "A2",
+   "m": {
+    "en": "torn, broken",
+    "tr": "yırtık, kırık",
+    "az": "cırıq, sınıq",
+    "de": "kaputt, zerrissen",
+    "es": "rotos, estropeados",
+    "fr": "déchirés, cassés",
+    "it": "non più interi, che non funzionano",
+    "ru": "рваный, сломанный",
+    "pl": "podarte, zniszczone",
+    "pt": "rasgados, quebrados",
+    "ja": "破れた、壊れた",
+    "ko": "찢어진, 낡은",
+    "zh": "破的，破烂的",
+    "ar": "ممزق، مكسور"
+   }
+  },
+  {
+   "p": 3,
+   "text": "venduto",
+   "nth": 1,
+   "level": "A2",
+   "m": {
+    "en": "to sell",
+    "tr": "satmak",
+    "az": "satmaq",
+    "de": "verkaufen",
+    "es": "vender",
+    "fr": "vendre",
+    "it": "dato a qualcuno in cambio di soldi",
+    "ru": "продать",
+    "pl": "sprzedać",
+    "pt": "vender",
+    "ja": "売る",
+    "ko": "팔다",
+    "zh": "卖",
+    "ar": "باع"
+   }
+  },
+  {
+   "p": 5,
+   "text": "picchia",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "to beat, hit",
+    "tr": "dövmek",
+    "az": "döymək",
+    "de": "schlagen, verprügeln",
+    "es": "pegar, golpear",
+    "fr": "battre, frapper",
+    "it": "colpisce forte una persona con le mani o con un oggetto",
+    "ru": "бить, избивать",
+    "pl": "bić",
+    "pt": "bater, espancar",
+    "ja": "殴る",
+    "ko": "때리다",
+    "zh": "打，殴打",
+    "ar": "يضرب"
+   }
+  }
+ ]
+}

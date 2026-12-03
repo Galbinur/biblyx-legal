@@ -1,0 +1,116 @@
+{
+ "book": "fr-b2-la-mare-au-diable",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 0,
+   "text": "champêtres",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "rural, pastoral",
+    "tr": "kırsal",
+    "az": "kənd həyatına aid",
+    "de": "ländlich",
+    "es": "campestre, rural",
+    "fr": "qui est de la campagne, de la vie à la campagne",
+    "it": "campestre",
+    "ru": "сельский, пасторальный",
+    "pl": "wiejski, sielski",
+    "pt": "campestre, rural",
+    "ja": "田園の",
+    "ko": "전원의",
+    "zh": "田园的",
+    "ar": "ريفية"
+   }
+  },
+  {
+   "p": 0,
+   "text": "maniérées",
+   "nth": 1,
+   "level": "C2",
+   "m": {
+    "en": "affected, mannered",
+    "tr": "yapmacık, özentili",
+    "az": "süni, qeyri-təbii",
+    "de": "geziert",
+    "es": "amanerado, afectado",
+    "fr": "pas naturelles, trop recherchées dans la manière",
+    "it": "manierato",
+    "ru": "манерный",
+    "pl": "afektowany, wymuszony",
+    "pt": "afetado, maneirista",
+    "ja": "気取った",
+    "ko": "가식적인",
+    "zh": "矫揉造作的",
+    "ar": "متكلّفة"
+   }
+  },
+  {
+   "p": 0,
+   "text": "pente",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "inclination, natural bent",
+    "tr": "eğilim, yönelim",
+    "az": "meyl, istiqamət",
+    "de": "der Hang, die Neigung",
+    "es": "la inclinación, la tendencia",
+    "fr": "la direction vers laquelle on va naturellement",
+    "it": "l'inclinazione, la tendenza",
+    "ru": "склонность",
+    "pl": "skłonność, tendencja",
+    "pt": "a inclinação, a tendência",
+    "ja": "傾向、成り行き",
+    "ko": "경향",
+    "zh": "倾向",
+    "ar": "ميل"
+   }
+  },
+  {
+   "p": 0,
+   "text": "feuilletons",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "newspaper serials, columns",
+    "tr": "gazete tefrikaları",
+    "az": "qəzet felyetonları",
+    "de": "das Feuilleton",
+    "es": "el folletín",
+    "fr": "des articles ou romans publiés par parties dans un journal",
+    "it": "il feuilleton, la appendice",
+    "ru": "фельетон",
+    "pl": "felieton",
+    "pt": "o folhetim",
+    "ja": "新聞の連載記事",
+    "ko": "신문 연재물",
+    "zh": "报刊连载文章",
+    "ar": "مقالات صحفية مسلسلة"
+   }
+  },
+  {
+   "p": 0,
+   "text": "semailles",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "sowing, seedtime",
+    "tr": "ekim zamanı",
+    "az": "əkin vaxtı",
+    "de": "die Aussaat",
+    "es": "la siembra",
+    "fr": "le moment ou le travail de mettre les graines dans la terre",
+    "it": "la semina",
+    "ru": "посевная",
+    "pl": "siew",
+    "pt": "a semeadura",
+    "ja": "種まき",
+    "ko": "파종",
+    "zh": "播种",
+    "ar": "البذار"
+   }
+  }
+ ]
+}

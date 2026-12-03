@@ -1,0 +1,116 @@
+{
+ "book": "de-a1-afrikanische-geschichten-leicht-1",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 0,
+   "text": "Hacke",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "hoe",
+    "tr": "çapa",
+    "az": "kətmən",
+    "de": "ein Werkzeug mit langem Stiel zum Graben im Garten",
+    "es": "la azada",
+    "fr": "la houe",
+    "it": "la zappa",
+    "ru": "мотыга",
+    "pl": "motyka",
+    "pt": "a enxada",
+    "ja": "くわ",
+    "ko": "괭이",
+    "zh": "锄头",
+    "ar": "معزقة، معول"
+   }
+  },
+  {
+   "p": 1,
+   "text": "Türrahmen",
+   "nth": 1,
+   "level": "A2",
+   "m": {
+    "en": "door frame",
+    "tr": "kapı çerçevesi",
+    "az": "qapı çərçivəsi",
+    "de": "das Holz um eine Tür, durch das man geht",
+    "es": "el marco de la puerta",
+    "fr": "le chambranle",
+    "it": "lo stipite",
+    "ru": "дверная рама",
+    "pl": "framuga drzwi",
+    "pt": "o batente da porta",
+    "ja": "ドア枠",
+    "ko": "문틀",
+    "zh": "门框",
+    "ar": "إطار الباب"
+   }
+  },
+  {
+   "p": 5,
+   "text": "bastelte",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "to make by hand",
+    "tr": "elle yapmak",
+    "az": "əllə düzəltmək",
+    "de": "baute selbst etwas mit den Händen",
+    "es": "fabricar a mano",
+    "fr": "bricoler",
+    "it": "costruire a mano",
+    "ru": "смастерить",
+    "pl": "majsterkować, zrobić",
+    "pt": "fazer à mão",
+    "ja": "手作りする",
+    "ko": "손수 만들다",
+    "zh": "动手做",
+    "ar": "صنع بيده"
+   }
+  },
+  {
+   "p": 9,
+   "text": "Gabel",
+   "nth": 1,
+   "level": "A1",
+   "m": {
+    "en": "fork",
+    "tr": "çatal",
+    "az": "çəngəl",
+    "de": "Besteck mit Zacken zum Essen",
+    "es": "el tenedor",
+    "fr": "la fourchette",
+    "it": "la forchetta",
+    "ru": "вилка",
+    "pl": "widelec",
+    "pt": "o garfo",
+    "ja": "フォーク",
+    "ko": "포크",
+    "zh": "叉子",
+    "ar": "الشوكة"
+   }
+  },
+  {
+   "p": 10,
+   "text": "verließ",
+   "nth": 1,
+   "level": "A2",
+   "m": {
+    "en": "to leave",
+    "tr": "terk etmek",
+    "az": "tərk etmək",
+    "de": "ging weg von einem Ort",
+    "es": "abandonar, dejar",
+    "fr": "quitter",
+    "it": "lasciare",
+    "ru": "покинуть",
+    "pl": "opuścić",
+    "pt": "deixar, abandonar",
+    "ja": "去る、離れる",
+    "ko": "떠나다",
+    "zh": "离开",
+    "ar": "ترك"
+   }
+  }
+ ]
+}

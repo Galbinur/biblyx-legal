@@ -1,0 +1,116 @@
+{
+ "book": "de-a1-grimms-marchen-ganz-leicht",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 0,
+   "text": "Wünschen",
+   "nth": 1,
+   "level": "A2",
+   "m": {
+    "en": "wishing",
+    "tr": "dilek tutmak",
+    "az": "arzu etmək",
+    "de": "etwas sehr gern haben wollen und darauf hoffen",
+    "es": "desear",
+    "fr": "souhaiter",
+    "it": "desiderare",
+    "ru": "желать",
+    "pl": "życzyć sobie",
+    "pt": "desejar",
+    "ja": "願うこと",
+    "ko": "소원 빌기",
+    "zh": "许愿",
+    "ar": "التمني"
+   }
+  },
+  {
+   "p": 1,
+   "text": "Brunnen",
+   "nth": 1,
+   "level": "A2",
+   "m": {
+    "en": "well",
+    "tr": "kuyu",
+    "az": "quyu",
+    "de": "ein tiefes Loch in der Erde mit Wasser",
+    "es": "el pozo",
+    "fr": "le puits",
+    "it": "il pozzo",
+    "ru": "колодец",
+    "pl": "studnia",
+    "pt": "o poço",
+    "ja": "井戸",
+    "ko": "우물",
+    "zh": "井",
+    "ar": "البئر"
+   }
+  },
+  {
+   "p": 2,
+   "text": "Kugel",
+   "nth": 1,
+   "level": "A2",
+   "m": {
+    "en": "ball, sphere",
+    "tr": "top",
+    "az": "top",
+    "de": "ein runder Gegenstand wie ein Ball",
+    "es": "la bola",
+    "fr": "la boule",
+    "it": "la palla",
+    "ru": "шар",
+    "pl": "kula",
+    "pt": "a bola",
+    "ja": "玉、まり",
+    "ko": "공",
+    "zh": "球",
+    "ar": "الكرة"
+   }
+  },
+  {
+   "p": 4,
+   "text": "weinen",
+   "nth": 1,
+   "level": "A2",
+   "m": {
+    "en": "to cry",
+    "tr": "ağlamak",
+    "az": "ağlamaq",
+    "de": "Wasser aus den Augen laufen lassen, weil man traurig ist",
+    "es": "llorar",
+    "fr": "pleurer",
+    "it": "piangere",
+    "ru": "плакать",
+    "pl": "płakać",
+    "pt": "chorar",
+    "ja": "泣く",
+    "ko": "울다",
+    "zh": "哭",
+    "ar": "بكى"
+   }
+  },
+  {
+   "p": 6,
+   "text": "hässlichen",
+   "nth": 1,
+   "level": "A2",
+   "m": {
+    "en": "ugly",
+    "tr": "çirkin",
+    "az": "eybəcər",
+    "de": "nicht schön, schlecht anzusehen",
+    "es": "feo",
+    "fr": "laid",
+    "it": "brutto",
+    "ru": "уродливый",
+    "pl": "brzydki",
+    "pt": "feio",
+    "ja": "醜い",
+    "ko": "못생긴",
+    "zh": "丑陋的",
+    "ar": "قبيح"
+   }
+  }
+ ]
+}

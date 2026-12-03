@@ -1,0 +1,116 @@
+{
+ "book": "it-a2-racconti-africani-2",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 0,
+   "text": "prendersi cura",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "to take care of",
+    "tr": "bakmak, ilgilenmek",
+    "az": "baxmaq, qayğısına qalmaq",
+    "de": "sich kümmern um",
+    "es": "cuidar de",
+    "fr": "s'occuper de",
+    "it": "occuparsi di una persona e aiutarla",
+    "ru": "заботиться",
+    "pl": "opiekować się",
+    "pt": "cuidar de",
+    "ja": "世話をする",
+    "ko": "돌보다",
+    "zh": "照顾",
+    "ar": "يعتني بـ"
+   }
+  },
+  {
+   "p": 0,
+   "text": "cucinavano",
+   "nth": 1,
+   "level": "A2",
+   "m": {
+    "en": "to cook",
+    "tr": "yemek pişirmek",
+    "az": "yemək bişirmək",
+    "de": "kochen",
+    "es": "cocinar",
+    "fr": "cuisiner",
+    "it": "preparare il cibo",
+    "ru": "готовить",
+    "pl": "gotować",
+    "pt": "cozinhar",
+    "ja": "料理する",
+    "ko": "요리하다",
+    "zh": "做饭",
+    "ar": "يطبخ"
+   }
+  },
+  {
+   "p": 0,
+   "text": "compiti",
+   "nth": 1,
+   "level": "A2",
+   "m": {
+    "en": "homework",
+    "tr": "ev ödevi",
+    "az": "ev tapşırığı",
+    "de": "die Hausaufgaben",
+    "es": "los deberes",
+    "fr": "les devoirs",
+    "it": "lavoro di scuola da fare a casa",
+    "ru": "домашнее задание",
+    "pl": "praca domowa",
+    "pt": "o dever de casa",
+    "ja": "宿題",
+    "ko": "숙제",
+    "zh": "作业",
+    "ar": "الواجبات المدرسية"
+   }
+  },
+  {
+   "p": 1,
+   "text": "immobile",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "motionless, still",
+    "tr": "kıpırdamadan",
+    "az": "tərpənmədən",
+    "de": "regungslos",
+    "es": "inmóvil",
+    "fr": "immobile",
+    "it": "che non si muove",
+    "ru": "неподвижно",
+    "pl": "nieruchomo",
+    "pt": "imóvel, paralisada",
+    "ja": "じっとして動かない",
+    "ko": "꼼짝 않는",
+    "zh": "一动不动",
+    "ar": "جامدة، بلا حراك"
+   }
+  },
+  {
+   "p": 1,
+   "text": "presentarti",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "to introduce",
+    "tr": "tanıştırmak",
+    "az": "təqdim etmək, tanış etmək",
+    "de": "vorstellen",
+    "es": "presentar",
+    "fr": "présenter",
+    "it": "far conoscere una persona a un'altra",
+    "ru": "представить, познакомить",
+    "pl": "przedstawić",
+    "pt": "apresentar",
+    "ja": "紹介する",
+    "ko": "소개하다",
+    "zh": "介绍",
+    "ar": "يقدّم، يعرّف"
+   }
+  }
+ ]
+}

@@ -1,0 +1,116 @@
+{
+ "book": "fr-b2-boule-de-suif",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 0,
+   "text": "lambeaux",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "shreds, remnants",
+    "tr": "paçavra, kalıntı",
+    "az": "qalıq, parçalar",
+    "de": "die Fetzen, die Überreste",
+    "es": "los jirones, los restos",
+    "fr": "morceaux déchirés; ici, restes d'une armée",
+    "it": "i brandelli",
+    "ru": "клочья, остатки",
+    "pl": "strzępy, resztki",
+    "pt": "os farrapos, os restos",
+    "ja": "ぼろぼろの残り",
+    "ko": "조각, 잔해",
+    "zh": "残部，碎片",
+    "ar": "فلول، بقايا"
+   }
+  },
+  {
+   "p": 0,
+   "text": "hordes",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "horde, mob",
+    "tr": "başıboş kalabalık",
+    "az": "başıpozuq dəstə",
+    "de": "die Horde",
+    "es": "la horda",
+    "fr": "une grande troupe désordonnée de gens",
+    "it": "l'orda",
+    "ru": "орда",
+    "pl": "horda",
+    "pt": "a horda",
+    "ja": "群れ、集団",
+    "ko": "무리",
+    "zh": "乌合之众",
+    "ar": "جماعات فوضوية"
+   }
+  },
+  {
+   "p": 0,
+   "text": "guenilles",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "rags",
+    "tr": "paçavralar",
+    "az": "cırıq-sökük paltar",
+    "de": "die Lumpen",
+    "es": "los harapos",
+    "fr": "de vieux vêtements très déchirés et sales",
+    "it": "gli stracci",
+    "ru": "лохмотья",
+    "pl": "łachmany",
+    "pt": "os trapos, os farrapos",
+    "ja": "ぼろ服",
+    "ko": "누더기",
+    "zh": "破衣烂衫",
+    "ar": "أسمال"
+   }
+  },
+  {
+   "p": 0,
+   "text": "éreintés",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "exhausted, worn out",
+    "tr": "bitkin, perişan",
+    "az": "taqətdən düşmüş",
+    "de": "erschöpft",
+    "es": "agotados",
+    "fr": "très, très fatigués",
+    "it": "sfiniti",
+    "ru": "измотанные",
+    "pl": "wykończeni",
+    "pt": "exaustos",
+    "ja": "へとへとの",
+    "ko": "녹초가 된",
+    "zh": "筋疲力尽的",
+    "ar": "منهكون"
+   }
+  },
+  {
+   "p": 0,
+   "text": "rentiers",
+   "nth": 1,
+   "level": "C2",
+   "m": {
+    "en": "people living on private income",
+    "tr": "faiz geliriyle yaşayanlar",
+    "az": "gəlirlə yaşayan adamlar",
+    "de": "der Rentier",
+    "es": "el rentista",
+    "fr": "des gens qui vivent de l'argent placé, sans travailler",
+    "it": "il benestante, il rentier",
+    "ru": "рантье",
+    "pl": "rentier",
+    "pt": "o rentista",
+    "ja": "金利生活者",
+    "ko": "이자 생활자",
+    "zh": "靠利息生活的人",
+    "ar": "أصحاب الدخل من الاستثمار"
+   }
+  }
+ ]
+}

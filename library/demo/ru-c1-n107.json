@@ -1,0 +1,116 @@
+{
+ "book": "ru-c1-n107",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 0,
+   "text": "всуе",
+   "nth": 1,
+   "level": "C2",
+   "m": {
+    "en": "in vain, disrespectfully (old)",
+    "tr": "boş yere, saygısızca (eski)",
+    "az": "boş yerə, hörmətsizcəsinə (köhnə)",
+    "de": "vergeblich, unnütz (veraltet)",
+    "es": "en vano (antiguo)",
+    "fr": "en vain (vieilli)",
+    "it": "invano (antico)",
+    "ru": "напрасно, без должного уважения (устар.)",
+    "pl": "na próżno (daw.)",
+    "pt": "em vão (antigo)",
+    "ja": "むやみに（古）",
+    "ko": "함부로 (옛말)",
+    "zh": "徒然，妄自（旧）",
+    "ar": "عبثًا (قديم)"
+   }
+  },
+  {
+   "p": 0,
+   "text": "рябоват",
+   "nth": 1,
+   "level": "C2",
+   "m": {
+    "en": "slightly pockmarked",
+    "tr": "çiçek bozuğu izli",
+    "az": "çiçək izli",
+    "de": "etwas pockennarbig",
+    "es": "algo picado de viruelas",
+    "fr": "un peu marqué de variole",
+    "it": "un po' butterato",
+    "ru": "с лёгкими следами оспы на лице",
+    "pl": "lekko ospowaty",
+    "pt": "meio marcado de varíola",
+    "ja": "あばた気味の",
+    "ko": "얼굴이 약간 얽은",
+    "zh": "有些麻脸的",
+    "ar": "ذو آثار جدري خفيفة"
+   }
+  },
+  {
+   "p": 0,
+   "text": "подметки",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "soles (of shoes)",
+    "tr": "ayakkabı tabanları",
+    "az": "ayaqqabı altlığı",
+    "de": "die Schuhsohlen",
+    "es": "las suelas",
+    "fr": "les semelles",
+    "it": "le suole",
+    "ru": "нижняя часть обуви",
+    "pl": "podeszwy",
+    "pt": "as solas",
+    "ja": "靴底",
+    "ko": "구두창",
+    "zh": "鞋底",
+    "ar": "نعال الأحذية"
+   }
+  },
+  {
+   "p": 0,
+   "text": "гримасу",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "grimace",
+    "tr": "yüz buruşturma",
+    "az": "üz-gözünü büzmə",
+    "de": "die Grimasse",
+    "es": "la mueca",
+    "fr": "la grimace",
+    "it": "la smorfia",
+    "ru": "странное выражение лица",
+    "pl": "grymas",
+    "pt": "a careta, a expressão de dor",
+    "ja": "しかめっ面",
+    "ko": "찡그린 얼굴",
+    "zh": "鬼脸，怪相",
+    "ar": "تكشيرة"
+   }
+  },
+  {
+   "p": 0,
+   "text": "докук",
+   "nth": 1,
+   "level": "C2",
+   "m": {
+    "en": "annoyances, nuisances (old)",
+    "tr": "sıkıntılar, can sıkıcı şeyler",
+    "az": "narahatlıqlar, bezdiricilər",
+    "de": "die Plagen, Belästigungen",
+    "es": "las molestias",
+    "fr": "les tracas",
+    "it": "i fastidi",
+    "ru": "надоедливые неприятности (устар.)",
+    "pl": "uprzykrzenia, dokuczliwości",
+    "pt": "os incômodos",
+    "ja": "わずらわしさ",
+    "ko": "성가신 일들",
+    "zh": "烦扰",
+    "ar": "المضايقات"
+   }
+  }
+ ]
+}

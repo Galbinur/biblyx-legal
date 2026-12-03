@@ -1,0 +1,116 @@
+{
+ "book": "pl-b2-siaczka",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 0,
+   "text": "uroczyście",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "solemnly, ceremonially",
+    "tr": "ciddiyetle, törenle",
+    "az": "təntənəli şəkildə",
+    "de": "feierlich",
+    "es": "solemnemente",
+    "fr": "solennellement",
+    "it": "solennemente",
+    "ru": "торжественно",
+    "pl": "w sposób podniosły, odświętny",
+    "pt": "solenemente",
+    "ja": "厳かに",
+    "ko": "엄숙하게",
+    "zh": "隆重地",
+    "ar": "بشكل احتفالي"
+   }
+  },
+  {
+   "p": 0,
+   "text": "poczciarzem",
+   "nth": 1,
+   "level": "C2",
+   "m": {
+    "en": "a postal clerk (old)",
+    "tr": "postane memuru (eski)",
+    "az": "poçt işçisi (köhnə)",
+    "de": "der Postbeamte (veraltet)",
+    "es": "el empleado de correos (antiguo)",
+    "fr": "le postier (vieilli)",
+    "it": "l'impiegato postale (antico)",
+    "ru": "почтовый служащий (устар.)",
+    "pl": "pracownik poczty (przestarz.)",
+    "pt": "o funcionário dos correios (antigo)",
+    "ja": "郵便局員（古）",
+    "ko": "우체국 직원 (옛말)",
+    "zh": "邮政职员（旧）",
+    "ar": "موظف البريد (قديم)"
+   }
+  },
+  {
+   "p": 0,
+   "text": "wedrzeć",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "to burst in, force one's way in",
+    "tr": "zorla girmek",
+    "az": "zorla girmək",
+    "de": "eindringen",
+    "es": "irrumpir",
+    "fr": "faire irruption",
+    "it": "irrompere",
+    "ru": "ворваться",
+    "pl": "wejść siłą, wtargnąć",
+    "pt": "invadir, entrar à força",
+    "ja": "押し入る",
+    "ko": "침입하다",
+    "zh": "闯入",
+    "ar": "اقتحم"
+   }
+  },
+  {
+   "p": 0,
+   "text": "bębnieniem",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "drumming (with fingers)",
+    "tr": "parmakla tıkırdatma",
+    "az": "barmaqları taqqıldatma",
+    "de": "das Trommeln",
+    "es": "el tamborileo",
+    "fr": "le tambourinage",
+    "it": "il tamburellare",
+    "ru": "барабанье пальцами",
+    "pl": "stukanie palcami w rytmie",
+    "pt": "o tamborilar",
+    "ja": "指でトントン叩くこと",
+    "ko": "손가락으로 두드리기",
+    "zh": "用手指敲打",
+    "ar": "النقر بالأصابع"
+   }
+  },
+  {
+   "p": 0,
+   "text": "opanowywać",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "to take hold of, overcome",
+    "tr": "ele geçirmek, sarmak",
+    "az": "ələ keçirmək, bürümək",
+    "de": "überkommen, ergreifen",
+    "es": "apoderarse",
+    "fr": "s'emparer de",
+    "it": "impadronirsi",
+    "ru": "овладевать",
+    "pl": "ogarniać kogoś całkowicie",
+    "pt": "tomar conta, apoderar-se",
+    "ja": "襲う、とらえる",
+    "ko": "사로잡다",
+    "zh": "控制，笼罩",
+    "ar": "استولى"
+   }
+  }
+ ]
+}

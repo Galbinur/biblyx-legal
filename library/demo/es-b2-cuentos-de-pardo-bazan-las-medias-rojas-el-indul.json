@@ -1,0 +1,116 @@
+{
+ "book": "es-b2-cuentos-de-pardo-bazan-las-medias-rojas-el-indul",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 0,
+   "text": "rapaza",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "young girl, lass",
+    "tr": "genç kız",
+    "az": "gənc qız",
+    "de": "das Mädchen",
+    "es": "muchacha, chica (palabra regional)",
+    "fr": "la fille",
+    "it": "la ragazza",
+    "ru": "девушка, девчонка",
+    "pl": "dziewczyna",
+    "pt": "a moça",
+    "ja": "少女",
+    "ko": "소녀",
+    "zh": "姑娘",
+    "ar": "فتاة"
+   }
+  },
+  {
+   "p": 0,
+   "text": "merodear",
+   "nth": 1,
+   "level": "C2",
+   "m": {
+    "en": "pilfer, steal",
+    "tr": "çalmak, aşırmak",
+    "az": "oğurlamaq",
+    "de": "klauen, stibitzen",
+    "es": "robar frutos o leña en el campo ajeno",
+    "fr": "chaparder",
+    "it": "rubacchiare",
+    "ru": "воровать, таскать",
+    "pl": "podkradać, kraść",
+    "pt": "furtar, surrupiar",
+    "ja": "盗み取る",
+    "ko": "훔치다",
+    "zh": "偷拿",
+    "ar": "يسرق"
+   }
+  },
+  {
+   "p": 1,
+   "text": "atusó",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "smooth down, groom",
+    "tr": "düzeltmek, taramak",
+    "az": "hamarlamaq, səliqəyə salmaq",
+    "de": "glätten, zurechtstreichen",
+    "es": "alisarse el pelo con la mano o el peine",
+    "fr": "lisser",
+    "it": "lisciare, rassettare",
+    "ru": "приглаживать",
+    "pl": "przygładzić",
+    "pt": "alisar, ajeitar",
+    "ja": "なでつける",
+    "ko": "매만지다",
+    "zh": "抚平，整理",
+    "ar": "يسوّي"
+   }
+  },
+  {
+   "p": 1,
+   "text": "berzas",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "cabbages, greens",
+    "tr": "lahana",
+    "az": "kələm",
+    "de": "der Kohl",
+    "es": "verdura de hojas grandes y verdes, como el repollo",
+    "fr": "le chou",
+    "it": "il cavolo",
+    "ru": "капуста",
+    "pl": "kapusta",
+    "pt": "a couve",
+    "ja": "キャベツ",
+    "ko": "양배추",
+    "zh": "甘蓝",
+    "ar": "كرنب"
+   }
+  },
+  {
+   "p": 1,
+   "text": "asaz",
+   "nth": 1,
+   "level": "C2",
+   "m": {
+    "en": "rather, quite",
+    "tr": "oldukça",
+    "az": "kifayət qədər",
+    "de": "ziemlich",
+    "es": "bastante, muy (antiguo)",
+    "fr": "assez, plutôt",
+    "it": "piuttosto",
+    "ru": "довольно, весьма",
+    "pl": "dość, całkiem",
+    "pt": "bastante",
+    "ja": "かなり",
+    "ko": "꽤, 상당히",
+    "zh": "相当，颇",
+    "ar": "إلى حدّ كبير"
+   }
+  }
+ ]
+}

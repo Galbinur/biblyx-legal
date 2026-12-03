@@ -1,0 +1,116 @@
+{
+ "book": "ru-b1-n104",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 0,
+   "text": "болоте",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "swamp, marsh",
+    "tr": "bataklık",
+    "az": "bataqlıq",
+    "de": "der Sumpf",
+    "es": "el pantano",
+    "fr": "le marais",
+    "it": "la palude",
+    "ru": "место, где много воды и грязи, растут травы",
+    "pl": "bagno",
+    "pt": "o pântano",
+    "ja": "沼地",
+    "ko": "늪",
+    "zh": "沼泽",
+    "ar": "المستنقع"
+   }
+  },
+  {
+   "p": 0,
+   "text": "благополучно",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "happily, without trouble",
+    "tr": "sorunsuz, huzur içinde",
+    "az": "problemsiz, rahat",
+    "de": "wohlbehalten",
+    "es": "sin problemas",
+    "fr": "sans encombre",
+    "it": "senza problemi",
+    "ru": "хорошо, без бед и неприятностей",
+    "pl": "szczęśliwie, bez kłopotów",
+    "pt": "sem problemas, em segurança",
+    "ja": "無事に",
+    "ko": "무사히",
+    "zh": "平安地",
+    "ar": "بسلام"
+   }
+  },
+  {
+   "p": 1,
+   "text": "коряги",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "snag, sunken log",
+    "tr": "sudaki ağaç kütüğü",
+    "az": "sudakı ağac kötüyü",
+    "de": "der Baumstamm im Wasser",
+    "es": "el tronco sumergido",
+    "fr": "la souche immergée",
+    "it": "il tronco sommerso",
+    "ru": "ствол или ветка дерева в воде",
+    "pl": "konar w wodzie",
+    "pt": "o tronco submerso",
+    "ja": "水中の流木",
+    "ko": "물에 잠긴 나무 둥치",
+    "zh": "水中的枯树桩",
+    "ar": "جذع شجرة في الماء"
+   }
+  },
+  {
+   "p": 3,
+   "text": "моросил",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "to drizzle",
+    "tr": "çiselemek",
+    "az": "çiskinləmək",
+    "de": "nieseln",
+    "es": "lloviznar",
+    "fr": "bruiner",
+    "it": "piovigginare",
+    "ru": "идти мелким дождём",
+    "pl": "mżyć",
+    "pt": "garoar",
+    "ja": "霧雨が降る",
+    "ko": "보슬비가 내리다",
+    "zh": "下蒙蒙细雨",
+    "ar": "رذّ المطر"
+   }
+  },
+  {
+   "p": 3,
+   "text": "нежиться",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "to bask, luxuriate",
+    "tr": "keyfini çıkarmak",
+    "az": "ləzzət almaq",
+    "de": "sich wohlig räkeln",
+    "es": "deleitarse",
+    "fr": "se prélasser",
+    "it": "crogiolarsi",
+    "ru": "наслаждаться покоем и теплом",
+    "pl": "wylegiwać się, rozkoszować",
+    "pt": "espreguiçar-se com prazer",
+    "ja": "気持ちよくくつろぐ",
+    "ko": "느긋하게 즐기다",
+    "zh": "舒服地享受",
+    "ar": "تنعّم"
+   }
+  }
+ ]
+}

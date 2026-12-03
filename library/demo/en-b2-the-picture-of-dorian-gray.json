@@ -1,0 +1,116 @@
+{
+ "book": "en-b2-the-picture-of-dorian-gray",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 0,
+   "text": "conceal",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "to hide something so it cannot be seen",
+    "tr": "gizlemek",
+    "az": "gizlətmək",
+    "de": "verbergen",
+    "es": "ocultar",
+    "fr": "cacher, dissimuler",
+    "it": "nascondere",
+    "ru": "скрывать",
+    "pl": "ukrywać",
+    "pt": "ocultar, esconder",
+    "ja": "隠す",
+    "ko": "숨기다",
+    "zh": "隐藏",
+    "ar": "أخفى"
+   }
+  },
+  {
+   "p": 1,
+   "text": "corrupt",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "morally bad and dishonest",
+    "tr": "ahlaken bozuk",
+    "az": "pozğun, əxlaqsız",
+    "de": "verdorben",
+    "es": "corrupto, depravado",
+    "fr": "corrompu, dépravé",
+    "it": "corrotto",
+    "ru": "развращённый, порочный",
+    "pl": "zepsuty, zdeprawowany",
+    "pt": "corrupto, depravado",
+    "ja": "堕落した",
+    "ko": "타락한",
+    "zh": "堕落的, 腐败的",
+    "ar": "فاسد"
+   }
+  },
+  {
+   "p": 2,
+   "text": "cultivated",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "educated and with refined taste",
+    "tr": "kültürlü, görgülü",
+    "az": "mədəni, təhsilli",
+    "de": "kultiviert, gebildet",
+    "es": "culto, refinado",
+    "fr": "cultivé, raffiné",
+    "it": "colto, raffinato",
+    "ru": "образованный, культурный",
+    "pl": "wykształcony, kulturalny",
+    "pt": "culto, refinado",
+    "ja": "教養のある",
+    "ko": "교양 있는",
+    "zh": "有教养的",
+    "ar": "مثقف"
+   }
+  },
+  {
+   "p": 2,
+   "text": "elect",
+   "nth": 1,
+   "level": "C2",
+   "m": {
+    "en": "the people specially chosen, a chosen group",
+    "tr": "seçkinler",
+    "az": "seçilmişlər",
+    "de": "die Auserwählten",
+    "es": "los elegidos",
+    "fr": "les élus",
+    "it": "gli eletti",
+    "ru": "избранные",
+    "pl": "wybrańcy",
+    "pt": "os eleitos, os escolhidos",
+    "ja": "選ばれた人々",
+    "ko": "선택받은 사람들",
+    "zh": "被选中的人",
+    "ar": "المختارون"
+   }
+  },
+  {
+   "p": 3,
+   "text": "immoral",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "not following accepted rules of right and wrong",
+    "tr": "ahlaksız",
+    "az": "əxlaqsız",
+    "de": "unmoralisch",
+    "es": "inmoral",
+    "fr": "immoral",
+    "it": "immorale",
+    "ru": "аморальный",
+    "pl": "niemoralny",
+    "pt": "imoral",
+    "ja": "不道徳な",
+    "ko": "비도덕적인",
+    "zh": "不道德的",
+    "ar": "غير أخلاقي"
+   }
+  }
+ ]
+}

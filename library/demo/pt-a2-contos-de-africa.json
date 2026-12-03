@@ -1,0 +1,116 @@
+{
+ "book": "pt-a2-contos-de-africa",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 0,
+   "text": "espinhosas",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "thorny, prickly",
+    "tr": "dikenli",
+    "az": "tikanlı",
+    "de": "dornig",
+    "es": "espinoso",
+    "fr": "épineux",
+    "it": "spinoso",
+    "ru": "колючий",
+    "pl": "kolczasty",
+    "pt": "que tem espinhos",
+    "ja": "とげのある",
+    "ko": "가시가 있는",
+    "zh": "多刺的",
+    "ar": "شائك"
+   }
+  },
+  {
+   "p": 0,
+   "text": "bancas",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "market stalls",
+    "tr": "pazar tezgâhları",
+    "az": "bazar piştaxtaları",
+    "de": "die Marktstände",
+    "es": "los puestos",
+    "fr": "les étals",
+    "it": "le bancarelle",
+    "ru": "прилавки, лотки",
+    "pl": "stragany",
+    "pt": "mesas onde se vende no mercado",
+    "ja": "露店",
+    "ko": "노점",
+    "zh": "摊位",
+    "ar": "أكشاك السوق"
+   }
+  },
+  {
+   "p": 1,
+   "text": "ansiosamente",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "eagerly, anxiously",
+    "tr": "merakla, endişeyle",
+    "az": "həyəcanla, səbirsizliklə",
+    "de": "gespannt, ungeduldig",
+    "es": "con ansiedad",
+    "fr": "avec impatience",
+    "it": "con ansia",
+    "ru": "с нетерпением",
+    "pl": "z niecierpliwością",
+    "pt": "com muita vontade e nervosismo",
+    "ja": "待ちきれずに",
+    "ko": "조바심 내며",
+    "zh": "急切地",
+    "ar": "بلهفة"
+   }
+  },
+  {
+   "p": 1,
+   "text": "autocarro",
+   "nth": 1,
+   "level": "A2",
+   "m": {
+    "en": "bus",
+    "tr": "otobüs",
+    "az": "avtobus",
+    "de": "der Bus",
+    "es": "el autobús",
+    "fr": "le bus",
+    "it": "l'autobus",
+    "ru": "автобус",
+    "pl": "autobus",
+    "pt": "veículo grande que leva muitas pessoas (em Portugal)",
+    "ja": "バス",
+    "ko": "버스",
+    "zh": "公共汽车",
+    "ar": "الحافلة"
+   }
+  },
+  {
+   "p": 1,
+   "text": "excitada",
+   "nth": 1,
+   "level": "A2",
+   "m": {
+    "en": "excited",
+    "tr": "heyecanlı",
+    "az": "həyəcanlı",
+    "de": "aufgeregt",
+    "es": "emocionada",
+    "fr": "excitée",
+    "it": "emozionata",
+    "ru": "взволнованная",
+    "pl": "podekscytowana",
+    "pt": "muito animada e feliz",
+    "ja": "わくわくした",
+    "ko": "신이 난",
+    "zh": "兴奋的",
+    "ar": "متحمسة"
+   }
+  }
+ ]
+}

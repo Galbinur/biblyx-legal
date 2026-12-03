@@ -1,0 +1,116 @@
+{
+ "book": "en-a2-the-call-of-the-wild",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 0,
+   "text": "coast",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "the land next to the sea",
+    "tr": "kıyı",
+    "az": "sahil",
+    "de": "die Küste",
+    "es": "la costa",
+    "fr": "la côte",
+    "it": "la costa",
+    "ru": "побережье",
+    "pl": "wybrzeże",
+    "pt": "a costa",
+    "ja": "海岸",
+    "ko": "해안",
+    "zh": "海岸",
+    "ar": "الساحل"
+   }
+  },
+  {
+   "p": 1,
+   "text": "rushing",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "going somewhere very fast",
+    "tr": "akın etmek",
+    "az": "axışmaq",
+    "de": "stürmen",
+    "es": "precipitarse",
+    "fr": "se précipiter",
+    "it": "precipitarsi",
+    "ru": "устремляться",
+    "pl": "pędzić",
+    "pt": "correr",
+    "ja": "殺到する",
+    "ko": "몰려가다",
+    "zh": "蜂拥",
+    "ar": "يتدافع"
+   }
+  },
+  {
+   "p": 1,
+   "text": "muscles",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "parts of the body that give you strength",
+    "tr": "kaslar",
+    "az": "əzələlər",
+    "de": "die Muskeln",
+    "es": "los músculos",
+    "fr": "les muscles",
+    "it": "i muscoli",
+    "ru": "мышцы",
+    "pl": "mięśnie",
+    "pt": "os músculos",
+    "ja": "筋肉",
+    "ko": "근육",
+    "zh": "肌肉",
+    "ar": "العضلات"
+   }
+  },
+  {
+   "p": 2,
+   "text": "porch",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "a covered place outside the door of a house",
+    "tr": "veranda",
+    "az": "eyvan",
+    "de": "die Veranda",
+    "es": "el porche",
+    "fr": "le porche",
+    "it": "il portico",
+    "ru": "веранда",
+    "pl": "weranda",
+    "pt": "a varanda",
+    "ja": "ポーチ",
+    "ko": "베란다",
+    "zh": "门廊",
+    "ar": "الشرفة"
+   }
+  },
+  {
+   "p": 3,
+   "text": "barked",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "made the loud sound a dog makes",
+    "tr": "havlamak",
+    "az": "hürmək",
+    "de": "bellen",
+    "es": "ladrar",
+    "fr": "aboyer",
+    "it": "abbaiare",
+    "ru": "лаять",
+    "pl": "szczekać",
+    "pt": "latir",
+    "ja": "吠える",
+    "ko": "짖다",
+    "zh": "吠叫",
+    "ar": "ينبح"
+   }
+  }
+ ]
+}

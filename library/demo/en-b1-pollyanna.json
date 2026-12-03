@@ -1,0 +1,116 @@
+{
+ "book": "en-b1-pollyanna",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 0,
+   "text": "hurriedly",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "in a fast way because there is little time",
+    "tr": "aceleyle, telaşla",
+    "az": "tələsik",
+    "de": "eilig, hastig",
+    "es": "apresuradamente",
+    "fr": "précipitamment",
+    "it": "in fretta",
+    "ru": "торопливо, поспешно",
+    "pl": "pospiesznie",
+    "pt": "apressadamente",
+    "ja": "急いで",
+    "ko": "서둘러서",
+    "zh": "匆忙地",
+    "ar": "على عجل"
+   }
+  },
+  {
+   "p": 1,
+   "text": "mistress",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "a woman who is the employer of servants in her house",
+    "tr": "hanım, ev sahibesi",
+    "az": "ev sahibəsi, xanım",
+    "de": "die Hausherrin",
+    "es": "la señora de la casa",
+    "fr": "la maîtresse de maison",
+    "it": "la padrona",
+    "ru": "хозяйка",
+    "pl": "pani domu, gospodyni",
+    "pt": "a patroa",
+    "ja": "女主人",
+    "ko": "여주인",
+    "zh": "女主人",
+    "ar": "سيدة المنزل"
+   }
+  },
+  {
+   "p": 3,
+   "text": "cheerfully",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "in a happy and friendly way",
+    "tr": "neşeyle, güler yüzle",
+    "az": "şən halda",
+    "de": "fröhlich",
+    "es": "alegremente",
+    "fr": "gaiement",
+    "it": "allegramente",
+    "ru": "весело, бодро",
+    "pl": "radośnie, wesoło",
+    "pt": "alegremente",
+    "ja": "明るく",
+    "ko": "명랑하게",
+    "zh": "愉快地",
+    "ar": "بمرح"
+   }
+  },
+  {
+   "p": 4,
+   "text": "stern",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "serious and strict, not friendly",
+    "tr": "sert, ciddi",
+    "az": "sərt, ciddi",
+    "de": "streng",
+    "es": "severo, estricto",
+    "fr": "sévère",
+    "it": "severo",
+    "ru": "строгий, суровый",
+    "pl": "surowy",
+    "pt": "severo, rígido",
+    "ja": "厳しい",
+    "ko": "엄한, 엄격한",
+    "zh": "严厉的",
+    "ar": "صارم"
+   }
+  },
+  {
+   "p": 5,
+   "text": "composure",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "a calm state of mind when you control your feelings",
+    "tr": "soğukkanlılık, sakinlik",
+    "az": "soyuqqanlılıq",
+    "de": "die Fassung",
+    "es": "la compostura, la calma",
+    "fr": "le calme, le sang-froid",
+    "it": "la calma, il contegno",
+    "ru": "самообладание",
+    "pl": "opanowanie",
+    "pt": "a compostura",
+    "ja": "落ち着き",
+    "ko": "침착함",
+    "zh": "镇定",
+    "ar": "رباطة الجأش"
+   }
+  }
+ ]
+}

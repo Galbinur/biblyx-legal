@@ -1,0 +1,116 @@
+{
+ "book": "pl-a2-afrykanskie-opowiadania-2",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 0,
+   "text": "zmarła",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "to die, pass away",
+    "tr": "ölmek, vefat etmek",
+    "az": "vəfat etmək",
+    "de": "sterben, verscheiden",
+    "es": "fallecer",
+    "fr": "décéder",
+    "it": "morire, venire a mancare",
+    "ru": "умереть, скончаться",
+    "pl": "przestała żyć, umarła",
+    "pt": "falecer",
+    "ja": "亡くなる",
+    "ko": "세상을 떠나다, 사망하다",
+    "zh": "去世",
+    "ar": "توفي"
+   }
+  },
+  {
+   "p": 0,
+   "text": "zajmować",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "to take care of",
+    "tr": "ilgilenmek, bakmak",
+    "az": "qayğısına qalmaq",
+    "de": "sich kümmern um",
+    "es": "ocuparse de, cuidar",
+    "fr": "s'occuper de",
+    "it": "occuparsi di",
+    "ru": "заботиться",
+    "pl": "opiekować się kimś, poświęcać komuś uwagę",
+    "pt": "cuidar de",
+    "ja": "世話をする",
+    "ko": "돌보다",
+    "zh": "照顾",
+    "ar": "يعتني بـ"
+   }
+  },
+  {
+   "p": 1,
+   "text": "obcą",
+   "nth": 1,
+   "level": "A2",
+   "m": {
+    "en": "unfamiliar, stranger",
+    "tr": "yabancı",
+    "az": "yad, tanımadığı",
+    "de": "fremd",
+    "es": "desconocida, extraña",
+    "fr": "inconnue, étrangère",
+    "it": "sconosciuta, estranea",
+    "ru": "чужая, незнакомая",
+    "pl": "nieznana, której się nie zna",
+    "pt": "estranha, desconhecida",
+    "ja": "見知らぬ",
+    "ko": "낯선",
+    "zh": "陌生的",
+    "ar": "غريبة، لا يعرفها"
+   }
+  },
+  {
+   "p": 1,
+   "text": "wyjątkowego",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "special, exceptional",
+    "tr": "özel",
+    "az": "xüsusi",
+    "de": "besonders",
+    "es": "especial",
+    "fr": "spécial",
+    "it": "speciale",
+    "ru": "особенный",
+    "pl": "innego niż wszyscy, bardzo ważnego",
+    "pt": "especial",
+    "ja": "特別な",
+    "ko": "특별한",
+    "zh": "特别的",
+    "ar": "مميز، استثنائي"
+   }
+  },
+  {
+   "p": 2,
+   "text": "podekscytowany",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "excited",
+    "tr": "heyecanlı",
+    "az": "həyəcanlı",
+    "de": "aufgeregt",
+    "es": "emocionado",
+    "fr": "excité, enthousiaste",
+    "it": "emozionato, eccitato",
+    "ru": "взволнованный, возбуждённый",
+    "pl": "bardzo zadowolony i pełen emocji",
+    "pt": "empolgado",
+    "ja": "わくわくした",
+    "ko": "신이 난, 들뜬",
+    "zh": "兴奋的",
+    "ar": "متحمس"
+   }
+  }
+ ]
+}

@@ -1,0 +1,116 @@
+{
+ "book": "it-b1-le-avventure-di-pinocchio",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 0,
+   "text": "falegname",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "carpenter",
+    "tr": "marangoz",
+    "az": "dülgər",
+    "de": "der Tischler",
+    "es": "el carpintero",
+    "fr": "le menuisier",
+    "it": "chi lavora il legno e fa mobili",
+    "ru": "плотник, столяр",
+    "pl": "stolarz",
+    "pt": "o carpinteiro",
+    "ja": "大工",
+    "ko": "목수",
+    "zh": "木匠",
+    "ar": "النجار"
+   }
+  },
+  {
+   "p": 4,
+   "text": "sbagliato",
+   "nth": 1,
+   "level": "A2",
+   "m": {
+    "en": "to be wrong, to make a mistake",
+    "tr": "yanılmak",
+    "az": "səhv etmək",
+    "de": "sich irren",
+    "es": "equivocarse",
+    "fr": "se tromper",
+    "it": "fatto un errore",
+    "ru": "ошибаться",
+    "pl": "mylić się, popełnić błąd",
+    "pt": "errar, enganar-se",
+    "ja": "間違える",
+    "ko": "틀리다",
+    "zh": "弄错",
+    "ar": "يخطئ"
+   }
+  },
+  {
+   "p": 5,
+   "text": "catasta",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "pile of firewood",
+    "tr": "odun yığını",
+    "az": "odun yığını",
+    "de": "der Holzstapel",
+    "es": "la pila de leña",
+    "fr": "le tas de bois",
+    "it": "mucchio di legna da ardere",
+    "ru": "поленница",
+    "pl": "stos drewna",
+    "pt": "a pilha de lenha",
+    "ja": "薪の山",
+    "ko": "장작더미",
+    "zh": "柴堆",
+    "ar": "كومة الحطب"
+   }
+  },
+  {
+   "p": 6,
+   "text": "bottega",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "workshop, small shop",
+    "tr": "dükkân, atölye",
+    "az": "emalatxana, dükan",
+    "de": "die Werkstatt",
+    "es": "el taller, la tienda",
+    "fr": "l'atelier, la boutique",
+    "it": "piccolo negozio dove si lavora e si vende",
+    "ru": "мастерская, лавка",
+    "pl": "warsztat, sklepik",
+    "pt": "a oficina, a lojinha",
+    "ja": "工房、作業場",
+    "ko": "작업장, 가게",
+    "zh": "作坊",
+    "ar": "الورشة، الدكان"
+   }
+  },
+  {
+   "p": 6,
+   "text": "paonazza",
+   "nth": 1,
+   "level": "C2",
+   "m": {
+    "en": "purplish-red",
+    "tr": "mor kırmızısı",
+    "az": "bənövşəyi-qırmızı",
+    "de": "purpurrot",
+    "es": "morada, amoratada",
+    "fr": "violacée, pourpre",
+    "it": "di colore rosso scuro, quasi viola",
+    "ru": "багровый",
+    "pl": "purpurowy, sino-czerwony",
+    "pt": "arroxeada, roxa",
+    "ja": "赤紫色の",
+    "ko": "붉은 보랏빛의",
+    "zh": "紫红色的",
+    "ar": "أرجواني محمر"
+   }
+  }
+ ]
+}

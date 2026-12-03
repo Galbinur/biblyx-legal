@@ -1,0 +1,116 @@
+{
+ "book": "de-c1-der-schimmelreiter",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 13,
+   "text": "beabsichtige",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "to intend",
+    "tr": "niyet etmek",
+    "az": "niyyət etmək",
+    "de": "plane, habe vor",
+    "es": "tener la intención de",
+    "fr": "avoir l'intention de",
+    "it": "avere intenzione di",
+    "ru": "намереваться",
+    "pl": "zamierzać",
+    "pt": "pretender",
+    "ja": "つもりである",
+    "ko": "의도하다",
+    "zh": "打算",
+    "ar": "عزم"
+   }
+  },
+  {
+   "p": 13,
+   "text": "kund",
+   "nth": 1,
+   "level": "C2",
+   "m": {
+    "en": "known, made known",
+    "tr": "bilinen, duyulan",
+    "az": "məlum",
+    "de": "bekannt; kund werden heißt bekannt werden (veraltet)",
+    "es": "conocido",
+    "fr": "connu",
+    "it": "noto",
+    "ru": "известный",
+    "pl": "znany",
+    "pt": "conhecido",
+    "ja": "知られた",
+    "ko": "알려진",
+    "zh": "为人所知",
+    "ar": "معلوم"
+   }
+  },
+  {
+   "p": 13,
+   "text": "Lehnstuhl",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "armchair",
+    "tr": "koltuk",
+    "az": "kreslo",
+    "de": "ein bequemer Stuhl mit Lehnen für Rücken und Arme",
+    "es": "el sillón",
+    "fr": "le fauteuil",
+    "it": "la poltrona",
+    "ru": "кресло",
+    "pl": "fotel",
+    "pt": "a poltrona",
+    "ja": "肘掛け椅子",
+    "ko": "안락의자",
+    "zh": "扶手椅",
+    "ar": "كرسي بذراعين"
+   }
+  },
+  {
+   "p": 13,
+   "text": "linde",
+   "nth": 1,
+   "level": "C2",
+   "m": {
+    "en": "gentle",
+    "tr": "yumuşak, nazik",
+    "az": "yumşaq, mülayim",
+    "de": "weich und sanft (veraltet)",
+    "es": "suave",
+    "fr": "douce",
+    "it": "dolce",
+    "ru": "мягкий, нежный",
+    "pl": "łagodny, miękki",
+    "pt": "suave",
+    "ja": "柔らかな",
+    "ko": "부드러운",
+    "zh": "柔和的",
+    "ar": "لطيفة"
+   }
+  },
+  {
+   "p": 13,
+   "text": "liebkosend",
+   "nth": 1,
+   "level": "C2",
+   "m": {
+    "en": "caressing",
+    "tr": "okşayarak",
+    "az": "sığallayaraq",
+    "de": "zärtlich streichelnd",
+    "es": "acariciando",
+    "fr": "caressant",
+    "it": "accarezzando",
+    "ru": "ласкающий",
+    "pl": "pieszczotliwie",
+    "pt": "acariciando",
+    "ja": "愛撫するように",
+    "ko": "어루만지며",
+    "zh": "抚摸着",
+    "ar": "مداعبا"
+   }
+  }
+ ]
+}

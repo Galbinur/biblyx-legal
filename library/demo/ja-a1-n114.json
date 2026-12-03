@@ -1,0 +1,116 @@
+{
+ "book": "ja-a1-n114",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 0,
+   "text": "くわ",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "hoe",
+    "tr": "çapa",
+    "az": "bel",
+    "de": "die Hacke",
+    "es": "la azada",
+    "fr": "la houe",
+    "it": "la zappa",
+    "ru": "мотыга",
+    "pl": "motyka",
+    "pt": "a enxada",
+    "ja": "くわ：はたけをたがやす道具",
+    "ko": "괭이",
+    "zh": "锄头",
+    "ar": "المعزقة"
+   }
+  },
+  {
+   "p": 4,
+   "text": "背",
+   "nth": 1,
+   "level": "A2",
+   "m": {
+    "en": "height (of a person), back",
+    "tr": "boy",
+    "az": "boy",
+    "de": "die Körpergröße, der Rücken",
+    "es": "la estatura, la espalda",
+    "fr": "la taille, le dos",
+    "it": "la statura, la schiena",
+    "ru": "рост, спина",
+    "pl": "wzrost, plecy",
+    "pt": "a altura, as costas",
+    "ja": "せ（背）：からだのうしろ側。身長のことも言う",
+    "ko": "키, 등",
+    "zh": "身高，背",
+    "ar": "القامة، الظهر"
+   }
+  },
+  {
+   "p": 5,
+   "text": "とって",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "handle",
+    "tr": "sap, kulp",
+    "az": "sap, tutacaq",
+    "de": "der Griff",
+    "es": "el mango",
+    "fr": "la poignée, le manche",
+    "it": "il manico",
+    "ru": "ручка",
+    "pl": "rączka, uchwyt",
+    "pt": "o cabo, a alça",
+    "ja": "とって：ものを手でもつところ",
+    "ko": "손잡이",
+    "zh": "把手",
+    "ar": "المقبض"
+   }
+  },
+  {
+   "p": 9,
+   "text": "椅子",
+   "nth": 1,
+   "level": "A2",
+   "m": {
+    "en": "chair",
+    "tr": "sandalye",
+    "az": "stul",
+    "de": "der Stuhl",
+    "es": "la silla",
+    "fr": "la chaise",
+    "it": "la sedia",
+    "ru": "стул",
+    "pl": "krzesło",
+    "pt": "a cadeira",
+    "ja": "いす（椅子）：すわるための家具",
+    "ko": "의자",
+    "zh": "椅子",
+    "ar": "الكرسي"
+   }
+  },
+  {
+   "p": 10,
+   "text": "森",
+   "nth": 1,
+   "level": "A2",
+   "m": {
+    "en": "forest",
+    "tr": "orman",
+    "az": "meşə",
+    "de": "der Wald",
+    "es": "el bosque",
+    "fr": "la forêt",
+    "it": "la foresta",
+    "ru": "лес",
+    "pl": "las",
+    "pt": "a floresta",
+    "ja": "もり（森）：木がたくさんある所",
+    "ko": "숲",
+    "zh": "森林",
+    "ar": "الغابة"
+   }
+  }
+ ]
+}

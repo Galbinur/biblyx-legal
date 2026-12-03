@@ -1,0 +1,116 @@
+{
+ "book": "es-a2-leyendas-de-becquer-faciles",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 0,
+   "text": "tormenta",
+   "nth": 1,
+   "level": "A2",
+   "m": {
+    "en": "storm",
+    "tr": "fırtına",
+    "az": "fırtına",
+    "de": "das Gewitter",
+    "es": "lluvia fuerte con viento, truenos y relámpagos",
+    "fr": "l'orage",
+    "it": "il temporale",
+    "ru": "гроза",
+    "pl": "burza",
+    "pt": "a tempestade",
+    "ja": "嵐",
+    "ko": "폭풍우",
+    "zh": "暴风雨",
+    "ar": "عاصفة"
+   }
+  },
+  {
+   "p": 1,
+   "text": "ciervo",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "deer, stag",
+    "tr": "geyik",
+    "az": "maral",
+    "de": "der Hirsch",
+    "es": "animal salvaje con cuernos grandes que vive en el bosque",
+    "fr": "le cerf",
+    "it": "il cervo",
+    "ru": "олень",
+    "pl": "jeleń",
+    "pt": "o cervo",
+    "ja": "シカ",
+    "ko": "사슴",
+    "zh": "鹿",
+    "ar": "أيل"
+   }
+  },
+  {
+   "p": 2,
+   "text": "trompas",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "hunting horns",
+    "tr": "av boruları",
+    "az": "ov buynuzları",
+    "de": "die Jagdhörner",
+    "es": "instrumentos de metal que se tocan soplando, usados en la caza",
+    "fr": "les cors de chasse",
+    "it": "i corni da caccia",
+    "ru": "охотничьи рога",
+    "pl": "rogi myśliwskie",
+    "pt": "as trompas de caça",
+    "ja": "狩猟用の角笛",
+    "ko": "사냥 나팔",
+    "zh": "号角",
+    "ar": "أبواق الصيد"
+   }
+  },
+  {
+   "p": 4,
+   "text": "flecha",
+   "nth": 1,
+   "level": "A2",
+   "m": {
+    "en": "arrow",
+    "tr": "ok",
+    "az": "ox",
+    "de": "der Pfeil",
+    "es": "arma delgada con punta que se lanza con un arco",
+    "fr": "la flèche",
+    "it": "la freccia",
+    "ru": "стрела",
+    "pl": "strzała",
+    "pt": "a flecha",
+    "ja": "矢",
+    "ko": "화살",
+    "zh": "箭",
+    "ar": "سهم"
+   }
+  },
+  {
+   "p": 6,
+   "text": "de mala gana",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "unwillingly, reluctantly",
+    "tr": "isteksizce",
+    "az": "könülsüz",
+    "de": "widerwillig",
+    "es": "sin querer, sin ganas",
+    "fr": "à contrecœur",
+    "it": "malvolentieri",
+    "ru": "неохотно",
+    "pl": "niechętnie",
+    "pt": "de má vontade",
+    "ja": "しぶしぶ",
+    "ko": "마지못해",
+    "zh": "不情愿地",
+    "ar": "على مضض"
+   }
+  }
+ ]
+}

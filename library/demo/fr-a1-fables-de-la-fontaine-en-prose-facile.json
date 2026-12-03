@@ -1,0 +1,116 @@
+{
+ "book": "fr-a1-fables-de-la-fontaine-en-prose-facile",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 0,
+   "text": "insecte",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "insect",
+    "tr": "böcek",
+    "az": "həşərat",
+    "de": "das Insekt",
+    "es": "el insecto",
+    "fr": "un très petit animal à six pattes, comme la mouche",
+    "it": "l'insetto",
+    "ru": "насекомое",
+    "pl": "owad",
+    "pt": "o inseto",
+    "ja": "虫、昆虫",
+    "ko": "곤충",
+    "zh": "昆虫",
+    "ar": "حشرة"
+   }
+  },
+  {
+   "p": 2,
+   "text": "voisine",
+   "nth": 1,
+   "level": "A2",
+   "m": {
+    "en": "female neighbor",
+    "tr": "komşu (kadın)",
+    "az": "qonşu (qadın)",
+    "de": "die Nachbarin",
+    "es": "la vecina",
+    "fr": "une femme qui habite tout près de chez nous",
+    "it": "la vicina",
+    "ru": "соседка",
+    "pl": "sąsiadka",
+    "pt": "a vizinha",
+    "ja": "隣人（女性）",
+    "ko": "이웃 (여자)",
+    "zh": "邻居",
+    "ar": "جارة"
+   }
+  },
+  {
+   "p": 3,
+   "text": "prêter",
+   "nth": 1,
+   "level": "A2",
+   "m": {
+    "en": "lend",
+    "tr": "ödünç vermek",
+    "az": "borc vermək",
+    "de": "leihen, verleihen",
+    "es": "prestar",
+    "fr": "donner quelque chose pour un temps, puis le reprendre",
+    "it": "prestare",
+    "ru": "одолжить",
+    "pl": "pożyczyć",
+    "pt": "emprestar",
+    "ja": "貸す",
+    "ko": "빌려주다",
+    "zh": "借给",
+    "ar": "يُقرض"
+   }
+  },
+  {
+   "p": 4,
+   "text": "défauts",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "faults, flaws",
+    "tr": "kusur, kötü yön",
+    "az": "qüsur, nöqsan",
+    "de": "der Fehler, die Schwäche",
+    "es": "el defecto",
+    "fr": "ce qui n'est pas bien chez quelqu'un",
+    "it": "il difetto",
+    "ru": "недостаток",
+    "pl": "wada",
+    "pt": "o defeito",
+    "ja": "欠点",
+    "ko": "단점, 결점",
+    "zh": "缺点",
+    "ar": "عيب"
+   }
+  },
+  {
+   "p": 6,
+   "text": "dérange",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "bother, disturb",
+    "tr": "rahatsız etmek",
+    "az": "narahat etmək",
+    "de": "stören",
+    "es": "molestar",
+    "fr": "gêner quelqu'un, l'embêter",
+    "it": "disturbare, dar fastidio",
+    "ru": "беспокоить, мешать",
+    "pl": "przeszkadzać",
+    "pt": "incomodar",
+    "ja": "迷惑をかける",
+    "ko": "방해하다, 귀찮게 하다",
+    "zh": "打扰",
+    "ar": "يزعج"
+   }
+  }
+ ]
+}

@@ -1,0 +1,116 @@
+{
+ "book": "en-a1-alice-in-wonderland",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 0,
+   "text": "grass",
+   "nth": 1,
+   "level": "A2",
+   "m": {
+    "en": "the green plant that covers the ground",
+    "tr": "çimen",
+    "az": "ot, çəmən",
+    "de": "das Gras",
+    "es": "la hierba",
+    "fr": "l'herbe",
+    "it": "l'erba",
+    "ru": "трава",
+    "pl": "trawa",
+    "pt": "a grama",
+    "ja": "草",
+    "ko": "풀",
+    "zh": "草",
+    "ar": "العشب"
+   }
+  },
+  {
+   "p": 1,
+   "text": "sleepy",
+   "nth": 1,
+   "level": "A2",
+   "m": {
+    "en": "feeling that you want to sleep",
+    "tr": "uykulu",
+    "az": "yuxulu",
+    "de": "schläfrig",
+    "es": "somnoliento",
+    "fr": "somnolent",
+    "it": "assonnato",
+    "ru": "сонный",
+    "pl": "senny",
+    "pt": "sonolento",
+    "ja": "眠い",
+    "ko": "졸린",
+    "zh": "困倦的",
+    "ar": "نعسان"
+   }
+  },
+  {
+   "p": 3,
+   "text": "hurries",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "moves or goes quickly",
+    "tr": "acele etmek",
+    "az": "tələsmək",
+    "de": "sich beeilen",
+    "es": "darse prisa",
+    "fr": "se dépêcher",
+    "it": "affrettarsi",
+    "ru": "торопиться",
+    "pl": "spieszyć się",
+    "pt": "apressar-se",
+    "ja": "急ぐ",
+    "ko": "서두르다",
+    "zh": "匆忙赶路",
+    "ar": "يسرع"
+   }
+  },
+  {
+   "p": 5,
+   "text": "cupboards",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "furniture with doors, for keeping things",
+    "tr": "dolaplar",
+    "az": "şkaflar",
+    "de": "die Schränke",
+    "es": "los armarios",
+    "fr": "les placards",
+    "it": "gli armadi",
+    "ru": "шкафы",
+    "pl": "szafki",
+    "pt": "os armários",
+    "ja": "戸棚",
+    "ko": "찬장",
+    "zh": "橱柜",
+    "ar": "الخزائن"
+   }
+  },
+  {
+   "p": 7,
+   "text": "dreamy",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "soft and slow, like someone half asleep",
+    "tr": "dalgın",
+    "az": "dalğın",
+    "de": "verträumt",
+    "es": "soñador",
+    "fr": "rêveur",
+    "it": "sognante",
+    "ru": "мечтательный",
+    "pl": "rozmarzony",
+    "pt": "sonhador",
+    "ja": "夢見るような",
+    "ko": "꿈꾸는 듯한",
+    "zh": "梦幻般的",
+    "ar": "حالم"
+   }
+  }
+ ]
+}

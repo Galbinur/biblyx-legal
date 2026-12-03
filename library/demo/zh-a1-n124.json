@@ -1,0 +1,116 @@
+{
+ "book": "zh-a1-n124",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 0,
+   "text": "锄头",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "hoe",
+    "tr": "çapa",
+    "az": "çapa",
+    "de": "die Hacke",
+    "es": "la azada",
+    "fr": "la houe",
+    "it": "la zappa",
+    "ru": "мотыга",
+    "pl": "motyka",
+    "pt": "a enxada",
+    "ja": "くわ",
+    "ko": "괭이",
+    "zh": "种地时用来松土、除草的工具",
+    "ar": "المعزقة"
+   }
+  },
+  {
+   "p": 3,
+   "text": "自行车",
+   "nth": 1,
+   "level": "A1",
+   "m": {
+    "en": "bicycle",
+    "tr": "bisiklet",
+    "az": "velosiped",
+    "de": "das Fahrrad",
+    "es": "la bicicleta",
+    "fr": "le vélo",
+    "it": "la bicicletta",
+    "ru": "велосипед",
+    "pl": "rower",
+    "pt": "a bicicleta",
+    "ja": "自転車",
+    "ko": "자전거",
+    "zh": "用脚踩着骑的两轮车",
+    "ar": "الدراجة"
+   }
+  },
+  {
+   "p": 6,
+   "text": "门框",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "door frame",
+    "tr": "kapı çerçevesi",
+    "az": "qapı çərçivəsi",
+    "de": "der Türrahmen",
+    "es": "el marco de la puerta",
+    "fr": "le cadre de porte",
+    "it": "lo stipite",
+    "ru": "дверная рама",
+    "pl": "framuga drzwi",
+    "pt": "o batente da porta",
+    "ja": "ドア枠",
+    "ko": "문틀",
+    "zh": "安在门四周的框架",
+    "ar": "إطار الباب"
+   }
+  },
+  {
+   "p": 9,
+   "text": "叉子",
+   "nth": 1,
+   "level": "A2",
+   "m": {
+    "en": "fork",
+    "tr": "çatal",
+    "az": "çəngəl",
+    "de": "die Gabel",
+    "es": "el tenedor",
+    "fr": "la fourchette",
+    "it": "la forchetta",
+    "ru": "вилка",
+    "pl": "widelec",
+    "pt": "o garfo",
+    "ja": "フォーク",
+    "ko": "포크",
+    "zh": "吃饭用的有齿的餐具",
+    "ar": "الشوكة"
+   }
+  },
+  {
+   "p": 10,
+   "text": "森林",
+   "nth": 1,
+   "level": "A2",
+   "m": {
+    "en": "forest",
+    "tr": "orman",
+    "az": "meşə",
+    "de": "der Wald",
+    "es": "el bosque",
+    "fr": "la forêt",
+    "it": "la foresta",
+    "ru": "лес",
+    "pl": "las",
+    "pt": "a floresta",
+    "ja": "森",
+    "ko": "숲",
+    "zh": "有很多树的大片地方",
+    "ar": "الغابة"
+   }
+  }
+ ]
+}

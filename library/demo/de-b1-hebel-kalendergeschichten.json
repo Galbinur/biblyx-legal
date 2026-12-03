@@ -1,0 +1,116 @@
+{
+ "book": "de-b1-hebel-kalendergeschichten",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 0,
+   "text": "Handwerksbursche",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "journeyman, travelling craftsman",
+    "tr": "gezgin çırak",
+    "az": "gəzərgi sənətkar",
+    "de": "junger Handwerker auf Wanderschaft (veraltet)",
+    "es": "el oficial viajero",
+    "fr": "le compagnon itinérant",
+    "it": "il garzone viandante",
+    "ru": "странствующий подмастерье",
+    "pl": "wędrowny czeladnik",
+    "pt": "o oficial viajante",
+    "ja": "遍歴職人",
+    "ko": "떠돌이 장인 견습생",
+    "zh": "游历学徒",
+    "ar": "حرفي متجول"
+   }
+  },
+  {
+   "p": 0,
+   "text": "schnauzig",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "curt, gruff",
+    "tr": "ters, kaba",
+    "az": "kobud, kəskin",
+    "de": "unfreundlich und kurz angebunden",
+    "es": "brusco, grosero",
+    "fr": "brusque",
+    "it": "scontroso, brusco",
+    "ru": "грубоватый, резкий",
+    "pl": "opryskliwy",
+    "pt": "ríspido",
+    "ja": "ぶっきらぼうな",
+    "ko": "퉁명스러운",
+    "zh": "生硬的, 粗鲁的",
+    "ar": "فظّ"
+   }
+  },
+  {
+   "p": 0,
+   "text": "Leichenzug",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "funeral procession",
+    "tr": "cenaze alayı",
+    "az": "dəfn karteji",
+    "de": "viele Menschen, die einen Toten zum Grab begleiten",
+    "es": "el cortejo fúnebre",
+    "fr": "le cortège funèbre",
+    "it": "il corteo funebre",
+    "ru": "похоронная процессия",
+    "pl": "kondukt pogrzebowy",
+    "pt": "o cortejo fúnebre",
+    "ja": "葬列",
+    "ko": "장례 행렬",
+    "zh": "送葬队伍",
+    "ar": "موكب جنازة"
+   }
+  },
+  {
+   "p": 0,
+   "text": "wehmüthiges",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "wistful",
+    "tr": "hüzünlü",
+    "az": "kədərli",
+    "de": "ein bisschen traurig, weil man an Vergangenes denkt (veraltet)",
+    "es": "melancólico",
+    "fr": "mélancolique",
+    "it": "malinconico",
+    "ru": "печальный, тоскливый",
+    "pl": "melancholijny",
+    "pt": "melancólico",
+    "ja": "もの悲しい",
+    "ko": "애잔한",
+    "zh": "伤感的",
+    "ar": "حزين"
+   }
+  },
+  {
+   "p": 0,
+   "text": "Herberge",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "inn",
+    "tr": "han, pansiyon",
+    "az": "mehmanxana",
+    "de": "ein einfaches Haus, in dem Reisende übernachten",
+    "es": "la posada",
+    "fr": "l'auberge",
+    "it": "la locanda",
+    "ru": "постоялый двор",
+    "pl": "gospoda",
+    "pt": "a estalagem",
+    "ja": "宿屋",
+    "ko": "여관",
+    "zh": "客栈",
+    "ar": "نزل"
+   }
+  }
+ ]
+}

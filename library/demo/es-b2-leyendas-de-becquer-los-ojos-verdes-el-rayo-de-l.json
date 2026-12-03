@@ -1,0 +1,116 @@
+{
+ "book": "es-b2-leyendas-de-becquer-los-ojos-verdes-el-rayo-de-l",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 0,
+   "text": "cuartilla",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "sheet of paper",
+    "tr": "kâğıt yaprağı",
+    "az": "kağız vərəqi",
+    "de": "das Blatt Papier",
+    "es": "hoja de papel para escribir",
+    "fr": "la feuille de papier",
+    "it": "il foglio di carta",
+    "ru": "лист бумаги",
+    "pl": "kartka papieru",
+    "pt": "a folha de papel",
+    "ja": "紙一枚",
+    "ko": "종이 한 장",
+    "zh": "稿纸",
+    "ar": "ورقة"
+   }
+  },
+  {
+   "p": 0,
+   "text": "capricho",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "whim, fancy",
+    "tr": "kapris, keyfi istek",
+    "az": "kapriz, ürək istəyi",
+    "de": "die Laune",
+    "es": "deseo o idea que se tiene de pronto, sin razón",
+    "fr": "le caprice, la fantaisie",
+    "it": "il capriccio",
+    "ru": "прихоть, каприз",
+    "pl": "kaprys, zachcianka",
+    "pt": "o capricho, a vontade",
+    "ja": "気まぐれ",
+    "ko": "변덕",
+    "zh": "兴致，任性",
+    "ar": "نزوة"
+   }
+  },
+  {
+   "p": 1,
+   "text": "luminosos",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "luminous, shining",
+    "tr": "parlak, ışıklı",
+    "az": "parlaq, işıqlı",
+    "de": "leuchtend",
+    "es": "que tiene luz o brillo",
+    "fr": "lumineux",
+    "it": "luminoso",
+    "ru": "светящийся, яркий",
+    "pl": "świetlisty, jasny",
+    "pt": "luminoso, brilhante",
+    "ja": "輝く",
+    "ko": "빛나는",
+    "zh": "明亮的",
+    "ar": "مضيء، ساطع"
+   }
+  },
+  {
+   "p": 1,
+   "text": "resbalan",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "slide, slip down",
+    "tr": "kaymak",
+    "az": "sürüşmək",
+    "de": "rutschen, gleiten",
+    "es": "moverse suavemente sobre una superficie lisa",
+    "fr": "glisser",
+    "it": "scivolare",
+    "ru": "скользить, стекать",
+    "pl": "ześlizgiwać się, spływać",
+    "pt": "escorregar, deslizar",
+    "ja": "滑る",
+    "ko": "미끄러지다",
+    "zh": "滑落",
+    "ar": "ينزلق"
+   }
+  },
+  {
+   "p": 1,
+   "text": "boceto",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "sketch, draft",
+    "tr": "taslak, eskiz",
+    "az": "eskiz",
+    "de": "die Skizze",
+    "es": "dibujo rápido y sin detalles que prepara una obra",
+    "fr": "l'esquisse",
+    "it": "il bozzetto, lo schizzo",
+    "ru": "набросок, эскиз",
+    "pl": "szkic",
+    "pt": "o esboço",
+    "ja": "スケッチ、下絵",
+    "ko": "스케치, 밑그림",
+    "zh": "草图",
+    "ar": "رسم تمهيدي"
+   }
+  }
+ ]
+}

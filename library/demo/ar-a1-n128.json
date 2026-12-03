@@ -1,0 +1,116 @@
+{
+ "book": "ar-a1-n128",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 0,
+   "text": "معوله",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "pickaxe, hoe",
+    "tr": "çapa, kazma",
+    "az": "kətmən",
+    "de": "die Hacke",
+    "es": "el azadón",
+    "fr": "la pioche",
+    "it": "il piccone, la zappa",
+    "ru": "мотыга, кирка",
+    "pl": "motyka",
+    "pt": "a enxada",
+    "ja": "つるはし、くわ",
+    "ko": "곡괭이, 괭이",
+    "zh": "镐, 锄头",
+    "ar": "أداة للحفر في الأرض"
+   }
+  },
+  {
+   "p": 1,
+   "text": "منخفض",
+   "nth": 1,
+   "level": "A2",
+   "m": {
+    "en": "low",
+    "tr": "alçak",
+    "az": "alçaq",
+    "de": "niedrig",
+    "es": "bajo",
+    "fr": "bas",
+    "it": "basso",
+    "ru": "низкий",
+    "pl": "niski",
+    "pt": "baixo",
+    "ja": "低い",
+    "ko": "낮은",
+    "zh": "低",
+    "ar": "ليس عاليا، قريب من الأرض"
+   }
+  },
+  {
+   "p": 2,
+   "text": "فراشه",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "bed",
+    "tr": "yatak",
+    "az": "çarpayı, yataq",
+    "de": "das Bett",
+    "es": "la cama",
+    "fr": "le lit",
+    "it": "il letto",
+    "ru": "кровать, постель",
+    "pl": "łóżko",
+    "pt": "a cama",
+    "ja": "寝床、ベッド",
+    "ko": "침대, 잠자리",
+    "zh": "床铺",
+    "ar": "المكان الذي ينام عليه"
+   }
+  },
+  {
+   "p": 5,
+   "text": "مسكة",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "handle, grip",
+    "tr": "sap, tutacak",
+    "az": "sap, tutacaq",
+    "de": "der Griff",
+    "es": "el mango",
+    "fr": "le manche, la poignée",
+    "it": "il manico",
+    "ru": "ручка, рукоятка",
+    "pl": "rączka, uchwyt",
+    "pt": "o cabo",
+    "ja": "柄、取っ手",
+    "ko": "손잡이, 자루",
+    "zh": "把手, 柄",
+    "ar": "الجزء الذي نمسك به الأداة بيدنا"
+   }
+  },
+  {
+   "p": 10,
+   "text": "غابة",
+   "nth": 1,
+   "level": "A2",
+   "m": {
+    "en": "forest",
+    "tr": "orman",
+    "az": "meşə",
+    "de": "der Wald",
+    "es": "el bosque",
+    "fr": "la forêt",
+    "it": "la foresta, il bosco",
+    "ru": "лес",
+    "pl": "las",
+    "pt": "a floresta",
+    "ja": "森",
+    "ko": "숲",
+    "zh": "森林",
+    "ar": "مكان كبير فيه أشجار كثيرة"
+   }
+  }
+ ]
+}

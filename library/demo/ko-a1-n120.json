@@ -1,0 +1,116 @@
+{
+ "book": "ko-a1-n120",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 0,
+   "text": "괭이",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "hoe",
+    "tr": "çapa",
+    "az": "bel",
+    "de": "die Hacke",
+    "es": "la azada",
+    "fr": "la houe",
+    "it": "la zappa",
+    "ru": "мотыга",
+    "pl": "motyka",
+    "pt": "a enxada",
+    "ja": "くわ",
+    "ko": "땅을 파는 데 쓰는 농기구",
+    "zh": "锄头",
+    "ar": "المعزقة"
+   }
+  },
+  {
+   "p": 1,
+   "text": "낮았어요",
+   "nth": 1,
+   "level": "A1",
+   "m": {
+    "en": "low",
+    "tr": "alçak",
+    "az": "alçaq",
+    "de": "niedrig",
+    "es": "bajo",
+    "fr": "bas",
+    "it": "basso",
+    "ru": "низкий",
+    "pl": "niski",
+    "pt": "baixo",
+    "ja": "低い",
+    "ko": "높지 않다. 아래에 가깝다",
+    "zh": "低",
+    "ar": "منخفض"
+   }
+  },
+  {
+   "p": 4,
+   "text": "키",
+   "nth": 1,
+   "level": "A1",
+   "m": {
+    "en": "height",
+    "tr": "boy",
+    "az": "boy",
+    "de": "die Körpergröße",
+    "es": "la estatura",
+    "fr": "la taille",
+    "it": "la statura",
+    "ru": "рост",
+    "pl": "wzrost",
+    "pt": "a altura",
+    "ja": "身長",
+    "ko": "사람이 서 있을 때 머리끝에서 발끝까지의 길이",
+    "zh": "身高",
+    "ar": "الطول"
+   }
+  },
+  {
+   "p": 9,
+   "text": "의자",
+   "nth": 1,
+   "level": "A1",
+   "m": {
+    "en": "chair",
+    "tr": "sandalye",
+    "az": "stul",
+    "de": "der Stuhl",
+    "es": "la silla",
+    "fr": "la chaise",
+    "it": "la sedia",
+    "ru": "стул",
+    "pl": "krzesło",
+    "pt": "a cadeira",
+    "ja": "椅子",
+    "ko": "앉을 때 쓰는 가구",
+    "zh": "椅子",
+    "ar": "الكرسي"
+   }
+  },
+  {
+   "p": 10,
+   "text": "숲",
+   "nth": 1,
+   "level": "A1",
+   "m": {
+    "en": "forest",
+    "tr": "orman",
+    "az": "meşə",
+    "de": "der Wald",
+    "es": "el bosque",
+    "fr": "la forêt",
+    "it": "la foresta",
+    "ru": "лес",
+    "pl": "las",
+    "pt": "a floresta",
+    "ja": "森",
+    "ko": "나무가 많이 있는 곳",
+    "zh": "森林",
+    "ar": "الغابة"
+   }
+  }
+ ]
+}

@@ -1,0 +1,116 @@
+{
+ "book": "es-b2-tradiciones-peruanas",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 0,
+   "text": "ponderar",
+   "nth": 1,
+   "level": "C2",
+   "m": {
+    "en": "stress, praise highly",
+    "tr": "vurgulamak, abartmak",
+    "az": "vurğulamaq, şişirtmək",
+    "de": "betonen, hervorheben",
+    "es": "hablar con exageración de lo bueno o lo malo de algo",
+    "fr": "souligner, vanter",
+    "it": "esaltare, magnificare",
+    "ru": "превозносить, подчёркивать",
+    "pl": "podkreślać, wychwalać",
+    "pt": "enfatizar, exaltar",
+    "ja": "強調する、誇張する",
+    "ko": "강조하다",
+    "zh": "强调，夸大",
+    "ar": "يبالغ في وصف"
+   }
+  },
+  {
+   "p": 2,
+   "text": "tropezado",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "come across, stumble upon",
+    "tr": "rastlamak",
+    "az": "rast gəlmək",
+    "de": "stoßen auf, zufällig finden",
+    "es": "encontrar algo por casualidad",
+    "fr": "tomber sur",
+    "it": "imbattersi in",
+    "ru": "наткнуться",
+    "pl": "natknąć się",
+    "pt": "deparar-se com, topar",
+    "ja": "偶然出会う",
+    "ko": "우연히 마주치다",
+    "zh": "偶然碰到",
+    "ar": "يصادف"
+   }
+  },
+  {
+   "p": 2,
+   "text": "a la ligera",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "briefly, superficially",
+    "tr": "üstünkörü",
+    "az": "səthi, ötəri",
+    "de": "oberflächlich",
+    "es": "sin profundidad, de manera superficial",
+    "fr": "à la légère, rapidement",
+    "it": "alla leggera, superficialmente",
+    "ru": "бегло, поверхностно",
+    "pl": "pobieżnie",
+    "pt": "superficialmente, de passagem",
+    "ja": "ざっと、軽く",
+    "ko": "대충, 가볍게",
+    "zh": "草草地，粗略地",
+    "ar": "بإيجاز، على عجل"
+   }
+  },
+  {
+   "p": 2,
+   "text": "desenredar",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "untangle, unravel",
+    "tr": "çözmek",
+    "az": "açmaq, çözmək",
+    "de": "entwirren",
+    "es": "deshacer los nudos o el desorden de algo",
+    "fr": "démêler",
+    "it": "sbrogliare",
+    "ru": "распутывать",
+    "pl": "rozplątać",
+    "pt": "desembaraçar, desenredar",
+    "ja": "解きほぐす",
+    "ko": "풀다, 헤쳐 풀다",
+    "zh": "理清",
+    "ar": "يفكّ التشابك"
+   }
+  },
+  {
+   "p": 3,
+   "text": "mimada",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "pampered, spoiled",
+    "tr": "şımartılmış",
+    "az": "ərköyün",
+    "de": "verwöhnt",
+    "es": "tratada con mucho cariño y consentida",
+    "fr": "chouchoutée, gâtée",
+    "it": "viziata, coccolata",
+    "ru": "балованная, любимая",
+    "pl": "rozpieszczona",
+    "pt": "mimada",
+    "ja": "甘やかされた",
+    "ko": "응석받이로 자란",
+    "zh": "受宠的",
+    "ar": "مدلّلة"
+   }
+  }
+ ]
+}

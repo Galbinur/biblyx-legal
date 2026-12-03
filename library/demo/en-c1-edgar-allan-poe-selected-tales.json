@@ -1,0 +1,116 @@
+{
+ "book": "en-c1-edgar-allan-poe-selected-tales",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 1,
+   "text": "oppressively",
+   "nth": 1,
+   "level": "C2",
+   "m": {
+    "en": "in a heavy, uncomfortable way that is hard to bear",
+    "tr": "bunaltıcı biçimde",
+    "az": "boğucu şəkildə",
+    "de": "drückend, bedrückend",
+    "es": "de modo agobiante, opresivo",
+    "fr": "de façon oppressante",
+    "it": "in modo opprimente",
+    "ru": "угнетающе, давяще",
+    "pl": "przytłaczająco",
+    "pt": "de forma opressiva",
+    "ja": "重苦しく",
+    "ko": "답답하게, 짓누르듯",
+    "zh": "压抑地",
+    "ar": "بشكل خانق"
+   }
+  },
+  {
+   "p": 1,
+   "text": "tract",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "a wide area of land",
+    "tr": "geniş arazi, bölge",
+    "az": "geniş ərazi",
+    "de": "das Gebiet, der Landstrich",
+    "es": "la extensión de terreno",
+    "fr": "l'étendue, la région",
+    "it": "la distesa, la zona",
+    "ru": "участок, местность",
+    "pl": "obszar, połać",
+    "pt": "a extensão de terra, a região",
+    "ja": "広い土地",
+    "ko": "넓은 지역",
+    "zh": "一片地区",
+    "ar": "رقعة أرض"
+   }
+  },
+  {
+   "p": 1,
+   "text": "pervaded",
+   "nth": 1,
+   "level": "C2",
+   "m": {
+    "en": "spread through and filled completely",
+    "tr": "kaplamak, sarmak",
+    "az": "bürümək",
+    "de": "durchdringen",
+    "es": "impregnar, invadir",
+    "fr": "envahir, imprégner",
+    "it": "pervadere, permeare",
+    "ru": "пронизывать, наполнять",
+    "pl": "przenikać, ogarniać",
+    "pt": "permear, invadir",
+    "ja": "行き渡る",
+    "ko": "스며들다, 가득 채우다",
+    "zh": "弥漫",
+    "ar": "تغلغل"
+   }
+  },
+  {
+   "p": 1,
+   "text": "unrelieved",
+   "nth": 1,
+   "level": "C2",
+   "m": {
+    "en": "without any change or relief, not made lighter",
+    "tr": "hafiflemeyen",
+    "az": "yüngülləşməyən",
+    "de": "ungemildert",
+    "es": "sin alivio",
+    "fr": "sans répit, non atténué",
+    "it": "non alleviato",
+    "ru": "ничем не смягчённый",
+    "pl": "niezłagodzony",
+    "pt": "sem alívio",
+    "ja": "和らぐことのない",
+    "ko": "누그러지지 않는",
+    "zh": "毫无缓解的",
+    "ar": "غير مخفف"
+   }
+  },
+  {
+   "p": 1,
+   "text": "desolate",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "empty, lonely and without life",
+    "tr": "ıssız, kimsesiz",
+    "az": "ıssız, boş",
+    "de": "öde, trostlos",
+    "es": "desolado",
+    "fr": "désolé, désert",
+    "it": "desolato",
+    "ru": "пустынный, заброшенный",
+    "pl": "pusty, opuszczony",
+    "pt": "desolado, deserto",
+    "ja": "荒涼とした",
+    "ko": "황량한",
+    "zh": "荒凉的",
+    "ar": "موحش"
+   }
+  }
+ ]
+}

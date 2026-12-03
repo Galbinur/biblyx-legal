@@ -1,0 +1,116 @@
+{
+ "book": "en-b1-little-lord-fauntleroy",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 0,
+   "text": "mentioned",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "spoken about briefly",
+    "tr": "bahsetmek",
+    "az": "söz açmaq",
+    "de": "erwähnen",
+    "es": "mencionar",
+    "fr": "mentionner",
+    "it": "menzionare",
+    "ru": "упоминать",
+    "pl": "wspominać",
+    "pt": "mencionar",
+    "ja": "言及する",
+    "ko": "언급하다",
+    "zh": "提到",
+    "ar": "ذكر"
+   }
+  },
+  {
+   "p": 0,
+   "text": "mustache",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "hair that grows above a man's upper lip",
+    "tr": "bıyık",
+    "az": "bığ",
+    "de": "der Schnurrbart",
+    "es": "el bigote",
+    "fr": "la moustache",
+    "it": "i baffi",
+    "ru": "усы",
+    "pl": "wąsy",
+    "pt": "o bigode",
+    "ja": "口ひげ",
+    "ko": "콧수염",
+    "zh": "小胡子",
+    "ar": "شارب"
+   }
+  },
+  {
+   "p": 0,
+   "text": "splendid",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "very good, grand and wonderful",
+    "tr": "muhteşem, harika",
+    "az": "möhtəşəm, əla",
+    "de": "herrlich, prächtig",
+    "es": "espléndido, estupendo",
+    "fr": "splendide, magnifique",
+    "it": "splendido, magnifico",
+    "ru": "великолепный, чудесный",
+    "pl": "wspaniały",
+    "pt": "esplêndido, maravilhoso",
+    "ja": "すばらしい",
+    "ko": "멋진, 훌륭한",
+    "zh": "绝妙的, 极好的",
+    "ar": "رائع، بديع"
+   }
+  },
+  {
+   "p": 0,
+   "text": "found out",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "learned or discovered something",
+    "tr": "öğrenmek, anlamak",
+    "az": "öyrənmək, aşkar etmək",
+    "de": "herausfinden",
+    "es": "descubrir, enterarse",
+    "fr": "découvrir",
+    "it": "scoprire",
+    "ru": "узнавать, выяснять",
+    "pl": "dowiedzieć się",
+    "pt": "descobrir",
+    "ja": "知る, 気づく",
+    "ko": "알아내다",
+    "zh": "发现, 得知",
+    "ar": "اكتشف، علم"
+   }
+  },
+  {
+   "p": 0,
+   "text": "dimples",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "small round hollows in the cheeks",
+    "tr": "gamzeler",
+    "az": "yanaqdakı çuxurlar",
+    "de": "die Grübchen",
+    "es": "los hoyuelos",
+    "fr": "les fossettes",
+    "it": "le fossette",
+    "ru": "ямочки",
+    "pl": "dołeczki",
+    "pt": "as covinhas",
+    "ja": "えくぼ",
+    "ko": "보조개",
+    "zh": "酒窝",
+    "ar": "غمازات"
+   }
+  }
+ ]
+}

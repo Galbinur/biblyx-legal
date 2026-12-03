@@ -1,0 +1,116 @@
+{
+ "book": "de-b2-immensee",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 1,
+   "text": "Schnallenschuhe",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "buckle shoes",
+    "tr": "tokalı ayakkabılar",
+    "az": "toqqalı ayaqqabılar",
+    "de": "Schuhe mit einer Schnalle aus Metall",
+    "es": "los zapatos con hebilla",
+    "fr": "les chaussures à boucles",
+    "it": "le scarpe con fibbia",
+    "ru": "туфли с пряжками",
+    "pl": "buty z klamrami",
+    "pt": "os sapatos de fivela",
+    "ja": "バックル付きの靴",
+    "ko": "버클 달린 구두",
+    "zh": "带扣皮鞋",
+    "ar": "أحذية بإبزيم"
+   }
+  },
+  {
+   "p": 1,
+   "text": "bestäubt",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "dusty",
+    "tr": "tozlu",
+    "az": "tozlu",
+    "de": "mit Staub bedeckt",
+    "es": "cubierto de polvo",
+    "fr": "poussiéreux",
+    "it": "impolverato",
+    "ru": "запылённый",
+    "pl": "zakurzony",
+    "pt": "empoeirado",
+    "ja": "ほこりをかぶった",
+    "ko": "먼지투성이의",
+    "zh": "满是灰尘的",
+    "ar": "مغبّر"
+   }
+  },
+  {
+   "p": 1,
+   "text": "Rohrstock",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "cane",
+    "tr": "baston",
+    "az": "əsa",
+    "de": "ein dünner Spazierstock aus Rohr (altmodisch)",
+    "es": "el bastón",
+    "fr": "la canne",
+    "it": "il bastone",
+    "ru": "трость",
+    "pl": "laska",
+    "pt": "a bengala",
+    "ja": "杖",
+    "ko": "지팡이",
+    "zh": "手杖",
+    "ar": "العصا"
+   }
+  },
+  {
+   "p": 1,
+   "text": "abstachen",
+   "nth": 1,
+   "level": "C2",
+   "m": {
+    "en": "to contrast, stand out",
+    "tr": "belirgin biçimde ayrılmak",
+    "az": "kəskin fərqlənmək",
+    "de": "durch einen starken Unterschied auffallen",
+    "es": "contrastar",
+    "fr": "contraster",
+    "it": "contrastare",
+    "ru": "резко выделяться",
+    "pl": "odcinać się",
+    "pt": "contrastar",
+    "ja": "際立つ",
+    "ko": "대조되다",
+    "zh": "形成对比",
+    "ar": "تباين"
+   }
+  },
+  {
+   "p": 1,
+   "text": "unwillkürlich",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "involuntarily",
+    "tr": "istemsizce",
+    "az": "istər-istəməz",
+    "de": "ohne es zu wollen, von selbst",
+    "es": "involuntariamente",
+    "fr": "involontairement",
+    "it": "involontariamente",
+    "ru": "невольно",
+    "pl": "mimowolnie",
+    "pt": "involuntariamente",
+    "ja": "思わず",
+    "ko": "저절로",
+    "zh": "不由自主地",
+    "ar": "لا إراديا"
+   }
+  }
+ ]
+}

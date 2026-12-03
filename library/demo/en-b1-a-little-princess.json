@@ -1,0 +1,116 @@
+{
+ "book": "en-b1-a-little-princess",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 0,
+   "text": "realize",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "to understand something clearly",
+    "tr": "fark etmek",
+    "az": "dərk etmək",
+    "de": "begreifen",
+    "es": "darse cuenta",
+    "fr": "se rendre compte",
+    "it": "rendersi conto",
+    "ru": "осознавать",
+    "pl": "zdawać sobie sprawę",
+    "pt": "perceber",
+    "ja": "気づく",
+    "ko": "깨닫다",
+    "zh": "意识到",
+    "ar": "يدرك"
+   }
+  },
+  {
+   "p": 0,
+   "text": "pores over",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "reads something very carefully for a long time",
+    "tr": "inceden inceye okumak",
+    "az": "diqqətlə oxumaq",
+    "de": "eifrig durchlesen",
+    "es": "estudiar detenidamente",
+    "fr": "étudier attentivement",
+    "it": "studiare attentamente",
+    "ru": "внимательно изучать",
+    "pl": "wertować",
+    "pt": "estudar atentamente",
+    "ja": "熟読する",
+    "ko": "꼼꼼히 읽다",
+    "zh": "仔细研读",
+    "ar": "يتمعن في قراءة"
+   }
+  },
+  {
+   "p": 0,
+   "text": "omitted",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "left out, not included",
+    "tr": "dışarıda bırakılmış",
+    "az": "buraxılmış",
+    "de": "ausgelassen",
+    "es": "omitido",
+    "fr": "omis",
+    "it": "omesso",
+    "ru": "пропущенный",
+    "pl": "pominięty",
+    "pt": "omitido",
+    "ja": "省かれた",
+    "ko": "빠뜨린",
+    "zh": "遗漏的",
+    "ar": "محذوف"
+   }
+  },
+  {
+   "p": 0,
+   "text": "relates",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "tells a story or events",
+    "tr": "anlatmak",
+    "az": "danışmaq",
+    "de": "erzählen",
+    "es": "relatar",
+    "fr": "raconter",
+    "it": "raccontare",
+    "ru": "рассказывать",
+    "pl": "opowiadać",
+    "pt": "relatar",
+    "ja": "語る",
+    "ko": "이야기하다",
+    "zh": "讲述",
+    "ar": "يروي"
+   }
+  },
+  {
+   "p": 0,
+   "text": "guessed at",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "imagined without being told, not known for sure",
+    "tr": "tahmin etmek",
+    "az": "təxmin etmək",
+    "de": "erraten",
+    "es": "adivinar",
+    "fr": "deviner",
+    "it": "indovinare",
+    "ru": "угадывать",
+    "pl": "odgadywać",
+    "pt": "adivinhar",
+    "ja": "推測する",
+    "ko": "추측하다",
+    "zh": "猜测",
+    "ar": "يخمّن"
+   }
+  }
+ ]
+}

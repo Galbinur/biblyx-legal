@@ -1,0 +1,116 @@
+{
+ "book": "en-a1-robin-hood",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 0,
+   "text": "outlaw",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "a person who lives outside the law",
+    "tr": "kanun kaçağı",
+    "az": "qanundan qaçan",
+    "de": "der Gesetzlose",
+    "es": "el forajido",
+    "fr": "le hors-la-loi",
+    "it": "il fuorilegge",
+    "ru": "человек вне закона",
+    "pl": "banita",
+    "pt": "o fora da lei",
+    "ja": "無法者",
+    "ko": "무법자",
+    "zh": "亡命之徒",
+    "ar": "الخارج عن القانون"
+   }
+  },
+  {
+   "p": 1,
+   "text": "merry",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "happy and full of fun",
+    "tr": "neşeli",
+    "az": "şən",
+    "de": "fröhlich",
+    "es": "alegre",
+    "fr": "joyeux",
+    "it": "allegro",
+    "ru": "весёлый",
+    "pl": "wesoły",
+    "pt": "alegre",
+    "ja": "陽気な",
+    "ko": "쾌활한",
+    "zh": "快乐的",
+    "ar": "مرح"
+   }
+  },
+  {
+   "p": 4,
+   "text": "archer",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "a person who shoots with a bow and arrows",
+    "tr": "okçu",
+    "az": "oxatan",
+    "de": "der Bogenschütze",
+    "es": "el arquero",
+    "fr": "l'archer",
+    "it": "l'arciere",
+    "ru": "лучник",
+    "pl": "łucznik",
+    "pt": "o arqueiro",
+    "ja": "弓の射手",
+    "ko": "궁수",
+    "zh": "弓箭手",
+    "ar": "الرامي"
+   }
+  },
+  {
+   "p": 6,
+   "text": "bow",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "a curved stick with a string, used to shoot arrows",
+    "tr": "yay",
+    "az": "yay",
+    "de": "der Bogen",
+    "es": "el arco",
+    "fr": "l'arc",
+    "it": "l'arco",
+    "ru": "лук",
+    "pl": "łuk",
+    "pt": "o arco",
+    "ja": "弓",
+    "ko": "활",
+    "zh": "弓",
+    "ar": "القوس"
+   }
+  },
+  {
+   "p": 7,
+   "text": "whistles",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "makes a high sound by blowing through the lips",
+    "tr": "ıslık çalmak",
+    "az": "fit çalmaq",
+    "de": "pfeifen",
+    "es": "silbar",
+    "fr": "siffler",
+    "it": "fischiare",
+    "ru": "свистеть",
+    "pl": "gwizdać",
+    "pt": "assobiar",
+    "ja": "口笛を吹く",
+    "ko": "휘파람을 불다",
+    "zh": "吹口哨",
+    "ar": "يصفر"
+   }
+  }
+ ]
+}

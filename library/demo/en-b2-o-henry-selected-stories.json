@@ -1,0 +1,116 @@
+{
+ "book": "en-b2-o-henry-selected-stories",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 0,
+   "text": "influx",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "the arrival of many people at the same time",
+    "tr": "akın",
+    "az": "axın",
+    "de": "der Zustrom",
+    "es": "la afluencia",
+    "fr": "l'afflux",
+    "it": "l'afflusso",
+    "ru": "наплыв",
+    "pl": "napływ",
+    "pt": "o afluxo",
+    "ja": "流入",
+    "ko": "유입",
+    "zh": "涌入",
+    "ar": "تدفق"
+   }
+  },
+  {
+   "p": 0,
+   "text": "luxurious",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "very comfortable and expensive",
+    "tr": "lüks",
+    "az": "lüks, dəbdəbəli",
+    "de": "luxuriös",
+    "es": "lujoso",
+    "fr": "luxueux",
+    "it": "lussuoso",
+    "ru": "роскошный",
+    "pl": "luksusowy",
+    "pt": "luxuoso",
+    "ja": "ぜいたくな",
+    "ko": "호화로운",
+    "zh": "豪华的",
+    "ar": "فاخر"
+   }
+  },
+  {
+   "p": 0,
+   "text": "countenance",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "a person's face and its expression",
+    "tr": "yüz ifadesi, çehre",
+    "az": "sifət, çöhrə",
+    "de": "das Gesicht, der Gesichtsausdruck",
+    "es": "el semblante, el rostro",
+    "fr": "le visage, la mine",
+    "it": "il volto, l'espressione",
+    "ru": "лицо, выражение лица",
+    "pl": "oblicze, wyraz twarzy",
+    "pt": "o semblante, a fisionomia",
+    "ja": "顔つき",
+    "ko": "얼굴 표정",
+    "zh": "面容, 神态",
+    "ar": "ملامح الوجه"
+   }
+  },
+  {
+   "p": 0,
+   "text": "ruffled",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "untidy and messy, not smooth",
+    "tr": "dağınık, buruşuk",
+    "az": "dağınıq, pərişan",
+    "de": "zerzaust, zerknittert",
+    "es": "desaliñado",
+    "fr": "ébouriffé, débraillé",
+    "it": "scarmigliato, in disordine",
+    "ru": "растрёпанный",
+    "pl": "zmierzwiony, potargany",
+    "pt": "desgrenhado, desalinhado",
+    "ja": "乱れた",
+    "ko": "흐트러진",
+    "zh": "凌乱的",
+    "ar": "أشعث"
+   }
+  },
+  {
+   "p": 0,
+   "text": "handcuffed",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "with metal rings locked around the wrists",
+    "tr": "kelepçeli",
+    "az": "qandallı",
+    "de": "gefesselt, in Handschellen",
+    "es": "esposado",
+    "fr": "menotté",
+    "it": "ammanettato",
+    "ru": "в наручниках",
+    "pl": "skuty kajdankami",
+    "pt": "algemado",
+    "ja": "手錠をかけられた",
+    "ko": "수갑이 채워진",
+    "zh": "戴着手铐的",
+    "ar": "مكبّل بالأصفاد"
+   }
+  }
+ ]
+}

@@ -1,0 +1,116 @@
+{
+ "book": "en-c1-frankenstein",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 0,
+   "text": "furnish",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "to provide or supply something",
+    "tr": "sağlamak, vermek",
+    "az": "təmin etmək, vermək",
+    "de": "liefern, bereitstellen",
+    "es": "proporcionar",
+    "fr": "fournir",
+    "it": "fornire",
+    "ru": "предоставлять",
+    "pl": "dostarczyć, udzielić",
+    "pt": "fornecer",
+    "ja": "提供する",
+    "ko": "제공하다",
+    "zh": "提供",
+    "ar": "زوّد"
+   }
+  },
+  {
+   "p": 0,
+   "text": "comply",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "to do what someone asks or wants",
+    "tr": "uymak, isteği yerine getirmek",
+    "az": "əməl etmək, razılaşmaq",
+    "de": "nachkommen, entsprechen",
+    "es": "acceder, cumplir",
+    "fr": "se conformer, obtempérer",
+    "it": "adempiere, acconsentire",
+    "ru": "выполнять просьбу, подчиняться",
+    "pl": "spełnić prośbę, zastosować się",
+    "pt": "atender, cumprir",
+    "ja": "応じる",
+    "ko": "따르다, 응하다",
+    "zh": "遵从, 答应",
+    "ar": "امتثل"
+   }
+  },
+  {
+   "p": 0,
+   "text": "dilate",
+   "nth": 1,
+   "level": "C2",
+   "m": {
+    "en": "to speak or write about something at length (old)",
+    "tr": "uzun uzun anlatmak",
+    "az": "uzun-uzadı danışmaq",
+    "de": "ausführlich erörtern",
+    "es": "extenderse sobre",
+    "fr": "s'étendre sur",
+    "it": "dilungarsi su",
+    "ru": "распространяться о",
+    "pl": "rozwodzić się nad",
+    "pt": "estender-se sobre, discorrer",
+    "ja": "詳しく述べる",
+    "ko": "상세히 말하다",
+    "zh": "详述",
+    "ar": "أسهب في"
+   }
+  },
+  {
+   "p": 0,
+   "text": "averse",
+   "nth": 1,
+   "level": "C2",
+   "m": {
+    "en": "strongly unwilling, not liking something",
+    "tr": "karşı, isteksiz",
+    "az": "qarşı, istəməyən",
+    "de": "abgeneigt",
+    "es": "reacio, contrario",
+    "fr": "opposé, peu enclin",
+    "it": "contrario, restio",
+    "ru": "не склонный, противящийся",
+    "pl": "niechętny",
+    "pt": "avesso, contrário",
+    "ja": "嫌がる",
+    "ko": "꺼리는",
+    "zh": "不愿意的",
+    "ar": "كاره"
+   }
+  },
+  {
+   "p": 0,
+   "text": "appendage",
+   "nth": 1,
+   "level": "C2",
+   "m": {
+    "en": "something extra added to a larger thing",
+    "tr": "ek, eklenti",
+    "az": "əlavə, əlavəlik",
+    "de": "der Anhang",
+    "es": "el apéndice, el anexo",
+    "fr": "l'appendice, l'annexe",
+    "it": "l'appendice",
+    "ru": "придаток, приложение",
+    "pl": "dodatek",
+    "pt": "o apêndice, o anexo",
+    "ja": "付属物",
+    "ko": "부록, 부속물",
+    "zh": "附属物, 附录",
+    "ar": "ملحق"
+   }
+  }
+ ]
+}

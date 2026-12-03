@@ -1,0 +1,116 @@
+{
+ "book": "pt-a2-o-alienista-facil",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 0,
+   "text": "crônicas",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "chronicles, written history records",
+    "tr": "vakayinameler",
+    "az": "salnamələr",
+    "de": "die Chroniken",
+    "es": "las crónicas",
+    "fr": "les chroniques",
+    "it": "le cronache",
+    "ru": "хроники, летописи",
+    "pl": "kroniki",
+    "pt": "textos que contam fatos históricos em ordem",
+    "ja": "年代記",
+    "ko": "연대기",
+    "zh": "编年史",
+    "ar": "السجلات التاريخية"
+   }
+  },
+  {
+   "p": 0,
+   "text": "nobre",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "noble, of high rank",
+    "tr": "soylu",
+    "az": "zadəgan",
+    "de": "adlig",
+    "es": "noble",
+    "fr": "noble",
+    "it": "nobile",
+    "ru": "знатный",
+    "pl": "szlachetnie urodzony",
+    "pt": "de classe social alta",
+    "ja": "貴族の",
+    "ko": "귀족의",
+    "zh": "贵族的",
+    "ar": "نبيل"
+   }
+  },
+  {
+   "p": 1,
+   "text": "reino",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "kingdom",
+    "tr": "krallık",
+    "az": "krallıq",
+    "de": "das Königreich",
+    "es": "el reino",
+    "fr": "le royaume",
+    "it": "il regno",
+    "ru": "королевство",
+    "pl": "królestwo",
+    "pt": "país governado por um rei",
+    "ja": "王国",
+    "ko": "왕국",
+    "zh": "王国",
+    "ar": "المملكة"
+   }
+  },
+  {
+   "p": 2,
+   "text": "universo",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "universe, the whole world",
+    "tr": "evren",
+    "az": "kainat",
+    "de": "das Universum",
+    "es": "el universo",
+    "fr": "l'univers",
+    "it": "l'universo",
+    "ru": "вселенная, мир",
+    "pl": "wszechświat",
+    "pt": "tudo o que existe; o mundo inteiro",
+    "ja": "宇宙",
+    "ko": "우주",
+    "zh": "宇宙",
+    "ar": "الكون"
+   }
+  },
+  {
+   "p": 4,
+   "text": "viúva",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "widow",
+    "tr": "dul",
+    "az": "dul qadın",
+    "de": "die Witwe",
+    "es": "la viuda",
+    "fr": "la veuve",
+    "it": "la vedova",
+    "ru": "вдова",
+    "pl": "wdowa",
+    "pt": "mulher cujo marido morreu",
+    "ja": "未亡人",
+    "ko": "과부",
+    "zh": "寡妇",
+    "ar": "أرملة"
+   }
+  }
+ ]
+}

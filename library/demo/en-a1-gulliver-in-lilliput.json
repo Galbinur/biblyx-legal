@@ -1,0 +1,116 @@
+{
+ "book": "en-a1-gulliver-in-lilliput",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 1,
+   "text": "marry",
+   "nth": 1,
+   "level": "A2",
+   "m": {
+    "en": "to become someone's husband or wife",
+    "tr": "evlenmek",
+    "az": "evlənmək",
+    "de": "heiraten",
+    "es": "casarse",
+    "fr": "épouser",
+    "it": "sposare",
+    "ru": "жениться",
+    "pl": "ożenić się",
+    "pt": "casar-se",
+    "ja": "結婚する",
+    "ko": "결혼하다",
+    "zh": "结婚",
+    "ar": "يتزوج"
+   }
+  },
+  {
+   "p": 2,
+   "text": "journey",
+   "nth": 1,
+   "level": "A2",
+   "m": {
+    "en": "a trip from one place to another",
+    "tr": "yolculuk",
+    "az": "səyahət",
+    "de": "die Reise",
+    "es": "el viaje",
+    "fr": "le voyage",
+    "it": "il viaggio",
+    "ru": "путешествие",
+    "pl": "podróż",
+    "pt": "a viagem",
+    "ja": "旅",
+    "ko": "여행",
+    "zh": "旅程",
+    "ar": "الرحلة"
+   }
+  },
+  {
+   "p": 4,
+   "text": "fog",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "thick cloud near the ground that makes it hard to see",
+    "tr": "sis",
+    "az": "duman, çən",
+    "de": "der Nebel",
+    "es": "la niebla",
+    "fr": "le brouillard",
+    "it": "la nebbia",
+    "ru": "туман",
+    "pl": "mgła",
+    "pt": "o nevoeiro",
+    "ja": "霧",
+    "ko": "안개",
+    "zh": "雾",
+    "ar": "الضباب"
+   }
+  },
+  {
+   "p": 5,
+   "text": "row",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "to move a boat with long oars",
+    "tr": "kürek çekmek",
+    "az": "avar çəkmək",
+    "de": "rudern",
+    "es": "remar",
+    "fr": "ramer",
+    "it": "remare",
+    "ru": "грести",
+    "pl": "wiosłować",
+    "pt": "remar",
+    "ja": "ボートをこぐ",
+    "ko": "노를 젓다",
+    "zh": "划船",
+    "ar": "يجدف"
+   }
+  },
+  {
+   "p": 6,
+   "text": "waves",
+   "nth": 1,
+   "level": "A2",
+   "m": {
+    "en": "moving lines of water on the sea",
+    "tr": "dalgalar",
+    "az": "dalğalar",
+    "de": "die Wellen",
+    "es": "las olas",
+    "fr": "les vagues",
+    "it": "le onde",
+    "ru": "волны",
+    "pl": "fale",
+    "pt": "as ondas",
+    "ja": "波",
+    "ko": "파도",
+    "zh": "海浪",
+    "ar": "الأمواج"
+   }
+  }
+ ]
+}

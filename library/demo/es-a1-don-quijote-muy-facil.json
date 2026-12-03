@@ -1,0 +1,116 @@
+{
+ "book": "es-a1-don-quijote-muy-facil",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 0,
+   "text": "hidalgo",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "minor nobleman",
+    "tr": "asilzade",
+    "az": "zadəgan",
+    "de": "der Landadlige",
+    "es": "señor de familia noble pero sin mucho dinero (antiguo)",
+    "fr": "l'hidalgo, le gentilhomme",
+    "it": "l'hidalgo, il nobile di campagna",
+    "ru": "идальго, мелкий дворянин",
+    "pl": "hidalgo, szlachcic",
+    "pt": "o fidalgo",
+    "ja": "郷士",
+    "ko": "하급 귀족",
+    "zh": "小贵族",
+    "ar": "نبيل صغير"
+   }
+  },
+  {
+   "p": 0,
+   "text": "delgado",
+   "nth": 1,
+   "level": "A2",
+   "m": {
+    "en": "thin, slim",
+    "tr": "zayıf, ince",
+    "az": "arıq, nazik",
+    "de": "dünn, schlank",
+    "es": "con poca grasa en el cuerpo; flaco",
+    "fr": "mince, maigre",
+    "it": "magro, sottile",
+    "ru": "худой, тонкий",
+    "pl": "chudy, szczupły",
+    "pt": "magro, fino",
+    "ja": "やせた",
+    "ko": "마른",
+    "zh": "瘦的",
+    "ar": "نحيف"
+   }
+  },
+  {
+   "p": 1,
+   "text": "ama",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "housekeeper",
+    "tr": "ev kâhyası",
+    "az": "evdar qulluqçu",
+    "de": "die Haushälterin",
+    "es": "mujer que cuida la casa de otra persona",
+    "fr": "la gouvernante",
+    "it": "la governante",
+    "ru": "экономка",
+    "pl": "gospodyni",
+    "pt": "a governanta",
+    "ja": "家政婦",
+    "ko": "가정부",
+    "zh": "管家",
+    "ar": "مدبرة المنزل"
+   }
+  },
+  {
+   "p": 2,
+   "text": "lentejas",
+   "nth": 1,
+   "level": "A2",
+   "m": {
+    "en": "lentils",
+    "tr": "mercimek",
+    "az": "mərci",
+    "de": "die Linsen",
+    "es": "semillas pequeñas y redondas que se cocinan como comida",
+    "fr": "les lentilles",
+    "it": "le lenticchie",
+    "ru": "чечевица",
+    "pl": "soczewica",
+    "pt": "as lentilhas",
+    "ja": "レンズ豆",
+    "ko": "렌틸콩",
+    "zh": "扁豆",
+    "ar": "عدس"
+   }
+  },
+  {
+   "p": 3,
+   "text": "gigantes",
+   "nth": 1,
+   "level": "A2",
+   "m": {
+    "en": "giants",
+    "tr": "devler",
+    "az": "nəhənglər, divlər",
+    "de": "die Riesen",
+    "es": "personas muy, muy grandes de los cuentos",
+    "fr": "les géants",
+    "it": "i giganti",
+    "ru": "великаны",
+    "pl": "olbrzymy",
+    "pt": "os gigantes",
+    "ja": "巨人",
+    "ko": "거인",
+    "zh": "巨人",
+    "ar": "عمالقة"
+   }
+  }
+ ]
+}

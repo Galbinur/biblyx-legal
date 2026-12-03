@@ -1,0 +1,116 @@
+{
+ "book": "fr-a2-le-tour-du-monde-en-80-jours-facile",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 0,
+   "text": "étrange",
+   "nth": 1,
+   "level": "A2",
+   "m": {
+    "en": "strange",
+    "tr": "garip",
+    "az": "qəribə",
+    "de": "seltsam",
+    "es": "extraño",
+    "fr": "bizarre, pas comme les autres",
+    "it": "strano",
+    "ru": "странный",
+    "pl": "dziwny",
+    "pt": "estranho",
+    "ja": "変わった、奇妙な",
+    "ko": "이상한",
+    "zh": "奇怪的",
+    "ar": "غريب"
+   }
+  },
+  {
+   "p": 1,
+   "text": "environ",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "about, approximately",
+    "tr": "yaklaşık",
+    "az": "təxminən",
+    "de": "ungefähr",
+    "es": "aproximadamente",
+    "fr": "à peu près, pas exactement",
+    "it": "circa",
+    "ru": "около",
+    "pl": "około",
+    "pt": "cerca de",
+    "ja": "約、およそ",
+    "ko": "약, 대략",
+    "zh": "大约",
+    "ar": "حوالي"
+   }
+  },
+  {
+   "p": 2,
+   "text": "précis",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "exactly, sharp",
+    "tr": "tam",
+    "az": "tam",
+    "de": "Punkt, genau",
+    "es": "en punto",
+    "fr": "exactement à l'heure dite",
+    "it": "in punto",
+    "ru": "ровно",
+    "pl": "równo, punktualnie",
+    "pt": "em ponto",
+    "ja": "ちょうど",
+    "ko": "정각",
+    "zh": "整",
+    "ar": "تمامًا (في الموعد)"
+   }
+  },
+  {
+   "p": 4,
+   "text": "domestique",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "servant",
+    "tr": "hizmetçi, uşak",
+    "az": "xidmətçi",
+    "de": "der Diener",
+    "es": "el criado",
+    "fr": "un serviteur qui travaille dans la maison d'un autre",
+    "it": "il domestico, il servitore",
+    "ru": "слуга",
+    "pl": "służący",
+    "pt": "o criado",
+    "ja": "使用人",
+    "ko": "하인",
+    "zh": "仆人",
+    "ar": "خادم"
+   }
+  },
+  {
+   "p": 4,
+   "text": "renvoyé",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "fire, dismiss",
+    "tr": "işten çıkarmak",
+    "az": "işdən çıxarmaq",
+    "de": "entlassen",
+    "es": "despedir",
+    "fr": "dire à un employé de partir, ne plus le garder",
+    "it": "licenziare",
+    "ru": "уволить",
+    "pl": "zwolnić",
+    "pt": "demitir",
+    "ja": "解雇する",
+    "ko": "해고하다",
+    "zh": "解雇",
+    "ar": "يطرد"
+   }
+  }
+ ]
+}

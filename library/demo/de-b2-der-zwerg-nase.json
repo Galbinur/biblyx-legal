@@ -1,0 +1,116 @@
+{
+ "book": "de-b2-der-zwerg-nase",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 0,
+   "text": "zuzeiten",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "in the time of",
+    "tr": "... zamanında",
+    "az": "dövründə",
+    "de": "in der Zeit von (veraltet)",
+    "es": "en tiempos de",
+    "fr": "au temps de",
+    "it": "ai tempi di",
+    "ru": "во времена",
+    "pl": "za czasów",
+    "pt": "nos tempos de",
+    "ja": "…の時代に",
+    "ko": "…의 시대에",
+    "zh": "在…时代",
+    "ar": "في زمن"
+   }
+  },
+  {
+   "p": 0,
+   "text": "Beherrschers",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "ruler",
+    "tr": "hükümdar",
+    "az": "hökmdar",
+    "de": "der Herrscher, der ein Land regiert",
+    "es": "el soberano",
+    "fr": "le souverain",
+    "it": "il sovrano",
+    "ru": "правитель",
+    "pl": "władca",
+    "pt": "o soberano",
+    "ja": "支配者",
+    "ko": "통치자",
+    "zh": "统治者",
+    "ar": "الحاكم"
+   }
+  },
+  {
+   "p": 0,
+   "text": "behaupten",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "to claim",
+    "tr": "iddia etmek",
+    "az": "iddia etmək",
+    "de": "etwas sagen und sicher sein, dass es stimmt",
+    "es": "afirmar",
+    "fr": "prétendre",
+    "it": "sostenere",
+    "ru": "утверждать",
+    "pl": "twierdzić",
+    "pt": "afirmar",
+    "ja": "主張する",
+    "ko": "주장하다",
+    "zh": "声称",
+    "ar": "زعم"
+   }
+  },
+  {
+   "p": 0,
+   "text": "Begebenheit",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "event",
+    "tr": "olay",
+    "az": "hadisə",
+    "de": "ein Ereignis, das passiert ist",
+    "es": "el suceso",
+    "fr": "l'événement",
+    "it": "l'avvenimento",
+    "ru": "происшествие",
+    "pl": "zdarzenie",
+    "pt": "o acontecimento",
+    "ja": "出来事",
+    "ko": "사건",
+    "zh": "事件",
+    "ar": "واقعة"
+   }
+  },
+  {
+   "p": 0,
+   "text": "offenbar",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "evidently",
+    "tr": "açıkça, belli ki",
+    "az": "açıq-aydın",
+    "de": "so, dass man es klar sehen kann",
+    "es": "evidentemente",
+    "fr": "manifestement",
+    "it": "evidentemente",
+    "ru": "очевидно",
+    "pl": "najwyraźniej",
+    "pt": "evidentemente",
+    "ja": "明らかに",
+    "ko": "분명히",
+    "zh": "显然",
+    "ar": "من الواضح"
+   }
+  }
+ ]
+}

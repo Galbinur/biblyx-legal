@@ -1,0 +1,116 @@
+{
+ "book": "zh-a2-n126",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 1,
+   "text": "石蛋",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "stone egg",
+    "tr": "taş yumurta",
+    "az": "daş yumurta",
+    "de": "das Steinei",
+    "es": "el huevo de piedra",
+    "fr": "l'œuf de pierre",
+    "it": "l'uovo di pietra",
+    "ru": "каменное яйцо",
+    "pl": "kamienne jajo",
+    "pt": "o ovo de pedra",
+    "ja": "石の卵",
+    "ko": "돌 알",
+    "zh": "像蛋一样的石头",
+    "ar": "بيضة حجرية"
+   }
+  },
+  {
+   "p": 3,
+   "text": "皇帝",
+   "nth": 1,
+   "level": "A2",
+   "m": {
+    "en": "emperor",
+    "tr": "imparator",
+    "az": "imperator",
+    "de": "der Kaiser",
+    "es": "el emperador",
+    "fr": "l'empereur",
+    "it": "l'imperatore",
+    "ru": "император",
+    "pl": "cesarz",
+    "pt": "o imperador",
+    "ja": "皇帝",
+    "ko": "황제",
+    "zh": "国家最高的统治者",
+    "ar": "الإمبراطور"
+   }
+  },
+  {
+   "p": 8,
+   "text": "打雷",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "to thunder",
+    "tr": "gök gürlemek",
+    "az": "göy guruldamaq",
+    "de": "donnern",
+    "es": "tronar",
+    "fr": "tonner",
+    "it": "tuonare",
+    "ru": "греметь (о громе)",
+    "pl": "grzmieć",
+    "pt": "trovejar",
+    "ja": "雷が鳴る",
+    "ko": "천둥치다",
+    "zh": "天空发出很大的雷声",
+    "ar": "الرعد"
+   }
+  },
+  {
+   "p": 12,
+   "text": "山洞",
+   "nth": 1,
+   "level": "A2",
+   "m": {
+    "en": "cave",
+    "tr": "mağara",
+    "az": "mağara",
+    "de": "die Höhle",
+    "es": "la cueva",
+    "fr": "la grotte",
+    "it": "la grotta",
+    "ru": "пещера",
+    "pl": "jaskinia",
+    "pt": "a caverna",
+    "ja": "洞窟",
+    "ko": "동굴",
+    "zh": "山里面的大洞",
+    "ar": "الكهف"
+   }
+  },
+  {
+   "p": 13,
+   "text": "门帘",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "door curtain",
+    "tr": "kapı perdesi",
+    "az": "qapı pərdəsi",
+    "de": "der Türvorhang",
+    "es": "la cortina de la puerta",
+    "fr": "le rideau de porte",
+    "it": "la tenda della porta",
+    "ru": "дверная занавеска",
+    "pl": "zasłona w drzwiach",
+    "pt": "a cortina da porta",
+    "ja": "戸口のカーテン",
+    "ko": "문발",
+    "zh": "挂在门口的布帘",
+    "ar": "ستارة الباب"
+   }
+  }
+ ]
+}

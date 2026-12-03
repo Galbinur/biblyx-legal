@@ -1,0 +1,116 @@
+{
+ "book": "en-a1-rip-van-winkle",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 0,
+   "text": "season",
+   "nth": 1,
+   "level": "A2",
+   "m": {
+    "en": "one of the four parts of the year",
+    "tr": "mevsim",
+    "az": "fəsil",
+    "de": "die Jahreszeit",
+    "es": "la estación",
+    "fr": "la saison",
+    "it": "la stagione",
+    "ru": "время года",
+    "pl": "pora roku",
+    "pt": "a estação",
+    "ja": "季節",
+    "ko": "계절",
+    "zh": "季节",
+    "ar": "الفصل"
+   }
+  },
+  {
+   "p": 1,
+   "text": "crown",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "a gold circle that a king wears on his head",
+    "tr": "taç",
+    "az": "tac",
+    "de": "die Krone",
+    "es": "la corona",
+    "fr": "la couronne",
+    "it": "la corona",
+    "ru": "корона",
+    "pl": "korona",
+    "pt": "a coroa",
+    "ja": "王冠",
+    "ko": "왕관",
+    "zh": "王冠",
+    "ar": "التاج"
+   }
+  },
+  {
+   "p": 2,
+   "text": "chimneys",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "tubes on a roof that let smoke out",
+    "tr": "bacalar",
+    "az": "bacalar",
+    "de": "die Schornsteine",
+    "es": "las chimeneas",
+    "fr": "les cheminées",
+    "it": "i camini",
+    "ru": "дымовые трубы",
+    "pl": "kominy",
+    "pt": "as chaminés",
+    "ja": "煙突",
+    "ko": "굴뚝",
+    "zh": "烟囱",
+    "ar": "المداخن"
+   }
+  },
+  {
+   "p": 3,
+   "text": "bricks",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "small hard blocks used to build walls",
+    "tr": "tuğlalar",
+    "az": "kərpiclər",
+    "de": "die Ziegel",
+    "es": "los ladrillos",
+    "fr": "les briques",
+    "it": "i mattoni",
+    "ru": "кирпичи",
+    "pl": "cegły",
+    "pt": "os tijolos",
+    "ja": "れんが",
+    "ko": "벽돌",
+    "zh": "砖",
+    "ar": "الطوب"
+   }
+  },
+  {
+   "p": 4,
+   "text": "belongs",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "is owned by someone",
+    "tr": "ait olmak",
+    "az": "məxsus olmaq",
+    "de": "gehören",
+    "es": "pertenecer",
+    "fr": "appartenir",
+    "it": "appartenere",
+    "ru": "принадлежать",
+    "pl": "należeć",
+    "pt": "pertencer",
+    "ja": "属する",
+    "ko": "속하다",
+    "zh": "属于",
+    "ar": "ينتمي"
+   }
+  }
+ ]
+}

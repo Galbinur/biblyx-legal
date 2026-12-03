@@ -1,0 +1,116 @@
+{
+ "book": "pt-b1-contos-curtos-o-tesouro-conto-de-escola",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 0,
+   "text": "fidalgos",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "noblemen (old)",
+    "tr": "soylular (eski)",
+    "az": "zadəganlar (köhnə)",
+    "de": "die Edelleute (veraltet)",
+    "es": "los hidalgos (antiguo)",
+    "fr": "les gentilshommes (vieilli)",
+    "it": "i nobili (antico)",
+    "ru": "дворяне (устар.)",
+    "pl": "szlachcice (przestarz.)",
+    "pt": "homens de família nobre (antigo)",
+    "ja": "貴族（古）",
+    "ko": "귀족 (옛말)",
+    "zh": "贵族（旧）",
+    "ar": "النبلاء (قديم)"
+   }
+  },
+  {
+   "p": 1,
+   "text": "engelhados",
+   "nth": 1,
+   "level": "C2",
+   "m": {
+    "en": "shrivelled, huddled up",
+    "tr": "büzülmüş",
+    "az": "büzüşmüş",
+    "de": "zusammengeschrumpft",
+    "es": "encogidos",
+    "fr": "ratatinés",
+    "it": "raggrinziti",
+    "ru": "съёжившиеся",
+    "pl": "skurczeni, zziębnięci",
+    "pt": "encolhidos, com a pele enrugada de frio",
+    "ja": "縮こまった",
+    "ko": "움츠러든",
+    "zh": "缩成一团的",
+    "ar": "منكمشون"
+   }
+  },
+  {
+   "p": 1,
+   "text": "côdea",
+   "nth": 1,
+   "level": "C2",
+   "m": {
+    "en": "crust, hard end of bread",
+    "tr": "ekmek kabuğu",
+    "az": "çörək qabığı",
+    "de": "die Brotrinde",
+    "es": "la corteza de pan",
+    "fr": "la croûte de pain",
+    "it": "la crosta di pane",
+    "ru": "корка хлеба",
+    "pl": "skórka chleba",
+    "pt": "parte dura e exterior do pão",
+    "ja": "パンの皮",
+    "ko": "빵 껍질",
+    "zh": "面包皮",
+    "ar": "قشرة الخبز"
+   }
+  },
+  {
+   "p": 1,
+   "text": "manjedoura",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "manger, feeding trough",
+    "tr": "yemlik",
+    "az": "axur",
+    "de": "die Futterkrippe",
+    "es": "el pesebre",
+    "fr": "la mangeoire",
+    "it": "la mangiatoia",
+    "ru": "кормушка, ясли",
+    "pl": "żłób",
+    "pt": "caixa onde se põe comida para animais",
+    "ja": "飼い葉桶",
+    "ko": "여물통",
+    "zh": "马槽",
+    "ar": "معلف"
+   }
+  },
+  {
+   "p": 1,
+   "text": "bravios",
+   "nth": 1,
+   "level": "C2",
+   "m": {
+    "en": "wild, fierce",
+    "tr": "azgın, vahşi",
+    "az": "vəhşi, qəddar",
+    "de": "wild, grimmig",
+    "es": "fieros, salvajes",
+    "fr": "farouches, féroces",
+    "it": "feroci, selvatici",
+    "ru": "свирепые, дикие",
+    "pl": "dzicy, groźni",
+    "pt": "selvagens e violentos",
+    "ja": "獰猛な",
+    "ko": "사나운",
+    "zh": "凶猛的",
+    "ar": "شرسون"
+   }
+  }
+ ]
+}

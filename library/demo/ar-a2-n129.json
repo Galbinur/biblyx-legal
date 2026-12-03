@@ -1,0 +1,116 @@
+{
+ "book": "ar-a2-n129",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 0,
+   "text": "الماعز",
+   "nth": 1,
+   "level": "A2",
+   "m": {
+    "en": "goat",
+    "tr": "keçi",
+    "az": "keçi",
+    "de": "die Ziege",
+    "es": "la cabra",
+    "fr": "la chèvre",
+    "it": "la capra",
+    "ru": "коза",
+    "pl": "koza",
+    "pt": "a cabra",
+    "ja": "ヤギ",
+    "ko": "염소",
+    "zh": "山羊",
+    "ar": "حيوان أليف له قرون صغيرة نأخذ منه الحليب"
+   }
+  },
+  {
+   "p": 1,
+   "text": "أجرة",
+   "nth": 1,
+   "level": "A2",
+   "m": {
+    "en": "fare, payment",
+    "tr": "ücret",
+    "az": "yol haqqı",
+    "de": "der Fahrpreis",
+    "es": "la tarifa",
+    "fr": "le prix de la course",
+    "it": "la tariffa",
+    "ru": "плата за проезд",
+    "pl": "opłata za przejazd",
+    "pt": "a tarifa",
+    "ja": "運賃",
+    "ko": "요금, 운임",
+    "zh": "车费",
+    "ar": "المال الذي ندفعه للسائق"
+   }
+  },
+  {
+   "p": 2,
+   "text": "زيادة",
+   "nth": 1,
+   "level": "A2",
+   "m": {
+    "en": "extra, more than needed",
+    "tr": "fazla",
+    "az": "artıq",
+    "de": "zu viel",
+    "es": "de más",
+    "fr": "en trop",
+    "it": "in più",
+    "ru": "лишнее",
+    "pl": "za dużo",
+    "pt": "a mais",
+    "ja": "余分に",
+    "ko": "더, 초과로",
+    "zh": "多出, 超额",
+    "ar": "أكثر من المبلغ المطلوب"
+   }
+  },
+  {
+   "p": 3,
+   "text": "هربت",
+   "nth": 1,
+   "level": "A2",
+   "m": {
+    "en": "to run away, flee",
+    "tr": "kaçmak",
+    "az": "qaçmaq",
+    "de": "weglaufen",
+    "es": "huir",
+    "fr": "s'enfuir",
+    "it": "scappare",
+    "ru": "убегать",
+    "pl": "uciec",
+    "pt": "fugir",
+    "ja": "逃げる",
+    "ko": "도망치다",
+    "zh": "逃跑",
+    "ar": "ركضت بعيدا لتنجو أو لتختفي"
+   }
+  },
+  {
+   "p": 6,
+   "text": "يقبض",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "to catch, arrest",
+    "tr": "yakalamak",
+    "az": "tutmaq",
+    "de": "festnehmen",
+    "es": "detener, arrestar",
+    "fr": "arrêter",
+    "it": "arrestare",
+    "ru": "поймать, арестовать",
+    "pl": "aresztować",
+    "pt": "prender",
+    "ja": "捕まえる",
+    "ko": "붙잡다, 체포하다",
+    "zh": "抓住, 逮捕",
+    "ar": "يمسك بشخص ليعاقبه"
+   }
+  }
+ ]
+}

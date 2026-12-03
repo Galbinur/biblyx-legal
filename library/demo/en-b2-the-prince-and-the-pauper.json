@@ -1,0 +1,116 @@
+{
+ "book": "en-b2-the-prince-and-the-pauper",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 0,
+   "text": "set down",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "to write something down",
+    "tr": "yazıya dökmek, kaydetmek",
+    "az": "yazmaq, qələmə almaq",
+    "de": "niederschreiben",
+    "es": "poner por escrito",
+    "fr": "mettre par écrit",
+    "it": "mettere per iscritto",
+    "ru": "записывать",
+    "pl": "spisać, zapisać",
+    "pt": "registrar por escrito",
+    "ja": "書き留める",
+    "ko": "기록하다",
+    "zh": "写下",
+    "ar": "دوّن"
+   }
+  },
+  {
+   "p": 0,
+   "text": "latter",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "the second of two people just mentioned",
+    "tr": "ikincisi, sonraki",
+    "az": "sonuncu, ikincisi",
+    "de": "der Letztgenannte",
+    "es": "este último",
+    "fr": "ce dernier",
+    "it": "quest'ultimo",
+    "ru": "последний (из названных)",
+    "pl": "ten ostatni",
+    "pt": "este último",
+    "ja": "後者",
+    "ko": "후자",
+    "zh": "后者",
+    "ar": "الأخير"
+   }
+  },
+  {
+   "p": 0,
+   "text": "transmitting",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "passing something from one person to another",
+    "tr": "aktarmak, iletmek",
+    "az": "ötürmək",
+    "de": "weitergeben, überliefern",
+    "es": "transmitir",
+    "fr": "transmettre",
+    "it": "tramandare, trasmettere",
+    "ru": "передавать",
+    "pl": "przekazywać",
+    "pt": "transmitir",
+    "ja": "伝える",
+    "ko": "전하다",
+    "zh": "传授, 传递",
+    "ar": "نقل"
+   }
+  },
+  {
+   "p": 0,
+   "text": "tradition",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "a very old custom or story passed down by families",
+    "tr": "gelenek, rivayet",
+    "az": "ənənə, rəvayət",
+    "de": "die Überlieferung",
+    "es": "la tradición",
+    "fr": "la tradition",
+    "it": "la tradizione",
+    "ru": "предание, традиция",
+    "pl": "podanie, tradycja",
+    "pt": "a tradição",
+    "ja": "言い伝え",
+    "ko": "전승, 전통",
+    "zh": "传统, 传说",
+    "ar": "تقليد، موروث"
+   }
+  },
+  {
+   "p": 0,
+   "text": "credited",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "believed to be true (old)",
+    "tr": "inanmak",
+    "az": "inanmaq",
+    "de": "glauben",
+    "es": "dar crédito a, creer",
+    "fr": "croire, accorder foi à",
+    "it": "credere",
+    "ru": "верить",
+    "pl": "dawać wiarę",
+    "pt": "acreditar",
+    "ja": "信じる",
+    "ko": "믿다",
+    "zh": "相信",
+    "ar": "صدّق"
+   }
+  }
+ ]
+}

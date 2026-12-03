@@ -1,0 +1,116 @@
+{
+ "book": "ru-b2-n105",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 0,
+   "text": "дворней",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "household servants (old)",
+    "tr": "evin hizmetkârları (eski)",
+    "az": "ev nökərləri (köhnə)",
+    "de": "das Gesinde (veraltet)",
+    "es": "la servidumbre (antiguo)",
+    "fr": "les domestiques (vieilli)",
+    "it": "la servitù (antico)",
+    "ru": "слуги в барском доме (устар.)",
+    "pl": "służba domowa (daw.)",
+    "pt": "a criadagem (antigo)",
+    "ja": "召使いたち（古）",
+    "ko": "하인들 (옛말)",
+    "zh": "仆役（旧）",
+    "ar": "الخدم (قديم)"
+   }
+  },
+  {
+   "p": 0,
+   "text": "уединенно",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "in solitude, alone",
+    "tr": "yalnız başına, inzivada",
+    "az": "tənha, təcrid olunmuş halda",
+    "de": "zurückgezogen",
+    "es": "en soledad",
+    "fr": "dans la solitude",
+    "it": "in solitudine",
+    "ru": "одиноко, вдали от людей",
+    "pl": "w samotności",
+    "pt": "em solidão",
+    "ja": "ひっそりと",
+    "ko": "외롭게, 홀로",
+    "zh": "孤独地",
+    "ar": "في عزلة"
+   }
+  },
+  {
+   "p": 0,
+   "text": "ненастный",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "bad, stormy (weather)",
+    "tr": "kötü havalı, fırtınalı",
+    "az": "pis, bulanıq (hava)",
+    "de": "stürmisch, trüb",
+    "es": "borrascoso",
+    "fr": "maussade",
+    "it": "brutto, tempestoso",
+    "ru": "дождливый и холодный (о погоде)",
+    "pl": "niepogodny",
+    "pt": "tempestuoso",
+    "ja": "荒れ模様の",
+    "ko": "궂은",
+    "zh": "阴雨的",
+    "ar": "عاصف، كئيب"
+   }
+  },
+  {
+   "p": 1,
+   "text": "челяди",
+   "nth": 1,
+   "level": "C2",
+   "m": {
+    "en": "servants (old)",
+    "tr": "hizmetçiler (eski)",
+    "az": "nökərlər (köhnə)",
+    "de": "das Gesinde",
+    "es": "la servidumbre",
+    "fr": "les gens de maison",
+    "it": "la servitù",
+    "ru": "слуги, домашние работники (устар.)",
+    "pl": "służba (daw.)",
+    "pt": "os criados",
+    "ja": "召使い（古）",
+    "ko": "하인들",
+    "zh": "仆人",
+    "ar": "الخدم"
+   }
+  },
+  {
+   "p": 1,
+   "text": "глухонемой",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "unable to hear or speak",
+    "tr": "duyma ve konuşma engelli",
+    "az": "eşitmə və danışıq qüsurlu",
+    "de": "taub und stumm",
+    "es": "sordomudo",
+    "fr": "sourd et muet",
+    "it": "sordomuto",
+    "ru": "человек, который не слышит и не говорит",
+    "pl": "głuchoniemy",
+    "pt": "surdo-mudo",
+    "ja": "耳が聞こえず話せない",
+    "ko": "듣지도 말하지도 못하는",
+    "zh": "聋哑的",
+    "ar": "أصم وأبكم"
+   }
+  }
+ ]
+}

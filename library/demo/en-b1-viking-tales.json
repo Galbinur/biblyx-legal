@@ -1,0 +1,116 @@
+{
+ "book": "en-b1-viking-tales",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 1,
+   "text": "bower",
+   "nth": 1,
+   "level": "C2",
+   "m": {
+    "en": "a lady's private room in a castle (old)",
+    "tr": "hanım odası",
+    "az": "xanımın otağı",
+    "de": "das Frauengemach",
+    "es": "el aposento de la dama",
+    "fr": "le boudoir",
+    "it": "la stanza della dama",
+    "ru": "светлица, покои",
+    "pl": "komnata damy",
+    "pt": "o aposento",
+    "ja": "婦人の部屋",
+    "ko": "귀부인의 방",
+    "zh": "闺房",
+    "ar": "خدر"
+   }
+  },
+  {
+   "p": 1,
+   "text": "thorn",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "a sharp, pointed part on the stem of a plant",
+    "tr": "diken",
+    "az": "tikan",
+    "de": "der Dorn",
+    "es": "la espina",
+    "fr": "l'épine",
+    "it": "la spina",
+    "ru": "шип, колючка",
+    "pl": "cierń, kolec",
+    "pt": "o espinho",
+    "ja": "とげ",
+    "ko": "가시",
+    "zh": "刺",
+    "ar": "شوكة"
+   }
+  },
+  {
+   "p": 1,
+   "text": "trunk",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "the thick main stem of a tree",
+    "tr": "gövde",
+    "az": "gövdə",
+    "de": "der Baumstamm",
+    "es": "el tronco",
+    "fr": "le tronc",
+    "it": "il tronco",
+    "ru": "ствол",
+    "pl": "pień",
+    "pt": "o tronco",
+    "ja": "幹",
+    "ko": "나무줄기",
+    "zh": "树干",
+    "ar": "جذع"
+   }
+  },
+  {
+   "p": 2,
+   "text": "stroked",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "moved the hand gently over something",
+    "tr": "okşamak, sıvazlamak",
+    "az": "tumarlamaq, sığallamaq",
+    "de": "streicheln",
+    "es": "acariciar",
+    "fr": "caresser",
+    "it": "accarezzare",
+    "ru": "поглаживать",
+    "pl": "gładzić",
+    "pt": "acariciar, afagar",
+    "ja": "なでる",
+    "ko": "쓰다듬다",
+    "zh": "抚摸",
+    "ar": "مسّد"
+   }
+  },
+  {
+   "p": 3,
+   "text": "bundle",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "something wrapped up in cloth",
+    "tr": "bohça, çıkın",
+    "az": "bağlama",
+    "de": "das Bündel",
+    "es": "el bulto, el fardo",
+    "fr": "le paquet, le baluchon",
+    "it": "il fagotto",
+    "ru": "свёрток",
+    "pl": "zawiniątko",
+    "pt": "o embrulho, o pacote",
+    "ja": "包み",
+    "ko": "보따리, 꾸러미",
+    "zh": "包袱",
+    "ar": "حزمة، صرة"
+   }
+  }
+ ]
+}

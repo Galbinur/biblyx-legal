@@ -1,0 +1,116 @@
+{
+ "book": "en-a1-the-happy-prince-and-other-tales",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 0,
+   "text": "statue",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "a figure of a person made of stone or metal",
+    "tr": "heykel",
+    "az": "heykəl",
+    "de": "die Statue",
+    "es": "la estatua",
+    "fr": "la statue",
+    "it": "la statua",
+    "ru": "статуя",
+    "pl": "posąg",
+    "pt": "a estátua",
+    "ja": "像",
+    "ko": "동상",
+    "zh": "雕像",
+    "ar": "التمثال"
+   }
+  },
+  {
+   "p": 0,
+   "text": "sapphires",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "bright blue stones that cost a lot of money",
+    "tr": "safirler",
+    "az": "sapfirlər",
+    "de": "die Saphire",
+    "es": "los zafiros",
+    "fr": "les saphirs",
+    "it": "gli zaffiri",
+    "ru": "сапфиры",
+    "pl": "szafiry",
+    "pt": "as safiras",
+    "ja": "サファイア",
+    "ko": "사파이어",
+    "zh": "蓝宝石",
+    "ar": "الياقوت الأزرق"
+   }
+  },
+  {
+   "p": 2,
+   "text": "weathercock",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "a metal bird on a roof that shows the wind direction",
+    "tr": "rüzgâr gülü",
+    "az": "küləkgöstərən",
+    "de": "der Wetterhahn",
+    "es": "la veleta",
+    "fr": "la girouette",
+    "it": "la banderuola",
+    "ru": "флюгер",
+    "pl": "wiatrowskaz",
+    "pt": "o cata-vento",
+    "ja": "風見鶏",
+    "ko": "풍향계",
+    "zh": "风向标",
+    "ar": "دوّارة الرياح"
+   }
+  },
+  {
+   "p": 4,
+   "text": "angel",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "a being with wings in stories, very kind and good",
+    "tr": "melek",
+    "az": "mələk",
+    "de": "der Engel",
+    "es": "el ángel",
+    "fr": "l'ange",
+    "it": "l'angelo",
+    "ru": "ангел",
+    "pl": "anioł",
+    "pt": "o anjo",
+    "ja": "天使",
+    "ko": "천사",
+    "zh": "天使",
+    "ar": "الملاك"
+   }
+  },
+  {
+   "p": 6,
+   "text": "bends",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "leans or curves down",
+    "tr": "eğilmek",
+    "az": "əyilmək",
+    "de": "sich neigen",
+    "es": "inclinarse",
+    "fr": "se pencher",
+    "it": "piegarsi",
+    "ru": "наклоняться",
+    "pl": "pochylać się",
+    "pt": "inclinar-se",
+    "ja": "かがむ",
+    "ko": "구부리다",
+    "zh": "弯腰",
+    "ar": "ينحني"
+   }
+  }
+ ]
+}

@@ -1,0 +1,116 @@
+{
+ "book": "en-a1-african-folk-tales-for-beginners",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 0,
+   "text": "tray",
+   "nth": 1,
+   "level": "A2",
+   "m": {
+    "en": "a flat board for carrying food or fruit",
+    "tr": "tepsi",
+    "az": "məcməyi",
+    "de": "das Tablett",
+    "es": "la bandeja",
+    "fr": "le plateau",
+    "it": "il vassoio",
+    "ru": "поднос",
+    "pl": "taca",
+    "pt": "a bandeja",
+    "ja": "お盆",
+    "ko": "쟁반",
+    "zh": "托盘",
+    "ar": "الصينية"
+   }
+  },
+  {
+   "p": 5,
+   "text": "community",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "the people who live in the same area",
+    "tr": "topluluk",
+    "az": "icma",
+    "de": "die Gemeinschaft",
+    "es": "la comunidad",
+    "fr": "la communauté",
+    "it": "la comunità",
+    "ru": "община, сообщество",
+    "pl": "społeczność",
+    "pt": "a comunidade",
+    "ja": "地域社会",
+    "ko": "공동체",
+    "zh": "社区",
+    "ar": "المجتمع المحلي"
+   }
+  },
+  {
+   "p": 7,
+   "text": "give up",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "to stop trying",
+    "tr": "pes etmek",
+    "az": "təslim olmaq",
+    "de": "aufgeben",
+    "es": "rendirse",
+    "fr": "abandonner",
+    "it": "arrendersi",
+    "ru": "сдаваться",
+    "pl": "poddawać się",
+    "pt": "desistir",
+    "ja": "あきらめる",
+    "ko": "포기하다",
+    "zh": "放弃",
+    "ar": "استسلم"
+   }
+  },
+  {
+   "p": 12,
+   "text": "stall",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "a small table or shop where you sell things in a market",
+    "tr": "tezgâh",
+    "az": "piştaxta",
+    "de": "der Marktstand",
+    "es": "el puesto",
+    "fr": "l'étal",
+    "it": "la bancarella",
+    "ru": "прилавок, ларёк",
+    "pl": "stragan",
+    "pt": "a barraca",
+    "ja": "屋台",
+    "ko": "가판대",
+    "zh": "摊位",
+    "ar": "كشك"
+   }
+  },
+  {
+   "p": 15,
+   "text": "earned",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "got money for work you did",
+    "tr": "kazanmak",
+    "az": "qazanmaq",
+    "de": "verdienen",
+    "es": "ganar",
+    "fr": "gagner",
+    "it": "guadagnare",
+    "ru": "заработать",
+    "pl": "zarobić",
+    "pt": "ganhar",
+    "ja": "稼ぐ",
+    "ko": "벌다",
+    "zh": "挣",
+    "ar": "كسب"
+   }
+  }
+ ]
+}

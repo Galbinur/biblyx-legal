@@ -1,0 +1,116 @@
+{
+ "book": "en-a2-dr-jekyll-and-mr-hyde",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 0,
+   "text": "lawyer",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "a person whose job is to give legal advice",
+    "tr": "avukat",
+    "az": "vəkil",
+    "de": "der Anwalt",
+    "es": "el abogado",
+    "fr": "l'avocat",
+    "it": "l'avvocato",
+    "ru": "юрист",
+    "pl": "prawnik",
+    "pt": "o advogado",
+    "ja": "弁護士",
+    "ko": "변호사",
+    "zh": "律师",
+    "ar": "المحامي"
+   }
+  },
+  {
+   "p": 1,
+   "text": "patient",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "able to wait calmly without getting angry",
+    "tr": "sabırlı",
+    "az": "səbirli",
+    "de": "geduldig",
+    "es": "paciente",
+    "fr": "patient",
+    "it": "paziente",
+    "ru": "терпеливый",
+    "pl": "cierpliwy",
+    "pt": "paciente",
+    "ja": "我慢強い",
+    "ko": "참을성 있는",
+    "zh": "有耐心的",
+    "ar": "صبور"
+   }
+  },
+  {
+   "p": 1,
+   "text": "judge",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "to decide that someone is good or bad",
+    "tr": "yargılamak",
+    "az": "mühakimə etmək",
+    "de": "verurteilen",
+    "es": "juzgar",
+    "fr": "juger",
+    "it": "giudicare",
+    "ru": "осуждать",
+    "pl": "oceniać",
+    "pt": "julgar",
+    "ja": "批判する",
+    "ko": "비판하다",
+    "zh": "评判",
+    "ar": "يحكم على"
+   }
+  },
+  {
+   "p": 4,
+   "text": "bored",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "tired and not interested in anything",
+    "tr": "sıkılmış",
+    "az": "darıxmış",
+    "de": "gelangweilt",
+    "es": "aburrido",
+    "fr": "ennuyé",
+    "it": "annoiato",
+    "ru": "скучающий",
+    "pl": "znudzony",
+    "pt": "entediado",
+    "ja": "退屈した",
+    "ko": "지루해하는",
+    "zh": "无聊的",
+    "ar": "ملول"
+   }
+  },
+  {
+   "p": 5,
+   "text": "customers",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "people who buy things in a shop",
+    "tr": "müşteriler",
+    "az": "müştərilər",
+    "de": "die Kunden",
+    "es": "los clientes",
+    "fr": "les clients",
+    "it": "i clienti",
+    "ru": "покупатели",
+    "pl": "klienci",
+    "pt": "os clientes",
+    "ja": "客",
+    "ko": "손님",
+    "zh": "顾客",
+    "ar": "الزبائن"
+   }
+  }
+ ]
+}

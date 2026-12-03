@@ -1,0 +1,116 @@
+{
+ "book": "fr-b1-les-malheurs-de-sophie",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 0,
+   "text": "accourant",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "rush in, run up",
+    "tr": "koşarak gelmek",
+    "az": "qaçıb gəlmək",
+    "de": "herbeieilen",
+    "es": "acudir corriendo",
+    "fr": "venir en courant, très vite",
+    "it": "accorrere",
+    "ru": "прибежать",
+    "pl": "przybiec",
+    "pt": "vir correndo, acorrer",
+    "ja": "駆けつける",
+    "ko": "달려오다",
+    "zh": "跑来",
+    "ar": "يهرع"
+   }
+  },
+  {
+   "p": 4,
+   "text": "antichambre",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "anteroom, hallway",
+    "tr": "ön oda",
+    "az": "qabaq otaq",
+    "de": "das Vorzimmer",
+    "es": "la antecámara, el vestíbulo",
+    "fr": "la petite pièce à l'entrée, avant les autres pièces",
+    "it": "l'anticamera",
+    "ru": "прихожая, передняя",
+    "pl": "przedpokój",
+    "pt": "a antecâmara, o vestíbulo",
+    "ja": "控えの間",
+    "ko": "대기실, 현관방",
+    "zh": "前厅",
+    "ar": "غرفة الانتظار، ردهة"
+   }
+  },
+  {
+   "p": 5,
+   "text": "ouvrage",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "needlework, sewing",
+    "tr": "el işi, dikiş",
+    "az": "əl işi, tikiş",
+    "de": "die Handarbeit",
+    "es": "la labor, la costura",
+    "fr": "le travail de couture qu'on fait à la main",
+    "it": "il lavoro di cucito",
+    "ru": "рукоделие",
+    "pl": "robótka",
+    "pt": "o trabalho de costura",
+    "ja": "針仕事",
+    "ko": "바느질감",
+    "zh": "针线活",
+    "ar": "شغل الإبرة"
+   }
+  },
+  {
+   "p": 5,
+   "text": "frisée",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "curly",
+    "tr": "kıvırcık",
+    "az": "buruq",
+    "de": "gelockt, kraus",
+    "es": "rizada",
+    "fr": "avec des petites boucles, en parlant des cheveux",
+    "it": "riccia",
+    "ru": "кудрявая",
+    "pl": "kręcona",
+    "pt": "encaracolada",
+    "ja": "巻き毛の",
+    "ko": "곱슬거리는",
+    "zh": "卷曲的",
+    "ar": "مجعّدة"
+   }
+  },
+  {
+   "p": 7,
+   "text": "cordons",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "strings, cords",
+    "tr": "bağ, kordon",
+    "az": "şnur, bağ",
+    "de": "die Schnüre",
+    "es": "los cordones",
+    "fr": "des petits fils ou rubans qui servent à attacher",
+    "it": "i cordoncini",
+    "ru": "шнурки, тесёмки",
+    "pl": "sznurki, tasiemki",
+    "pt": "os cordões",
+    "ja": "ひも",
+    "ko": "끈",
+    "zh": "细绳",
+    "ar": "خيوط، حبال"
+   }
+  }
+ ]
+}

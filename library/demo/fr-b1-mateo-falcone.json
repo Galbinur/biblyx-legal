@@ -1,0 +1,116 @@
+{
+ "book": "fr-b1-mateo-falcone",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 0,
+   "text": "tortueux",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "winding, twisting",
+    "tr": "dolambaçlı",
+    "az": "dolaşıq, əyri-üyrü",
+    "de": "gewunden",
+    "es": "tortuoso, sinuoso",
+    "fr": "qui fait beaucoup de courbes, pas droit",
+    "it": "tortuoso",
+    "ru": "извилистый",
+    "pl": "kręty",
+    "pt": "tortuoso, sinuoso",
+    "ja": "曲がりくねった",
+    "ko": "구불구불한",
+    "zh": "蜿蜒的",
+    "ar": "متعرّج"
+   }
+  },
+  {
+   "p": 0,
+   "text": "brouillé",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "fall out with, fall foul of",
+    "tr": "arası bozulmak",
+    "az": "arası pozulmaq",
+    "de": "sich überwerfen",
+    "es": "enemistarse",
+    "fr": "se fâcher avec quelqu'un, être en mauvais termes",
+    "it": "litigare, rompere",
+    "ru": "поссориться",
+    "pl": "pokłócić się",
+    "pt": "brigar, desentender-se",
+    "ja": "仲違いする",
+    "ko": "사이가 틀어지다",
+    "zh": "闹翻",
+    "ar": "يتخاصم"
+   }
+  },
+  {
+   "p": 0,
+   "text": "laboureur",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "plowman, farmer",
+    "tr": "çiftçi",
+    "az": "əkinçi",
+    "de": "der Ackerbauer",
+    "es": "el labrador",
+    "fr": "un homme qui travaille la terre avec une charrue",
+    "it": "il contadino, l'aratore",
+    "ru": "пахарь, земледелец",
+    "pl": "oracz, rolnik",
+    "pt": "o lavrador",
+    "ja": "農夫",
+    "ko": "농부",
+    "zh": "农夫",
+    "ar": "فلّاح"
+   }
+  },
+  {
+   "p": 0,
+   "text": "épis",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "ears of grain",
+    "tr": "başak",
+    "az": "sünbül",
+    "de": "die Ähre",
+    "es": "la espiga",
+    "fr": "la partie du blé qui porte les grains",
+    "it": "la spiga",
+    "ru": "колос",
+    "pl": "kłos",
+    "pt": "a espiga",
+    "ja": "穂",
+    "ko": "이삭",
+    "zh": "麦穗",
+    "ar": "سنبلة"
+   }
+  },
+  {
+   "p": 0,
+   "text": "taillis",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "coppice, thicket",
+    "tr": "çalılık",
+    "az": "kolluq",
+    "de": "das Dickicht, das Unterholz",
+    "es": "el monte bajo",
+    "fr": "un petit bois dense, dont les arbres sont souvent coupés",
+    "it": "il bosco ceduo",
+    "ru": "поросль, заросли",
+    "pl": "zagajnik, młodnik",
+    "pt": "o bosque baixo",
+    "ja": "雑木林",
+    "ko": "관목림",
+    "zh": "矮林",
+    "ar": "أجمة"
+   }
+  }
+ ]
+}

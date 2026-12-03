@@ -1,0 +1,116 @@
+{
+ "book": "it-a1-racconti-africani-facili-1",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 0,
+   "text": "zappa",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "hoe",
+    "tr": "çapa",
+    "az": "bel",
+    "de": "die Hacke",
+    "es": "la azada",
+    "fr": "la houe",
+    "it": "attrezzo per lavorare la terra",
+    "ru": "мотыга",
+    "pl": "motyka",
+    "pt": "a enxada",
+    "ja": "くわ",
+    "ko": "괭이",
+    "zh": "锄头",
+    "ar": "المعزقة"
+   }
+  },
+  {
+   "p": 1,
+   "text": "bassa",
+   "nth": 1,
+   "level": "A1",
+   "m": {
+    "en": "low",
+    "tr": "alçak",
+    "az": "alçaq",
+    "de": "niedrig",
+    "es": "baja",
+    "fr": "basse",
+    "it": "non alta, vicino al suolo",
+    "ru": "низкая",
+    "pl": "niska",
+    "pt": "baixa",
+    "ja": "低い",
+    "ko": "낮은",
+    "zh": "低的",
+    "ar": "منخفضة"
+   }
+  },
+  {
+   "p": 5,
+   "text": "manico",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "handle",
+    "tr": "sap",
+    "az": "sap, qol",
+    "de": "der Stiel, der Griff",
+    "es": "el mango",
+    "fr": "le manche",
+    "it": "la parte lunga per tenere in mano un attrezzo",
+    "ru": "ручка, рукоять",
+    "pl": "rączka, trzonek",
+    "pt": "o cabo",
+    "ja": "柄",
+    "ko": "자루",
+    "zh": "柄",
+    "ar": "المقبض"
+   }
+  },
+  {
+   "p": 9,
+   "text": "forchetta",
+   "nth": 1,
+   "level": "A2",
+   "m": {
+    "en": "fork",
+    "tr": "çatal",
+    "az": "çəngəl",
+    "de": "die Gabel",
+    "es": "el tenedor",
+    "fr": "la fourchette",
+    "it": "posata con punte per mangiare",
+    "ru": "вилка",
+    "pl": "widelec",
+    "pt": "o garfo",
+    "ja": "フォーク",
+    "ko": "포크",
+    "zh": "叉子",
+    "ar": "الشوكة"
+   }
+  },
+  {
+   "p": 10,
+   "text": "foresta",
+   "nth": 1,
+   "level": "A2",
+   "m": {
+    "en": "forest",
+    "tr": "orman",
+    "az": "meşə",
+    "de": "der Wald",
+    "es": "el bosque",
+    "fr": "la forêt",
+    "it": "grande luogo con tanti alberi",
+    "ru": "лес",
+    "pl": "las",
+    "pt": "a floresta",
+    "ja": "森",
+    "ko": "숲",
+    "zh": "森林",
+    "ar": "الغابة"
+   }
+  }
+ ]
+}

@@ -1,0 +1,116 @@
+{
+ "book": "es-b1-raton-perez",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 8,
+   "text": "augusto",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "venerable, majestic",
+    "tr": "yüce, saygın",
+    "az": "uca, hörmətli",
+    "de": "erhaben, ehrwürdig",
+    "es": "que merece gran respeto por su grandeza",
+    "fr": "auguste, vénérable",
+    "it": "augusto, venerabile",
+    "ru": "величественный, августейший",
+    "pl": "dostojny, czcigodny",
+    "pt": "augusto, venerável",
+    "ja": "威厳のある、尊い",
+    "ko": "존엄한, 위엄 있는",
+    "zh": "崇高的，尊贵的",
+    "ar": "جليل، مهيب"
+   }
+  },
+  {
+   "p": 8,
+   "text": "arraigue",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "take root",
+    "tr": "kök salmak",
+    "az": "kök salmaq",
+    "de": "Wurzeln schlagen",
+    "es": "echar raíces; fijarse firmemente en algo",
+    "fr": "s'enraciner",
+    "it": "radicarsi",
+    "ru": "укорениться",
+    "pl": "zapuścić korzenie",
+    "pt": "enraizar-se",
+    "ja": "根づく",
+    "ko": "뿌리내리다",
+    "zh": "扎根",
+    "ar": "يترسّخ"
+   }
+  },
+  {
+   "p": 9,
+   "text": "bendiga",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "bless",
+    "tr": "kutsamak",
+    "az": "xeyir-dua vermək",
+    "de": "segnen",
+    "es": "pedir o dar protección y bien divinos a alguien",
+    "fr": "bénir",
+    "it": "benedire",
+    "ru": "благословлять",
+    "pl": "błogosławić",
+    "pt": "abençoar",
+    "ja": "祝福する",
+    "ko": "축복하다",
+    "zh": "祝福",
+    "ar": "يبارك"
+   }
+  },
+  {
+   "p": 11,
+   "text": "Sembrad",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "sow, plant",
+    "tr": "ekmek",
+    "az": "əkmək",
+    "de": "säen",
+    "es": "poner semillas; aquí, hacer nacer una idea",
+    "fr": "semer",
+    "it": "seminare",
+    "ru": "сеять",
+    "pl": "siać",
+    "pt": "semear",
+    "ja": "（種を）まく",
+    "ko": "씨를 뿌리다",
+    "zh": "播种",
+    "ar": "يزرع"
+   }
+  },
+  {
+   "p": 11,
+   "text": "descifrarla",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "decipher, make sense of",
+    "tr": "çözmek, anlamak",
+    "az": "şifrəsini açmaq, anlamaq",
+    "de": "entziffern, entschlüsseln",
+    "es": "llegar a entender algo difícil o oculto",
+    "fr": "déchiffrer",
+    "it": "decifrare",
+    "ru": "расшифровывать",
+    "pl": "odczytać, rozszyfrować",
+    "pt": "decifrar",
+    "ja": "解読する",
+    "ko": "해독하다",
+    "zh": "解读，破译",
+    "ar": "يفكّ الرموز"
+   }
+  }
+ ]
+}

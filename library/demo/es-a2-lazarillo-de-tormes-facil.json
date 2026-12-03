@@ -1,0 +1,116 @@
+{
+ "book": "es-a2-lazarillo-de-tormes-facil",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 0,
+   "text": "desgracias",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "misfortunes, bad things",
+    "tr": "talihsizlikler, felaketler",
+    "az": "bədbəxtliklər, müsibətlər",
+    "de": "das Unglück, die Missgeschicke",
+    "es": "cosas muy malas que le pasan a una persona",
+    "fr": "les malheurs",
+    "it": "le disgrazie",
+    "ru": "несчастья, беды",
+    "pl": "nieszczęścia",
+    "pt": "as desgraças, os infortúnios",
+    "ja": "不幸",
+    "ko": "불행, 불운",
+    "zh": "不幸",
+    "ar": "المصائب"
+   }
+  },
+  {
+   "p": 2,
+   "text": "molino",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "mill",
+    "tr": "değirmen",
+    "az": "dəyirman",
+    "de": "die Mühle",
+    "es": "edificio con una máquina para hacer harina del trigo",
+    "fr": "le moulin",
+    "it": "il mulino",
+    "ru": "мельница",
+    "pl": "młyn",
+    "pt": "o moinho",
+    "ja": "水車小屋, 製粉所",
+    "ko": "방앗간",
+    "zh": "磨坊",
+    "ar": "طاحونة"
+   }
+  },
+  {
+   "p": 3,
+   "text": "agujeros",
+   "nth": 1,
+   "level": "A2",
+   "m": {
+    "en": "holes",
+    "tr": "delikler",
+    "az": "dəliklər",
+    "de": "die Löcher",
+    "es": "huecos que se hacen en algo",
+    "fr": "les trous",
+    "it": "i buchi",
+    "ru": "дыры, отверстия",
+    "pl": "dziury",
+    "pt": "os buracos",
+    "ja": "穴",
+    "ko": "구멍",
+    "zh": "洞",
+    "ar": "ثقوب"
+   }
+  },
+  {
+   "p": 3,
+   "text": "castigaron",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "to punish",
+    "tr": "cezalandırmak",
+    "az": "cəzalandırmaq",
+    "de": "bestrafen",
+    "es": "dar un castigo a alguien por algo malo",
+    "fr": "punir",
+    "it": "punire",
+    "ru": "наказывать",
+    "pl": "karać",
+    "pt": "punir",
+    "ja": "罰する",
+    "ko": "벌주다, 처벌하다",
+    "zh": "惩罚",
+    "ar": "عاقب"
+   }
+  },
+  {
+   "p": 4,
+   "text": "criado",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "servant",
+    "tr": "hizmetçi, uşak",
+    "az": "nökər, qulluqçu",
+    "de": "der Diener",
+    "es": "persona que trabaja sirviendo a un señor",
+    "fr": "le serviteur, le domestique",
+    "it": "il servitore",
+    "ru": "слуга",
+    "pl": "sługa",
+    "pt": "o criado, o servo",
+    "ja": "召使い",
+    "ko": "하인",
+    "zh": "仆人",
+    "ar": "خادم"
+   }
+  }
+ ]
+}

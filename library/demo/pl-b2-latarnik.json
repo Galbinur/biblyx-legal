@@ -1,0 +1,116 @@
+{
+ "book": "pl-b2-latarnik",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 0,
+   "text": "przepadł",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "to disappear, get lost",
+    "tr": "kaybolmak",
+    "az": "itib-batmaq",
+    "de": "verschwinden",
+    "es": "desaparecer",
+    "fr": "disparaître",
+    "it": "scomparire",
+    "ru": "пропасть, исчезнуть",
+    "pl": "zniknął bez śladu",
+    "pt": "desaparecer",
+    "ja": "行方不明になる",
+    "ko": "사라지다",
+    "zh": "失踪",
+    "ar": "اختفى"
+   }
+  },
+  {
+   "p": 0,
+   "text": "bałwan",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "a big sea wave",
+    "tr": "büyük dalga",
+    "az": "böyük dalğa",
+    "de": "die hohe Welle",
+    "es": "la ola grande",
+    "fr": "la grosse vague",
+    "it": "l'onda grande",
+    "ru": "огромная волна, вал",
+    "pl": "wielka fala morska (przestarz.)",
+    "pt": "a onda grande",
+    "ja": "大波",
+    "ko": "큰 파도",
+    "zh": "巨浪",
+    "ar": "موجة كبيرة"
+   }
+  },
+  {
+   "p": 0,
+   "text": "Zawakowało",
+   "nth": 1,
+   "level": "C2",
+   "m": {
+    "en": "to become vacant",
+    "tr": "boşalmak (görev)",
+    "az": "boş qalmaq (vəzifə)",
+    "de": "frei werden (Stelle)",
+    "es": "quedar vacante",
+    "fr": "devenir vacant",
+    "it": "diventare vacante",
+    "ru": "стать вакантным",
+    "pl": "stało się wolne, nieobsadzone (o stanowisku, przestarz.)",
+    "pt": "ficar vago",
+    "ja": "空席になる",
+    "ko": "공석이 되다",
+    "zh": "出缺",
+    "ar": "شغر المنصب"
+   }
+  },
+  {
+   "p": 0,
+   "text": "sumiennym",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "conscientious, careful",
+    "tr": "vicdanlı, titiz",
+    "az": "vicdanlı, səliqəli",
+    "de": "gewissenhaft",
+    "es": "concienzudo",
+    "fr": "consciencieux",
+    "it": "coscienzioso",
+    "ru": "добросовестный",
+    "pl": "robiący wszystko rzetelnie i odpowiedzialnie",
+    "pt": "consciencioso",
+    "ja": "誠実な、良心的な",
+    "ko": "성실한",
+    "zh": "认真负责的",
+    "ar": "ضميري، مجتهد"
+   }
+  },
+  {
+   "p": 0,
+   "text": "czerstwy",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "hale, healthy and strong",
+    "tr": "dinç, sağlıklı",
+    "az": "dinc, sağlam",
+    "de": "rüstig",
+    "es": "robusto, vigoroso",
+    "fr": "vert, robuste",
+    "it": "arzillo, vigoroso",
+    "ru": "бодрый, крепкий",
+    "pl": "zdrowy i silny mimo wieku",
+    "pt": "robusto, vigoroso",
+    "ja": "かくしゃくとした",
+    "ko": "정정한",
+    "zh": "硬朗",
+    "ar": "قوي البنية"
+   }
+  }
+ ]
+}

@@ -1,0 +1,116 @@
+{
+ "book": "en-a2-the-book-of-fables-and-folk-stories",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 0,
+   "text": "Goose",
+   "nth": 1,
+   "level": "A2",
+   "m": {
+    "en": "a big bird with a long neck, like a duck",
+    "tr": "kaz",
+    "az": "qaz",
+    "de": "die Gans",
+    "es": "la oca",
+    "fr": "l'oie",
+    "it": "l'oca",
+    "ru": "гусыня",
+    "pl": "gęś",
+    "pt": "a gansa",
+    "ja": "ガチョウ",
+    "ko": "거위",
+    "zh": "鹅",
+    "ar": "الإوزة"
+   }
+  },
+  {
+   "p": 1,
+   "text": "wrung",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "twisted hard with the hands (old)",
+    "tr": "burmak",
+    "az": "burmaq",
+    "de": "umdrehen",
+    "es": "retorcer",
+    "fr": "tordre",
+    "it": "torcere",
+    "ru": "свернуть",
+    "pl": "skręcić",
+    "pt": "torcer",
+    "ja": "ひねる",
+    "ko": "비틀다",
+    "zh": "拧",
+    "ar": "يلوي"
+   }
+  },
+  {
+   "p": 2,
+   "text": "geese",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "big birds with long necks (more than one goose)",
+    "tr": "kazlar",
+    "az": "qazlar",
+    "de": "die Gänse",
+    "es": "las ocas",
+    "fr": "les oies",
+    "it": "le oche",
+    "ru": "гуси",
+    "pl": "gęsi",
+    "pt": "os gansos",
+    "ja": "ガチョウ",
+    "ko": "거위들",
+    "zh": "鹅",
+    "ar": "الإوز"
+   }
+  },
+  {
+   "p": 2,
+   "text": "riches",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "a lot of money and valuable things",
+    "tr": "zenginlik",
+    "az": "var-dövlət",
+    "de": "der Reichtum",
+    "es": "las riquezas",
+    "fr": "les richesses",
+    "it": "le ricchezze",
+    "ru": "богатство",
+    "pl": "bogactwo",
+    "pt": "as riquezas",
+    "ja": "富",
+    "ko": "부",
+    "zh": "财富",
+    "ar": "الثروة"
+   }
+  },
+  {
+   "p": 3,
+   "text": "content",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "happy with what you have",
+    "tr": "memnun",
+    "az": "razı",
+    "de": "zufrieden",
+    "es": "contento",
+    "fr": "satisfait",
+    "it": "contento",
+    "ru": "довольный",
+    "pl": "zadowolony",
+    "pt": "contente",
+    "ja": "満足した",
+    "ko": "만족하는",
+    "zh": "知足的",
+    "ar": "قانع"
+   }
+  }
+ ]
+}

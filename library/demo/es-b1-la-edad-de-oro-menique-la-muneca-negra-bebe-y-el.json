@@ -1,0 +1,116 @@
+{
+ "book": "es-b1-la-edad-de-oro-menique-la-muneca-negra-bebe-y-el",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 1,
+   "text": "sabichoso",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "clever, knowing",
+    "tr": "bilge, akıllı",
+    "az": "ağıllı, bilikli",
+    "de": "klug, gescheit",
+    "es": "que sabe mucho; muy listo (palabra antigua)",
+    "fr": "malin, rusé",
+    "it": "sapiente, furbo",
+    "ru": "смышлёный, мудрый",
+    "pl": "mądry, sprytny",
+    "pt": "esperto, sabido",
+    "ja": "賢い",
+    "ko": "똑똑한",
+    "zh": "聪明的",
+    "ar": "ذكي"
+   }
+  },
+  {
+   "p": 2,
+   "text": "campesino",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "farmer, peasant",
+    "tr": "köylü, çiftçi",
+    "az": "kəndli",
+    "de": "der Bauer",
+    "es": "persona que vive y trabaja en el campo",
+    "fr": "le paysan",
+    "it": "il contadino",
+    "ru": "крестьянин",
+    "pl": "chłop, wieśniak",
+    "pt": "o camponês",
+    "ja": "農民",
+    "ko": "농부",
+    "zh": "农民",
+    "ar": "فلاح"
+   }
+  },
+  {
+   "p": 2,
+   "text": "entendederas",
+   "nth": 1,
+   "level": "C2",
+   "m": {
+    "en": "understanding, brains",
+    "tr": "anlayış, zekâ",
+    "az": "anlayış, ağıl",
+    "de": "der Verstand",
+    "es": "capacidad para comprender las cosas, inteligencia (coloquial)",
+    "fr": "l'intelligence, la jugeote",
+    "it": "l'intelligenza, il comprendonio",
+    "ru": "сообразительность, ум",
+    "pl": "rozum, pojętność",
+    "pt": "o entendimento, a inteligência",
+    "ja": "理解力",
+    "ko": "이해력",
+    "zh": "领悟力, 脑子",
+    "ar": "فهم، ذكاء"
+   }
+  },
+  {
+   "p": 2,
+   "text": "canijo",
+   "nth": 1,
+   "level": "C2",
+   "m": {
+    "en": "small and weak, puny",
+    "tr": "cılız, çelimsiz",
+    "az": "zəif, kiçik",
+    "de": "schmächtig, winzig",
+    "es": "pequeño y débil de cuerpo",
+    "fr": "chétif",
+    "it": "gracile, mingherlino",
+    "ru": "тщедушный, хилый",
+    "pl": "mizerny, wątły",
+    "pt": "franzino, raquítico",
+    "ja": "ひ弱な",
+    "ko": "왜소한, 허약한",
+    "zh": "瘦小的",
+    "ar": "ضئيل"
+   }
+  },
+  {
+   "p": 2,
+   "text": "resorte",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "spring (metal coil)",
+    "tr": "yay, zemberek",
+    "az": "yay",
+    "de": "die Feder",
+    "es": "pieza de metal que vuelve a su forma cuando se aprieta",
+    "fr": "le ressort",
+    "it": "la molla",
+    "ru": "пружина",
+    "pl": "sprężyna",
+    "pt": "a mola",
+    "ja": "ばね",
+    "ko": "용수철",
+    "zh": "弹簧",
+    "ar": "نابض"
+   }
+  }
+ ]
+}

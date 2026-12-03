@@ -1,0 +1,116 @@
+{
+ "book": "pl-b1-antek",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 8,
+   "text": "powieściopisarz",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "novelist",
+    "tr": "romancı",
+    "az": "romançı",
+    "de": "der Romanautor",
+    "es": "el novelista",
+    "fr": "le romancier",
+    "it": "il romanziere",
+    "ru": "романист",
+    "pl": "pisarz, który pisze powieści",
+    "pt": "o romancista",
+    "ja": "小説家",
+    "ko": "소설가",
+    "zh": "小说家",
+    "ar": "الروائي"
+   }
+  },
+  {
+   "p": 9,
+   "text": "Pożytek",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "benefit, usefulness",
+    "tr": "fayda, yarar",
+    "az": "fayda, xeyir",
+    "de": "der Nutzen",
+    "es": "el provecho, el beneficio",
+    "fr": "l'utilité, le bénéfice",
+    "it": "il beneficio, il vantaggio",
+    "ru": "польза",
+    "pl": "korzyść, to co jest użyteczne",
+    "pt": "o benefício",
+    "ja": "利益、役に立つこと",
+    "ko": "이익, 쓸모",
+    "zh": "益处",
+    "ar": "الفائدة"
+   }
+  },
+  {
+   "p": 9,
+   "text": "Skojarzyły",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "to combine, come together",
+    "tr": "birleşmek, bir araya gelmek",
+    "az": "birləşmək",
+    "de": "sich verbinden, vereint sein",
+    "es": "combinarse, reunirse",
+    "fr": "se combiner, s'allier",
+    "it": "unirsi, combinarsi",
+    "ru": "соединиться, сочетаться",
+    "pl": "połączyły się, spotkały w jednej osobie",
+    "pt": "combinar-se, reunir-se",
+    "ja": "結びつく、兼ね備わる",
+    "ko": "결합하다, 어우러지다",
+    "zh": "结合，集于一身",
+    "ar": "اجتمعت، اقترنت"
+   }
+  },
+  {
+   "p": 9,
+   "text": "przenikliwym",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "perceptive, sharp",
+    "tr": "keskin zekâlı",
+    "az": "uzaqgörən, itiağıllı",
+    "de": "scharfsinnig",
+    "es": "perspicaz",
+    "fr": "perspicace",
+    "it": "perspicace",
+    "ru": "проницательный",
+    "pl": "który szybko i dobrze rozumie rzeczy",
+    "pt": "perspicaz",
+    "ja": "洞察力のある",
+    "ko": "통찰력 있는",
+    "zh": "敏锐的",
+    "ar": "ثاقب"
+   }
+  },
+  {
+   "p": 9,
+   "text": "nakazał",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "to order, urge",
+    "tr": "emretmek, buyurmak",
+    "az": "əmr etmək, tapşırmaq",
+    "de": "gebieten, anordnen",
+    "es": "ordenar, mandar",
+    "fr": "ordonner",
+    "it": "ordinare, imporre",
+    "ru": "велеть, приказать",
+    "pl": "kazać, polecić",
+    "pt": "ordenar, mandar",
+    "ja": "命じる",
+    "ko": "명령하다, 촉구하다",
+    "zh": "命令，要求",
+    "ar": "أمر"
+   }
+  }
+ ]
+}

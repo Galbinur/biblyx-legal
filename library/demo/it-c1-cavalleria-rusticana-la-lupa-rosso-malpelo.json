@@ -1,0 +1,116 @@
+{
+ "book": "it-c1-cavalleria-rusticana-la-lupa-rosso-malpelo",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 0,
+   "text": "pavoneggiava",
+   "nth": 1,
+   "level": "C2",
+   "m": {
+    "en": "to show off, strut",
+    "tr": "gösteriş yapmak, caka satmak",
+    "az": "özünü göstərmək, lovğalanmaq",
+    "de": "sich brüsten, stolzieren",
+    "es": "pavonearse",
+    "fr": "se pavaner",
+    "it": "mostrarsi con orgoglio per farsi ammirare",
+    "ru": "красоваться, щеголять",
+    "pl": "paradować, popisywać się",
+    "pt": "pavonear-se, exibir-se",
+    "ja": "見せびらかす",
+    "ko": "뽐내다",
+    "zh": "炫耀，招摇",
+    "ar": "يتباهى"
+   }
+  },
+  {
+   "p": 0,
+   "text": "monelli",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "street kids, urchins",
+    "tr": "afacan çocuklar, külhanbeyleri",
+    "az": "dəcəl uşaqlar, küçə uşaqları",
+    "de": "die Gassenjungen, die Lausbuben",
+    "es": "los pilluelos, los chiquillos",
+    "fr": "les gamins, les garnements",
+    "it": "ragazzini vivaci e un po' birichini",
+    "ru": "сорванцы, уличные мальчишки",
+    "pl": "urwisy, łobuziaki",
+    "pt": "os moleques, os pirralhos",
+    "ja": "いたずら小僧",
+    "ko": "개구쟁이들, 부랑아들",
+    "zh": "顽童，小淘气",
+    "ar": "الأولاد المشاغبون"
+   }
+  },
+  {
+   "p": 0,
+   "text": "zolfanelli",
+   "nth": 1,
+   "level": "C2",
+   "m": {
+    "en": "matches (old)",
+    "tr": "kibrit (eski)",
+    "az": "kibrit (köhnə)",
+    "de": "Streichhölzer (veraltet)",
+    "es": "las cerillas (antiguo)",
+    "fr": "les allumettes (vieilli)",
+    "it": "fiammiferi (parola antica)",
+    "ru": "спички (устар.)",
+    "pl": "zapałki (przestarz.)",
+    "pt": "os fósforos (antigo)",
+    "ja": "マッチ（古）",
+    "ko": "성냥 (옛말)",
+    "zh": "火柴（旧）",
+    "ar": "أعواد الثقاب (قديم)"
+   }
+  },
+  {
+   "p": 0,
+   "text": "carrettiere",
+   "nth": 1,
+   "level": "C2",
+   "m": {
+    "en": "carter, wagon driver",
+    "tr": "arabacı",
+    "az": "arabaçı",
+    "de": "der Fuhrmann",
+    "es": "el carretero",
+    "fr": "le charretier",
+    "it": "chi guida un carro trainato da animali",
+    "ru": "возчик",
+    "pl": "furman",
+    "pt": "o carroceiro",
+    "ja": "荷馬車の御者",
+    "ko": "마차꾼",
+    "zh": "车夫",
+    "ar": "سائق العربة"
+   }
+  },
+  {
+   "p": 0,
+   "text": "budella",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "guts, bowels",
+    "tr": "bağırsaklar",
+    "az": "bağırsaqlar",
+    "de": "die Eingeweide",
+    "es": "las tripas",
+    "fr": "les boyaux, les entrailles",
+    "it": "gli organi lunghi dentro la pancia, gli intestini",
+    "ru": "кишки, внутренности",
+    "pl": "flaki, wnętrzności",
+    "pt": "as tripas, as entranhas",
+    "ja": "はらわた",
+    "ko": "내장, 창자",
+    "zh": "肠子，内脏",
+    "ar": "الأمعاء"
+   }
+  }
+ ]
+}

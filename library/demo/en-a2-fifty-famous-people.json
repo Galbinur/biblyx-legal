@@ -1,0 +1,116 @@
+{
+ "book": "en-a2-fifty-famous-people",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 0,
+   "text": "horseback",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "on the back of a horse",
+    "tr": "at sırtında",
+    "az": "at belində",
+    "de": "zu Pferd",
+    "es": "a caballo",
+    "fr": "à cheval",
+    "it": "a cavallo",
+    "ru": "верхом",
+    "pl": "konno",
+    "pt": "a cavalo",
+    "ja": "馬に乗って",
+    "ko": "말을 타고",
+    "zh": "骑马",
+    "ar": "على ظهر الحصان"
+   }
+  },
+  {
+   "p": 1,
+   "text": "dripping",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "falling in small drops",
+    "tr": "damlamak",
+    "az": "damlamaq",
+    "de": "tropfen",
+    "es": "gotear",
+    "fr": "goutter",
+    "it": "gocciolare",
+    "ru": "капать",
+    "pl": "kapać",
+    "pt": "pingar",
+    "ja": "したたる",
+    "ko": "뚝뚝 떨어지다",
+    "zh": "滴水",
+    "ar": "يقطر"
+   }
+  },
+  {
+   "p": 2,
+   "text": "narrow",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "small from one side to the other",
+    "tr": "dar",
+    "az": "dar",
+    "de": "schmal",
+    "es": "estrecho",
+    "fr": "étroit",
+    "it": "stretto",
+    "ru": "узкий",
+    "pl": "wąski",
+    "pt": "estreito",
+    "ja": "狭い",
+    "ko": "좁은",
+    "zh": "狭窄的",
+    "ar": "ضيق"
+   }
+  },
+  {
+   "p": 2,
+   "text": "jolly",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "happy and full of fun",
+    "tr": "neşeli",
+    "az": "şən",
+    "de": "fröhlich",
+    "es": "alegre",
+    "fr": "jovial",
+    "it": "allegro",
+    "ru": "весёлый",
+    "pl": "wesoły",
+    "pt": "animado",
+    "ja": "陽気な",
+    "ko": "유쾌한",
+    "zh": "快活的",
+    "ar": "مرح"
+   }
+  },
+  {
+   "p": 3,
+   "text": "grove",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "a small group of trees",
+    "tr": "ağaçlık",
+    "az": "ağaclıq",
+    "de": "das Wäldchen",
+    "es": "la arboleda",
+    "fr": "le bosquet",
+    "it": "il boschetto",
+    "ru": "роща",
+    "pl": "gaj",
+    "pt": "o bosque",
+    "ja": "木立",
+    "ko": "작은 숲",
+    "zh": "树林",
+    "ar": "البستان"
+   }
+  }
+ ]
+}

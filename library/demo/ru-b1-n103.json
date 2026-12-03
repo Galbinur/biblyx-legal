@@ -1,0 +1,116 @@
+{
+ "book": "ru-b1-n103",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 0,
+   "text": "барин",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "landowner, gentleman (old)",
+    "tr": "toprak sahibi, bey (eski)",
+    "az": "bəy, mülkədar (köhnə)",
+    "de": "der Gutsherr (veraltet)",
+    "es": "el señor (antiguo)",
+    "fr": "le gentilhomme (vieilli)",
+    "it": "il signore, nobile (antico)",
+    "ru": "помещик, дворянин (устар.)",
+    "pl": "pan, ziemianin (daw.)",
+    "pt": "o fidalgo, senhor (antigo)",
+    "ja": "旦那、地主（古）",
+    "ko": "지주, 나리 (옛말)",
+    "zh": "老爷，地主（旧）",
+    "ar": "السيد النبيل (قديم)"
+   }
+  },
+  {
+   "p": 1,
+   "text": "повидать",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "to see again, meet",
+    "tr": "görmek, görüşmek",
+    "az": "görüşmək",
+    "de": "wiedersehen",
+    "es": "ver, visitar",
+    "fr": "revoir",
+    "it": "rivedere",
+    "ru": "увидеть, встретиться",
+    "pl": "zobaczyć się z kimś",
+    "pt": "rever",
+    "ja": "会う",
+    "ko": "만나 보다",
+    "zh": "见一面",
+    "ar": "رؤية، لقاء"
+   }
+  },
+  {
+   "p": 1,
+   "text": "приискала",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "to find, select (for someone)",
+    "tr": "bulmak, ayarlamak",
+    "az": "axtarıb tapmaq",
+    "de": "ausfindig machen",
+    "es": "encontrar, buscar (para alguien)",
+    "fr": "trouver, dénicher",
+    "it": "trovare, procurare",
+    "ru": "найти, подобрать (для кого-то)",
+    "pl": "wyszukać, znaleźć",
+    "pt": "encontrar, arranjar",
+    "ja": "見つけてくる",
+    "ko": "물색하다",
+    "zh": "物色到",
+    "ar": "وجدت، اختارت"
+   }
+  },
+  {
+   "p": 2,
+   "text": "раздумался",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "to fall into thought, ponder",
+    "tr": "düşünceye dalmak",
+    "az": "fikrə getmək",
+    "de": "ins Grübeln kommen",
+    "es": "ponerse a pensar",
+    "fr": "se mettre à réfléchir",
+    "it": "mettersi a pensare",
+    "ru": "начать думать, задуматься",
+    "pl": "zamyślić się",
+    "pt": "ficar pensativo",
+    "ja": "考え込む",
+    "ko": "곰곰이 생각하다",
+    "zh": "沉思起来",
+    "ar": "استغرق في التفكير"
+   }
+  },
+  {
+   "p": 3,
+   "text": "выправил",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "to obtain (official papers)",
+    "tr": "almak (resmî izin)",
+    "az": "almaq (rəsmi icazə)",
+    "de": "beschaffen, erwirken",
+    "es": "tramitar, conseguir",
+    "fr": "obtenir (un document)",
+    "it": "ottenere (un permesso)",
+    "ru": "оформить, получить документ",
+    "pl": "załatwić (urlop)",
+    "pt": "obter, tirar (documento)",
+    "ja": "手に入れる",
+    "ko": "발급받다",
+    "zh": "办妥",
+    "ar": "استصدر"
+   }
+  }
+ ]
+}

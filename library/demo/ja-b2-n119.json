@@ -1,0 +1,116 @@
+{
+ "book": "ja-b2-n119",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 1,
+   "text": "枕元",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "bedside, by the pillow",
+    "tr": "yastık başı",
+    "az": "yastığın yanı, baş tərəf",
+    "de": "am Kopfende des Bettes",
+    "es": "la cabecera",
+    "fr": "le chevet",
+    "it": "il capezzale",
+    "ru": "изголовье",
+    "pl": "wezgłowie",
+    "pt": "a cabeceira",
+    "ja": "まくらもと（枕元）：ねている人の頭のそば",
+    "ko": "머리맡",
+    "zh": "枕边",
+    "ar": "جانب الوسادة، رأس السرير"
+   }
+  },
+  {
+   "p": 1,
+   "text": "瓜実顔",
+   "nth": 1,
+   "level": "C2",
+   "m": {
+    "en": "slender oval face, classic beauty",
+    "tr": "ince oval yüz",
+    "az": "uzunsov oval üz",
+    "de": "das ovale, schmale Gesicht",
+    "es": "el rostro ovalado",
+    "fr": "le visage ovale et fin",
+    "it": "il viso ovale e fine",
+    "ru": "продолговатое овальное лицо",
+    "pl": "owalna, smukła twarz",
+    "pt": "o rosto oval e fino",
+    "ja": "うりざねがお（瓜実顔）：うりのたねのような形の、ほっそりした美しい顔（古い言い方）",
+    "ko": "갸름한 얼굴",
+    "zh": "瓜子脸",
+    "ar": "الوجه البيضاوي النحيل"
+   }
+  },
+  {
+   "p": 1,
+   "text": "判然",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "clearly, distinctly",
+    "tr": "açıkça, net bir şekilde",
+    "az": "aydın, açıq şəkildə",
+    "de": "deutlich, klar",
+    "es": "claramente, con nitidez",
+    "fr": "nettement, distinctement",
+    "it": "chiaramente",
+    "ru": "ясно, отчётливо",
+    "pl": "wyraźnie",
+    "pt": "claramente, nitidamente",
+    "ja": "はんぜん（判然）：はっきりしているようす",
+    "ko": "분명히",
+    "zh": "清楚地，明确地",
+    "ar": "بوضوح"
+   }
+  },
+  {
+   "p": 1,
+   "text": "覗き込む",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "to peer into, look down at",
+    "tr": "eğilip bakmak",
+    "az": "əyilib baxmaq",
+    "de": "hineinblicken, sich beugen und schauen",
+    "es": "asomarse a mirar",
+    "fr": "se pencher pour regarder",
+    "it": "sbirciare, chinarsi a guardare",
+    "ru": "заглядывать, наклониться и смотреть",
+    "pl": "zaglądać, pochylić się nad",
+    "pt": "debruçar-se para olhar",
+    "ja": "のぞきこむ（覗き込む）：顔を近づけて中や下を見る",
+    "ko": "들여다보다",
+    "zh": "探头看，俯身看",
+    "ar": "يطل على، ينظر من فوق"
+   }
+  },
+  {
+   "p": 1,
+   "text": "睫",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "eyelashes",
+    "tr": "kirpik",
+    "az": "kirpik",
+    "de": "die Wimpern",
+    "es": "las pestañas",
+    "fr": "les cils",
+    "it": "le ciglia",
+    "ru": "ресницы",
+    "pl": "rzęsy",
+    "pt": "os cílios",
+    "ja": "まつげ（睫）：目のふちにはえている毛",
+    "ko": "속눈썹",
+    "zh": "睫毛",
+    "ar": "الرموش"
+   }
+  }
+ ]
+}

@@ -1,0 +1,116 @@
+{
+ "book": "zh-a2-n125",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 0,
+   "text": "出租车",
+   "nth": 1,
+   "level": "A2",
+   "m": {
+    "en": "taxi",
+    "tr": "taksi",
+    "az": "taksi",
+    "de": "das Taxi",
+    "es": "el taxi",
+    "fr": "le taxi",
+    "it": "il taxi",
+    "ru": "такси",
+    "pl": "taksówka",
+    "pt": "o táxi",
+    "ja": "タクシー",
+    "ko": "택시",
+    "zh": "收费载客的汽车",
+    "ar": "سيارة الأجرة"
+   }
+  },
+  {
+   "p": 1,
+   "text": "目的地",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "destination",
+    "tr": "varış noktası",
+    "az": "təyinat yeri",
+    "de": "das Reiseziel",
+    "es": "el destino",
+    "fr": "la destination",
+    "it": "la destinazione",
+    "ru": "пункт назначения",
+    "pl": "cel podróży",
+    "pt": "o destino",
+    "ja": "目的地",
+    "ko": "목적지",
+    "zh": "要去的地方",
+    "ar": "الوجهة"
+   }
+  },
+  {
+   "p": 2,
+   "text": "零钱",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "small change",
+    "tr": "bozuk para",
+    "az": "xırda pul",
+    "de": "das Kleingeld",
+    "es": "el cambio, la moneda suelta",
+    "fr": "la petite monnaie",
+    "it": "gli spiccioli",
+    "ru": "мелочь",
+    "pl": "drobne",
+    "pt": "o trocado",
+    "ja": "小銭",
+    "ko": "잔돈",
+    "zh": "面额小的钱，用来找钱或小额花费",
+    "ar": "فكة"
+   }
+  },
+  {
+   "p": 3,
+   "text": "找钱",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "to give change",
+    "tr": "para üstü vermek",
+    "az": "pulun qalığını qaytarmaq",
+    "de": "Wechselgeld herausgeben",
+    "es": "dar el cambio",
+    "fr": "rendre la monnaie",
+    "it": "dare il resto",
+    "ru": "дать сдачу",
+    "pl": "wydać resztę",
+    "pt": "dar o troco",
+    "ja": "お釣りを出す",
+    "ko": "거스름돈을 주다",
+    "zh": "买东西后把多出的钱还给对方",
+    "ar": "إعادة الباقي"
+   }
+  },
+  {
+   "p": 5,
+   "text": "拼命",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "desperately, with all one's might",
+    "tr": "var gücüyle",
+    "az": "var gücü ilə",
+    "de": "aus Leibeskräften",
+    "es": "con todas sus fuerzas",
+    "fr": "de toutes ses forces",
+    "it": "con tutte le forze",
+    "ru": "изо всех сил",
+    "pl": "z całych sił",
+    "pt": "com todas as forças",
+    "ja": "必死に",
+    "ko": "필사적으로",
+    "zh": "用尽全力",
+    "ar": "بكل قوته"
+   }
+  }
+ ]
+}

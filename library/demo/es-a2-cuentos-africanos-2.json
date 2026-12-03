@@ -1,0 +1,116 @@
+{
+ "book": "es-a2-cuentos-africanos-2",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 0,
+   "text": "ajetreada",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "busy, bustling",
+    "tr": "hareketli, kalabalık",
+    "az": "izdihamlı, qaynar",
+    "de": "geschäftig, belebt",
+    "es": "con mucha actividad y movimiento",
+    "fr": "animée, agitée",
+    "it": "frenetica, movimentata",
+    "ru": "оживлённый, шумный",
+    "pl": "ruchliwy, zabiegany",
+    "pt": "agitada, movimentada",
+    "ja": "せわしい",
+    "ko": "분주한",
+    "zh": "忙碌的, 喧闹的",
+    "ar": "صاخبة"
+   }
+  },
+  {
+   "p": 0,
+   "text": "empacando",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "packing",
+    "tr": "paketlemek, toplamak",
+    "az": "yığışdırmaq, qablaşdırmaq",
+    "de": "einpacken",
+    "es": "guardando cosas en bolsas o cajas para llevarlas",
+    "fr": "emballer, ranger",
+    "it": "impacchettare",
+    "ru": "упаковывать, собирать",
+    "pl": "pakować",
+    "pt": "empacotar, arrumar",
+    "ja": "荷造りする",
+    "ko": "싸다, 챙기다",
+    "zh": "打包",
+    "ar": "حزم"
+   }
+  },
+  {
+   "p": 0,
+   "text": "fogata",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "bonfire, campfire",
+    "tr": "kamp ateşi",
+    "az": "tonqal",
+    "de": "das Lagerfeuer",
+    "es": "fuego grande que se hace al aire libre",
+    "fr": "le feu de camp",
+    "it": "il falò",
+    "ru": "костёр",
+    "pl": "ognisko",
+    "pt": "a fogueira",
+    "ja": "たき火",
+    "ko": "모닥불",
+    "zh": "篝火",
+    "ar": "نار موقدة"
+   }
+  },
+  {
+   "p": 1,
+   "text": "importaba",
+   "nth": 1,
+   "level": "A2",
+   "m": {
+    "en": "to matter to, to care about",
+    "tr": "önemsemek, umursamak",
+    "az": "əhəmiyyət vermək, vecinə almaq",
+    "de": "wichtig sein, kümmern",
+    "es": "ser importante para alguien; preocupar",
+    "fr": "importer, compter pour",
+    "it": "importare",
+    "ru": "быть важным, заботить",
+    "pl": "obchodzić",
+    "pt": "importar-se",
+    "ja": "気にかける",
+    "ko": "신경 쓰다",
+    "zh": "在乎",
+    "ar": "اهتم"
+   }
+  },
+  {
+   "p": 1,
+   "text": "suficiente",
+   "nth": 1,
+   "level": "A2",
+   "m": {
+    "en": "enough",
+    "tr": "yeterli",
+    "az": "kifayət qədər",
+    "de": "genug, ausreichend",
+    "es": "tanto como se necesita",
+    "fr": "assez de, suffisant",
+    "it": "abbastanza, sufficiente",
+    "ru": "достаточный",
+    "pl": "wystarczający",
+    "pt": "suficiente",
+    "ja": "十分な",
+    "ko": "충분한",
+    "zh": "足够的",
+    "ar": "كافٍ"
+   }
+  }
+ ]
+}

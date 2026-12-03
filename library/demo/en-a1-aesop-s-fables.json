@@ -1,0 +1,116 @@
+{
+ "book": "en-a1-aesop-s-fables",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 0,
+   "text": "asleep",
+   "nth": 1,
+   "level": "A2",
+   "m": {
+    "en": "sleeping, not awake",
+    "tr": "uykuda",
+    "az": "yuxuda",
+    "de": "eingeschlafen",
+    "es": "dormido",
+    "fr": "endormi",
+    "it": "addormentato",
+    "ru": "спящий",
+    "pl": "śpiący",
+    "pt": "adormecido",
+    "ja": "眠っている",
+    "ko": "잠든",
+    "zh": "睡着的",
+    "ar": "نائم"
+   }
+  },
+  {
+   "p": 0,
+   "text": "paw",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "the foot of an animal like a lion or a cat",
+    "tr": "pati",
+    "az": "pəncə",
+    "de": "die Pfote",
+    "es": "la pata",
+    "fr": "la patte",
+    "it": "la zampa",
+    "ru": "лапа",
+    "pl": "łapa",
+    "pt": "a pata",
+    "ja": "前足",
+    "ko": "발",
+    "zh": "爪子",
+    "ar": "الكف"
+   }
+  },
+  {
+   "p": 3,
+   "text": "hunters",
+   "nth": 1,
+   "level": "A2",
+   "m": {
+    "en": "people who chase and kill animals",
+    "tr": "avcılar",
+    "az": "ovçular",
+    "de": "die Jäger",
+    "es": "los cazadores",
+    "fr": "les chasseurs",
+    "it": "i cacciatori",
+    "ru": "охотники",
+    "pl": "myśliwi",
+    "pt": "os caçadores",
+    "ja": "猟師",
+    "ko": "사냥꾼",
+    "zh": "猎人",
+    "ar": "الصيادون"
+   }
+  },
+  {
+   "p": 3,
+   "text": "ropes",
+   "nth": 1,
+   "level": "A2",
+   "m": {
+    "en": "thick strings used to tie things",
+    "tr": "iplar, halatlar",
+    "az": "iplər",
+    "de": "die Seile",
+    "es": "las cuerdas",
+    "fr": "les cordes",
+    "it": "le corde",
+    "ru": "верёвки",
+    "pl": "liny",
+    "pt": "as cordas",
+    "ja": "ロープ",
+    "ko": "밧줄",
+    "zh": "绳子",
+    "ar": "الحبال"
+   }
+  },
+  {
+   "p": 4,
+   "text": "bite",
+   "nth": 1,
+   "level": "A2",
+   "m": {
+    "en": "to cut or hold something with the teeth",
+    "tr": "ısırmak, kemirmek",
+    "az": "dişləmək",
+    "de": "beißen, nagen",
+    "es": "morder, roer",
+    "fr": "mordre, ronger",
+    "it": "mordere, rosicchiare",
+    "ru": "кусать, грызть",
+    "pl": "gryźć",
+    "pt": "morder, roer",
+    "ja": "かむ、かじる",
+    "ko": "물다, 갉다",
+    "zh": "咬",
+    "ar": "عضّ"
+   }
+  }
+ ]
+}

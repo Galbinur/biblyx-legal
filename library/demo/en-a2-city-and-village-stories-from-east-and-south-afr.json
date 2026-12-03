@@ -1,0 +1,116 @@
+{
+ "book": "en-a2-city-and-village-stories-from-east-and-south-afr",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 0,
+   "text": "homeless",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "having no home to live in",
+    "tr": "evsiz",
+    "az": "evsiz",
+    "de": "obdachlos",
+    "es": "sin hogar",
+    "fr": "sans-abri",
+    "it": "senzatetto",
+    "ru": "бездомный",
+    "pl": "bezdomny",
+    "pt": "sem-teto",
+    "ja": "家のない",
+    "ko": "집 없는",
+    "zh": "无家可归的",
+    "ar": "بلا مأوى"
+   }
+  },
+  {
+   "p": 1,
+   "text": "pavements",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "hard paths beside the road where people walk",
+    "tr": "kaldırımlar",
+    "az": "səkilər",
+    "de": "die Bürgersteige",
+    "es": "las aceras",
+    "fr": "les trottoirs",
+    "it": "i marciapiedi",
+    "ru": "тротуары",
+    "pl": "chodniki",
+    "pt": "as calçadas",
+    "ja": "歩道",
+    "ko": "보도",
+    "zh": "人行道",
+    "ar": "الأرصفة"
+   }
+  },
+  {
+   "p": 3,
+   "text": "care about",
+   "nth": 1,
+   "level": "A2",
+   "m": {
+    "en": "to feel that someone matters to you",
+    "tr": "önemsemek",
+    "az": "qayğı göstərmək",
+    "de": "sich kümmern um",
+    "es": "preocuparse por",
+    "fr": "se soucier de",
+    "it": "tenere a",
+    "ru": "заботиться о",
+    "pl": "troszczyć się o",
+    "pt": "importar-se com",
+    "ja": "気にかける",
+    "ko": "마음을 쓰다",
+    "zh": "关心",
+    "ar": "يهتم بـ"
+   }
+  },
+  {
+   "p": 5,
+   "text": "beat",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "hit someone hard, many times",
+    "tr": "dövmek",
+    "az": "döymək",
+    "de": "schlagen",
+    "es": "pegar",
+    "fr": "battre",
+    "it": "picchiare",
+    "ru": "бить",
+    "pl": "bić",
+    "pt": "bater",
+    "ja": "殴る",
+    "ko": "때리다",
+    "zh": "殴打",
+    "ar": "يضرب"
+   }
+  },
+  {
+   "p": 7,
+   "text": "treatment",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "the way someone is treated by others",
+    "tr": "muamele",
+    "az": "rəftar",
+    "de": "die Behandlung",
+    "es": "el trato",
+    "fr": "le traitement",
+    "it": "il trattamento",
+    "ru": "обращение",
+    "pl": "traktowanie",
+    "pt": "o tratamento",
+    "ja": "扱い",
+    "ko": "대우",
+    "zh": "对待",
+    "ar": "المعاملة"
+   }
+  }
+ ]
+}

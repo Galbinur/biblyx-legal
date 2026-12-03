@@ -1,0 +1,116 @@
+{
+ "book": "fr-b1-la-belle-et-la-bete",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 1,
+   "text": "marchand",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "merchant",
+    "tr": "tüccar",
+    "az": "tacir",
+    "de": "der Kaufmann",
+    "es": "el comerciante",
+    "fr": "une personne qui vend des choses",
+    "it": "il mercante",
+    "ru": "купец, торговец",
+    "pl": "kupiec",
+    "pt": "o comerciante",
+    "ja": "商人",
+    "ko": "상인",
+    "zh": "商人",
+    "ar": "تاجر"
+   }
+  },
+  {
+   "p": 1,
+   "text": "épargna",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "spare, skimp on",
+    "tr": "esirgemek, kıskanmak",
+    "az": "əsirgəmək",
+    "de": "sparen, scheuen",
+    "es": "escatimar",
+    "fr": "ne pas utiliser, garder pour soi",
+    "it": "risparmiare, lesinare",
+    "ru": "жалеть, скупиться",
+    "pl": "szczędzić",
+    "pt": "poupar, economizar",
+    "ja": "惜しむ",
+    "ko": "아끼다",
+    "zh": "吝惜",
+    "ar": "يدّخر، يبخل"
+   }
+  },
+  {
+   "p": 1,
+   "text": "cadette",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "youngest daughter",
+    "tr": "en küçük kız",
+    "az": "ən kiçik qız",
+    "de": "die Jüngste",
+    "es": "la hija menor",
+    "fr": "la plus jeune des filles d'une famille",
+    "it": "la figlia minore",
+    "ru": "младшая дочь",
+    "pl": "najmłodsza córka",
+    "pt": "a filha mais nova",
+    "ja": "末娘",
+    "ko": "막내딸",
+    "zh": "小女儿",
+    "ar": "الابنة الصغرى"
+   }
+  },
+  {
+   "p": 1,
+   "text": "jalousie",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "jealousy, envy",
+    "tr": "kıskançlık",
+    "az": "qısqanclıq",
+    "de": "die Eifersucht, der Neid",
+    "es": "los celos, la envidia",
+    "fr": "le sentiment triste quand on voudrait avoir ce qu'a l'autre",
+    "it": "la gelosia, l'invidia",
+    "ru": "зависть, ревность",
+    "pl": "zazdrość",
+    "pt": "o ciúme, a inveja",
+    "ja": "嫉妬",
+    "ko": "질투",
+    "zh": "嫉妒",
+    "ar": "غيرة، حسد"
+   }
+  },
+  {
+   "p": 1,
+   "text": "faisaient les dames",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "put on airs, act grand",
+    "tr": "hava atmak, hanım taslamak",
+    "az": "özünü xanım kimi aparmaq",
+    "de": "sich vornehm geben",
+    "es": "darse aires de damas",
+    "fr": "se comporter comme des femmes de haut rang, se donner des airs",
+    "it": "darsi arie da signore",
+    "ru": "строить из себя дам",
+    "pl": "udawać wielkie damy",
+    "pt": "fazer-se de grandes damas",
+    "ja": "貴婦人気取りでいる",
+    "ko": "귀부인 행세를 하다",
+    "zh": "摆贵妇架子",
+    "ar": "تتصنّع الرقي"
+   }
+  }
+ ]
+}

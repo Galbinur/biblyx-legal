@@ -1,0 +1,116 @@
+{
+ "book": "de-b1-grimms-marchen",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 1,
+   "text": "kriegten",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "to get, have",
+    "tr": "sahip olmak",
+    "az": "sahib olmaq",
+    "de": "bekamen (umgangssprachlich)",
+    "es": "tener, recibir",
+    "fr": "avoir, obtenir",
+    "it": "avere, ottenere",
+    "ru": "получать, иметь",
+    "pl": "dostać, mieć",
+    "pt": "ter, receber",
+    "ja": "得る、授かる",
+    "ko": "얻다, 갖다",
+    "zh": "得到, 生",
+    "ar": "حصل على"
+   }
+  },
+  {
+   "p": 1,
+   "text": "gebar",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "to give birth to",
+    "tr": "doğurmak",
+    "az": "doğmaq",
+    "de": "ein Baby zur Welt brachte",
+    "es": "dar a luz",
+    "fr": "accoucher de",
+    "it": "partorire",
+    "ru": "родить",
+    "pl": "urodzić",
+    "pt": "dar à luz",
+    "ja": "産む",
+    "ko": "낳다",
+    "zh": "生下",
+    "ar": "ولدت"
+   }
+  },
+  {
+   "p": 1,
+   "text": "anstellte",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "to throw, organize (a party)",
+    "tr": "düzenlemek, vermek",
+    "az": "təşkil etmək",
+    "de": "veranstaltete, organisierte (veraltet)",
+    "es": "organizar",
+    "fr": "organiser",
+    "it": "organizzare",
+    "ru": "устраивать",
+    "pl": "wyprawić, zorganizować",
+    "pt": "organizar",
+    "ja": "催す",
+    "ko": "베풀다, 열다",
+    "zh": "举办",
+    "ar": "أقام"
+   }
+  },
+  {
+   "p": 1,
+   "text": "ladete",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "to invite",
+    "tr": "davet etmek",
+    "az": "dəvət etmək",
+    "de": "zu einem Fest bat zu kommen (veraltet)",
+    "es": "invitar",
+    "fr": "inviter",
+    "it": "invitare",
+    "ru": "приглашать",
+    "pl": "zapraszać",
+    "pt": "convidar",
+    "ja": "招く",
+    "ko": "초대하다",
+    "zh": "邀请",
+    "ar": "دعا"
+   }
+  },
+  {
+   "p": 1,
+   "text": "hold",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "kind, favorably inclined",
+    "tr": "iyi niyetli, sevecen",
+    "az": "mehriban, xeyirxah",
+    "de": "freundlich und liebevoll (veraltet)",
+    "es": "benévolo",
+    "fr": "bienveillant",
+    "it": "benevolo",
+    "ru": "благосклонный",
+    "pl": "przychylny",
+    "pt": "benevolente",
+    "ja": "好意的な",
+    "ko": "호의적인",
+    "zh": "亲切的, 友善的",
+    "ar": "عطوف"
+   }
+  }
+ ]
+}

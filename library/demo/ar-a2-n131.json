@@ -1,0 +1,116 @@
+{
+ "book": "ar-a2-n131",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 0,
+   "text": "الْحَمَّالُ",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "porter",
+    "tr": "hamal",
+    "az": "hambal",
+    "de": "der Lastenträger",
+    "es": "el porteador",
+    "fr": "le porteur",
+    "it": "il facchino",
+    "ru": "носильщик",
+    "pl": "tragarz",
+    "pt": "o carregador",
+    "ja": "荷物運び",
+    "ko": "짐꾼",
+    "zh": "搬运工",
+    "ar": "رجل يحمل أشياء الناس مقابل المال"
+   }
+  },
+  {
+   "p": 1,
+   "text": "مَقْعَدًا",
+   "nth": 1,
+   "level": "A2",
+   "m": {
+    "en": "bench",
+    "tr": "bank, oturak",
+    "az": "oturacaq, skamya",
+    "de": "die Bank",
+    "es": "el banco",
+    "fr": "le banc",
+    "it": "la panchina",
+    "ru": "скамья",
+    "pl": "ławka",
+    "pt": "o banco",
+    "ja": "ベンチ",
+    "ko": "벤치, 의자",
+    "zh": "长凳",
+    "ar": "مكان طويل نجلس عليه"
+   }
+  },
+  {
+   "p": 2,
+   "text": "رَائِحَةُ",
+   "nth": 1,
+   "level": "A2",
+   "m": {
+    "en": "smell",
+    "tr": "koku",
+    "az": "qoxu",
+    "de": "der Geruch",
+    "es": "el olor",
+    "fr": "l'odeur",
+    "it": "l'odore",
+    "ru": "запах",
+    "pl": "zapach",
+    "pt": "o cheiro",
+    "ja": "におい",
+    "ko": "냄새",
+    "zh": "气味",
+    "ar": "ما نشمه بالأنف"
+   }
+  },
+  {
+   "p": 3,
+   "text": "رَاحَةٍ",
+   "nth": 1,
+   "level": "A2",
+   "m": {
+    "en": "comfort, ease",
+    "tr": "rahat, huzur",
+    "az": "rahatlıq",
+    "de": "die Bequemlichkeit",
+    "es": "la comodidad",
+    "fr": "le confort",
+    "it": "la comodità",
+    "ru": "покой, комфорт",
+    "pl": "wygoda, spokój",
+    "pt": "o conforto",
+    "ja": "安楽",
+    "ko": "편안함",
+    "zh": "安逸, 舒适",
+    "ar": "حياة هادئة بلا تعب ولا هموم"
+   }
+  },
+  {
+   "p": 4,
+   "text": "خَادِمٌ",
+   "nth": 1,
+   "level": "A2",
+   "m": {
+    "en": "servant",
+    "tr": "hizmetçi",
+    "az": "xidmətçi",
+    "de": "der Diener",
+    "es": "el sirviente",
+    "fr": "le serviteur",
+    "it": "il servitore",
+    "ru": "слуга",
+    "pl": "służący",
+    "pt": "o criado",
+    "ja": "召使い",
+    "ko": "하인",
+    "zh": "仆人",
+    "ar": "شخص يعمل في بيت غيره ويخدمه"
+   }
+  }
+ ]
+}

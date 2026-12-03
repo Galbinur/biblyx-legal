@@ -1,0 +1,116 @@
+{
+ "book": "fr-b1-poil-de-carotte",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 0,
+   "text": "parie",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "bet, be sure",
+    "tr": "bahse girmek",
+    "az": "mərc gəlmək",
+    "de": "wetten",
+    "es": "apostar",
+    "fr": "dire qu'on est presque sûr de quelque chose",
+    "it": "scommettere",
+    "ru": "держать пари, ручаться",
+    "pl": "zakładać się",
+    "pt": "apostar",
+    "ja": "賭ける、断言する",
+    "ko": "내기하다",
+    "zh": "打赌",
+    "ar": "يراهن"
+   }
+  },
+  {
+   "p": 1,
+   "text": "découpe",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "outline, stand out against",
+    "tr": "siluet oluşturmak",
+    "az": "siluet kimi görünmək",
+    "de": "sich abzeichnen",
+    "es": "recortar, perfilar",
+    "fr": "faire apparaître une forme nette sur le fond",
+    "it": "stagliare, delineare",
+    "ru": "вырисовывать",
+    "pl": "rysować się, odcinać",
+    "pt": "recortar, delinear",
+    "ja": "くっきり浮かび上がらせる",
+    "ko": "윤곽을 드러내다",
+    "zh": "勾勒出",
+    "ar": "يرسم ملامح"
+   }
+  },
+  {
+   "p": 3,
+   "text": "poltron",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "cowardly, timid",
+    "tr": "korkak",
+    "az": "qorxaq",
+    "de": "feige",
+    "es": "cobarde",
+    "fr": "qui a peur de tout, pas courageux",
+    "it": "codardo",
+    "ru": "трусливый",
+    "pl": "tchórzliwy",
+    "pt": "covarde",
+    "ja": "臆病な",
+    "ko": "겁쟁이",
+    "zh": "胆小的",
+    "ar": "جبان"
+   }
+  },
+  {
+   "p": 6,
+   "text": "à peine",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "hardly, barely",
+    "tr": "güçlükle, zar zor",
+    "az": "çətinliklə, güclə",
+    "de": "kaum",
+    "es": "apenas",
+    "fr": "presque pas, très peu",
+    "it": "appena, a malapena",
+    "ru": "едва",
+    "pl": "ledwie",
+    "pt": "mal, apenas",
+    "ja": "ほとんど〜ない",
+    "ko": "거의 ~않다",
+    "zh": "几乎不",
+    "ar": "بالكاد"
+   }
+  },
+  {
+   "p": 6,
+   "text": "coudes",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "elbows",
+    "tr": "dirsekler",
+    "az": "dirsəklər",
+    "de": "die Ellbogen",
+    "es": "los codos",
+    "fr": "la partie du bras qui plie, entre le bras et l'avant-bras",
+    "it": "i gomiti",
+    "ru": "локти",
+    "pl": "łokcie",
+    "pt": "os cotovelos",
+    "ja": "ひじ",
+    "ko": "팔꿈치",
+    "zh": "手肘",
+    "ar": "مرفقان"
+   }
+  }
+ ]
+}

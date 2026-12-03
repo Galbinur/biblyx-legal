@@ -1,0 +1,116 @@
+{
+ "book": "en-b1-giants-ogres-and-clever-girls",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 2,
+   "text": "treated",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "behaved towards someone in a certain way",
+    "tr": "davranmak, muamele etmek",
+    "az": "rəftar etmək",
+    "de": "behandeln",
+    "es": "tratar",
+    "fr": "traiter",
+    "it": "trattare",
+    "ru": "обращаться, относиться",
+    "pl": "traktować",
+    "pt": "tratar",
+    "ja": "扱う",
+    "ko": "대하다, 취급하다",
+    "zh": "对待",
+    "ar": "عامل"
+   }
+  },
+  {
+   "p": 3,
+   "text": "porridge",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "a thick soft food made by boiling oats in water or milk",
+    "tr": "yulaf lapası",
+    "az": "yulaf sıyığı",
+    "de": "der Haferbrei",
+    "es": "las gachas de avena",
+    "fr": "le porridge, la bouillie",
+    "it": "la farinata d'avena",
+    "ru": "каша",
+    "pl": "owsianka",
+    "pt": "o mingau",
+    "ja": "おかゆ",
+    "ko": "죽",
+    "zh": "粥",
+    "ar": "عصيدة"
+   }
+  },
+  {
+   "p": 4,
+   "text": "cave",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "a large natural hole in a hill or under the ground",
+    "tr": "mağara",
+    "az": "mağara",
+    "de": "die Höhle",
+    "es": "la cueva",
+    "fr": "la grotte",
+    "it": "la grotta",
+    "ru": "пещера",
+    "pl": "jaskinia",
+    "pt": "a caverna",
+    "ja": "ほら穴",
+    "ko": "동굴",
+    "zh": "山洞",
+    "ar": "كهف"
+   }
+  },
+  {
+   "p": 4,
+   "text": "cannibals",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "people who eat other people",
+    "tr": "yamyamlar",
+    "az": "adamyeyənlər",
+    "de": "die Kannibalen",
+    "es": "los caníbales",
+    "fr": "les cannibales",
+    "it": "i cannibali",
+    "ru": "людоеды",
+    "pl": "kanibale",
+    "pt": "os canibais",
+    "ja": "人食い人種",
+    "ko": "식인종",
+    "zh": "食人族",
+    "ar": "آكلو لحوم البشر"
+   }
+  },
+  {
+   "p": 5,
+   "text": "warned",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "told someone about a danger or what not to do",
+    "tr": "uyarmak",
+    "az": "xəbərdar etmək",
+    "de": "warnen",
+    "es": "advertir",
+    "fr": "avertir",
+    "it": "avvertire",
+    "ru": "предупреждать",
+    "pl": "ostrzegać",
+    "pt": "avisar",
+    "ja": "警告する",
+    "ko": "경고하다",
+    "zh": "警告",
+    "ar": "حذّر"
+   }
+  }
+ ]
+}

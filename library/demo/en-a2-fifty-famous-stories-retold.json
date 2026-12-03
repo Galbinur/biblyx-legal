@@ -1,0 +1,116 @@
+{
+ "book": "en-a2-fifty-famous-stories-retold",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 0,
+   "text": "wise",
+   "nth": 1,
+   "level": "A2",
+   "m": {
+    "en": "knowing a lot and able to decide well",
+    "tr": "bilge",
+    "az": "müdrik",
+    "de": "weise",
+    "es": "sabio",
+    "fr": "sage",
+    "it": "saggio",
+    "ru": "мудрый",
+    "pl": "mądry",
+    "pt": "sábio",
+    "ja": "賢い",
+    "ko": "현명한",
+    "zh": "明智的",
+    "ar": "حكيم"
+   }
+  },
+  {
+   "p": 1,
+   "text": "army",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "a large group of soldiers",
+    "tr": "ordu",
+    "az": "ordu",
+    "de": "die Armee",
+    "es": "el ejército",
+    "fr": "l'armée",
+    "it": "l'esercito",
+    "ru": "армия",
+    "pl": "armia",
+    "pt": "o exército",
+    "ja": "軍隊",
+    "ko": "군대",
+    "zh": "军队",
+    "ar": "الجيش"
+   }
+  },
+  {
+   "p": 1,
+   "text": "ruling",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "being the king or leader of a country",
+    "tr": "hüküm sürmek",
+    "az": "hökmranlıq etmək",
+    "de": "herrschen",
+    "es": "gobernar",
+    "fr": "gouverner",
+    "it": "governare",
+    "ru": "править",
+    "pl": "rządzić",
+    "pt": "governar",
+    "ja": "統治する",
+    "ko": "다스리다",
+    "zh": "统治",
+    "ar": "الحكم"
+   }
+  },
+  {
+   "p": 2,
+   "text": "fierce",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "angry and ready to fight",
+    "tr": "azgın",
+    "az": "vəhşi, qəddar",
+    "de": "grimmig",
+    "es": "feroz",
+    "fr": "féroce",
+    "it": "feroce",
+    "ru": "свирепый",
+    "pl": "zaciekły",
+    "pt": "feroz",
+    "ja": "凶暴な",
+    "ko": "사나운",
+    "zh": "凶猛的",
+    "ar": "شرس"
+   }
+  },
+  {
+   "p": 2,
+   "text": "gained",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "won or got something",
+    "tr": "kazanmak",
+    "az": "qazanmaq",
+    "de": "gewinnen",
+    "es": "ganar",
+    "fr": "remporter",
+    "it": "vincere",
+    "ru": "одерживать",
+    "pl": "wygrywać",
+    "pt": "ganhar",
+    "ja": "勝ち取る",
+    "ko": "얻다",
+    "zh": "赢得",
+    "ar": "يكسب"
+   }
+  }
+ ]
+}

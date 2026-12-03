@@ -1,0 +1,116 @@
+{
+ "book": "en-a1-sinbad-the-sailor",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 0,
+   "text": "porter",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "a person whose job is to carry heavy things",
+    "tr": "hamal",
+    "az": "hambal",
+    "de": "der Lastenträger",
+    "es": "el cargador",
+    "fr": "le porteur",
+    "it": "il facchino",
+    "ru": "носильщик",
+    "pl": "tragarz",
+    "pt": "o carregador",
+    "ja": "荷物運び",
+    "ko": "짐꾼",
+    "zh": "搬运工",
+    "ar": "الحمّال"
+   }
+  },
+  {
+   "p": 2,
+   "text": "load",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "something heavy that you carry",
+    "tr": "yük",
+    "az": "yük",
+    "de": "die Last",
+    "es": "la carga",
+    "fr": "la charge",
+    "it": "il carico",
+    "ru": "ноша, груз",
+    "pl": "ładunek",
+    "pt": "a carga",
+    "ja": "荷物",
+    "ko": "짐",
+    "zh": "重担",
+    "ar": "الحمل"
+   }
+  },
+  {
+   "p": 4,
+   "text": "servant",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "a person who works in a house for someone",
+    "tr": "hizmetçi",
+    "az": "xidmətçi",
+    "de": "der Diener",
+    "es": "el criado",
+    "fr": "le domestique",
+    "it": "il servitore",
+    "ru": "слуга",
+    "pl": "służący",
+    "pt": "o criado",
+    "ja": "召使い",
+    "ko": "하인",
+    "zh": "仆人",
+    "ar": "الخادم"
+   }
+  },
+  {
+   "p": 5,
+   "text": "traveller",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "a person who goes on long journeys",
+    "tr": "gezgin",
+    "az": "səyyah",
+    "de": "der Reisende",
+    "es": "el viajero",
+    "fr": "le voyageur",
+    "it": "il viaggiatore",
+    "ru": "путешественник",
+    "pl": "podróżnik",
+    "pt": "o viajante",
+    "ja": "旅人",
+    "ko": "여행자",
+    "zh": "旅行者",
+    "ar": "المسافر"
+   }
+  },
+  {
+   "p": 2,
+   "text": "shade",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "a cool place out of the sun",
+    "tr": "gölge",
+    "az": "kölgə",
+    "de": "der Schatten",
+    "es": "la sombra",
+    "fr": "l'ombre",
+    "it": "l'ombra",
+    "ru": "тень",
+    "pl": "cień",
+    "pt": "a sombra",
+    "ja": "日陰",
+    "ko": "그늘",
+    "zh": "阴凉处",
+    "ar": "الظل"
+   }
+  }
+ ]
+}

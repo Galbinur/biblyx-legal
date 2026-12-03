@@ -1,0 +1,116 @@
+{
+ "book": "en-b1-five-children-and-it",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 0,
+   "text": "rattled",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "made short, noisy sounds while moving",
+    "tr": "tangırdamak",
+    "az": "taqqıldamaq",
+    "de": "rattern",
+    "es": "traquetear",
+    "fr": "cahoter",
+    "it": "sferragliare",
+    "ru": "громыхать",
+    "pl": "turkotać",
+    "pt": "chacoalhar",
+    "ja": "ガタガタ走る",
+    "ko": "덜컹거리다",
+    "zh": "嘎嘎作响",
+    "ar": "يهتز بضجيج"
+   }
+  },
+  {
+   "p": 0,
+   "text": "orchard",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "a garden with fruit trees",
+    "tr": "meyve bahçesi",
+    "az": "meyvə bağı",
+    "de": "der Obstgarten",
+    "es": "el huerto",
+    "fr": "le verger",
+    "it": "il frutteto",
+    "ru": "фруктовый сад",
+    "pl": "sad owocowy",
+    "pt": "o pomar",
+    "ja": "果樹園",
+    "ko": "과수원",
+    "zh": "果园",
+    "ar": "البستان"
+   }
+  },
+  {
+   "p": 3,
+   "text": "plums",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "small soft purple fruits with a stone inside",
+    "tr": "erikler",
+    "az": "gavalılar",
+    "de": "die Pflaumen",
+    "es": "las ciruelas",
+    "fr": "les prunes",
+    "it": "le prugne",
+    "ru": "сливы",
+    "pl": "śliwki",
+    "pt": "as ameixas",
+    "ja": "スモモ",
+    "ko": "자두",
+    "zh": "李子",
+    "ar": "البرقوق"
+   }
+  },
+  {
+   "p": 4,
+   "text": "decent",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "nice, good enough (old)",
+    "tr": "hoş, fena değil",
+    "az": "yaxşı, pis deyil",
+    "de": "ganz nett",
+    "es": "bastante bueno",
+    "fr": "pas mal",
+    "it": "niente male",
+    "ru": "неплохой",
+    "pl": "przyzwoity",
+    "pt": "bom, decente",
+    "ja": "なかなかいい",
+    "ko": "괜찮은",
+    "zh": "还不错",
+    "ar": "لا بأس به"
+   }
+  },
+  {
+   "p": 5,
+   "text": "jolt",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "a sudden hard shake",
+    "tr": "sarsıntı",
+    "az": "silkələnmə",
+    "de": "der Ruck",
+    "es": "la sacudida",
+    "fr": "la secousse",
+    "it": "lo scossone",
+    "ru": "толчок",
+    "pl": "szarpnięcie",
+    "pt": "o solavanco",
+    "ja": "ガクンという揺れ",
+    "ko": "덜컹하는 흔들림",
+    "zh": "颠簸",
+    "ar": "الهزة"
+   }
+  }
+ ]
+}

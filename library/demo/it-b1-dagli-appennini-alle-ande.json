@@ -1,0 +1,116 @@
+{
+ "book": "it-b1-dagli-appennini-alle-ande",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 1,
+   "text": "operaio",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "factory worker",
+    "tr": "işçi",
+    "az": "fəhlə",
+    "de": "der Arbeiter",
+    "es": "el obrero",
+    "fr": "l'ouvrier",
+    "it": "persona che lavora in una fabbrica",
+    "ru": "рабочий",
+    "pl": "robotnik",
+    "pt": "o operário",
+    "ja": "労働者",
+    "ko": "노동자",
+    "zh": "工人",
+    "ar": "العامل"
+   }
+  },
+  {
+   "p": 2,
+   "text": "rialzare",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "to lift up, restore",
+    "tr": "yükseltmek, toparlamak",
+    "az": "dikəltmək, yüksəltmək",
+    "de": "wieder aufrichten",
+    "es": "levantar, sacar adelante",
+    "fr": "relever, redresser",
+    "it": "rimettere in piedi, far stare meglio",
+    "ru": "поднять, поправить",
+    "pl": "podnieść, poprawić",
+    "pt": "reerguer, levantar",
+    "ja": "立て直す",
+    "ko": "일으켜 세우다",
+    "zh": "重振",
+    "ar": "إنهاض، انتشال"
+   }
+  },
+  {
+   "p": 2,
+   "text": "disgrazie",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "misfortunes",
+    "tr": "talihsizlikler",
+    "az": "bədbəxtliklər",
+    "de": "das Unglück, die Schicksalsschläge",
+    "es": "las desgracias",
+    "fr": "les malheurs",
+    "it": "eventi molto tristi e sfortunati",
+    "ru": "несчастья",
+    "pl": "nieszczęścia",
+    "pt": "as desgraças",
+    "ja": "不幸",
+    "ko": "불행",
+    "zh": "不幸",
+    "ar": "المصائب"
+   }
+  },
+  {
+   "p": 2,
+   "text": "paghe",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "wages, pay",
+    "tr": "ücretler, maaşlar",
+    "az": "maaşlar, əmək haqqı",
+    "de": "die Löhne",
+    "es": "los sueldos",
+    "fr": "les salaires",
+    "it": "i soldi che si ricevono per il lavoro",
+    "ru": "заработная плата",
+    "pl": "płace, zarobki",
+    "pt": "os salários",
+    "ja": "賃金",
+    "ko": "임금",
+    "zh": "工资",
+    "ar": "الأجور"
+   }
+  },
+  {
+   "p": 2,
+   "text": "lacrime di sangue",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "bitter tears",
+    "tr": "kan ağlamak",
+    "az": "qan ağlamaq",
+    "de": "bittere Tränen",
+    "es": "lágrimas de sangre",
+    "fr": "des larmes de sang",
+    "it": "piangere con grande dolore",
+    "ru": "горькие слёзы",
+    "pl": "gorzkie łzy",
+    "pt": "lágrimas de sangue",
+    "ja": "血の涙",
+    "ko": "피눈물",
+    "zh": "血泪",
+    "ar": "دموع الدم"
+   }
+  }
+ ]
+}

@@ -1,0 +1,116 @@
+{
+ "book": "en-a1-robinson-crusoe",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 2,
+   "text": "soldier",
+   "nth": 1,
+   "level": "A2",
+   "m": {
+    "en": "a person who fights in an army",
+    "tr": "asker",
+    "az": "əsgər",
+    "de": "der Soldat",
+    "es": "el soldado",
+    "fr": "le soldat",
+    "it": "il soldato",
+    "ru": "солдат",
+    "pl": "żołnierz",
+    "pt": "o soldado",
+    "ja": "兵士",
+    "ko": "군인",
+    "zh": "士兵",
+    "ar": "الجندي"
+   }
+  },
+  {
+   "p": 3,
+   "text": "dream",
+   "nth": 1,
+   "level": "A2",
+   "m": {
+    "en": "a big wish for your future",
+    "tr": "hayal",
+    "az": "arzu, xəyal",
+    "de": "der Traum",
+    "es": "el sueño",
+    "fr": "le rêve",
+    "it": "il sogno",
+    "ru": "мечта",
+    "pl": "marzenie",
+    "pt": "o sonho",
+    "ja": "夢",
+    "ko": "꿈",
+    "zh": "梦想",
+    "ar": "الحلم"
+   }
+  },
+  {
+   "p": 5,
+   "text": "quiet",
+   "nth": 1,
+   "level": "A2",
+   "m": {
+    "en": "with little noise or excitement",
+    "tr": "sakin",
+    "az": "sakit",
+    "de": "ruhig",
+    "es": "tranquilo",
+    "fr": "tranquille",
+    "it": "tranquillo",
+    "ru": "спокойный",
+    "pl": "spokojny",
+    "pt": "tranquilo",
+    "ja": "静かな",
+    "ko": "조용한",
+    "zh": "平静的",
+    "ar": "هادئ"
+   }
+  },
+  {
+   "p": 8,
+   "text": "sail",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "to travel on water in a ship or boat",
+    "tr": "gemiyle gitmek",
+    "az": "gəmi ilə getmək",
+    "de": "segeln",
+    "es": "navegar",
+    "fr": "naviguer",
+    "it": "navigare",
+    "ru": "плыть",
+    "pl": "płynąć",
+    "pt": "navegar",
+    "ja": "船で行く",
+    "ko": "항해하다",
+    "zh": "航行",
+    "ar": "يبحر"
+   }
+  },
+  {
+   "p": 10,
+   "text": "letter",
+   "nth": 1,
+   "level": "A2",
+   "m": {
+    "en": "a written message sent to someone",
+    "tr": "mektup",
+    "az": "məktub",
+    "de": "der Brief",
+    "es": "la carta",
+    "fr": "la lettre",
+    "it": "la lettera",
+    "ru": "письмо",
+    "pl": "list",
+    "pt": "a carta",
+    "ja": "手紙",
+    "ko": "편지",
+    "zh": "信",
+    "ar": "الرسالة"
+   }
+  }
+ ]
+}

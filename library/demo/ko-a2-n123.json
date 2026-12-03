@@ -1,0 +1,116 @@
+{
+ "book": "ko-a2-n123",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 0,
+   "text": "수궁",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "underwater palace",
+    "tr": "su altı sarayı",
+    "az": "sualtı saray",
+    "de": "der Unterwasserpalast",
+    "es": "el palacio submarino",
+    "fr": "le palais sous-marin",
+    "it": "il palazzo sottomarino",
+    "ru": "подводный дворец",
+    "pl": "podwodny pałac",
+    "pt": "o palácio submarino",
+    "ja": "水宮、海の中の宮殿",
+    "ko": "바닷속에 있다는 용왕의 궁전",
+    "zh": "水宫",
+    "ar": "القصر تحت الماء"
+   }
+  },
+  {
+   "p": 4,
+   "text": "도사",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "sage, hermit wizard",
+    "tr": "bilge, keşiş",
+    "az": "müdrik, zahid",
+    "de": "der Weise, der Einsiedler",
+    "es": "el sabio, el ermitaño",
+    "fr": "le sage, l'ermite",
+    "it": "il saggio, l'eremita",
+    "ru": "мудрец, отшельник",
+    "pl": "mędrzec, pustelnik",
+    "pt": "o sábio, o eremita",
+    "ja": "道士、仙人",
+    "ko": "신기한 힘이나 깊은 지혜를 가진 사람",
+    "zh": "道士，仙人",
+    "ar": "الحكيم، الناسك"
+   }
+  },
+  {
+   "p": 9,
+   "text": "소용",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "use, avail",
+    "tr": "yarar, fayda",
+    "az": "fayda, xeyir",
+    "de": "der Nutzen",
+    "es": "la utilidad",
+    "fr": "l'utilité",
+    "it": "l'utilità",
+    "ru": "польза",
+    "pl": "pożytek",
+    "pt": "a utilidade",
+    "ja": "役に立つこと",
+    "ko": "쓸모나 도움이 되는 것",
+    "zh": "用处",
+    "ar": "الفائدة"
+   }
+  },
+  {
+   "p": 11,
+   "text": "육지",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "land, dry land",
+    "tr": "kara",
+    "az": "quru",
+    "de": "das Festland",
+    "es": "la tierra firme",
+    "fr": "la terre ferme",
+    "it": "la terraferma",
+    "ru": "суша",
+    "pl": "ląd",
+    "pt": "a terra firme",
+    "ja": "陸地",
+    "ko": "바다가 아닌 땅",
+    "zh": "陆地",
+    "ar": "اليابسة"
+   }
+  },
+  {
+   "p": 13,
+   "text": "한숨",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "sigh",
+    "tr": "iç çekme",
+    "az": "köks ötürmə",
+    "de": "der Seufzer",
+    "es": "el suspiro",
+    "fr": "le soupir",
+    "it": "il sospiro",
+    "ru": "вздох",
+    "pl": "westchnienie",
+    "pt": "o suspiro",
+    "ja": "ため息",
+    "ko": "걱정이나 슬픔 때문에 길게 내쉬는 숨",
+    "zh": "叹气",
+    "ar": "التنهيدة"
+   }
+  }
+ ]
+}

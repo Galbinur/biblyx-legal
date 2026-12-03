@@ -1,0 +1,116 @@
+{
+ "book": "pt-b2-contos-de-machado-de-assis-a-cartomante-missa-do",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 0,
+   "text": "cousas",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "things (old spelling)",
+    "tr": "şeyler (eski yazım)",
+    "az": "şeylər (köhnə yazılış)",
+    "de": "die Dinge (alte Schreibweise)",
+    "es": "las cosas (grafía antigua)",
+    "fr": "les choses (ancienne graphie)",
+    "it": "le cose (grafia antica)",
+    "ru": "вещи (старая орфография)",
+    "pl": "rzeczy (dawna pisownia)",
+    "pt": "coisas, o que existe (antigo)",
+    "ja": "物事（古い綴り）",
+    "ko": "것들 (옛 철자)",
+    "zh": "事物（旧拼写）",
+    "ar": "أشياء (إملاء قديم)"
+   }
+  },
+  {
+   "p": 0,
+   "text": "véspera",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "the day before",
+    "tr": "önceki gün",
+    "az": "bir gün əvvəl",
+    "de": "der Vortag",
+    "es": "la víspera",
+    "fr": "la veille",
+    "it": "il giorno prima",
+    "ru": "накануне",
+    "pl": "dzień wcześniej",
+    "pt": "o dia antes de outro",
+    "ja": "前日",
+    "ko": "전날",
+    "zh": "前一天",
+    "ar": "اليوم السابق"
+   }
+  },
+  {
+   "p": 1,
+   "text": "adivinhou",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "to guess, figure out",
+    "tr": "tahmin etmek, bilmek",
+    "az": "təxmin etmək",
+    "de": "erraten",
+    "es": "adivinar",
+    "fr": "deviner",
+    "it": "indovinare",
+    "ru": "угадать",
+    "pl": "odgadnąć",
+    "pt": "descobrir sem que ninguém diga",
+    "ja": "言い当てる",
+    "ko": "알아맞히다",
+    "zh": "猜中",
+    "ar": "خمّن"
+   }
+  },
+  {
+   "p": 1,
+   "text": "botar as cartas",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "to lay out cards (fortune-telling)",
+    "tr": "kartları açmak",
+    "az": "kartları açmaq",
+    "de": "die Karten legen",
+    "es": "echar las cartas",
+    "fr": "tirer les cartes",
+    "it": "stendere le carte",
+    "ru": "раскладывать карты",
+    "pl": "rozkładać karty",
+    "pt": "pôr as cartas na mesa para ler o futuro",
+    "ja": "カード占いをする",
+    "ko": "카드점을 치다",
+    "zh": "摆牌占卜",
+    "ar": "فرد أوراق الكوتشينة"
+   }
+  },
+  {
+   "p": 2,
+   "text": "interrompeu",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "to interrupt",
+    "tr": "sözünü kesmek",
+    "az": "sözünü kəsmək",
+    "de": "unterbrechen",
+    "es": "interrumpir",
+    "fr": "interrompre",
+    "it": "interrompere",
+    "ru": "перебить",
+    "pl": "przerwać",
+    "pt": "falar quando outra pessoa está falando",
+    "ja": "遮る",
+    "ko": "말을 끊다",
+    "zh": "打断",
+    "ar": "قاطع"
+   }
+  }
+ ]
+}

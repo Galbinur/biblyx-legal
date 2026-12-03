@@ -1,0 +1,116 @@
+{
+ "book": "en-a2-a-christmas-carol",
+ "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "words": [
+  {
+   "p": 0,
+   "text": "funeral",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "a ceremony when a dead person is buried",
+    "tr": "cenaze",
+    "az": "dəfn mərasimi",
+    "de": "die Beerdigung",
+    "es": "el funeral",
+    "fr": "les funérailles",
+    "it": "il funerale",
+    "ru": "похороны",
+    "pl": "pogrzeb",
+    "pt": "o funeral",
+    "ja": "葬式",
+    "ko": "장례식",
+    "zh": "葬礼",
+    "ar": "الجنازة"
+   }
+  },
+  {
+   "p": 0,
+   "text": "doornail",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "a large nail used in a door (old)",
+    "tr": "kapı çivisi",
+    "az": "qapı mismarı",
+    "de": "der Türnagel",
+    "es": "el clavo de puerta",
+    "fr": "le clou de porte",
+    "it": "il chiodo della porta",
+    "ru": "дверной гвоздь",
+    "pl": "gwóźdź w drzwiach",
+    "pt": "o prego da porta",
+    "ja": "ドアの大きな釘",
+    "ko": "문에 박는 큰 못",
+    "zh": "门钉",
+    "ar": "مسمار الباب"
+   }
+  },
+  {
+   "p": 1,
+   "text": "deal",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "an agreement in business",
+    "tr": "anlaşma",
+    "az": "sövdələşmə",
+    "de": "das Geschäft",
+    "es": "el trato",
+    "fr": "l'affaire",
+    "it": "l'affare",
+    "ru": "сделка",
+    "pl": "transakcja",
+    "pt": "o negócio",
+    "ja": "取引",
+    "ko": "거래",
+    "zh": "交易",
+    "ar": "الصفقة"
+   }
+  },
+  {
+   "p": 3,
+   "text": "oyster",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "a sea animal that lives inside a hard shell",
+    "tr": "istiridye",
+    "az": "istiridyə",
+    "de": "die Auster",
+    "es": "la ostra",
+    "fr": "l'huître",
+    "it": "l'ostrica",
+    "ru": "устрица",
+    "pl": "ostryga",
+    "pt": "a ostra",
+    "ja": "カキ",
+    "ko": "굴",
+    "zh": "牡蛎",
+    "ar": "المحار"
+   }
+  },
+  {
+   "p": 4,
+   "text": "Beggars",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "poor people who ask others for money",
+    "tr": "dilenciler",
+    "az": "dilənçilər",
+    "de": "die Bettler",
+    "es": "los mendigos",
+    "fr": "les mendiants",
+    "it": "i mendicanti",
+    "ru": "нищие",
+    "pl": "żebracy",
+    "pt": "os mendigos",
+    "ja": "物ごいの人々",
+    "ko": "거지들",
+    "zh": "乞丐",
+    "ar": "المتسولون"
+   }
+  }
+ ]
+}
