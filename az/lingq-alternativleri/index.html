@@ -3,14 +3,20 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-YLNHMNQKMY"></script>
+<!-- Google tag (gtag.js), loaded only after consent (Basic Consent Mode; tools/consent.py) -->
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-YLNHMNQKMY');
+  gtag('consent', 'default', {'ad_storage': 'denied', 'ad_user_data': 'denied', 'ad_personalization': 'denied', 'analytics_storage': 'denied'});
+  window.bxLoadGA = function () {
+    if (window.bxGA) return; window.bxGA = 1;
+    gtag('consent', 'update', {'analytics_storage': 'granted'});
+    var s = document.createElement('script'); s.async = true; s.src = 'https://www.googletagmanager.com/gtag/js?id=G-YLNHMNQKMY';
+    document.head.appendChild(s); gtag('js', new Date()); gtag('config', 'G-YLNHMNQKMY');
+  };
+  try { if (localStorage.getItem('bx-consent') === 'y') window.bxLoadGA(); } catch (e) {}
 </script>
+<script defer src="/assets/consent.js"></script>
 <title>LingQ alternativləri (2026): 6 oxu tətbiqi müqayisədə</title>
 <meta name="description" content="LingQ və altı alternativi: Biblyx, Linga, Beelinguapp, Smart Book, Readable və Readlang. Hansı nəyi yaxşı edir, qiymətlər, pulsuz versiyalar və reklam.">
 <link rel="canonical" href="https://biblyx.com/az/lingq-alternativleri/">
@@ -357,6 +363,7 @@
       <a href="/terms">İstifadə Şərtləri</a>
       <a href="/account-deletion">Hesabı Sil</a>
       <a href="mailto:support@biblyx.com" id="contact" class="js-copy-email">support@biblyx.com</a>
+      <a href="#cookie-settings" data-consent-open>Kuki ayarları</a>
     </div>
   </div>
 </footer>
