@@ -1046,6 +1046,17 @@ def render_story(lang: str, story: dict, stories: dict) -> str:
                       x_default=coll_x_default(src, alternates))
 
 
+def more_section(lib: dict, src: str) -> str:
+    """Optional closing section of a story library ("more_h" + "more" paragraphs, internal links allowed); with
+    --library it ends with a link to the free-book shelf of the stories' language ("library_more")."""
+    if "more" not in lib:
+        return ""
+    ps = "".join(f"<p>{p}</p>" for p in lib["more"])
+    if CTX.get("library_on") and lib.get("library_more") and lib.get("library_shelf"):
+        ps += f'<p class="lib-link"><a href="/library/{lib["library_shelf"]}/">{esc(lib["library_more"])}</a></p>'
+    return f'\n    <section class="lib-more"><h2>{esc(lib["more_h"])}</h2>{ps}</section>'
+
+
 def render_library(lang: str, stories: dict, src: str = "en") -> str:
     lib = libof(src, lang)
     url = url_for(lang, lib["path"])
@@ -1077,7 +1088,7 @@ def render_library(lang: str, stories: dict, src: str = "en") -> str:
     <p class="lede">{esc(lib["intro"])}</p>
     <div class="howto"><p>{lib["howto"]}</p></div>
     <nav class="level-nav" aria-label="{esc(lib["level_head"].format(lv=""))}">{"".join(f'<a class="chip level" href="#{b.lower()}">{b}</a>' for b in bands)}</nav>
-    {"\n    ".join(cards)}
+    {"\n    ".join(cards)}{more_section(lib, src)}
   </article>
   <aside class="cta">
     <h2>{UI[lang]["cta"]}</h2>

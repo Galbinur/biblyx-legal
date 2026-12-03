@@ -69,7 +69,12 @@
   "print_line": "Listen to this story in the Biblyx app",
   "library_more": "Free English books and audiobooks →",
   "library_shelf": "english",
-  "library_book": "Read the whole book: {title} →"
+  "library_book": "Read the whole book: {title} →",
+  "more_h": "Easy English stories, for adults too",
+  "more": [
+   "The six A1 fairy tales are retold in simple English: short sentences and everyday words. They work as easy reading practice for adult beginners, not only for children. The other three are the authors' own texts, complete and unchanged: Oscar Wilde's <i>The Selfish Giant</i> (A2–B1), O. Henry's <i>The Gift of the Magi</i> (B1) and Edgar Allan Poe's <i>The Tell-Tale Heart</i> (B2).",
+   "Each story is a short English reading text with its word list and a few comprehension questions at the end. When you want something longer, the list of <a href=\"/english-books-for-beginners/\">English books for beginners</a> goes level by level, and the <a href=\"/epub-reader-with-translation/\">Biblyx reader</a> lets you read any EPUB, PDF or TXT book the same way: tap a word and see what it means in that sentence."
+  ]
  },
  "tr": {
   "path": "ingilizce-hikayeler",
@@ -127,7 +132,12 @@
   "popular": "Popüler hikayeler",
   "in_src": "İngilizce",
   "answers": "Cevaplar",
-  "print_line": "Bu hikayeyi Biblyx uygulamasında dinle"
+  "print_line": "Bu hikayeyi Biblyx uygulamasında dinle",
+  "more_h": "Kısa ve kolay İngilizce hikayeler: yetişkinler için de",
+  "more": [
+   "A1 seviyesindeki altı masal basit İngilizceyle yeniden anlatıldı: kısa cümleler, günlük kelimeler. Bu yüzden yalnızca çocuklar için değil, yeni başlayan yetişkinler için de kolay İngilizce okuma pratiği olur. Diğer üç hikaye yazarların kendi metni, eksiksiz ve değiştirilmeden: Oscar Wilde'ın <i>The Selfish Giant</i> (A2–B1), O. Henry'nin <i>The Gift of the Magi</i> (B1) ve Edgar Allan Poe'nun <i>The Tell-Tale Heart</i> (B2) hikayesi.",
+   "Her hikaye aynı zamanda kısa bir İngilizce okuma metni: paragrafların altında Türkçe çevirisi, sonunda kelime listesi ve birkaç soru var. Daha uzun metinlere geçmek istersen <a href=\"/tr/baslangic-icin-ingilizce-kitaplar/\">başlangıç için İngilizce kitaplar</a> listesi seviye seviye ilerler. <a href=\"/tr/ingilizce-kitap-okuma-uygulamasi/\">Biblyx uygulamasıyla</a> kendi EPUB, PDF veya TXT kitabını da aynı şekilde okursun. Almanca öğreniyorsan <a href=\"/tr/almanca-hikayeler/\">Almanca hikayeler</a> sayfasına bak."
+  ]
  },
  "de": {
   "path": "englische-kurzgeschichten",
@@ -185,7 +195,12 @@
   "popular": "Beliebte Geschichten",
   "in_src": "auf Englisch",
   "answers": "Antworten",
-  "print_line": "Hör dir diese Geschichte in der Biblyx-App an"
+  "print_line": "Hör dir diese Geschichte in der Biblyx-App an",
+  "more_h": "Einfache englische Geschichten, auch für Erwachsene",
+  "more": [
+   "Die sechs Märchen auf A1 sind in einfachem Englisch nacherzählt: kurze Sätze, Wörter aus dem Alltag. Damit sind sie leichte Lesetexte für erwachsene Anfänger, nicht nur für Kinder. Die drei anderen sind Originaltexte, vollständig und unverändert: Oscar Wildes <i>The Selfish Giant</i> (A2–B1), O. Henrys <i>The Gift of the Magi</i> (B1) und Edgar Allan Poes <i>The Tell-Tale Heart</i> (B2).",
+   "Jede Geschichte ist ein kurzer englischer Text zum Lesen, mit deutscher Übersetzung unter jedem Absatz, einer Wortliste und ein paar Fragen am Ende. Für längere Texte geht die Liste <a href=\"/de/englische-buecher-fuer-anfaenger/\">englische Bücher für Anfänger</a> Stufe für Stufe vor, und mit dem <a href=\"/de/ebook-reader-mit-uebersetzung/\">Biblyx-Reader</a> liest du jedes eigene EPUB-, PDF- oder TXT-Buch genauso."
+  ]
  },
  "pt": {
   "path": "historias-em-ingles",
@@ -243,7 +258,12 @@
   "popular": "Histórias populares",
   "in_src": "em inglês",
   "answers": "Respostas",
-  "print_line": "Ouça esta história no app Biblyx"
+  "print_line": "Ouça esta história no app Biblyx",
+  "more_h": "Histórias fáceis em inglês, também para adultos",
+  "more": [
+   "Os seis contos de nível A1 foram recontados em inglês simples: frases curtas e palavras do dia a dia. Por isso servem como leitura fácil em inglês para adultos iniciantes, não só para crianças. As outras três são os textos originais dos autores, completos e sem alterações: <i>The Selfish Giant</i>, de Oscar Wilde (A2–B1), <i>The Gift of the Magi</i>, de O. Henry (B1), e <i>The Tell-Tale Heart</i>, de Edgar Allan Poe (B2).",
+   "Cada história é um texto curto em inglês para ler, com a tradução em português abaixo de cada parágrafo, a lista de palavras e algumas perguntas no final. Para textos mais longos, a lista de <a href=\"/pt/livros-em-ingles-para-iniciantes/\">livros em inglês para iniciantes</a> segue nível por nível, e com o <a href=\"/pt/app-para-ler-livros-com-traducao/\">app Biblyx</a> você lê qualquer livro seu em EPUB, PDF ou TXT do mesmo jeito."
+  ]
  },
  "es": {
   "path": "cuentos-en-ingles",
@@ -301,7 +321,12 @@
   "popular": "Cuentos populares",
   "in_src": "en inglés",
   "answers": "Respuestas",
-  "print_line": "Escucha este cuento en la app Biblyx"
+  "print_line": "Escucha este cuento en la app Biblyx",
+  "more_h": "Cuentos fáciles en inglés, también para adultos",
+  "more": [
+   "Los seis cuentos de nivel A1 están contados de nuevo en inglés sencillo: frases cortas y palabras de todos los días. Por eso sirven como lectura fácil en inglés para adultos que empiezan, no solo para niños. Los otros tres son los textos originales de sus autores, completos y sin cambios: <i>The Selfish Giant</i>, de Oscar Wilde (A2–B1), <i>The Gift of the Magi</i>, de O. Henry (B1), y <i>The Tell-Tale Heart</i>, de Edgar Allan Poe (B2).",
+   "Cada cuento es una lectura corta en inglés, con la traducción al español bajo cada párrafo, la lista de palabras y unas preguntas al final. Para textos más largos, la lista de <a href=\"/es/libros-en-ingles-para-principiantes/\">libros en inglés para principiantes</a> va nivel por nivel, y con la <a href=\"/es/app-para-leer-libros-en-ingles/\">app Biblyx</a> lees igual cualquier libro tuyo en EPUB, PDF o TXT."
+  ]
  },
  "it": {
   "path": "storie-in-inglese",
@@ -359,7 +384,12 @@
   "popular": "Storie popolari",
   "in_src": "in inglese",
   "answers": "Risposte",
-  "print_line": "Ascolta questa storia nell'app Biblyx"
+  "print_line": "Ascolta questa storia nell'app Biblyx",
+  "more_h": "Storie facili in inglese, anche per adulti",
+  "more": [
+   "Le sei fiabe di livello A1 sono raccontate di nuovo in inglese semplice: frasi brevi e parole di tutti i giorni. Per questo vanno bene come lettura facile in inglese per adulti principianti, non solo per bambini. Le altre tre sono i testi originali degli autori, completi e senza modifiche: <i>The Selfish Giant</i> di Oscar Wilde (A2–B1), <i>The Gift of the Magi</i> di O. Henry (B1) e <i>The Tell-Tale Heart</i> di Edgar Allan Poe (B2).",
+   "Ogni storia è un breve testo in inglese da leggere, con la traduzione italiana sotto ogni paragrafo, l'elenco delle parole e qualche domanda alla fine. Per testi più lunghi, la lista di <a href=\"/it/libri-in-inglese-per-principianti/\">libri in inglese per principianti</a> procede livello per livello, e con l'<a href=\"/it/app-per-leggere-libri-in-inglese/\">app Biblyx</a> leggi allo stesso modo qualsiasi tuo libro EPUB, PDF o TXT."
+  ]
  },
  "pl": {
   "path": "opowiadania-po-angielsku",
@@ -417,7 +447,12 @@
   "popular": "Popularne opowiadania",
   "in_src": "po angielsku",
   "answers": "Odpowiedzi",
-  "print_line": "Posłuchaj tego opowiadania w aplikacji Biblyx"
+  "print_line": "Posłuchaj tego opowiadania w aplikacji Biblyx",
+  "more_h": "Proste opowiadania po angielsku, także dla dorosłych",
+  "more": [
+   "Sześć baśni na poziomie A1 opowiedzieliśmy na nowo prostym angielskim: krótkie zdania, codzienne słowa. Dlatego to łatwe czytanie po angielsku także dla dorosłych początkujących, nie tylko dla dzieci. Pozostałe trzy to oryginalne teksty autorów, pełne i bez zmian: <i>The Selfish Giant</i> Oscara Wilde'a (A2–B1), <i>The Gift of the Magi</i> O. Henry'ego (B1) i <i>The Tell-Tale Heart</i> Edgara Allana Poe (B2).",
+   "Każde opowiadanie to krótki tekst do czytania po angielsku, z polskim tłumaczeniem pod każdym akapitem, listą słówek i kilkoma pytaniami na końcu. Do dłuższych tekstów prowadzi lista <a href=\"/pl/ksiazki-po-angielsku-dla-poczatkujacych/\">książek po angielsku dla początkujących</a>, poziom po poziomie, a w <a href=\"/pl/czytnik-z-tlumaczeniem/\">czytniku Biblyx</a> tak samo czytasz każdą własną książkę EPUB, PDF lub TXT."
+  ]
  },
  "fr": {
   "path": "histoires-en-anglais",
@@ -475,7 +510,12 @@
   "popular": "Histoires populaires",
   "in_src": "en anglais",
   "answers": "Réponses",
-  "print_line": "Écoutez cette histoire dans l'application Biblyx"
+  "print_line": "Écoutez cette histoire dans l'application Biblyx",
+  "more_h": "Histoires faciles en anglais, aussi pour adultes",
+  "more": [
+   "Les six contes de niveau A1 sont racontés à nouveau en anglais simple : phrases courtes, mots de tous les jours. Ce sont donc des lectures faciles en anglais pour les adultes débutants, pas seulement pour les enfants. Les trois autres sont les textes originaux de leurs auteurs, complets et sans changement : <i>The Selfish Giant</i> d'Oscar Wilde (A2–B1), <i>The Gift of the Magi</i> d'O. Henry (B1) et <i>The Tell-Tale Heart</i> d'Edgar Allan Poe (B2).",
+   "Chaque histoire est un court texte en anglais à lire, avec la traduction française sous chaque paragraphe, la liste des mots et quelques questions à la fin. Pour des textes plus longs, la liste de <a href=\"/fr/livres-en-anglais-pour-debutants/\">livres en anglais pour débutants</a> avance niveau par niveau, et l'<a href=\"/fr/application-pour-lire-en-anglais/\">application Biblyx</a> vous permet de lire de la même façon n'importe quel livre EPUB, PDF ou TXT."
+  ]
  },
  "ru": {
   "path": "rasskazy-na-angliyskom",
@@ -533,6 +573,11 @@
   "popular": "Популярные рассказы",
   "in_src": "на английском",
   "answers": "Ответы",
-  "print_line": "Слушайте этот рассказ в приложении Biblyx"
+  "print_line": "Слушайте этот рассказ в приложении Biblyx",
+  "more_h": "Лёгкие рассказы на английском, и для взрослых тоже",
+  "more": [
+   "Шесть сказок уровня A1 пересказаны простым английским: короткие предложения, обычные слова. Поэтому это лёгкие тексты для чтения на английском не только для детей, но и для взрослых, которые только начинают. Остальные три — оригинальные тексты авторов, полностью и без изменений: <i>The Selfish Giant</i> Оскара Уайльда (A2–B1), <i>The Gift of the Magi</i> О. Генри (B1) и <i>The Tell-Tale Heart</i> Эдгара По (B2).",
+   "Каждый рассказ — это короткий текст для чтения на английском с переводом на русский под каждым абзацем, списком слов и несколькими вопросами в конце. Для текстов подлиннее есть список <a href=\"/ru/knigi-na-angliyskom-dlya-nachinayushchih/\">книг на английском для начинающих</a> по уровням, а в <a href=\"/ru/chitalka-s-perevodom/\">читалке Biblyx</a> так же читается любая ваша книга в EPUB, PDF или TXT."
+  ]
  }
 }

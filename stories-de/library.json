@@ -65,7 +65,12 @@
   "popular": "Popüler Almanca hikayeler",
   "in_src": "Almanca",
   "answers": "Cevaplar",
-  "print_line": "Bu hikayeyi Biblyx uygulamasında dinle"
+  "print_line": "Bu hikayeyi Biblyx uygulamasında dinle",
+  "more_h": "Kısa ve kolay Almanca hikayeler, okuma metinleri olarak",
+  "more": [
+   "A1 seviyesindeki üç masal basit Almancayla yeniden anlatıldı: kısa cümleler, günlük kelimeler. Diğer üçü yazarların kendi metni, eksiksiz: Grimm Kardeşler'in <i>Hänsel und Gretel</i> (B1) ve <i>Rotkäppchen</i> (A2–B1) masalları ile Franz Kafka'nın <i>Vor dem Gesetz</i> (B1–B2) hikayesi.",
+   "Her hikaye kısa bir Almanca okuma metni: paragrafların altında Türkçe çevirisi, sonunda kelime listesi ve birkaç soru var. Daha uzun metinler için <a href=\"/tr/almanca-kitap-okuma/\">Almanca kitap okuma</a> rehberine bak. İngilizce öğreniyorsan <a href=\"/tr/ingilizce-hikayeler/\">İngilizce hikayeler</a> de aynı şekilde okunur."
+  ]
  },
  "en": {
   "path": "german-short-stories",
@@ -130,6 +135,11 @@
   "print_line": "Listen to this story in the Biblyx app",
   "library_more": "Free German books and audiobooks →",
   "library_shelf": "german",
-  "library_book": "Read the whole book: {title} →"
+  "library_book": "Read the whole book: {title} →",
+  "more_h": "Easy German stories, and the originals",
+  "more": [
+   "The three A1 fairy tales are retold in simple German: short sentences and everyday words. The other three are the authors' own texts, complete: the Brothers Grimm's <i>Hänsel und Gretel</i> (B1) and <i>Rotkäppchen</i> (A2–B1), and Franz Kafka's <i>Vor dem Gesetz</i> (B1–B2).",
+   "Each story is a short German reading text with an English translation under every paragraph, a word list and a few questions at the end. For longer texts, see <a href=\"/learn-german-by-reading/\">how to learn German by reading</a>; the <a href=\"/epub-reader-with-translation/\">Biblyx reader</a> lets you read any German EPUB, PDF or TXT book the same way."
+  ]
  }
 }
