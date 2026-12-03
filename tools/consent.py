@@ -58,6 +58,34 @@ def link(t: str) -> str:
     return f'\n      <a href="#cookie-settings" data-consent-open>{COOKIE.get(m.group(1) if m else "en", COOKIE["en"])}</a>'
 
 
+# The three legal pages never load Google Analytics; they get only the consent script (no Google tag) and a
+# "Cookie settings" link at the end, so a visitor can change or withdraw the choice there too (owner, 2026-12-03).
+LEGAL = ("privacy-policy.html", "terms.html", "account-deletion.html")
+LEGAL_HEAD = '<script defer src="/assets/consent.js"></script>\n</head>'
+LEGAL_LINK = ('<p class="cookie-settings"><a href="#cookie-settings" data-consent-open>Cookie settings</a> · '
+              '<a href="#cookie-settings" data-consent-open lang="az">Kuki ayarları</a></p>\n\n</div>\n</body>')
+
+
+def legal(root, mode):
+    """apply / revert / check the legal pages' settings link; returns how many carry it."""
+    n = 0
+    for name in LEGAL:
+        p = root / name
+        t = p.read_text(encoding="utf-8")
+        has = LEGAL_HEAD in t and LEGAL_LINK in t
+        if mode == "apply" and not has:
+            assert t.count("</head>") == 1 and t.rstrip().endswith("</div>\n</body>\n</html>"), name
+            t = t.replace("</head>", LEGAL_HEAD, 1)
+            i = t.rindex("</div>\n</body>")
+            t = t[:i].rstrip() + "\n\n" + LEGAL_LINK + t[i + len("</div>\n</body>"):]
+            p.write_text(t, encoding="utf-8"); has = True
+        elif mode == "revert" and has:
+            t = t.replace(LEGAL_HEAD, "</head>", 1).replace("\n\n" + LEGAL_LINK, "\n\n</div>\n</body>", 1)
+            p.write_text(t, encoding="utf-8"); has = False
+        n += has
+    return n
+
+
 def pages():
     root = Path(sys.argv[sys.argv.index("--root") + 1]).resolve() if "--root" in sys.argv else ROOT
     skip = {"tools", "guides", "data", "__pycache__", ".git", "node_modules"}
@@ -81,7 +109,9 @@ def main():
             t = t.replace(CONSENT, PLAIN, 1)
             t = re.sub(r'\n      <a href="#cookie-settings" data-consent-open>[^<]*</a>', "", t, count=1)
             p.write_text(t, encoding="utf-8"); changed += 1
-    print(f"pages: {counts}; changed: {changed}")
+    root = Path(sys.argv[sys.argv.index("--root") + 1]).resolve() if "--root" in sys.argv else ROOT
+    nl = legal(root, mode)
+    print(f"pages: {counts}; changed: {changed}; legal pages with the settings link: {nl}/3")
     if mode == "check" and counts["plain"] and counts["consent"]:
         print("WARNING: mixed — some pages have the plain tag, some the consent version")
         return 1

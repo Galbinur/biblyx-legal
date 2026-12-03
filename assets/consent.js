@@ -1,6 +1,6 @@
 /* biblyx.com consent bar (L9, owner's decision 2026-12-03): Google Analytics loads only after "Accept"
    (Basic Consent Mode: before that, no Google script and no request). The choice is kept in localStorage
-   ("bx-consent" = "y" / "n"); the footer link "Cookie settings" (data-consent-open) shows the bar again.
+   ("bx-consent" = "y" / "n"); "Decline" also withdraws an earlier "Accept" (stopGA). The footer link "Cookie settings" (data-consent-open) shows the bar again.
    The head snippet written by tools/consent.py defines gtag(), the denied defaults and bxLoadGA(). */
 (function () {
   var KEY = "bx-consent";
@@ -21,6 +21,21 @@
   };
   function get() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
   function set(v) { try { localStorage.setItem(KEY, v); } catch (e) {} }
+  var GA = "G-YLNHMNQKMY";
+  // Without a "yes" (declined, withdrawn or not answered yet) Google Analytics must not run or keep its cookies:
+  // switch the loaded tag off (Google's documented opt-out flag + consent "denied") and delete _ga / _ga_<id>
+  // cookies, including ones left by the plain tag the site used before the bar (2026-10 to the release).
+  function stopGA() {
+    window["ga-disable-" + GA] = true;
+    if (window.bxGA && typeof window.gtag === "function") window.gtag("consent", "update", { analytics_storage: "denied" });
+    var host = location.hostname, doms = ["", host, "." + host.replace(/^www\./, "")];
+    var parts = host.split("."); if (parts.length > 2) doms.push("." + parts.slice(-2).join("."));
+    document.cookie.split(";").forEach(function (c) {
+      var n = c.split("=")[0].trim();
+      if (!/^_ga(_|$)/.test(n)) return;
+      doms.forEach(function (d) { document.cookie = n + "=; Max-Age=0; path=/" + (d ? "; domain=" + d : ""); });
+    });
+  }
   function style() {
     if (document.getElementById("bx-consent-css")) return;
     var st = document.createElement("style");
@@ -30,9 +45,9 @@
       "padding:12px 14px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;font:14px/1.45 -apple-system,'Segoe UI',system-ui,sans-serif}" +
       "#bx-consent p{margin:0;flex:1 1 260px}.bx-c-actions{display:flex;gap:8px;align-items:center}" +
       "#bx-consent a{color:#6b7570;font-size:13px;margin-right:4px}" +
-      "#bx-consent button{font:inherit;border-radius:10px;padding:7px 14px;cursor:pointer;border:1px solid #cfe3dc;background:#fff;color:#14383b}" +
-      "#bx-consent button[data-v=y]{background:#2e6e5c;border-color:#2e6e5c;color:#fff}" +
-      "@media (prefers-color-scheme:dark){#bx-consent{background:#242220;color:#f1ede6;border-color:#3a362f}#bx-consent button{background:#1c1b19;color:#f1ede6;border-color:#3a362f}}";
+      "#bx-consent button{font:inherit;font-weight:600;min-width:96px;border-radius:10px;padding:7px 14px;cursor:pointer;border:1.5px solid #2e6e5c;background:#fff;color:#2e6e5c}" +
+      "#bx-consent button:hover,#bx-consent button:focus-visible{background:#eef6f2}" +
+      "@media (prefers-color-scheme:dark){#bx-consent{background:#242220;color:#f1ede6;border-color:#3a362f}#bx-consent button{background:#1c1b19;color:#cfe8df;border-color:#7fb8a5}#bx-consent button:hover{background:#26302c}}";
     document.head.appendChild(st);
   }
   function show() {
@@ -55,7 +70,8 @@
       if (!v) return;
       set(v);
       bar.remove();
-      if (v === "y" && window.bxLoadGA) window.bxLoadGA();
+      if (v === "y") { window["ga-disable-" + GA] = false; if (window.bxGA) window.gtag("consent", "update", { analytics_storage: "granted" }); else if (window.bxLoadGA) window.bxLoadGA(); }
+      else stopGA();
     });
     document.body.appendChild(bar);
   }
@@ -63,5 +79,8 @@
     var el = e.target.closest && e.target.closest("[data-consent-open]");
     if (el) { e.preventDefault(); show(); }
   });
-  if (!get()) show();
+  if (get() !== "y") stopGA();
+  // the bar opens by itself only where Google Analytics could load; the legal pages (no Google tag) show it
+  // only from their "Cookie settings" link
+  if (!get() && window.bxLoadGA) show();
 })();
