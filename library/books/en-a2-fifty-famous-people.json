@@ -276,8 +276,8 @@
  },
  "epub": {
   "url": "https://library.biblyx.com/epub/en/en-a2-fifty-famous-people.epub",
-  "bytes": 520662,
-  "sha256": "9a144106e5603b004590bf442277baf6596e4a655cb1c43621a52982c0a504b1"
+  "bytes": 520653,
+  "sha256": "e0176f425e26eef378e1a692a23916d2fcaa70b2ffbb9ef420c82f94b9ce08ba"
  },
  "audio": null,
  "cover": "/assets/library/covers/en-a2-fifty-famous-people.jpg",

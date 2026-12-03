@@ -15,13 +15,13 @@
   }
  ],
  "first_published": null,
- "words": 50881,
+ "words": 50875,
  "unit": "words",
  "chapters": [
   {
    "n": 1,
    "title": "Perdido",
-   "words": 1775
+   "words": 1773
   },
   {
    "n": 2,
@@ -31,7 +31,7 @@
   {
    "n": 3,
    "title": "Un diálogo que servirá de exposicion",
-   "words": 2042
+   "words": 2040
   },
   {
    "n": 4,
@@ -126,16 +126,12 @@
   {
    "n": 22,
    "title": "Adios",
-   "words": 854
+   "words": 852
   }
  ],
  "excerpt": {
   "chapter_title": "Perdido",
   "paragraphs": [
-   {
-    "kind": "p",
-    "text": "i: i"
-   },
    {
     "kind": "p",
     "text": "MARIANELA"
@@ -145,12 +141,12 @@
     "text": "Se puso el sol. Tras el breve crepúsculo vino tranquila y oscura la noche, en cuyo negro seno murieron poco á poco los últimos rumores de la tierra soñolienta, y el viajero siguió adelante en su camino, apresurando su paso á medida que avanzaba el de la noche. Iba por angosta vereda, de esas qué sobre el césped traza el constante pisar de hombres y brutos, y subia sin cansancio por un cerro en cuyas vertientes se alzaban pintorescos grupos de guinderos, hayas y robles. (Ya se ve que estamos en el Norte de España.)"
    }
   ],
-  "words": 98
+  "words": 96
  },
  "epub": {
   "url": "https://library.biblyx.com/epub/es/es-b2-marianela.epub",
-  "bytes": 556633,
-  "sha256": "308b1ef2e7d9b4696955a0e435113c99b3767a39698562a927e83bf84790f330"
+  "bytes": 556610,
+  "sha256": "e4f041f6008c8c63d0b8c0d57f684ce5987ba4a4ba5881f762a28084a8d8f92c"
  },
  "audio": null,
  "cover": "/assets/library/covers/es-b2-marianela.jpg",

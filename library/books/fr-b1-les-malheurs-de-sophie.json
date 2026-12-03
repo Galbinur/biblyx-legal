@@ -20,7 +20,7 @@
   }
  ],
  "first_published": null,
- "words": 35357,
+ "words": 35350,
  "unit": "words",
  "chapters": [
   {
@@ -31,12 +31,12 @@
   {
    "n": 2,
    "title": "II: L’ENTERREMENT",
-   "words": 385
+   "words": 381
   },
   {
    "n": 3,
    "title": "III: LA CHAUX",
-   "words": 817
+   "words": 814
   },
   {
    "n": 4,
@@ -182,8 +182,8 @@
  },
  "epub": {
   "url": "https://library.biblyx.com/epub/fr/fr-b1-les-malheurs-de-sophie.epub",
-  "bytes": 521889,
-  "sha256": "0ff397f98d63d58c3ef38e351b9c50a965e61a0e991c99ed1023d0d8a9bd9719"
+  "bytes": 521843,
+  "sha256": "83654b324ce855b73d72396d20f55a20d8b7a279e7db2f71ff72dec4ec47778d"
  },
  "audio": null,
  "cover": "/assets/library/covers/fr-b1-les-malheurs-de-sophie.jpg",

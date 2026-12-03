@@ -15,7 +15,7 @@
   }
  ],
  "first_published": null,
- "words": 42318,
+ "words": 42306,
  "unit": "words",
  "chapters": [
   {
@@ -51,7 +51,7 @@
   {
    "n": 7,
    "title": "Capitolo 7",
-   "words": 937
+   "words": 932
   },
   {
    "n": 8,
@@ -76,7 +76,7 @@
   {
    "n": 12,
    "title": "Capitolo 12",
-   "words": 1258
+   "words": 1251
   },
   {
    "n": 13,
@@ -235,8 +235,8 @@
  },
  "epub": {
   "url": "https://library.biblyx.com/epub/it/it-b1-le-avventure-di-pinocchio.epub",
-  "bytes": 519003,
-  "sha256": "10c764173956bc6ef2508bb7e98e77dc3aa49068b3fa45733266adeb854b33d9"
+  "bytes": 518902,
+  "sha256": "32f9494495f86f7f11771d32cbd8601d668376a0225e099d63db489e03705497"
  },
  "audio": null,
  "cover": "/assets/library/covers/it-b1-le-avventure-di-pinocchio.jpg",

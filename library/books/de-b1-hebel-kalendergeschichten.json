@@ -76,8 +76,8 @@
  },
  "epub": {
   "url": "https://library.biblyx.com/epub/de/de-b1-hebel-kalendergeschichten.epub",
-  "bytes": 452704,
-  "sha256": "926e91b7a960315e314a4a0485394d38c66e9b52d44fff74e690494e4620763d"
+  "bytes": 452678,
+  "sha256": "ad3f65e7b9788e2e13ca1699864ffb3ae822c570c43d2298adab2cb912013033"
  },
  "audio": null,
  "cover": "/assets/library/covers/de-b1-hebel-kalendergeschichten.jpg",

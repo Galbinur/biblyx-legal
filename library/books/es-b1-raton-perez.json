@@ -80,8 +80,8 @@
  },
  "epub": {
   "url": "https://library.biblyx.com/epub/es/es-b1-raton-perez.epub",
-  "bytes": 402960,
-  "sha256": "475f375bd5b5e35ffd29c19c1b24332c3d64b9fd59771d9aa3fa4bf90ba3fed4"
+  "bytes": 402959,
+  "sha256": "16cafe95b52d6d8880b534e18ea10d55a5ae433a14e68622d240226809f61977"
  },
  "audio": null,
  "cover": "/assets/library/covers/es-b1-raton-perez.jpg",

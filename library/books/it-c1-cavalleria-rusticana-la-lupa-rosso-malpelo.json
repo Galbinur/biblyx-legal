@@ -51,8 +51,8 @@
  },
  "epub": {
   "url": "https://library.biblyx.com/epub/it/it-c1-cavalleria-rusticana-la-lupa-rosso-malpelo.epub",
-  "bytes": 461621,
-  "sha256": "2c9f3bced24f93d214439087ad49f96b784bd782f51ee444606a00036d46367c"
+  "bytes": 461605,
+  "sha256": "ffe0679eaa960070418493735388ecd2a94285c1ed149d6b93d1299439cef84a"
  },
  "audio": null,
  "cover": "/assets/library/covers/it-c1-cavalleria-rusticana-la-lupa-rosso-malpelo.jpg",

@@ -20,26 +20,18 @@
   }
  ],
  "first_published": null,
- "words": 7973,
+ "words": 7968,
  "unit": "words",
  "chapters": [
   {
    "n": 1,
    "title": "Antek",
-   "words": 7973
+   "words": 7968
   }
  ],
  "excerpt": {
   "chapter_title": "Antek",
   "paragraphs": [
-   {
-    "kind": "p",
-    "text": "Indeks stron"
-   },
-   {
-    "kind": "p",
-    "text": "Artykuł w Wikipedii"
-   },
    {
     "kind": "p",
     "text": "ANTEK"
@@ -77,12 +69,12 @@
     "text": "Wielki nasz powieściopisarz i znakomity feljetonista, Aleksander Głowacki, pisujący pod pseudonimem Bolesław Prus, urodził się w r. 1847, znajduje się w pełni sił męzkich i obdarzy jeszcze z pewnością literaturę naszą niejednem arcydziełem."
    }
   ],
-  "words": 58
+  "words": 53
  },
  "epub": {
   "url": "https://library.biblyx.com/epub/pl/pl-b1-antek.epub",
-  "bytes": 461071,
-  "sha256": "c064cfad3b1aef73179080f11ca644fe8d4898eb96e1f1aa05b73115c0d55df8"
+  "bytes": 461047,
+  "sha256": "7ead5d9c97daf59a57d7b9c86f2b5f5eb48204af2d1fee6e6c578c800542af27"
  },
  "audio": null,
  "cover": "/assets/library/covers/pl-b1-antek.jpg",

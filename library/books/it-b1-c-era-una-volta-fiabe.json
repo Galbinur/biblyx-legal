@@ -20,7 +20,7 @@
   }
  ],
  "first_published": null,
- "words": 33447,
+ "words": 33444,
  "unit": "words",
  "chapters": [
   {
@@ -31,7 +31,7 @@
   {
    "n": 2,
    "title": "Ranocchino",
-   "words": 2204
+   "words": 2201
   },
   {
    "n": 3,
@@ -138,8 +138,8 @@
  },
  "epub": {
   "url": "https://library.biblyx.com/epub/it/it-b1-c-era-una-volta-fiabe.epub",
-  "bytes": 497727,
-  "sha256": "ffddd0dda7909c19f97d426e880affab27953edf98b297768c851f7997aca32f"
+  "bytes": 497690,
+  "sha256": "a1e105ec4d1f7cfbefe914560fe3bfc3609a4e7bea9402f52b230bfca6169970"
  },
  "audio": null,
  "cover": "/assets/library/covers/it-b1-c-era-una-volta-fiabe.jpg",

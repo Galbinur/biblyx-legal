@@ -20,22 +20,18 @@
   }
  ],
  "first_published": null,
- "words": 10092,
+ "words": 10090,
  "unit": "words",
  "chapters": [
   {
    "n": 1,
    "title": "Nasza szkapa",
-   "words": 10092
+   "words": 10090
   }
  ],
  "excerpt": {
   "chapter_title": "Nasza szkapa",
   "paragraphs": [
-   {
-    "kind": "p",
-    "text": "Indeks stron"
-   },
    {
     "kind": "p",
     "text": "BIBLIOTECZKA UNIWERSYTETÓW LUDOWYCH I MŁODZIEŻY SZKOLNEJ — 3."
@@ -89,12 +85,12 @@
     "text": "Miał ojciec nad wieczorem po doktora iść, ale mu jakoś niesporo było. Chodził, medytował, po kątach pozierał, aż stanął przed matką i rzekł:"
    }
   ],
-  "words": 141
+  "words": 139
  },
  "epub": {
   "url": "https://library.biblyx.com/epub/pl/pl-b1-nasza-szkapa.epub",
-  "bytes": 447478,
-  "sha256": "6dd70989ad18d95789bbf9138530e8b8ca9ecdb3c90b69d2df22186f0eb26bc4"
+  "bytes": 447468,
+  "sha256": "08942b6733ae803b9708854e08efe9291a1c5805d6c8dcf723b89015a8ee0df4"
  },
  "audio": null,
  "cover": "/assets/library/covers/pl-b1-nasza-szkapa.jpg",

@@ -15,28 +15,28 @@
   }
  ],
  "first_published": null,
- "words": 25446,
+ "words": 25438,
  "unit": "words",
  "chapters": [
   {
    "n": 1,
    "title": "Prefacio",
-   "words": 1448
+   "words": 1446
   },
   {
    "n": 2,
    "title": "De cuándo sucedió la cosa",
-   "words": 545
+   "words": 543
   },
   {
    "n": 3,
    "title": "De cómo vivia entonces la gente",
-   "words": 312
+   "words": 310
   },
   {
    "n": 4,
    "title": "Do ut des",
-   "words": 611
+   "words": 609
   },
   {
    "n": 5,
@@ -209,19 +209,15 @@
   "paragraphs": [
    {
     "kind": "p",
-    "text": "i: i"
-   },
-   {
-    "kind": "p",
     "text": "Pocos españoles, áun contando á los ménos sabidos y leidos, desconocerán la historieta vulgar que sirve de fundamento á la presente obrilla."
    }
   ],
-  "words": 24
+  "words": 22
  },
  "epub": {
   "url": "https://library.biblyx.com/epub/es/es-b2-el-sombrero-de-tres-picos.epub",
-  "bytes": 509907,
-  "sha256": "dd6ce315f3e5e64a70556146b152ebd660f520374ee9b8f98a6976817dcac25c"
+  "bytes": 509867,
+  "sha256": "908264bd41f15a370777f096ffd6fc88bf555cfb0eb463cef0f6dc0e692c0070"
  },
  "audio": null,
  "cover": "/assets/library/covers/es-b2-el-sombrero-de-tres-picos.jpg",

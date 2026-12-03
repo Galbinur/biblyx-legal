@@ -254,8 +254,8 @@
  },
  "epub": {
   "url": "https://library.biblyx.com/epub/it/it-b1-storie-allegre.epub",
-  "bytes": 520944,
-  "sha256": "b9a80d6161caf5c0672169ac7c81f7939d8249c027965d32295cdd6611146b15"
+  "bytes": 520938,
+  "sha256": "37e55b44f374e2121335c6661a4851d8b681b9233300cecd739e6c216658c3ae"
  },
  "audio": null,
  "cover": "/assets/library/covers/it-b1-storie-allegre.jpg",

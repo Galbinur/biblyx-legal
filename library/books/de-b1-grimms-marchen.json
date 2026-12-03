@@ -71,8 +71,8 @@
  },
  "epub": {
   "url": "https://library.biblyx.com/epub/de/de-b1-grimms-marchen.epub",
-  "bytes": 462290,
-  "sha256": "79d8c0a2bd50294c5218fcd851b9d9cc382984ff8e7aab90041d176dba488e29"
+  "bytes": 462265,
+  "sha256": "6e6f2aebfe69e5e218ae7a2e8968532c59a4eca6db34c6359900e65da0c95bed"
  },
  "audio": null,
  "cover": "/assets/library/covers/de-b1-grimms-marchen.jpg",

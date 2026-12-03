@@ -880,7 +880,7 @@
    "author": "Comtesse de Ségur",
    "url": "/library/french/fr-b1-les-malheurs-de-sophie/",
    "cover": "/assets/library/covers/fr-b1-les-malheurs-de-sophie.jpg",
-   "words": 35357,
+   "words": 35350,
    "unit": "words",
    "audio": false,
    "has_description": false
@@ -1165,7 +1165,7 @@
    "author": "Pedro Antonio de Alarcón",
    "url": "/library/spanish/es-b2-el-sombrero-de-tres-picos/",
    "cover": "/assets/library/covers/es-b2-el-sombrero-de-tres-picos.jpg",
-   "words": 25446,
+   "words": 25438,
    "unit": "words",
    "audio": false,
    "has_description": false
@@ -1180,7 +1180,7 @@
    "author": "Benito Pérez Galdós",
    "url": "/library/spanish/es-b2-marianela/",
    "cover": "/assets/library/covers/es-b2-marianela.jpg",
-   "words": 50881,
+   "words": 50875,
    "unit": "words",
    "audio": false,
    "has_description": false
@@ -1240,7 +1240,7 @@
    "author": "Miguel de Cervantes",
    "url": "/library/spanish/es-c1-la-gitanilla/",
    "cover": "/assets/library/covers/es-c1-la-gitanilla.jpg",
-   "words": 23531,
+   "words": 23526,
    "unit": "words",
    "audio": false,
    "has_description": false
@@ -1300,7 +1300,7 @@
    "author": "Carlo Collodi",
    "url": "/library/italian/it-b1-le-avventure-di-pinocchio/",
    "cover": "/assets/library/covers/it-b1-le-avventure-di-pinocchio.jpg",
-   "words": 42318,
+   "words": 42306,
    "unit": "words",
    "audio": false,
    "has_description": false
@@ -1330,7 +1330,7 @@
    "author": "Luigi Capuana",
    "url": "/library/italian/it-b1-c-era-una-volta-fiabe/",
    "cover": "/assets/library/covers/it-b1-c-era-una-volta-fiabe.jpg",
-   "words": 33447,
+   "words": 33444,
    "unit": "words",
    "audio": false,
    "has_description": false
@@ -1660,7 +1660,7 @@
    "author": "Maria Konopnicka",
    "url": "/library/polish/pl-b1-nasza-szkapa/",
    "cover": "/assets/library/covers/pl-b1-nasza-szkapa.jpg",
-   "words": 10092,
+   "words": 10090,
    "unit": "words",
    "audio": false,
    "has_description": false
@@ -1675,7 +1675,7 @@
    "author": "Bolesław Prus",
    "url": "/library/polish/pl-b1-antek/",
    "cover": "/assets/library/covers/pl-b1-antek.jpg",
-   "words": 7973,
+   "words": 7968,
    "unit": "words",
    "audio": false,
    "has_description": false
@@ -1690,7 +1690,7 @@
    "author": "Henryk Sienkiewicz",
    "url": "/library/polish/pl-b2-latarnik/",
    "cover": "/assets/library/covers/pl-b2-latarnik.jpg",
-   "words": 4714,
+   "words": 4709,
    "unit": "words",
    "audio": false,
    "has_description": false
