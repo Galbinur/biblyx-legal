@@ -68,5 +68,12 @@
  "chapters_all": "All {n} chapters",
  "demo_hint": "Tap an underlined word to try it.",
  "demo_lang": "Meanings in",
- "demo_note": "In the Biblyx app this works on every word of your own books, in your language."
+ "demo_note": "In the Biblyx app this works on every word of your own books, in your language.",
+ "ab_title": "Free audiobooks for language learners, A1–A2",
+ "ab_h1": "Free audiobooks for language learners",
+ "ab_description": "{n} free audiobooks in {k} languages for A1–A2 learners: listen chapter by chapter here, read along in the free EPUB, no sign-up.",
+ "ab_intro": "Easy books with a full audiobook, in {k} languages. Listen to every chapter on the book's page, download the same text as a free EPUB and read along: in Biblyx you can tap any word for its meaning.",
+ "ab_lang_head": "{Language} audiobooks",
+ "ab_minutes": "{min} min",
+ "crumb_audiobooks": "Audiobooks"
 }

@@ -325,6 +325,43 @@ def run(B, emit, warnings, ui_lang="en"):
         emit(url, page)
         sitemap.append(url)
 
+    # ---------------------------------------------------------------- audiobooks (owner 2026-12-03: one page for all of them)
+    ab_url = f"{SITE}/library/audiobooks/"
+    ab_langs = [l for l in shelf_langs if any(b["audio"] for b in by_lang.get(l, []))]
+    n_ab = sum(1 for b in books.values() if b["audio"])
+
+    def ab_card(b):
+        return (f'<a class="book-card" href="{b["url"]}" data-lang="{b["lang"]}" data-level="{b["level"]}" data-audio="1">'
+                f'<img src="{b["cover"]}" alt="" width="120" height="180" loading="lazy">'
+                f'<span class="bc-title" lang="{b["lang"]}">{esc(b["title"])}</span>'
+                f'<span class="bc-author">{esc(b["author"])}</span>'
+                f'<span class="chips"><span class="chip level">{b["level"]}</span>'
+                f'<span class="chip audio">{esc(ui["ab_minutes"].format(min=minutes(b["audio"]["duration"])))}</span></span></a>')
+    ab_sections = "".join(
+        f'<h2 id="{slug_of[l]}">{esc(ui["ab_lang_head"].format(Language=LANGUAGE[l]))}</h2><div class="book-grid">'
+        + "".join(ab_card(b) for b in by_lang[l] if b["audio"]) + "</div>" for l in ab_langs)
+    ab_nav = "".join(f'<a class="chip level" href="#{slug_of[l]}">{LANGUAGE[l]}</a>' for l in ab_langs)
+    title = ui["ab_title"]
+    description = ui["ab_description"].format(n=n_ab, k=len(ab_langs))
+    main = f"""<main class="wrap article library-shelf">
+  <article>
+    {crumbs([(ui["crumb_library"], hub_url), (ui["crumb_audiobooks"], None)])}
+    <h1>{esc(ui["ab_h1"])}</h1>
+    <p class="lede">{esc(ui["ab_intro"].format(k=len(ab_langs)))}</p>
+    <nav class="level-nav">{ab_nav}</nav>
+    {ab_sections}
+  </article>
+</main>"""
+    ld = [{"@type": "CollectionPage", "@id": ab_url, "name": title, "description": description, "inLanguage": "en",
+           "mainEntity": {"@type": "ItemList", "itemListElement": [
+               {"@type": "ListItem", "position": i + 1, "url": f"{SITE}{b['url']}#listen"}
+               for i, b in enumerate(b for l in ab_langs for b in by_lang[l] if b["audio"])]}},
+          crumbs_ld([(ui["crumb_library"], hub_url), (ui["crumb_audiobooks"], ab_url)])]
+    page = shell(title, description, ab_url, main, ld)
+    B.check_html("library-audiobooks", page, title, description, warnings)
+    emit(ab_url, page)
+    sitemap.append(ab_url)
+
     # ---------------------------------------------------------------- hub
     n, na = len(books), sum(1 for b in books.values() if b["audio"])
     title = ui["hub_title"]
@@ -359,7 +396,7 @@ def run(B, emit, warnings, ui_lang="en"):
     B.check_html("library-hub", page, title, description, warnings)
     emit(hub_url, page)
     sitemap.append(hub_url)
-    return {"pages": len(pages) + len(shelf_langs) + 1, "books": len(pages), "indexable_books": sum(ok for _, ok in pages), "sitemap": sitemap}
+    return {"pages": len(pages) + len(shelf_langs) + 2, "books": len(pages), "indexable_books": sum(ok for _, ok in pages), "sitemap": sitemap}
 
 
 def sitemap_xml(urls, lastmod):

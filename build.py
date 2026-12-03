@@ -434,13 +434,15 @@ def hub_url(lang: str) -> str:
 
 
 # Menu words for the story library and the free e-library (owner 2026-12-03: mobile menu "A", a row under the header).
-MENU = {"en": ("Stories", "Free books"), "tr": ("Hikayeler", "Ücretsiz kitaplar"), "az": ("Hekayələr", "Pulsuz kitablar"),
-        "de": ("Geschichten", "Kostenlose Bücher"), "es": ("Cuentos", "Libros gratis"), "fr": ("Histoires", "Livres gratuits"),
-        "it": ("Storie", "Libri gratis"), "ru": ("Рассказы", "Бесплатные книги"), "pl": ("Opowiadania", "Darmowe książki"),
-        "pt": ("Histórias", "Livros grátis"), "ja": ("物語", "無料の本"), "ko": ("이야기", "무료 책"), "ar": ("قصص", "كتب مجانية")}
+MENU = {"en": ("Stories", "Books", "Audiobooks"), "tr": ("Hikayeler", "Kitaplar", "Sesli kitaplar"),
+        "az": ("Hekayələr", "Kitablar", "Səsli kitablar"), "de": ("Geschichten", "Bücher", "Hörbücher"),
+        "es": ("Cuentos", "Libros", "Audiolibros"), "fr": ("Histoires", "Livres", "Livres audio"),
+        "it": ("Storie", "Libri", "Audiolibri"), "ru": ("Рассказы", "Книги", "Аудиокниги"),
+        "pl": ("Opowiadania", "Książki", "Audiobooki"), "pt": ("Histórias", "Livros", "Audiolivros"),
+        "ja": ("物語", "本", "オーディオブック"), "ko": ("이야기", "책", "오디오북"), "ar": ("قصص", "كتب", "كتب صوتية")}
 MTABS_MARK = ("<!-- build:mtabs -->", "<!-- /build:mtabs -->")
 NAVBOOKS_MARK = ("<!-- build:nav-books -->", "<!-- /build:nav-books -->")
-MTABS_CSS = (".mtabs{display:none}@media (max-width:720px){.mtabs{display:flex;gap:20px;overflow-x:auto;padding:10px 16px 11px;"
+MTABS_CSS = (".mtabs{display:none}@media (max-width:720px){.mtabs{display:flex;gap:18px;overflow-x:auto;padding:10px 16px 11px;"
              "border-bottom:1px solid var(--rule);font-size:14.5px;white-space:nowrap;scrollbar-width:none}"
              ".mtabs a{color:var(--dim);text-decoration:none;padding-bottom:3px}"
              ".mtabs a[aria-current]{color:var(--ink);font-weight:600;border-bottom:2px solid var(--gold)}}")
@@ -455,6 +457,7 @@ def mtabs(lang: str, here: str = "") -> str:
         items.append((MENU[lang][0], url_for(lang, lib["path"])))
     if CTX.get("library_on"):
         items.append((MENU[lang][1], f"{SITE}/library/"))
+        items.append((MENU[lang][2], f"{SITE}/library/audiobooks/"))
     cur = max((u for _, u in items if here and (here == u or (u != home_url(lang) and here.startswith(u)))), key=len, default="")
     links = "".join(f'<a href="{rel(u)}"{" aria-current=\"page\"" if u == cur else ""}>{esc(t)}</a>' for t, u in items)
     return f'<div class="mtabs">{links}</div>'
@@ -469,6 +472,7 @@ def nav_html(lang: str, alternates: dict) -> str:
         links.append(f'<a href="{rel(url_for(lang, lib["path"]))}">{esc(lib["crumb"])}</a>')
     if CTX.get("library_on"):
         links.append(f'<a href="/library/">{esc(MENU[lang][1])}</a>')
+        links.append(f'<a href="/library/audiobooks/">{esc(MENU[lang][2])}</a>')
     return f"""<nav class="wrap">
   <a class="brand" href="{rel(home_url(lang))}">
     {BRAND_SVG}
@@ -610,7 +614,8 @@ def home_with_rows(lang: str) -> str:
     else:
         i = page.index("\n</nav>\n") + len("\n</nav>\n")
         page = page[:i] + f"{MTABS_MARK[0]}\n{tabs}\n{MTABS_MARK[1]}\n" + page[i:]
-    books = f'<a href="/library/">{esc(MENU[lang][1])}</a>' if CTX.get("library_on") else ""
+    books = (f'<a href="/library/">{esc(MENU[lang][1])}</a><a href="/library/audiobooks/">{esc(MENU[lang][2])}</a>'
+             if CTX.get("library_on") else "")
     if NAVBOOKS_MARK[0] in page:
         page = re.sub(re.escape(NAVBOOKS_MARK[0]) + r".*?" + re.escape(NAVBOOKS_MARK[1]), lambda _: f"{NAVBOOKS_MARK[0]}{books}{NAVBOOKS_MARK[1]}", page, count=1, flags=re.S)
     else:
