@@ -151,6 +151,90 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://biblyx.com/"/>
   </url>
   <url>
+    <loc>https://biblyx.com/de/alice-auf-englisch/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://biblyx.com/de/alice-auf-englisch/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://biblyx.com/es/alicia-en-ingles/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://biblyx.com/fr/alice-en-anglais/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://biblyx.com/it/alice-in-inglese/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://biblyx.com/pl/alicja-po-angielsku/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://biblyx.com/pt/alice-em-ingles/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://biblyx.com/ru/alisa-na-angliyskom/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://biblyx.com/de/alice-auf-englisch/"/>
+  </url>
+  <url>
+    <loc>https://biblyx.com/es/alicia-en-ingles/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://biblyx.com/de/alice-auf-englisch/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://biblyx.com/es/alicia-en-ingles/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://biblyx.com/fr/alice-en-anglais/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://biblyx.com/it/alice-in-inglese/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://biblyx.com/pl/alicja-po-angielsku/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://biblyx.com/pt/alice-em-ingles/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://biblyx.com/ru/alisa-na-angliyskom/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://biblyx.com/de/alice-auf-englisch/"/>
+  </url>
+  <url>
+    <loc>https://biblyx.com/fr/alice-en-anglais/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://biblyx.com/de/alice-auf-englisch/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://biblyx.com/es/alicia-en-ingles/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://biblyx.com/fr/alice-en-anglais/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://biblyx.com/it/alice-in-inglese/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://biblyx.com/pl/alicja-po-angielsku/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://biblyx.com/pt/alice-em-ingles/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://biblyx.com/ru/alisa-na-angliyskom/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://biblyx.com/de/alice-auf-englisch/"/>
+  </url>
+  <url>
+    <loc>https://biblyx.com/it/alice-in-inglese/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://biblyx.com/de/alice-auf-englisch/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://biblyx.com/es/alicia-en-ingles/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://biblyx.com/fr/alice-en-anglais/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://biblyx.com/it/alice-in-inglese/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://biblyx.com/pl/alicja-po-angielsku/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://biblyx.com/pt/alice-em-ingles/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://biblyx.com/ru/alisa-na-angliyskom/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://biblyx.com/de/alice-auf-englisch/"/>
+  </url>
+  <url>
+    <loc>https://biblyx.com/pl/alicja-po-angielsku/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://biblyx.com/de/alice-auf-englisch/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://biblyx.com/es/alicia-en-ingles/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://biblyx.com/fr/alice-en-anglais/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://biblyx.com/it/alice-in-inglese/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://biblyx.com/pl/alicja-po-angielsku/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://biblyx.com/pt/alice-em-ingles/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://biblyx.com/ru/alisa-na-angliyskom/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://biblyx.com/de/alice-auf-englisch/"/>
+  </url>
+  <url>
+    <loc>https://biblyx.com/pt/alice-em-ingles/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://biblyx.com/de/alice-auf-englisch/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://biblyx.com/es/alicia-en-ingles/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://biblyx.com/fr/alice-en-anglais/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://biblyx.com/it/alice-in-inglese/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://biblyx.com/pl/alicja-po-angielsku/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://biblyx.com/pt/alice-em-ingles/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://biblyx.com/ru/alisa-na-angliyskom/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://biblyx.com/de/alice-auf-englisch/"/>
+  </url>
+  <url>
+    <loc>https://biblyx.com/ru/alisa-na-angliyskom/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://biblyx.com/de/alice-auf-englisch/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://biblyx.com/es/alicia-en-ingles/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://biblyx.com/fr/alice-en-anglais/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://biblyx.com/it/alice-in-inglese/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://biblyx.com/pl/alicja-po-angielsku/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://biblyx.com/pt/alice-em-ingles/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://biblyx.com/ru/alisa-na-angliyskom/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://biblyx.com/de/alice-auf-englisch/"/>
+  </url>
+  <url>
     <loc>https://biblyx.com/de/zweisprachige-buecher/</loc>
     <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://biblyx.com/de/zweisprachige-buecher/"/>
@@ -215,6 +299,44 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://biblyx.com/pl/ksiazki-dwujezyczne/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://biblyx.com/pt/livros-bilingues/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://biblyx.com/de/zweisprachige-buecher/"/>
+  </url>
+  <url>
+    <loc>https://biblyx.com/es/cuento-de-navidad-en-ingles/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://biblyx.com/es/cuento-de-navidad-en-ingles/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://biblyx.com/it/canto-di-natale-in-inglese/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://biblyx.com/pl/opowiesc-wigilijna-po-angielsku/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://biblyx.com/es/cuento-de-navidad-en-ingles/"/>
+  </url>
+  <url>
+    <loc>https://biblyx.com/it/canto-di-natale-in-inglese/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://biblyx.com/es/cuento-de-navidad-en-ingles/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://biblyx.com/it/canto-di-natale-in-inglese/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://biblyx.com/pl/opowiesc-wigilijna-po-angielsku/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://biblyx.com/es/cuento-de-navidad-en-ingles/"/>
+  </url>
+  <url>
+    <loc>https://biblyx.com/pl/opowiesc-wigilijna-po-angielsku/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://biblyx.com/es/cuento-de-navidad-en-ingles/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://biblyx.com/it/canto-di-natale-in-inglese/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://biblyx.com/pl/opowiesc-wigilijna-po-angielsku/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://biblyx.com/es/cuento-de-navidad-en-ingles/"/>
+  </url>
+  <url>
+    <loc>https://biblyx.com/es/retrato-de-dorian-gray-en-ingles/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://biblyx.com/es/retrato-de-dorian-gray-en-ingles/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://biblyx.com/it/ritratto-di-dorian-gray-in-inglese/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://biblyx.com/es/retrato-de-dorian-gray-en-ingles/"/>
+  </url>
+  <url>
+    <loc>https://biblyx.com/it/ritratto-di-dorian-gray-in-inglese/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://biblyx.com/es/retrato-de-dorian-gray-en-ingles/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://biblyx.com/it/ritratto-di-dorian-gray-in-inglese/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://biblyx.com/es/retrato-de-dorian-gray-en-ingles/"/>
   </url>
   <url>
     <loc>https://biblyx.com/es/libros-en-ingles-por-nivel/</loc>
