@@ -5,13 +5,18 @@
  "level": "B1",
  "kind": "original",
  "title": "Contos curtos",
- "author": "Eça de Queirós",
+ "author": "Eça de Queirós · Machado de Assis",
  "original": null,
  "creators": [
   {
    "role": "author",
    "name": "Eça de Queirós",
    "died": 1900
+  },
+  {
+   "role": "author",
+   "name": "Machado de Assis",
+   "died": 1908
   }
  ],
  "first_published": null,
@@ -45,14 +50,16 @@
  },
  "epub": {
   "url": "https://library.biblyx.com/epub/pt/pt-b1-contos-curtos-o-tesouro-conto-de-escola.epub",
-  "bytes": 449710,
-  "sha256": "ab64bbf12a2170d316e63170aa08e298017bcef788ee08c27a3237ec1b8c2e2b"
+  "bytes": 453570,
+  "sha256": "303dcd8e11ed17f57fa2fab7fe7d13c144f53a24e06a9133c2f62290d484c92f"
  },
  "audio": null,
  "cover": "/assets/library/covers/pt-b1-contos-curtos-o-tesouro-conto-de-escola.jpg",
- "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Author: Eça de Queirós (died 1900)</p>\n<p>Copyright status: Biblyx chose this work with a selection rule: every author and translator of the original text died before 1926, and the work was first published before 1930. On that basis we believe the original text is in the public domain in the United States and in countries where copyright lasts up to 100 years after the author's death. This is our assessment, not a legal guarantee: copyright rules differ between countries and can change, so if you plan to reuse the text, check the rules where you live.</p>\n<h3>This Biblyx edition</h3>\n<p>Text: <a href=\"https://pt.wikisource.org/wiki/O_Tesouro\">https://pt.wikisource.org/wiki/O_Tesouro</a>; <a href=\"https://pt.wikisource.org/wiki/Conto_de_Escola\">https://pt.wikisource.org/wiki/Conto_de_Escola</a>. Editors' notes, page numbers and headers removed.</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, such as the cover design. It does not cover the text of the work, whose status is described above. Biblyx claims no copyright in the public-domain text.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Author: Eça de Queirós (died 1900)</p>\n<p>Author: Machado de Assis (died 1908)</p>\n<p>Copyright status: Biblyx chose this work with a selection rule: every author and translator of the original text died before 1926, and the work was first published before 1930. On that basis we believe the original text is in the public domain in the United States and in countries where copyright lasts up to 100 years after the author's death. This is our assessment, not a legal guarantee: copyright rules differ between countries and can change, so if you plan to reuse the text, check the rules where you live.</p>\n<h3>This Biblyx edition</h3>\n<p>Text: <a href=\"https://pt.wikisource.org/wiki/O_Tesouro\">https://pt.wikisource.org/wiki/O_Tesouro</a>; <a href=\"https://pt.wikisource.org/wiki/Conto_de_Escola\">https://pt.wikisource.org/wiki/Conto_de_Escola</a>. Editors' notes, page numbers and headers removed.</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, such as the cover design. It does not cover the text of the work, whose status is described above. Biblyx claims no copyright in the public-domain text.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
  "cc_by": false,
  "content_note": null,
- "description": null,
+ "description": {
+  "en": "Two short stories. In Eça de Queirós's O Tesouro, three starving noble brothers of Medranhos in the Kingdom of Asturias find a chest full of gold doubloons in the forest of Roquelanes, and their greed turns to suspicion and treachery. In Machado de Assis's Conto de Escola, a schoolboy named Pilar is offered a little silver coin by a classmate in his teacher's classroom, and another boy informs on them.\n\nThe texts are complete and unabridged, about 5,187 words in two chapters. They offer a taste of both European Portuguese (Eça) and Brazilian Portuguese (Machado), with 19th-century spelling, ironic narrators and clear dialogue. The stories are short, each can be read in one sitting, and the language suits B1 readers."
+ },
  "url": "/library/portuguese/pt-b1-contos-curtos-o-tesouro-conto-de-escola/"
 }

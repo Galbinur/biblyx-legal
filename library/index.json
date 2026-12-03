@@ -13,7 +13,7 @@
    "words": 2392,
    "unit": "words",
    "audio": true,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "en-a1-aesop-s-fables",
@@ -28,7 +28,7 @@
    "words": 4375,
    "unit": "words",
    "audio": true,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "en-a1-robinson-crusoe",
@@ -43,7 +43,7 @@
    "words": 6284,
    "unit": "words",
    "audio": true,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "en-a1-gulliver-in-lilliput",
@@ -58,7 +58,7 @@
    "words": 7275,
    "unit": "words",
    "audio": true,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "en-a1-robin-hood",
@@ -73,7 +73,7 @@
    "words": 15355,
    "unit": "words",
    "audio": true,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "en-a1-the-happy-prince-and-other-tales",
@@ -88,7 +88,7 @@
    "words": 9134,
    "unit": "words",
    "audio": true,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "en-a1-alice-in-wonderland",
@@ -103,7 +103,7 @@
    "words": 7424,
    "unit": "words",
    "audio": true,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "en-a1-sinbad-the-sailor",
@@ -118,7 +118,7 @@
    "words": 8096,
    "unit": "words",
    "audio": true,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "en-a1-aladdin",
@@ -133,7 +133,7 @@
    "words": 5572,
    "unit": "words",
    "audio": true,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "en-a1-rip-van-winkle",
@@ -148,7 +148,7 @@
    "words": 4872,
    "unit": "words",
    "audio": true,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "en-a2-fifty-famous-stories-retold",
@@ -163,7 +163,7 @@
    "words": 31377,
    "unit": "words",
    "audio": false,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "en-a2-fifty-famous-people",
@@ -178,7 +178,7 @@
    "words": 30802,
    "unit": "words",
    "audio": false,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "en-a2-anansi-the-spider-stories-from-ghana",
@@ -193,7 +193,7 @@
    "words": 2699,
    "unit": "words",
    "audio": false,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "en-a2-true-lives-five-african-stories",
@@ -208,7 +208,7 @@
    "words": 2530,
    "unit": "words",
    "audio": false,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "en-a2-city-and-village-stories-from-east-and-south-afr",
@@ -223,7 +223,7 @@
    "words": 6144,
    "unit": "words",
    "audio": false,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "en-a2-the-book-of-fables-and-folk-stories",
@@ -238,7 +238,7 @@
    "words": 29104,
    "unit": "words",
    "audio": false,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "en-a2-a-christmas-carol",
@@ -253,7 +253,7 @@
    "words": 12618,
    "unit": "words",
    "audio": true,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "en-a2-dr-jekyll-and-mr-hyde",
@@ -268,7 +268,7 @@
    "words": 18423,
    "unit": "words",
    "audio": false,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "en-a2-treasure-island",
@@ -283,7 +283,7 @@
    "words": 13235,
    "unit": "words",
    "audio": true,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "en-a2-the-call-of-the-wild",
@@ -298,7 +298,7 @@
    "words": 17015,
    "unit": "words",
    "audio": true,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "en-a2-the-adventures-of-tom-sawyer",
@@ -313,7 +313,7 @@
    "words": 17737,
    "unit": "words",
    "audio": true,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "en-a2-the-secret-garden",
@@ -328,7 +328,7 @@
    "words": 14241,
    "unit": "words",
    "audio": true,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "en-b1-viking-tales",
@@ -343,7 +343,7 @@
    "words": 26994,
    "unit": "words",
    "audio": false,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "en-b1-giants-ogres-and-clever-girls",
@@ -358,7 +358,7 @@
    "words": 8174,
    "unit": "words",
    "audio": false,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "en-b1-the-wonderful-wizard-of-oz",
@@ -373,7 +373,7 @@
    "words": 39300,
    "unit": "words",
    "audio": false,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "en-b1-black-beauty",
@@ -388,7 +388,7 @@
    "words": 59456,
    "unit": "words",
    "audio": false,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "en-b1-pollyanna",
@@ -403,7 +403,7 @@
    "words": 55352,
    "unit": "words",
    "audio": false,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "en-b1-the-railway-children",
@@ -418,7 +418,7 @@
    "words": 59165,
    "unit": "words",
    "audio": false,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "en-b1-five-children-and-it",
@@ -433,7 +433,7 @@
    "words": 52415,
    "unit": "words",
    "audio": false,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "en-b1-a-little-princess",
@@ -448,7 +448,7 @@
    "words": 66664,
    "unit": "words",
    "audio": false,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "en-b1-the-princess-and-the-goblin",
@@ -463,7 +463,7 @@
    "words": 50620,
    "unit": "words",
    "audio": false,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "en-b1-little-lord-fauntleroy",
@@ -478,7 +478,7 @@
    "words": 58261,
    "unit": "words",
    "audio": false,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "en-b2-the-picture-of-dorian-gray",
@@ -493,7 +493,7 @@
    "words": 78865,
    "unit": "words",
    "audio": false,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "en-b2-around-the-world-in-eighty-days",
@@ -508,7 +508,7 @@
    "words": 62655,
    "unit": "words",
    "audio": false,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "en-b2-the-canterville-ghost-and-other-stories",
@@ -523,7 +523,7 @@
    "words": 39222,
    "unit": "words",
    "audio": false,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "en-b2-o-henry-selected-stories",
@@ -538,7 +538,7 @@
    "words": 32443,
    "unit": "words",
    "audio": false,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "en-b2-the-prince-and-the-pauper",
@@ -553,7 +553,7 @@
    "words": 66582,
    "unit": "words",
    "audio": false,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "en-b2-kidnapped",
@@ -568,7 +568,7 @@
    "words": 79747,
    "unit": "words",
    "audio": false,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "en-c1-frankenstein",
@@ -583,7 +583,7 @@
    "words": 77650,
    "unit": "words",
    "audio": false,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "en-c1-edgar-allan-poe-selected-tales",
@@ -598,7 +598,7 @@
    "words": 29898,
    "unit": "words",
    "audio": false,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "de-a1-afrikanische-geschichten-leicht-1",
@@ -613,7 +613,7 @@
    "words": 1909,
    "unit": "words",
    "audio": true,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "de-a1-grimms-marchen-ganz-leicht",
@@ -628,7 +628,7 @@
    "words": 4085,
    "unit": "words",
    "audio": true,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "de-a2-afrikanische-geschichten-2",
@@ -643,7 +643,7 @@
    "words": 6719,
    "unit": "words",
    "audio": false,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "de-a2-der-struwwelpeter",
@@ -658,7 +658,7 @@
    "words": 1816,
    "unit": "words",
    "audio": false,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "de-a2-die-verwandlung-leicht",
@@ -673,7 +673,7 @@
    "words": 8989,
    "unit": "words",
    "audio": true,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "de-b1-die-geschichte-von-dem-kleinen-muck",
@@ -688,7 +688,7 @@
    "words": 6390,
    "unit": "words",
    "audio": false,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "de-b1-die-geschichte-von-kalif-storch",
@@ -703,7 +703,7 @@
    "words": 3580,
    "unit": "words",
    "audio": false,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "de-b1-grimms-marchen",
@@ -718,7 +718,7 @@
    "words": 13495,
    "unit": "words",
    "audio": false,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "de-b1-hebel-kalendergeschichten",
@@ -733,7 +733,7 @@
    "words": 5475,
    "unit": "words",
    "audio": false,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "de-b2-die-verwandlung",
@@ -748,7 +748,7 @@
    "words": 19241,
    "unit": "words",
    "audio": false,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "de-b2-immensee",
@@ -763,7 +763,7 @@
    "words": 9617,
    "unit": "words",
    "audio": false,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "de-b2-das-kalte-herz",
@@ -778,7 +778,7 @@
    "words": 19056,
    "unit": "words",
    "audio": false,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "de-b2-der-zwerg-nase",
@@ -793,7 +793,7 @@
    "words": 10426,
    "unit": "words",
    "audio": false,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "de-c1-der-schimmelreiter",
@@ -808,7 +808,7 @@
    "words": 38774,
    "unit": "words",
    "audio": false,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "fr-a1-contes-de-perrault-tres-faciles",
@@ -823,7 +823,7 @@
    "words": 7326,
    "unit": "words",
    "audio": true,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "fr-a1-fables-de-la-fontaine-en-prose-facile",
@@ -838,7 +838,7 @@
    "words": 5556,
    "unit": "words",
    "audio": true,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "fr-a2-le-tour-du-monde-en-80-jours-facile",
@@ -853,7 +853,7 @@
    "words": 11111,
    "unit": "words",
    "audio": true,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "fr-a2-les-miserables-cosette-facile",
@@ -868,7 +868,7 @@
    "words": 15270,
    "unit": "words",
    "audio": true,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "fr-b1-les-malheurs-de-sophie",
@@ -883,7 +883,7 @@
    "words": 35350,
    "unit": "words",
    "audio": false,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "fr-b1-poil-de-carotte",
@@ -898,7 +898,7 @@
    "words": 34011,
    "unit": "words",
    "audio": false,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "fr-b1-contes-de-perrault",
@@ -913,7 +913,7 @@
    "words": 19279,
    "unit": "words",
    "audio": false,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "fr-b1-la-belle-et-la-bete",
@@ -928,7 +928,7 @@
    "words": 5448,
    "unit": "words",
    "audio": false,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "fr-b1-lettres-de-mon-moulin-la-derniere-classe",
@@ -943,7 +943,7 @@
    "words": 6228,
    "unit": "words",
    "audio": false,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "fr-b1-nouvelles-de-maupassant-pierrot-aux-champs-mon-o",
@@ -958,7 +958,7 @@
    "words": 11918,
    "unit": "words",
    "audio": false,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "fr-b1-mateo-falcone",
@@ -973,7 +973,7 @@
    "words": 4528,
    "unit": "words",
    "audio": false,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "fr-b2-boule-de-suif",
@@ -988,7 +988,7 @@
    "words": 14136,
    "unit": "words",
    "audio": false,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "fr-b2-crainquebille",
@@ -1003,7 +1003,7 @@
    "words": 7934,
    "unit": "words",
    "audio": false,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "fr-b2-la-mare-au-diable",
@@ -1018,7 +1018,7 @@
    "words": 38498,
    "unit": "words",
    "audio": false,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "fr-c1-candide-ou-l-optimisme",
@@ -1033,7 +1033,7 @@
    "words": 32965,
    "unit": "words",
    "audio": false,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "es-a1-cuentos-africanos-faciles-1",
@@ -1048,7 +1048,7 @@
    "words": 1823,
    "unit": "words",
    "audio": true,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "es-a1-don-quijote-muy-facil",
@@ -1063,7 +1063,7 @@
    "words": 5654,
    "unit": "words",
    "audio": true,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "es-a2-cuentos-africanos-2",
@@ -1078,7 +1078,7 @@
    "words": 6772,
    "unit": "words",
    "audio": false,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "es-a2-lazarillo-de-tormes-facil",
@@ -1093,7 +1093,7 @@
    "words": 13834,
    "unit": "words",
    "audio": true,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "es-a2-leyendas-de-becquer-faciles",
@@ -1108,7 +1108,7 @@
    "words": 12480,
    "unit": "words",
    "audio": true,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "es-b1-la-edad-de-oro-menique-la-muneca-negra-bebe-y-el",
@@ -1123,7 +1123,7 @@
    "words": 18569,
    "unit": "words",
    "audio": false,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "es-b1-raton-perez",
@@ -1138,7 +1138,7 @@
    "words": 3978,
    "unit": "words",
    "audio": false,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "es-b2-leyendas-de-becquer-los-ojos-verdes-el-rayo-de-l",
@@ -1153,7 +1153,7 @@
    "words": 13776,
    "unit": "words",
    "audio": false,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "es-b2-el-sombrero-de-tres-picos",
@@ -1168,7 +1168,7 @@
    "words": 25438,
    "unit": "words",
    "audio": false,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "es-b2-marianela",
@@ -1183,7 +1183,7 @@
    "words": 50875,
    "unit": "words",
    "audio": false,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "es-b2-cuentos-de-pardo-bazan-las-medias-rojas-el-indul",
@@ -1198,7 +1198,7 @@
    "words": 3908,
    "unit": "words",
    "audio": false,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "es-b2-sub-terra-la-compuerta-numero-12-el-chiflon-del-",
@@ -1213,7 +1213,7 @@
    "words": 6541,
    "unit": "words",
    "audio": false,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "es-b2-tradiciones-peruanas",
@@ -1228,7 +1228,7 @@
    "words": 3722,
    "unit": "words",
    "audio": false,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "es-c1-la-gitanilla",
@@ -1243,7 +1243,7 @@
    "words": 23526,
    "unit": "words",
    "audio": false,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "it-a1-racconti-africani-facili-1",
@@ -1258,7 +1258,7 @@
    "words": 1904,
    "unit": "words",
    "audio": true,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "it-a1-cuore-racconti-facili",
@@ -1273,7 +1273,7 @@
    "words": 4286,
    "unit": "words",
    "audio": true,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "it-a2-racconti-africani-2",
@@ -1288,7 +1288,7 @@
    "words": 6240,
    "unit": "words",
    "audio": false,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "it-b1-le-avventure-di-pinocchio",
@@ -1303,7 +1303,7 @@
    "words": 42306,
    "unit": "words",
    "audio": false,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "it-b1-dagli-appennini-alle-ande",
@@ -1318,7 +1318,7 @@
    "words": 10153,
    "unit": "words",
    "audio": false,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "it-b1-c-era-una-volta-fiabe",
@@ -1333,7 +1333,7 @@
    "words": 33444,
    "unit": "words",
    "audio": false,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "it-b1-storie-allegre",
@@ -1348,7 +1348,7 @@
    "words": 37679,
    "unit": "words",
    "audio": false,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "it-b2-nedda",
@@ -1363,7 +1363,7 @@
    "words": 7643,
    "unit": "words",
    "audio": false,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "it-c1-cavalleria-rusticana-la-lupa-rosso-malpelo",
@@ -1378,7 +1378,7 @@
    "words": 9024,
    "unit": "words",
    "audio": false,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "pt-a1-historias-africanas-faceis",
@@ -1393,7 +1393,7 @@
    "words": 2105,
    "unit": "words",
    "audio": true,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "pt-a2-contos-de-africa",
@@ -1408,7 +1408,7 @@
    "words": 6325,
    "unit": "words",
    "audio": false,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "pt-a2-o-alienista-facil",
@@ -1423,7 +1423,7 @@
    "words": 13960,
    "unit": "words",
    "audio": true,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "pt-b1-contos-curtos-o-tesouro-conto-de-escola",
@@ -1432,13 +1432,13 @@
    "level": "B1",
    "kind": "original",
    "title": "Contos curtos",
-   "author": "Eça de Queirós",
+   "author": "Eça de Queirós · Machado de Assis",
    "url": "/library/portuguese/pt-b1-contos-curtos-o-tesouro-conto-de-escola/",
    "cover": "/assets/library/covers/pt-b1-contos-curtos-o-tesouro-conto-de-escola.jpg",
    "words": 5187,
    "unit": "words",
    "audio": false,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "pt-b2-contos-de-machado-de-assis-a-cartomante-missa-do",
@@ -1453,7 +1453,7 @@
    "words": 5605,
    "unit": "words",
    "audio": false,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "pt-b2-o-homem-que-sabia-javanes",
@@ -1468,7 +1468,7 @@
    "words": 3124,
    "unit": "words",
    "audio": false,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "ru-a1-n098",
@@ -1483,7 +1483,7 @@
    "words": 735,
    "unit": "words",
    "audio": true,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "ru-a2-n099",
@@ -1498,7 +1498,7 @@
    "words": 9547,
    "unit": "words",
    "audio": false,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "ru-a2-n100",
@@ -1513,7 +1513,7 @@
    "words": 15002,
    "unit": "words",
    "audio": false,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "ru-b1-n101",
@@ -1528,7 +1528,7 @@
    "words": 17972,
    "unit": "words",
    "audio": false,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "ru-b1-n102",
@@ -1543,7 +1543,7 @@
    "words": 6729,
    "unit": "words",
    "audio": false,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "ru-b1-n103",
@@ -1558,7 +1558,7 @@
    "words": 6843,
    "unit": "words",
    "audio": false,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "ru-b1-n104",
@@ -1573,7 +1573,7 @@
    "words": 1348,
    "unit": "words",
    "audio": false,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "ru-b2-n105",
@@ -1588,7 +1588,7 @@
    "words": 8658,
    "unit": "words",
    "audio": false,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "ru-b2-n106",
@@ -1603,7 +1603,7 @@
    "words": 10668,
    "unit": "words",
    "audio": false,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "ru-c1-n107",
@@ -1618,7 +1618,7 @@
    "words": 10023,
    "unit": "words",
    "audio": false,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "pl-a2-afrykanskie-opowiadania-1",
@@ -1633,7 +1633,7 @@
    "words": 2029,
    "unit": "words",
    "audio": false,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "pl-a2-afrykanskie-opowiadania-2",
@@ -1648,7 +1648,7 @@
    "words": 4974,
    "unit": "words",
    "audio": false,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "pl-b1-nasza-szkapa",
@@ -1663,7 +1663,7 @@
    "words": 10090,
    "unit": "words",
    "audio": false,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "pl-b1-antek",
@@ -1678,7 +1678,7 @@
    "words": 7968,
    "unit": "words",
    "audio": false,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "pl-b2-latarnik",
@@ -1693,7 +1693,7 @@
    "words": 4709,
    "unit": "words",
    "audio": false,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "pl-b2-siaczka",
@@ -1708,7 +1708,7 @@
    "words": 6116,
    "unit": "words",
    "audio": false,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "ja-a1-n114",
@@ -1723,7 +1723,7 @@
    "words": 2497,
    "unit": "characters",
    "audio": true,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "ja-a2-n116",
@@ -1738,7 +1738,7 @@
    "words": 21999,
    "unit": "characters",
    "audio": false,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "ja-b1-n118",
@@ -1753,7 +1753,7 @@
    "words": 23566,
    "unit": "characters",
    "audio": false,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "ja-b2-n119",
@@ -1768,7 +1768,7 @@
    "words": 14647,
    "unit": "characters",
    "audio": false,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "ko-a1-n120",
@@ -1783,7 +1783,7 @@
    "words": 670,
    "unit": "words",
    "audio": true,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "ko-a2-n121",
@@ -1798,7 +1798,7 @@
    "words": 5672,
    "unit": "words",
    "audio": false,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "ko-a2-n122",
@@ -1813,7 +1813,7 @@
    "words": 6859,
    "unit": "words",
    "audio": true,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "ko-a2-n123",
@@ -1828,7 +1828,7 @@
    "words": 3990,
    "unit": "words",
    "audio": true,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "zh-a1-n124",
@@ -1843,7 +1843,7 @@
    "words": 2681,
    "unit": "characters",
    "audio": true,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "zh-a2-n125",
@@ -1858,7 +1858,7 @@
    "words": 14046,
    "unit": "characters",
    "audio": false,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "zh-a2-n126",
@@ -1873,7 +1873,7 @@
    "words": 12148,
    "unit": "characters",
    "audio": true,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "ar-a1-n128",
@@ -1888,7 +1888,7 @@
    "words": 695,
    "unit": "words",
    "audio": true,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "ar-a2-n129",
@@ -1903,7 +1903,7 @@
    "words": 6424,
    "unit": "words",
    "audio": false,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "ar-a2-n130",
@@ -1918,7 +1918,7 @@
    "words": 4565,
    "unit": "words",
    "audio": true,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "ar-a2-n131",
@@ -1933,7 +1933,7 @@
    "words": 4048,
    "unit": "words",
    "audio": true,
-   "has_description": false
+   "has_description": true
   },
   {
    "id": "ar-b2-n132",
@@ -1948,7 +1948,7 @@
    "words": 4651,
    "unit": "words",
    "audio": false,
-   "has_description": false
+   "has_description": true
   }
  ]
 }
