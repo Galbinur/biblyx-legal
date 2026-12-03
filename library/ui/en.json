@@ -47,5 +47,6 @@
  "listen_note": "AI narration. The text you hear is the text of this edition.",
  "related_head": "More {Language} books",
  "about_head": "About this book",
+ "content_note_label": "Content note",
  "noscript": ""
 }

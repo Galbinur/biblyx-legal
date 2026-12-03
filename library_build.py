@@ -126,6 +126,8 @@ def run(B, emit, warnings, ui_lang="en"):
         sub = ""
         if b["kind"] == "simplified":
             sub = f'<p class="book-sub">{esc(ui["retold"])}{" · " + esc(ui["original_label"]) + f': <bdi lang="{b["lang"]}">' + esc(b["original"]) + "</bdi>" if b.get("original") else ""}</p>'
+        note_html = (f'<p class="content-note"><b>{esc(ui["content_note_label"])}:</b> {esc(b["content_note"])}</p>'
+                     if b.get("content_note") else "")
         desc_html = "".join(f"<p>{esc(p)}</p>" for p in ((b.get("description") or {}).get("en", "")).split("\n\n") if p.strip())
         ex = b["excerpt"]
         ex_html = "".join(f'<p class="{"verse" if p["kind"] == "verse" else ""}">' + esc(p["text"]).replace("\n", "<br>") + "</p>" for p in ex["paragraphs"])
@@ -151,6 +153,7 @@ def run(B, emit, warnings, ui_lang="en"):
         <p class="author">{esc(b["author"])}</p>
         {sub}
         <div class="chips">{"".join(meta)}</div>
+        {note_html}
         <p><a class="btn-epub" href="{b["epub"]["url"]}" download data-book="{b["id"]}">{esc(ui["download_epub"])}</a>
            <span class="small epub-size">{esc(ui["epub_size"].format(mb=mb))}</span></p>
         <div class="how" data-placeholder="cta-design-pending">

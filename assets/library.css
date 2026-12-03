@@ -16,6 +16,7 @@
 .book-sub{color:var(--dim); font-size:14.5px; margin:0 0 10px;}
 .btn-epub{display:inline-block; background:var(--teal-deep); color:#fff; text-decoration:none; font-weight:600; padding:11px 18px; border-radius:10px; margin:6px 10px 6px 0;}
 .epub-size{display:inline-block; white-space:nowrap;}
+.content-note{font-size:14px; color:var(--dim); margin:0 0 10px; padding:8px 12px; border-left:3px solid var(--rule);}
 .how{margin:14px 0 0; padding:12px 16px; border:1px solid var(--tint-rule); background:var(--tint); border-radius:12px;}
 .how h2{font-size:16px; margin:0 0 4px;}
 .how p{margin:0;}

@@ -40,13 +40,14 @@
  },
  "epub": {
   "url": "https://library.biblyx.com/epub/es/es-c1-la-gitanilla.epub",
-  "bytes": 469168,
-  "sha256": "37c79c15f765c335f01654600a70c4a9bb9e1c69a5f82a9cf334f9f5f7d2b57a"
+  "bytes": 469256,
+  "sha256": "7766acbbb832cb95a5e1575157bbe6d0433443357dd3c58be667daf510b48407"
  },
  "audio": null,
  "cover": "/assets/library/covers/es-c1-la-gitanilla.jpg",
- "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Author: Miguel de Cervantes (died 1616)</p>\n<p>Copyright status: Biblyx chose this work with a selection rule: every author and translator of the original text died before 1926, and the work was first published before 1930. On that basis we believe the original text is in the public domain in the United States and in countries where copyright lasts up to 100 years after the author's death. This is our assessment, not a legal guarantee: copyright rules differ between countries and can change, so if you plan to reuse the text, check the rules where you live.</p>\n<h3>This Biblyx edition</h3>\n<p>Text: <a href=\"https://es.wikisource.org/wiki/La_gitanilla_%281883%29\">https://es.wikisource.org/wiki/La_gitanilla_(1883)</a>. Editors' notes, page numbers and headers removed.</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, such as the cover design. It does not cover the text of the work, whose status is described above. Biblyx claims no copyright in the public-domain text.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Author: Miguel de Cervantes (died 1616)</p>\n<p>Copyright status: Biblyx chose this work with a selection rule: every author and translator of the original text died before 1926, and the work was first published before 1930. On that basis we believe the original text is in the public domain in the United States and in countries where copyright lasts up to 100 years after the author's death. This is our assessment, not a legal guarantee: copyright rules differ between countries and can change, so if you plan to reuse the text, check the rules where you live.</p>\n<h3>This Biblyx edition</h3>\n<p>Text: <a href=\"https://es.wikisource.org/wiki/La_gitanilla_%281883%29\">https://es.wikisource.org/wiki/La_gitanilla_(1883)</a>. Editors' notes, page numbers and headers removed.</p>\n<p class=\"small\"><b>Content note:</b> Written in 1613. The story opens with the claim that Roma people are born to be thieves, a prejudice of its time. The text is published unchanged.</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, such as the cover design. It does not cover the text of the work, whose status is described above. Biblyx claims no copyright in the public-domain text.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
  "cc_by": false,
+ "content_note": "Written in 1613. The story opens with the claim that Roma people are born to be thieves, a prejudice of its time. The text is published unchanged.",
  "description": null,
  "url": "/library/spanish/es-c1-la-gitanilla/"
 }
