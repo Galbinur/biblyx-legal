@@ -1,0 +1,112 @@
+{
+ "book": "en-a2-treasure-island",
+ "p": 0,
+ "status": "pilot 2026-12-03, written by Claude; language check pending",
+ "words": [
+  {
+   "text": "treasure",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "valuable things, such as gold and jewels",
+    "tr": "hazine",
+    "az": "xəzinə",
+    "de": "der Schatz",
+    "es": "el tesoro",
+    "fr": "le trésor",
+    "it": "il tesoro",
+    "ru": "сокровища, клад",
+    "pl": "skarb",
+    "pt": "o tesouro",
+    "ja": "宝物、財宝",
+    "ko": "보물",
+    "zh": "宝藏，财宝",
+    "ar": "كنز"
+   }
+  },
+  {
+   "text": "except",
+   "nth": 1,
+   "level": "A2",
+   "m": {
+    "en": "but not; apart from",
+    "tr": "hariç, dışında",
+    "az": "-dan başqa, istisna olmaqla",
+    "de": "außer",
+    "es": "excepto, salvo",
+    "fr": "sauf",
+    "it": "tranne, eccetto",
+    "ru": "кроме",
+    "pl": "oprócz, z wyjątkiem",
+    "pt": "exceto, menos",
+    "ja": "～を除いて、～以外",
+    "ko": "~을 제외하고",
+    "zh": "除了……以外",
+    "ar": "ما عدا، باستثناء"
+   }
+  },
+  {
+   "text": "inn",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "a small hotel with a bar, often by a road",
+    "tr": "han, küçük otel",
+    "az": "karvansara, kiçik mehmanxana",
+    "de": "das Gasthaus",
+    "es": "la posada",
+    "fr": "l'auberge",
+    "it": "la locanda",
+    "ru": "постоялый двор, трактир",
+    "pl": "gospoda, zajazd",
+    "pt": "a estalagem",
+    "ja": "宿屋",
+    "ko": "여관",
+    "zh": "客栈",
+    "ar": "نُزُل، خان"
+   }
+  },
+  {
+   "text": "seaman",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "a sailor",
+    "tr": "denizci",
+    "az": "dənizçi",
+    "de": "der Seemann",
+    "es": "el marinero",
+    "fr": "le marin",
+    "it": "il marinaio",
+    "ru": "моряк",
+    "pl": "marynarz",
+    "pt": "o marinheiro",
+    "ja": "船乗り",
+    "ko": "선원",
+    "zh": "水手",
+    "ar": "بحّار"
+   }
+  },
+  {
+   "text": "scar",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "a mark left on the skin by an old wound",
+    "tr": "yara izi",
+    "az": "çapıq",
+    "de": "die Narbe",
+    "es": "la cicatriz",
+    "fr": "la cicatrice",
+    "it": "la cicatrice",
+    "ru": "шрам",
+    "pl": "blizna",
+    "pt": "a cicatriz",
+    "ja": "傷跡",
+    "ko": "흉터",
+    "zh": "伤疤",
+    "ar": "ندبة"
+   }
+  }
+ ]
+}

@@ -433,6 +433,33 @@ def hub_url(lang: str) -> str:
     return url_for(lang, HUB[lang]["path"])
 
 
+# Menu words for the story library and the free e-library (owner 2026-12-03: mobile menu "A", a row under the header).
+MENU = {"en": ("Stories", "Free books"), "tr": ("Hikayeler", "Ücretsiz kitaplar"), "az": ("Hekayələr", "Pulsuz kitablar"),
+        "de": ("Geschichten", "Kostenlose Bücher"), "es": ("Cuentos", "Libros gratis"), "fr": ("Histoires", "Livres gratuits"),
+        "it": ("Storie", "Libri gratis"), "ru": ("Рассказы", "Бесплатные книги"), "pl": ("Opowiadania", "Darmowe książki"),
+        "pt": ("Histórias", "Livros grátis"), "ja": ("物語", "無料の本"), "ko": ("이야기", "무료 책"), "ar": ("قصص", "كتب مجانية")}
+MTABS_MARK = ("<!-- build:mtabs -->", "<!-- /build:mtabs -->")
+NAVBOOKS_MARK = ("<!-- build:nav-books -->", "<!-- /build:nav-books -->")
+MTABS_CSS = (".mtabs{display:none}@media (max-width:720px){.mtabs{display:flex;gap:20px;overflow-x:auto;padding:10px 16px 11px;"
+             "border-bottom:1px solid var(--rule);font-size:14.5px;white-space:nowrap;scrollbar-width:none}"
+             ".mtabs a{color:var(--dim);text-decoration:none;padding-bottom:3px}"
+             ".mtabs a[aria-current]{color:var(--ink);font-weight:600;border-bottom:2px solid var(--gold)}}")
+
+
+def mtabs(lang: str, here: str = "") -> str:
+    """The phone menu row under the header: home, guides, the story library, the free books (with --library only).
+    The section of the current page is marked (aria-current)."""
+    lib = CTX["library"].get(lang)
+    items = [(UI[lang]["home"], home_url(lang)), (UI[lang]["guides"], hub_url(lang))]
+    if lib:
+        items.append((MENU[lang][0], url_for(lang, lib["path"])))
+    if CTX.get("library_on"):
+        items.append((MENU[lang][1], f"{SITE}/library/"))
+    cur = max((u for _, u in items if here and (here == u or (u != home_url(lang) and here.startswith(u)))), key=len, default="")
+    links = "".join(f'<a href="{rel(u)}"{" aria-current=\"page\"" if u == cur else ""}>{esc(t)}</a>' for t, u in items)
+    return f'<div class="mtabs">{links}</div>'
+
+
 def nav_html(lang: str, alternates: dict) -> str:
     options = "\n".join(f'      <option value="{rel(u)}"{" selected" if l == lang else ""}>{LANG_NAMES[l]}</option>'
                         for l, u in sorted(alternates.items(), key=lambda kv: LANGS.index(kv[0])))
@@ -440,6 +467,8 @@ def nav_html(lang: str, alternates: dict) -> str:
     lib = CTX["library"].get(lang)
     if lib:
         links.append(f'<a href="{rel(url_for(lang, lib["path"]))}">{esc(lib["crumb"])}</a>')
+    if CTX.get("library_on"):
+        links.append(f'<a href="/library/">{esc(MENU[lang][1])}</a>')
     return f"""<nav class="wrap">
   <a class="brand" href="{rel(home_url(lang))}">
     {BRAND_SVG}
@@ -500,6 +529,7 @@ def page_shell(lang: str, *, title: str, description: str, url: str, alternates:
 <body>
 
 {nav_html(lang, alternates)}
+{mtabs(lang, url)}
 
 {main}
 
@@ -574,6 +604,18 @@ def home_with_rows(lang: str) -> str:
             foot.append(f'<a href="{rel(url_for(lang, libs[lang]["path"]))}">{esc(libs[lang]["crumb"])}</a>')
             more.append(f'<a class="btn btn-secondary" href="{rel(url_for(lang, libs[lang]["path"]))}">{esc(libs[lang]["crumb"])} →</a>')
     foot_html = f'  <nav class="foot-langs foot-hub" aria-label="{UI[lang]["guides"]}">\n    ' + "\n    ".join(foot) + "\n  </nav>"
+    tabs = f"<style>{MTABS_CSS}</style>\n" + mtabs(lang, home_url(lang))
+    if MTABS_MARK[0] in page:
+        page = re.sub(re.escape(MTABS_MARK[0]) + r".*?" + re.escape(MTABS_MARK[1]), lambda _: f"{MTABS_MARK[0]}\n{tabs}\n{MTABS_MARK[1]}", page, count=1, flags=re.S)
+    else:
+        i = page.index("\n</nav>\n") + len("\n</nav>\n")
+        page = page[:i] + f"{MTABS_MARK[0]}\n{tabs}\n{MTABS_MARK[1]}\n" + page[i:]
+    books = f'<a href="/library/">{esc(MENU[lang][1])}</a>' if CTX.get("library_on") else ""
+    if NAVBOOKS_MARK[0] in page:
+        page = re.sub(re.escape(NAVBOOKS_MARK[0]) + r".*?" + re.escape(NAVBOOKS_MARK[1]), lambda _: f"{NAVBOOKS_MARK[0]}{books}{NAVBOOKS_MARK[1]}", page, count=1, flags=re.S)
+    else:
+        m = re.search(r'\n  </div>\n  <select class="lang-switch"', page)
+        page = page[:m.start()] + f"\n    {NAVBOOKS_MARK[0]}{books}{NAVBOOKS_MARK[1]}" + page[m.start():]
     page = _put_block(page, FOOT_MARK, foot_html, '<p class="foot-made">')
     sec = re.search(r'<section class="guides wrap" id="guides">.*?</section>', page, re.S)
     if sec:

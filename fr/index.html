@@ -311,6 +311,7 @@
     <a href="#premium">Premium</a>
     <a href="#faq">FAQ</a>
     <a href="#contact">Contact</a>
+    <!-- build:nav-books --><a href="/library/">Livres gratuits</a><!-- /build:nav-books -->
   </div>
   <select class="lang-switch" aria-label="Langue" onchange="location.href=this.value">
       <option value="/">English</option>
@@ -328,6 +329,10 @@
       <option value="/ar/">العربية</option>
   </select>
 </nav>
+<!-- build:mtabs -->
+<style>.mtabs{display:none}@media (max-width:720px){.mtabs{display:flex;gap:20px;overflow-x:auto;padding:10px 16px 11px;border-bottom:1px solid var(--rule);font-size:14.5px;white-space:nowrap;scrollbar-width:none}.mtabs a{color:var(--dim);text-decoration:none;padding-bottom:3px}.mtabs a[aria-current]{color:var(--ink);font-weight:600;border-bottom:2px solid var(--gold)}}</style>
+<div class="mtabs"><a href="/fr/" aria-current="page">Accueil</a><a href="/fr/guides/">Guides</a><a href="/fr/histoires-en-anglais/">Histoires</a><a href="/library/">Livres gratuits</a></div>
+<!-- /build:mtabs -->
 
 <header class="hero wrap">
   <svg class="mark" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">

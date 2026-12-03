@@ -35,3 +35,28 @@
   .toc{columns:1;}
   .book-grid{grid-template-columns:repeat(2,1fr); gap:14px;}
 }
+
+/* owner 2026-12-03: hub covers + "I'm learning" row, sticky level buttons, platform-aware "how", QR on computers,
+   folded chapter list, tap-to-translate demo in the excerpt */
+.hub-learn{display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin:4px 0 0;}
+.hub-learn b{font-size:14px; color:var(--dim); font-weight:600; margin-right:2px;}
+.hub-learn a{text-decoration:none;}
+.sc-covers{display:flex; gap:6px; margin-top:10px;}
+.sc-covers img{width:44px; height:66px; object-fit:cover; border-radius:4px; box-shadow:0 1px 3px rgba(0,0,0,.15);}
+.library-shelf .level-nav{position:sticky; top:0; z-index:20; background:var(--bg); padding:10px 0; margin:0 0 6px; border-bottom:1px solid var(--rule);}
+.library-shelf h2[id]{scroll-margin-top:64px;}
+.how .store-badges{margin:8px 0 0;}
+.how .pf-qr{display:none; gap:14px; align-items:center; margin:8px 0 0;}
+.how .pf-qr img{width:112px; height:112px; border-radius:6px; flex:none;}
+.how.pf-desktop .pf-qr{display:flex;}
+.how.pf-ios .store-badges a[data-store="play"], .how.pf-android .store-badges a[data-store="apple"]{display:none;}
+.how .pf-other{margin-top:8px; font-size:14px;}
+.how .pf-other summary{cursor:pointer; color:var(--teal-deep);}
+.how .pf-other p{margin:6px 0 0;}
+.ch-audio li.ch-folded{display:none;}
+.ch-more{font:inherit; cursor:pointer; margin:0 0 18px;}
+.demo-bar{display:flex; flex-wrap:wrap; gap:8px 14px; align-items:center; justify-content:space-between; font-size:14px; color:var(--dim); margin:0 0 10px;}
+.demo-bar select{font:inherit; font-size:14px; padding:4px 8px; border:1px solid var(--rule); border-radius:8px; background:var(--surface); color:var(--ink);}
+.excerpt .demo-text{position:relative;}
+.excerpt .g{border-bottom:2px dotted var(--teal); cursor:pointer;}
+.excerpt .g.open{background:var(--tint); border-bottom-style:solid; border-radius:3px;}

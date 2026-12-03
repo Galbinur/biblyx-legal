@@ -60,5 +60,13 @@
  "story_audio_label": "Audio",
  "count_books": "{n} books",
  "count_audiobooks": "{n} audiobooks",
- "count_stories": "{n} stories"
+ "count_stories": "{n} stories",
+ "hub_learning": "I’m learning:",
+ "how_qr": "Scan to open this page on your phone, download the EPUB there and open it in Biblyx.",
+ "how_qr_alt": "QR code: this page",
+ "how_other": "Other devices",
+ "chapters_all": "All {n} chapters",
+ "demo_hint": "Tap an underlined word to try it.",
+ "demo_lang": "Meanings in",
+ "demo_note": "In the Biblyx app this works on every word of your own books, in your language."
 }

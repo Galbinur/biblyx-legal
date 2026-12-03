@@ -8,11 +8,13 @@ Rules kept here:
 - every interface string comes from library/ui/<lang>.json (English today; another file = another interface language);
 - a book page is indexable only when it is complete (description, excerpt, EPUB, credits); otherwise noindex,follow;
 - titles never carry "books for beginners" (the guides own that search line) and never the slogan;
-- no page here touches the existing pages; the menu item is added only with --library-nav (package B).
+- no page here touches the existing pages; the menu item (build.py MENU, mtabs) appears only with --library.
 """
 import json
 import re
 from pathlib import Path
+
+from tools.qr import qr_svg
 
 ROOT = Path(__file__).resolve().parent
 LIB = ROOT / "library"
@@ -155,12 +157,54 @@ def run(B, emit, warnings, ui_lang="en"):
         ex = b["excerpt"]
         ex_html = "".join(f'<p class="{"verse" if p["kind"] == "verse" else ""}">' + esc(p["text"]).replace("\n", "<br>") + "</p>" for p in ex["paragraphs"])
         mb = f"{b['epub']['bytes'] / 1e6:.1f}"
+        # QR code for computers: this page, so the phone opens it and shows its own store badge and the EPUB button
+        qr_rel = f"/assets/library/qr/{b['id']}.svg"
+        qr_file = ROOT / qr_rel.lstrip("/")
+        svg = qr_svg(f"{url}?utm_source=qr")
+        if not qr_file.exists() or qr_file.read_text() != svg:
+            qr_file.parent.mkdir(parents=True, exist_ok=True)
+            qr_file.write_text(svg)
+        qr_src = qr_rel
+        # tap-to-translate demo in the excerpt (library/demo/<id>.json: words with prepared meanings in 14 languages)
+        demo_bar = demo_data = ""
+        dfile = LIB / "demo" / f"{b['id']}.json"
+        if dfile.exists():
+            demo = json.loads(dfile.read_text(encoding="utf-8"))
+            paras = [p["text"] for p in ex["paragraphs"]]
+            pi = demo.get("p", 0)
+            spans, txt = [], paras[pi]
+            for i, w in enumerate(demo["words"]):
+                pat = re.escape(w["text"]) if b["lang"] in ("ja", "zh", "ko") else r"(?<![^\W\d_])" + re.escape(w["text"]) + r"(?![^\W\d_])"
+                ms = list(re.finditer(pat, txt))
+                if len(ms) < w.get("nth", 1):
+                    warnings.append(f"library:{b['id']}: demo word {w['text']!r} not in excerpt paragraph {pi}")
+                    continue
+                m = ms[w.get("nth", 1) - 1]
+                spans.append((m.start(), m.end(), i))
+            spans.sort()
+            out, pos = [], 0
+            for st, en, i in spans:
+                out.append(esc(txt[pos:st]) + f'<span class="g" role="button" tabindex="0" data-i="{i}">{esc(txt[st:en])}</span>')
+                pos = en
+            out.append(esc(txt[pos:]))
+            demo_html = "".join(out).replace("\n", "<br>")
+            ex_html = "".join((f'<p>{demo_html}</p>' if k == pi else f'<p class="{"verse" if p["kind"] == "verse" else ""}">' + esc(p["text"]).replace("\n", "<br>") + "</p>")
+                              for k, p in enumerate(ex["paragraphs"]))
+            langs = {**{l: B.LANG_NAMES[l] for l in B.LANG_NAMES}, "zh": "中文"}
+            order = ["en", "tr", "az", "de", "es", "fr", "it", "ru", "pl", "pt", "ja", "ko", "zh", "ar"]
+            opts = "".join(f'<option value="{l}">{esc(langs[l])}</option>' for l in order if all(l in w["m"] for w in demo["words"]))
+            demo_bar = (f'<div class="demo-bar"><span>{esc(ui["demo_hint"])}</span><label>{esc(ui["demo_lang"])} '
+                        f'<select id="demo-lang">{opts}</select></label></div>')
+            payload = {"lang": b["lang"], "note": ui["demo_note"], "langs": {l: 1 for l in order if all(l in w["m"] for w in demo["words"])},
+                       "words": [{"text": w["text"], "level": w["level"], "m": w["m"]} for w in demo["words"]]}
+            demo_data = '<script type="application/json" id="demo-data">' + json.dumps(payload, ensure_ascii=False).replace("<", "\\u003c") + "</script>"
         listen = ""
         if b["audio"]:
             rows = "".join(f'<li><span class="ch-title" lang="{b["lang"]}">{c["n"]}. {esc(c["title"])}</span> <span class="ch-min">{minutes(c["duration"])} min</span>'
                            f'<audio controls preload="none" src="{c["mp3"]}"></audio></li>' for c in b["audio"]["chapters"])
             listen = (f'<section class="listen" id="listen"><h2>{esc(ui["listen_head"])}</h2><p class="small">{esc(ui["listen_note"])}</p>'
-                      f'<ol class="ch-audio">{rows}</ol></section>')
+                      f'<ol class="ch-audio">{rows}</ol>'
+                      f'<button type="button" class="chip ch-more" hidden>{esc(ui["chapters_all"].format(n=len(b["audio"]["chapters"])))}</button></section>')
         toc = "".join(f'<li lang="{b["lang"]}">{esc(c["title"])}</li>' for c in b["chapters"])
         rel_books = [x for x in by_lang[b["lang"]] if x["id"] != b["id"]]
         rel_books.sort(key=lambda x: (abs(LEVELS.index(x["level"]) - LEVELS.index(b["level"])), not x["audio"], x["title"]))
@@ -179,16 +223,21 @@ def run(B, emit, warnings, ui_lang="en"):
         {note_html}
         <p><a class="btn-epub" href="{b["epub"]["url"]}" download data-book="{b["id"]}">{esc(ui["download_epub"])}</a>
            <span class="small epub-size">{esc(ui["epub_size"].format(mb=mb))}</span></p>
-        <div class="how" data-placeholder="cta-design-pending">
+        <div class="how">
           <h2>{esc(ui["how_title"])}</h2>
-          <p class="small">{esc(ui["how_android"])}<br>{esc(ui["how_ios"])}<br>{esc(ui["how_desktop"])}</p>
+          <p class="small pf-line" data-pf="android">{esc(ui["how_android"])}</p>
+          <p class="small pf-line" data-pf="ios">{esc(ui["how_ios"])}</p>
+          <p class="small pf-line" data-pf="desktop">{esc(ui["how_desktop"])}</p>
+          <div class="pf-qr"><img src="{qr_src}" alt="{esc(ui["how_qr_alt"])}" width="112" height="112" loading="lazy"><p class="small">{esc(ui["how_qr"])}</p></div>
+          {B.store_badges("en", B.play_link("library"), 40, page="book", placement="how")}
+          <details class="pf-other" hidden><summary>{esc(ui["how_other"])}</summary></details>
         </div>
       </div>
     </div>
     {desc_html}
     <section class="excerpt"><h2>{esc(ui["excerpt_head"])}</h2>
       <h3 lang="{b["lang"]}"{rtl}>{esc(ex["chapter_title"])}</h3>
-      <div lang="{b["lang"]}"{rtl}>{ex_html}</div>
+      {demo_bar}<div class="demo-text" lang="{b["lang"]}"{rtl}>{ex_html}</div>{demo_data}
       <p class="small">{esc(ui["excerpt_more"])}</p>
     </section>
     {listen}
@@ -209,7 +258,8 @@ def run(B, emit, warnings, ui_lang="en"):
         book_ld = {k: v for k, v in book_ld.items() if v is not None}
         ld = [book_ld, crumbs_ld([(ui["crumb_library"], hub_url), (L, shelf), (b["title"], url)])]
         ok = complete(b)
-        page = shell(title, description, url, main, ld, robots=None if ok else "noindex,follow")
+        page = shell(title, description, url, main, ld, robots=None if ok else "noindex,follow",
+                     scripts='<script defer src="/assets/library.js"></script>')
         B.check_html(f"library:{b['id']}", page, title, description, warnings)
         if len(page.encode()) > 60_000:
             warnings.append(f"library:{b['id']}: page is {len(page.encode()) // 1000} KB (aim ≤ 45)")
@@ -284,13 +334,19 @@ def run(B, emit, warnings, ui_lang="en"):
         if sl:
             parts.append(ui["count_stories"].format(n=len(sl)))
         return " · ".join(parts)
+    def covers(l):
+        cs = [x["cover"] for x in by_lang.get(l, [])[:3]] or [st["cover"] for st in stories_by.get(l, [])[:3]]
+        return '<span class="sc-covers">' + "".join(f'<img src="{c}" alt="" width="44" height="66" loading="lazy">' for c in cs) + "</span>"
     shelves = "".join(f'<a class="shelf-card" href="/library/{slug_of[l]}/"><span class="sc-lang">{LANGUAGE[l]}</span>'
-                      f'<span class="small">{esc(shelf_counts(l))}</span></a>' for l in shelf_langs)
+                      f'<span class="small">{esc(shelf_counts(l))}</span>{covers(l)}</a>' for l in shelf_langs)
+    learn = (f'<p class="hub-learn"><b>{esc(ui["hub_learning"])}</b>'
+             + "".join(f'<a class="chip level" href="/library/{slug_of[l]}/">{LANGUAGE[l]}</a>' for l in shelf_langs) + "</p>")
     main = f"""<main class="wrap article library-hub">
   <article>
     {crumbs([(ui["crumb_library"], None)])}
     <h1>{esc(ui["hub_h1"])}</h1>
     <p class="lede">{esc(ui["hub_intro"].format(a=na))}</p>
+    {learn}
     <div class="shelf-grid">{shelves}</div>
   </article>
 </main>"""
