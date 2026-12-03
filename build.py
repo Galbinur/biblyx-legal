@@ -59,7 +59,7 @@ def app_store_link(ct: str) -> str:
     return f"https://apps.apple.com/app/apple-store/id6835505938?pt={APP_STORE_PT}&ct={ct[:40]}&mt=8"
 # Official store badges (assets/badges/): Apple's SVGs as downloaded, Google's
 # PNGs cropped to the badge edge so both show at the same height.
-APP_STORE_W = {"az": 156.07779, "tr": 151.29018, "fr": 126.50751}  # others 119.66407
+APP_STORE_W = {"az": 156.07779, "tr": 151.29018, "fr": 126.50751, "ja": 108.85157, "ko": 129.70071}  # others 119.66407
 
 
 def store_badges(lang, play, h=44, *, page, placement):
