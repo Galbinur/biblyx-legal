@@ -23,7 +23,7 @@ I significati compaiono nella lingua dell'interfaccia: con l'interfaccia in ital
 - **PDF con testo vero.** I PDF scansionati sono foto di pagine; nessun lettore può toccare una parola in una foto, e Biblyx te lo dice quando lo apri.
 - **Testo incollato.** Dalla versione 1.3.0 puoi incollare un articolo, un racconto o un messaggio lungo e leggerlo come un libro, con la stessa traduzione al tocco e le stesse carte.
 
-I file si aprono dal pulsante "+" dell'app oppure, su Android, direttamente dal gestore file, da un download del browser o da un allegato email con "Apri con Biblyx". L'indice ti porta a qualsiasi capitolo nei libri EPUB, TXT e PDF; il lettore ha ricerca, segnalibri, evidenziazione in quattro colori, tema chiaro e scuro e scorrimento automatico. Se la libreria è vuota, ci sono già 38 racconti e fiabe in dieci lingue, così il primo tocco arriva in meno di un minuto.
+I file si aprono dal pulsante "+" dell'app oppure, su Android, direttamente dal gestore file, da un download del browser o da un allegato email con "Apri con Biblyx". L'indice ti porta a qualsiasi capitolo nei libri EPUB, TXT e PDF; il lettore ha ricerca, segnalibri, evidenziazione in quattro colori, tema chiaro e scuro e scorrimento automatico. Se la libreria è vuota, ci sono già 50 racconti e fiabe in 14 lingue, così il primo tocco arriva in meno di un minuto.
 
 Un limite onesto: i libri comprati su Kindle o Apple Books e quelli presi in prestito tramite MLOL o altre biblioteche digitali sono legati a quelle app e non si aprono né in Biblyx né in nessun altro lettore.
 

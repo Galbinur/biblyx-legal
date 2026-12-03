@@ -23,7 +23,7 @@ Anlamlar uygulamanın dilinde görünür; Türkçe arayüzde İngilizce kitabın
 - **Gerçek metin içeren PDF.** Taranmış PDF sayfanın fotoğrafıdır; hiçbir okuyucu fotoğraftaki kelimeye dokunamaz, Biblyx böyle bir dosyayı açınca bunu söyler.
 - **Yapıştırılan metin.** 1.3.0 sürümünden beri bir makaleyi, hikâyeyi ya da uzun bir mesajı yapıştırıp kitap gibi okuyabilirsin; aynı dokunarak çeviri, aynı kartlar.
 
-Dosyalar uygulamadaki "+" düğmesinden ya da Android'de doğrudan dosya yöneticisinden, tarayıcı indirmesinden veya e-posta ekinden "Biblyx ile aç" diyerek açılır. İçindekiler tablosu EPUB, TXT ve PDF kitaplarda istediğin bölüme götürür; okuyucuda arama, yer imi, dört renkte vurgulama, açık ve koyu tema ve otomatik kaydırma var. Kütüphanen boşsa on dilde 38 kısa hikâye ve masal hazır gelir; ilk dokunuş bir dakika sürmez.
+Dosyalar uygulamadaki "+" düğmesinden ya da Android'de doğrudan dosya yöneticisinden, tarayıcı indirmesinden veya e-posta ekinden "Biblyx ile aç" diyerek açılır. İçindekiler tablosu EPUB, TXT ve PDF kitaplarda istediğin bölüme götürür; okuyucuda arama, yer imi, dört renkte vurgulama, açık ve koyu tema ve otomatik kaydırma var. Kütüphanen boşsa on dört dilde 50 kısa hikâye ve masal hazır gelir; ilk dokunuş bir dakika sürmez.
 
 Dürüst bir sınır: Kindle ya da Apple Books'tan alınan ve dijital kütüphaneden ödünç alınan kitaplar o uygulamalara kilitlidir; Biblyx'te de başka hiçbir okuyucuda da açılmaz.
 

@@ -65,7 +65,7 @@ Biblyx non è un corso, ma un lettore per i tuoi libri. Apri un EPUB, un TXT o u
 - **Un significato per la frase:** i modi di dire arrivano con entrambi i significati, i sostantivi tedeschi, spagnoli, francesi, italiani e portoghesi con il loro articolo, e le parole composte vengono divise nelle loro parti.
 - **Flashcard che conservano la tua frase:** le parole salvate tornano dopo 1, 3, 7, 14 e 30 giorni, e puoi esportarle in Anki o CSV.
 - **Offline:** lettura e ripasso delle flashcard funzionano senza connessione; per cercare una parola nuova serve la connessione.
-- **Un primo scaffale:** 38 racconti brevi in 10 lingue per i primi minuti.
+- **Un primo scaffale:** 50 racconti brevi in 14 lingue per i primi minuti.
 
 ![Lettore di Biblyx: la parola toccata fa parte di un modo di dire, con il significato del modo di dire e il significato e la grammatica della parola](/screens/it/play-idioms.jpg)
 
@@ -146,7 +146,7 @@ Readlang funziona nel browser e come estensione per Chrome. Clicchi su una parol
 | App | I tuoi file | Come ottieni i significati | Esercizio sul lessico | Lettura inclusa | Lingue da studiare |
 |---|---|---|---|---|---|
 | LingQ (Android, iPhone, web) | ebook, articoli web, YouTube, Netflix, podcast | ricerca delle parole nel contesto; strumenti di IA | ripetizione spaziata, contatore di parole conosciute | migliaia di lezioni con audio | 55+ |
-| **Biblyx** (Android, iPhone) | EPUB, TXT, PDF con testo, testo incollato | significato dell'IA adatto alla frase, modi di dire, articoli dei sostantivi | flashcard con la frase del libro, esportazione in Anki e CSV | 38 racconti brevi | 10, più 4 in beta |
+| **Biblyx** (Android, iPhone) | EPUB, TXT, PDF con testo, testo incollato | significato dell'IA adatto alla frase, modi di dire, articoli dei sostantivi | flashcard con la frase del libro, esportazione in Anki e CSV | 50 racconti brevi | 10, più 4 in beta |
 | Linga (Android, iPhone) | EPUB, PDF, MOBI, FB2, TXT | tocchi una parola o un'espressione: traduzione e voce di dizionario | flashcard a ripetizione spaziata, giochi, serie | oltre 1.000 libri | 6 |
 | Beelinguapp (Android, iPhone) | non indicato nella scheda | traduzione affiancata; tocchi una parola per il significato da dizionario | quiz dopo ogni storia | storie bilingui e audiolibri | 20+ |
 | Smart Book (Android, iPhone) | FB2, EPUB, TXT, sottotitoli .srt | traduzione a fronte; scelta del servizio, chatbot di IA compresi | parole salvate, esportazione in Anki o ReWord | storie bilingui | inglese, tedesco, francese, spagnolo, italiano e altre |

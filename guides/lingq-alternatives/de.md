@@ -65,7 +65,7 @@ Biblyx ist kein Kurs, sondern ein Reader für deine eigenen Bücher. Du öffnest
 - **Eine Bedeutung für den Satz:** Redewendungen kommen mit beiden Bedeutungen, deutsche, spanische, französische, italienische und portugiesische Substantive mit Artikel, und zusammengesetzte Wörter werden zerlegt.
 - **Karten, die deinen Satz behalten:** Gespeicherte Wörter kommen nach 1, 3, 7, 14 und 30 Tagen wieder, und du kannst sie nach Anki oder als CSV exportieren.
 - **Offline:** Lesen und Wiederholen der Karteikarten funktionieren ohne Verbindung; zum Nachschlagen eines neuen Wortes brauchst du eine.
-- **Ein erstes Regal:** 38 Kurzgeschichten in 10 Sprachen für die ersten Minuten.
+- **Ein erstes Regal:** 50 Kurzgeschichten in 14 Sprachen für die ersten Minuten.
 
 ![Biblyx-Reader: Das angetippte Wort gehört zu einer Redewendung, mit der Bedeutung der Redewendung sowie Bedeutung und Grammatik des Wortes](/screens/de/play-idioms.jpg)
 
@@ -146,7 +146,7 @@ Readlang läuft im Webbrowser und als Chrome-Erweiterung. Du klickst in einem Te
 | App | Eigene Dateien | Wie du an Bedeutungen kommst | Vokabeltraining | Lesestoff in der App | Sprachen zum Lernen |
 |---|---|---|---|---|---|
 | LingQ (Android, iPhone, Web) | E-Books, Webartikel, YouTube, Netflix, Podcasts | Wörter im Kontext nachschlagen; KI-Werkzeuge | Wiederholung in Intervallen, Zähler bekannter Wörter | tausende Lektionen mit Audio | 55+ |
-| **Biblyx** (Android, iPhone) | EPUB, TXT, textbasierte PDF, eingefügter Text | KI-Bedeutung passend zum Satz, Redewendungen, Artikel bei Substantiven | Karten mit dem Satz aus dem Buch, Export nach Anki und CSV | 38 Kurzgeschichten | 10, dazu 4 in der Beta |
+| **Biblyx** (Android, iPhone) | EPUB, TXT, textbasierte PDF, eingefügter Text | KI-Bedeutung passend zum Satz, Redewendungen, Artikel bei Substantiven | Karten mit dem Satz aus dem Buch, Export nach Anki und CSV | 50 Kurzgeschichten | 10, dazu 4 in der Beta |
 | Linga (Android, iPhone) | EPUB, PDF, MOBI, FB2, TXT | Wort oder Phrase antippen: Übersetzung und Wörterbucheintrag | Karteikarten mit verteilter Wiederholung, Spiele, Serien | 1.000+ Bücher | 6 |
 | Beelinguapp (Android, iPhone) | in der Beschreibung nicht erwähnt | Übersetzung nebeneinander; Wort antippen für die Wörterbuchbedeutung | Quiz nach jeder Geschichte | zweisprachige Geschichten und Hörbücher | 20+ |
 | Smart Book (Android, iPhone) | FB2, EPUB, TXT, .srt-Untertitel | Parallelübersetzung; Wahl des Dienstes, auch KI-Chatbots | gespeicherte Wörter, Export nach Anki oder ReWord | zweisprachige Geschichten | Englisch, Deutsch, Französisch, Spanisch, Italienisch und weitere |

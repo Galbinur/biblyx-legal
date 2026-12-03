@@ -65,7 +65,7 @@ Biblyx no es un curso, sino un lector para tus propios libros. Abres un EPUB, un
 - **Un significado para la frase:** los modismos muestran los dos significados, los sustantivos en alemán, español, francés, italiano y portugués aparecen con su artículo y las palabras compuestas se separan en partes.
 - **Tarjetas que conservan tu frase:** las palabras guardadas vuelven al cabo de 1, 3, 7, 14 y 30 días, y puedes exportarlas a Anki o CSV.
 - **Sin conexión:** leer y repasar las tarjetas funcionan sin internet; para consultar una palabra nueva hace falta conexión.
-- **Una primera estantería:** 38 relatos cortos en 10 idiomas para los primeros minutos.
+- **Una primera estantería:** 50 relatos cortos en 14 idiomas para los primeros minutos.
 
 ![Lector de Biblyx: la palabra tocada forma parte de una frase hecha, con el significado de la frase y el significado y la gramática de la palabra](/screens/es/play-idioms.jpg)
 
@@ -146,7 +146,7 @@ Readlang funciona en el navegador y como extensión de Chrome. Haces clic en una
 | App | Tus propios archivos | Cómo obtienes los significados | Práctica de vocabulario | Lectura incluida | Idiomas para aprender |
 |---|---|---|---|---|---|
 | LingQ (Android, iPhone, web) | libros electrónicos, artículos web, YouTube, Netflix, pódcasts | buscar palabras en contexto; herramientas de IA | repaso espaciado, contador de palabras conocidas | miles de lecciones con audio | 55+ |
-| **Biblyx** (Android, iPhone) | EPUB, TXT, PDF con texto, texto pegado | significado de IA ajustado a la frase, modismos, artículos de los sustantivos | tarjetas con la frase del libro, exportación a Anki y CSV | 38 relatos cortos | 10, más 4 en beta |
+| **Biblyx** (Android, iPhone) | EPUB, TXT, PDF con texto, texto pegado | significado de IA ajustado a la frase, modismos, artículos de los sustantivos | tarjetas con la frase del libro, exportación a Anki y CSV | 50 relatos cortos | 10, más 4 en beta |
 | Linga (Android, iPhone) | EPUB, PDF, MOBI, FB2, TXT | tocar una palabra o frase: traducción y entrada de diccionario | tarjetas con repetición espaciada, juegos, rachas | más de 1000 libros | 6 |
 | Beelinguapp (Android, iPhone) | no lo menciona su ficha | traducción en paralelo; tocar una palabra da su significado de diccionario | pruebas tras cada historia | historias bilingües y audiolibros | 20+ |
 | Smart Book (Android, iPhone) | FB2, EPUB, TXT, subtítulos .srt | traducción paralela; elección de servicio, incluidos chatbots de IA | palabras guardadas, exportación a Anki o ReWord | historias bilingües | inglés, alemán, francés, español, italiano y más |

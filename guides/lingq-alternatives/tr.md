@@ -65,7 +65,7 @@ Biblyx bir kurs değil, kendi kitapların için bir okuyucu. EPUB, TXT ya da met
 - **Cümleye göre anlam:** deyimler iki anlamıyla gelir; Almanca, İspanyolca, Fransızca, İtalyanca ve Portekizce isimler artikeliyle gelir; birleşik kelimeler parçalarına ayrılır.
 - **Cümleni saklayan kartlar:** kaydettiğin kelimeler 1, 3, 7, 14 ve 30 gün sonra geri gelir; onları Anki'ye ya da CSV'ye aktarabilirsin.
 - **Çevrimdışı:** okuma ve kart tekrarı internetsiz çalışır; yeni bir kelimeye bakmak için bağlantı gerekir.
-- **İlk raf:** ilk dakikaların için 10 dilde 38 kısa hikâye hazır.
+- **İlk raf:** ilk dakikaların için 14 dilde 50 kısa hikâye hazır.
 
 ![Biblyx okuyucu: dokunulan kelime bir deyimin parçası; deyimin anlamı ve kelimenin kendi anlamı ile dilbilgisi](/screens/tr/play-idioms.jpg)
 
@@ -146,7 +146,7 @@ Readlang web tarayıcısında ve Chrome eklentisi olarak çalışıyor. Bir meti
 | Uygulama | Kendi dosyaların | Anlamı nasıl görürsün | Kelime çalışması | Uygulamadaki okuma | Öğrenilen diller |
 |---|---|---|---|---|---|
 | LingQ (Android, iPhone, web) | e-kitap, web makalesi, YouTube, Netflix, podcast | kelimeye bağlam içinde bakma; yapay zekâ araçları | aralıklı tekrar, bilinen kelime sayacı | sesli binlerce ders | 55+ |
-| **Biblyx** (Android, iPhone) | EPUB, TXT, metin tabanlı PDF, yapıştırılan metin | cümleye uyan yapay zekâ anlamı, deyimler, isimlerin artikelleri | kitap cümlesini saklayan kartlar, Anki ve CSV'ye aktarma | 38 kısa hikâye | 10, ayrıca beta aşamasında 4 |
+| **Biblyx** (Android, iPhone) | EPUB, TXT, metin tabanlı PDF, yapıştırılan metin | cümleye uyan yapay zekâ anlamı, deyimler, isimlerin artikelleri | kitap cümlesini saklayan kartlar, Anki ve CSV'ye aktarma | 50 kısa hikâye | 10, ayrıca beta aşamasında 4 |
 | Linga (Android, iPhone) | EPUB, PDF, MOBI, FB2, TXT | kelimeye ya da ifadeye dokun: çeviri ve sözlük maddesi | aralıklı tekrarlı kartlar, oyunlar, seriler | 1.000+ kitap | 6 |
 | Beelinguapp (Android, iPhone) | sayfasında belirtilmemiş | yan yana çeviri; kelimeye dokununca sözlük anlamı | her hikâyenin sonunda test | iki dilli hikâyeler ve sesli kitaplar | 20+ |
 | Smart Book (Android, iPhone) | FB2, EPUB, TXT, .srt altyazı | paralel çeviri; yapay zekâ sohbet botları dahil servis seçimi | kaydedilen kelimeler, Anki ya da ReWord'e aktarma | iki dilli hikâyeler | İngilizce, Almanca, Fransızca, İspanyolca, İtalyanca ve diğerleri |

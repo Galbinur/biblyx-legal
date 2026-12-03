@@ -23,7 +23,7 @@ Die Bedeutungen erscheinen in der Sprache deiner Oberfläche. Biblyx übersetzt 
 - **PDF mit echtem Text.** Gescannte PDFs sind Fotos von Seiten; kein Reader kann auf ein Wort in einem Foto tippen, und Biblyx sagt es dir beim Öffnen.
 - **Eingefügter Text.** Seit Version 1.3.0 kannst du einen Artikel, eine Geschichte oder eine lange Nachricht einfügen und wie ein Buch lesen, mit derselben Übersetzung per Tipp und denselben Karten.
 
-Dateien öffnest du über das „+“ in der App oder auf Android direkt aus dem Dateimanager, einem Browser-Download oder einem E-Mail-Anhang mit „Öffnen mit Biblyx“. Ein Inhaltsverzeichnis bringt dich in EPUB-, TXT- und PDF-Büchern zu jedem Kapitel; der Reader hat Suche, Lesezeichen, Markierungen in vier Farben, ein helles und ein dunkles Design und automatisches Scrollen. Ist deine Bibliothek leer, liegen schon 38 kurze Geschichten und Märchen in zehn Sprachen bereit, der erste Tipp dauert also keine Minute.
+Dateien öffnest du über das „+“ in der App oder auf Android direkt aus dem Dateimanager, einem Browser-Download oder einem E-Mail-Anhang mit „Öffnen mit Biblyx“. Ein Inhaltsverzeichnis bringt dich in EPUB-, TXT- und PDF-Büchern zu jedem Kapitel; der Reader hat Suche, Lesezeichen, Markierungen in vier Farben, ein helles und ein dunkles Design und automatisches Scrollen. Ist deine Bibliothek leer, liegen schon 50 kurze Geschichten und Märchen in 14 Sprachen bereit, der erste Tipp dauert also keine Minute.
 
 Eine ehrliche Grenze: Bücher aus Kindle oder Apple Books und Leihbücher aus der Onleihe sind an diese Apps gebunden und öffnen sich weder in Biblyx noch in einem anderen Reader.
 

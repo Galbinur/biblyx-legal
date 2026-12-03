@@ -23,7 +23,7 @@ Meanings appear in your interface language. Biblyx translates books in ten langu
 - **PDF with real text.** Scanned PDFs are photos of pages; no reader can tap a word in a photo, and Biblyx tells you when you open one.
 - **Pasted text.** Since version 1.3.0 you can paste an article, a story or a long message and read it like a book, with the same tap-to-translate and the same cards.
 
-Files open from the app's "+" button or, on Android, straight from a file manager, a browser download or an email attachment through "Open with Biblyx". A table of contents takes you to any chapter in EPUB, TXT and PDF books; the reader has search, bookmarks and highlights in four colors, a light and a dark theme, and an auto-scroll mode. If your library is empty, 38 short stories and tales in ten languages are already there, so the first tap takes under a minute.
+Files open from the app's "+" button or, on Android, straight from a file manager, a browser download or an email attachment through "Open with Biblyx". A table of contents takes you to any chapter in EPUB, TXT and PDF books; the reader has search, bookmarks and highlights in four colors, a light and a dark theme, and an auto-scroll mode. If your library is empty, 50 short stories and tales in fourteen languages are already there, so the first tap takes under a minute.
 
 Locked books are the one honest limitation: books bought in Kindle or Apple Books, or borrowed through a library app, are locked to those apps and won't open in Biblyx or in any other reader.
 

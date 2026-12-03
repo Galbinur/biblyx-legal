@@ -65,7 +65,7 @@ Biblyx kurs deyil, öz kitabların üçün oxuyucudur. EPUB, TXT və ya mətnli 
 - **Cümləyə görə məna:** idiomlar hər iki mənası ilə gəlir; alman, ispan, fransız, italyan və portuqal isimləri artikli ilə gəlir; mürəkkəb sözlər hissələrinə ayrılır.
 - **Cümləni saxlayan kartlar:** saxladığın sözlər 1, 3, 7, 14 və 30 gün sonra yenidən gəlir; onları Anki və ya CSV-yə ixrac edə bilərsən.
 - **Oflayn:** oxu və kart təkrarı internetsiz işləyir; yeni sözə baxmaq üçün internet lazımdır.
-- **İlk rəf:** ilk dəqiqələrin üçün 10 dildə 38 qısa hekayə hazırdır.
+- **İlk rəf:** ilk dəqiqələrin üçün 14 dildə 50 qısa hekayə hazırdır.
 
 ![Biblyx oxuyucusu: toxunulan söz idiomun bir hissəsidir; idiomun mənası, sözün öz mənası və qrammatikası](/screens/az/play-idioms.jpg)
 
@@ -146,7 +146,7 @@ Readlang veb brauzerdə və Chrome əlavəsi kimi işləyir. Mətndə və ya ək
 | Tətbiq | Öz faylların | Mənanı necə görürsən | Söz məşqi | Tətbiqdə oxu | Öyrənilən dillər |
 |---|---|---|---|---|---|
 | LingQ (Android, iPhone, veb) | e-kitab, veb məqalə, YouTube, Netflix, podkast | sözə kontekstdə baxmaq; süni intellekt alətləri | aralıqlı təkrar, bilinən söz sayğacı | səsli minlərlə dərs | 55+ |
-| **Biblyx** (Android, iPhone) | EPUB, TXT, mətnli PDF, yapışdırılan mətn | cümləyə uyğun süni intellekt mənası, idiomlar, isimlərin artikli | kitab cümləsini saxlayan kartlar, Anki və CSV ixracı | 38 qısa hekayə | 10, üstəlik 4 betada |
+| **Biblyx** (Android, iPhone) | EPUB, TXT, mətnli PDF, yapışdırılan mətn | cümləyə uyğun süni intellekt mənası, idiomlar, isimlərin artikli | kitab cümləsini saxlayan kartlar, Anki və CSV ixracı | 50 qısa hekayə | 10, üstəlik 4 betada |
 | Linga (Android, iPhone) | EPUB, PDF, MOBI, FB2, TXT | sözə və ya ifadəyə toxun: tərcümə və lüğət məlumatı | aralıqlı təkrarlı kartlar, oyunlar, seriyalar | 1000+ kitab | 6 |
 | Beelinguapp (Android, iPhone) | səhifəsində qeyd olunmayıb | yan-yana tərcümə; sözə toxunanda lüğət mənası | hər hekayədən sonra test | ikidilli hekayələr və səsli kitablar | 20+ |
 | Smart Book (Android, iPhone) | FB2, EPUB, TXT, .srt subtitr | paralel tərcümə; süni intellekt çat-botları da daxil xidmət seçimi | saxlanmış sözlər, Anki və ya ReWord-a ixrac | ikidilli hekayələr | ingilis, alman, fransız, ispan, italyan və digərləri |

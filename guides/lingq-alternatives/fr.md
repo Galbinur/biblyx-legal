@@ -65,7 +65,7 @@ Biblyx n'est pas un cours, mais une liseuse pour vos propres livres. Vous ouvrez
 - **Un sens pour la phrase :** les expressions arrivent avec leurs deux sens, les noms allemands, espagnols, français, italiens et portugais avec leur article, et les mots composés sont découpés en parties.
 - **Des cartes qui gardent votre phrase :** les mots enregistrés reviennent après 1, 3, 7, 14 et 30 jours, et vous pouvez les exporter vers Anki ou en CSV.
 - **Hors ligne :** la lecture et la révision des flashcards fonctionnent sans connexion ; chercher un nouveau mot en demande une.
-- **Une première étagère :** 38 nouvelles en 10 langues pour vos premières minutes.
+- **Une première étagère :** 50 nouvelles en 14 langues pour vos premières minutes.
 
 ![Liseuse Biblyx : le mot touché fait partie d'une expression, avec le sens de l'expression ainsi que le sens et la grammaire du mot](/screens/fr/play-idioms.jpg)
 
@@ -146,7 +146,7 @@ Readlang fonctionne dans le navigateur et sous forme d'extension Chrome. Vous cl
 | Application | Vos propres fichiers | Comment vous obtenez le sens | Travail du vocabulaire | Lecture intégrée | Langues à apprendre |
 |---|---|---|---|---|---|
 | LingQ (Android, iPhone, web) | livres numériques, articles web, YouTube, Netflix, podcasts | recherche de mots en contexte ; outils d'IA | révision espacée, compteur de mots connus | des milliers de leçons avec audio | 55+ |
-| **Biblyx** (Android, iPhone) | EPUB, TXT, PDF avec texte, texte collé | sens donné par l'IA selon la phrase, expressions, article des noms | cartes avec la phrase du livre, export vers Anki et CSV | 38 nouvelles | 10, plus 4 en bêta |
+| **Biblyx** (Android, iPhone) | EPUB, TXT, PDF avec texte, texte collé | sens donné par l'IA selon la phrase, expressions, article des noms | cartes avec la phrase du livre, export vers Anki et CSV | 50 nouvelles | 10, plus 4 en bêta |
 | Linga (Android, iPhone) | EPUB, PDF, MOBI, FB2, TXT | toucher un mot ou une expression : traduction et article de dictionnaire | flashcards à répétition espacée, jeux, séries | plus de 1 000 livres | 6 |
 | Beelinguapp (Android, iPhone) | non mentionné dans sa fiche | traduction côte à côte ; toucher un mot pour son sens de dictionnaire | quiz après chaque histoire | histoires bilingues et livres audio | 20+ |
 | Smart Book (Android, iPhone) | FB2, EPUB, TXT, sous-titres .srt | traduction en parallèle ; choix du service, chatbots d'IA compris | mots enregistrés, export vers Anki ou ReWord | histoires bilingues | anglais, allemand, français, espagnol, italien et d'autres |

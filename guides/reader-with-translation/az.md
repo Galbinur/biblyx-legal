@@ -23,7 +23,7 @@ Mənalar tətbiqin dilində görünür: Azərbaycan dilində interfeyslə ingili
 - **Həqiqi mətni olan PDF.** Skan edilmiş PDF səhifənin şəklidir; heç bir oxuyucu şəkildəki sözə toxuna bilməz, Biblyx belə faylı açanda bunu deyir.
 - **Yapışdırılan mətn.** 1.3.0 versiyasından bəri məqaləni, hekayəni və ya uzun bir mesajı yapışdırıb kitab kimi oxuya bilərsən; eyni toxunaraq tərcümə, eyni kartlar.
 
-Fayllar tətbiqdəki "+" düyməsindən, ya da Android-də birbaşa fayl menecerindən, brauzer yükləməsindən və ya e-poçt qoşmasından "Biblyx ilə aç" deyərək açılır. Mündəricat EPUB, TXT və PDF kitablarda istədiyin fəslə aparır; oxuyucuda axtarış, əlfəcin, dörd rəngdə işarələmə, açıq və qaranlıq tema, avtomatik sürüşmə var. Kitabxanan boşdursa, 10 dildə 38 qısa hekayə və nağıl hazır gəlir; ilk toxunuş bir dəqiqə çəkmir.
+Fayllar tətbiqdəki "+" düyməsindən, ya da Android-də birbaşa fayl menecerindən, brauzer yükləməsindən və ya e-poçt qoşmasından "Biblyx ilə aç" deyərək açılır. Mündəricat EPUB, TXT və PDF kitablarda istədiyin fəslə aparır; oxuyucuda axtarış, əlfəcin, dörd rəngdə işarələmə, açıq və qaranlıq tema, avtomatik sürüşmə var. Kitabxanan boşdursa, on dörd dildə 50 qısa hekayə və nağıl hazır gəlir; ilk toxunuş bir dəqiqə çəkmir.
 
 Dürüst bir hədd: Kindle və ya Apple Books-dan alınan və kitabxana tətbiqlərindən götürülən kitablar həmin tətbiqlərə bağlıdır; nə Biblyx-də, nə də başqa oxuyucuda açılmır.
 

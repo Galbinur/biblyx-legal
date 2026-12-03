@@ -23,7 +23,7 @@ Los significados aparecen en el idioma de la interfaz: con la interfaz en españ
 - **PDF con texto real.** Los PDF escaneados son fotos de páginas; ningún lector puede tocar una palabra en una foto, y Biblyx te lo avisa al abrirlo.
 - **Texto pegado.** Desde la versión 1.3.0 puedes pegar un artículo, un cuento o un mensaje largo y leerlo como un libro, con la misma traducción al tocar y las mismas tarjetas.
 
-Los archivos se abren desde el botón "+" de la app o, en Android, directamente desde el gestor de archivos, una descarga del navegador o un adjunto de correo con "Abrir con Biblyx". El índice te lleva a cualquier capítulo en libros EPUB, TXT y PDF; el lector tiene búsqueda, marcadores, subrayado en cuatro colores, tema claro y oscuro y desplazamiento automático. Si tu biblioteca está vacía, ya vienen 38 cuentos y relatos cortos en diez idiomas, así que el primer toque tarda menos de un minuto.
+Los archivos se abren desde el botón "+" de la app o, en Android, directamente desde el gestor de archivos, una descarga del navegador o un adjunto de correo con "Abrir con Biblyx". El índice te lleva a cualquier capítulo en libros EPUB, TXT y PDF; el lector tiene búsqueda, marcadores, subrayado en cuatro colores, tema claro y oscuro y desplazamiento automático. Si tu biblioteca está vacía, ya vienen 50 cuentos y relatos cortos en 14 idiomas, así que el primer toque tarda menos de un minuto.
 
 Una limitación importante: los libros comprados en Kindle o Apple Books y los prestados por bibliotecas digitales están atados a esas aplicaciones y no se abren en Biblyx ni en ningún otro lector.
 

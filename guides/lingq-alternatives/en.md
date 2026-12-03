@@ -65,7 +65,7 @@ Biblyx is a reader for your own books, not a course. You open an EPUB, TXT or te
 - **A meaning for the sentence:** idioms come with both meanings, German, Spanish, French, Italian and Portuguese nouns come with their article, and compound words are split into parts.
 - **Cards that keep your sentence:** saved words come back after 1, 3, 7, 14 and 30 days, and you can export them to Anki or CSV.
 - **Offline:** reading and flashcard review work without a connection; looking up a new word needs one.
-- **A first shelf:** 38 short stories in 10 languages for your first minutes.
+- **A first shelf:** 50 short stories in 14 languages for your first minutes.
 
 ![Biblyx reader: a tapped word that is part of an idiom, with the idiom's meaning and the word's own meaning and grammar](/screens/play-idioms.jpg)
 
@@ -146,7 +146,7 @@ Readlang works in the web browser and as a Chrome extension. You click a word or
 | App | Your own files | How you get meanings | Vocabulary practice | Built-in reading | Languages to learn |
 |---|---|---|---|---|---|
 | LingQ (Android, iPhone, web) | ebooks, web articles, YouTube, Netflix, podcasts | look up words in context; AI tools | spaced-repetition review, known-word count | thousands of lessons with audio | 55+ |
-| **Biblyx** (Android, iPhone) | EPUB, TXT, text-based PDF, pasted text | AI meaning fitted to the sentence, idioms, noun articles | cards with the book sentence, Anki and CSV export | 38 short stories | 10, plus 4 in beta |
+| **Biblyx** (Android, iPhone) | EPUB, TXT, text-based PDF, pasted text | AI meaning fitted to the sentence, idioms, noun articles | cards with the book sentence, Anki and CSV export | 50 short stories | 10, plus 4 in beta |
 | Linga (Android, iPhone) | EPUB, PDF, MOBI, FB2, TXT | tap a word or phrase: translation and dictionary entry | flashcards with spaced repetition, games, streaks | 1,000+ books | 6 |
 | Beelinguapp (Android, iPhone) | not mentioned in its listing | translation side by side; tap a word for a dictionary meaning | quizzes after each story | bilingual stories and audiobooks | 20+ |
 | Smart Book (Android, iPhone) | FB2, EPUB, TXT, .srt subtitles | parallel translation; a choice of services, including AI chatbots | saved words, export to Anki or ReWord | bilingual stories | English, German, French, Spanish, Italian and more |

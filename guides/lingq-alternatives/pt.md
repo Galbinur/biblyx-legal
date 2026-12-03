@@ -65,7 +65,7 @@ O Biblyx não é um curso, e sim um leitor para os seus próprios livros. Você 
 - **Um significado para a frase:** expressões idiomáticas vêm com os dois significados, substantivos em alemão, espanhol, francês, italiano e português vêm com o artigo, e palavras compostas são separadas em partes.
 - **Flashcards que guardam a sua frase:** as palavras salvas voltam depois de 1, 3, 7, 14 e 30 dias, e você pode exportá-las para o Anki ou em CSV.
 - **Offline:** a leitura e a revisão dos flashcards funcionam sem internet; para consultar uma palavra nova, é preciso conexão.
-- **Uma primeira estante:** 38 contos curtos em 10 idiomas para os primeiros minutos.
+- **Uma primeira estante:** 50 contos curtos em 14 idiomas para os primeiros minutos.
 
 ![Leitor do Biblyx: a palavra tocada faz parte de uma expressão, com o significado da expressão e o significado e a gramática da palavra](/screens/pt/play-idioms.jpg)
 
@@ -146,7 +146,7 @@ O Readlang funciona no navegador e como extensão do Chrome. Você clica numa pa
 | App | Seus próprios arquivos | Como você vê os significados | Prática de vocabulário | Leitura incluída | Idiomas para aprender |
 |---|---|---|---|---|---|
 | LingQ (Android, iPhone, web) | e-books, artigos da web, YouTube, Netflix, podcasts | consulta de palavras no contexto; ferramentas de IA | revisão espaçada, contador de palavras conhecidas | milhares de lições com áudio | 55+ |
-| **Biblyx** (Android, iPhone) | EPUB, TXT, PDF com texto, texto colado | significado de IA ajustado à frase, expressões, artigos dos substantivos | cards com a frase do livro, exportação para Anki e CSV | 38 contos curtos | 10, mais 4 em beta |
+| **Biblyx** (Android, iPhone) | EPUB, TXT, PDF com texto, texto colado | significado de IA ajustado à frase, expressões, artigos dos substantivos | cards com a frase do livro, exportação para Anki e CSV | 50 contos curtos | 10, mais 4 em beta |
 | Linga (Android, iPhone) | EPUB, PDF, MOBI, FB2, TXT | tocar uma palavra ou expressão: tradução e verbete de dicionário | flashcards com repetição espaçada, jogos, sequências | mais de 1.000 livros | 6 |
 | Beelinguapp (Android, iPhone) | não mencionado na página | tradução lado a lado; tocar uma palavra mostra o significado de dicionário | quizzes depois de cada história | histórias bilíngues e audiolivros | 20+ |
 | Smart Book (Android, iPhone) | FB2, EPUB, TXT, legendas .srt | tradução paralela; escolha do serviço, inclusive chatbots de IA | palavras salvas, exportação para Anki ou ReWord | histórias bilíngues | inglês, alemão, francês, espanhol, italiano e outros |

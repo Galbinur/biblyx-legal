@@ -65,7 +65,7 @@ Biblyx to nie kurs, lecz czytnik twoich własnych książek. Otwierasz plik EPUB
 - **Znaczenie dla zdania:** idiomy pokazują oba znaczenia, niemieckie, hiszpańskie, francuskie, włoskie i portugalskie rzeczowniki mają rodzajnik, a wyrazy złożone są dzielone na części.
 - **Fiszki, które zachowują twoje zdanie:** zapisane słowa wracają po 1, 3, 7, 14 i 30 dniach, a ty możesz je wyeksportować do Anki lub CSV.
 - **Offline:** czytanie i powtórki fiszek działają bez internetu; do sprawdzenia nowego słowa potrzebne jest połączenie.
-- **Pierwsza półka:** na pierwsze minuty czeka 38 krótkich opowiadań w 10 językach.
+- **Pierwsza półka:** na pierwsze minuty czeka 50 krótkich opowiadań w 14 językach.
 
 ![Czytnik Biblyx: dotknięte słowo jest częścią idiomu, ze znaczeniem idiomu oraz znaczeniem i gramatyką samego słowa](/screens/pl/play-idioms.jpg)
 
@@ -146,7 +146,7 @@ Readlang działa w przeglądarce i jako rozszerzenie do Chrome. Klikasz słowo l
 | Aplikacja | Własne pliki | Jak poznajesz znaczenia | Praca ze słówkami | Teksty w aplikacji | Języki do nauki |
 |---|---|---|---|---|---|
 | LingQ (Android, iPhone, przeglądarka) | e-booki, artykuły, YouTube, Netflix, podcasty | sprawdzanie słów w kontekście; narzędzia AI | powtórki w odstępach, licznik znanych słów | tysiące lekcji z nagraniami | 55+ |
-| **Biblyx** (Android, iPhone) | EPUB, TXT, PDF z tekstem, wklejony tekst | znaczenie od AI dopasowane do zdania, idiomy, rodzajniki rzeczowników | fiszki ze zdaniem z książki, eksport do Anki i CSV | 38 krótkich opowiadań | 10, plus 4 w wersji beta |
+| **Biblyx** (Android, iPhone) | EPUB, TXT, PDF z tekstem, wklejony tekst | znaczenie od AI dopasowane do zdania, idiomy, rodzajniki rzeczowników | fiszki ze zdaniem z książki, eksport do Anki i CSV | 50 krótkich opowiadań | 10, plus 4 w wersji beta |
 | Linga (Android, iPhone) | EPUB, PDF, MOBI, FB2, TXT | dotknięcie słowa lub wyrażenia: tłumaczenie i hasło słownikowe | fiszki z powtórkami w odstępach, gry, serie | ponad 1000 książek | 6 |
 | Beelinguapp (Android, iPhone) | nie wspomina o tym opis | tłumaczenie obok tekstu; dotknięcie słowa pokazuje znaczenie słownikowe | quizy po każdej historii | dwujęzyczne historie i audiobooki | 20+ |
 | Smart Book (Android, iPhone) | FB2, EPUB, TXT, napisy .srt | tłumaczenie równoległe; wybór usługi, w tym czatboty AI | zapisane słowa, eksport do Anki lub ReWord | dwujęzyczne historie | angielski, niemiecki, francuski, hiszpański, włoski i inne |

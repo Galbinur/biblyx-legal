@@ -23,7 +23,7 @@ Os significados aparecem no idioma da interface: com a interface em português, 
 - **PDF com texto de verdade.** PDFs escaneados são fotos de páginas; nenhum leitor consegue tocar numa palavra de uma foto, e o Biblyx avisa quando você abre um.
 - **Texto colado.** Desde a versão 1.3.0 você pode colar um artigo, um conto ou uma mensagem longa e ler como um livro, com a mesma tradução ao tocar e os mesmos cards.
 
-Os arquivos abrem pelo botão "+" do app ou, no Android, direto do gerenciador de arquivos, de um download do navegador ou de um anexo de e-mail com "Abrir com Biblyx". O sumário leva a qualquer capítulo em livros EPUB, TXT e PDF; o leitor tem busca, marcadores, destaque em quatro cores, tema claro e escuro e rolagem automática. Se a sua biblioteca estiver vazia, já vêm 38 contos e histórias curtas em dez idiomas, então o primeiro toque leva menos de um minuto.
+Os arquivos abrem pelo botão "+" do app ou, no Android, direto do gerenciador de arquivos, de um download do navegador ou de um anexo de e-mail com "Abrir com Biblyx". O sumário leva a qualquer capítulo em livros EPUB, TXT e PDF; o leitor tem busca, marcadores, destaque em quatro cores, tema claro e escuro e rolagem automática. Se a sua biblioteca estiver vazia, já vêm 50 contos e histórias curtas em catorze idiomas, então o primeiro toque leva menos de um minuto.
 
 Um limite honesto: livros comprados no Kindle ou no Apple Books e os emprestados por bibliotecas digitais ficam presos a esses aplicativos e não abrem no Biblyx nem em nenhum outro leitor.
 

@@ -23,7 +23,7 @@ Znaczenia pokazują się w języku interfejsu: z polskim interfejsem słowa angi
 - **PDF z prawdziwym tekstem.** Zeskanowane PDF-y to zdjęcia stron; żaden czytnik nie dotknie słowa na zdjęciu, a Biblyx mówi o tym przy otwarciu.
 - **Wklejony tekst.** Od wersji 1.3.0 możesz wkleić artykuł, opowiadanie lub długą wiadomość i czytać jak książkę, z tym samym tłumaczeniem po dotknięciu i tymi samymi fiszkami.
 
-Pliki otwierasz przyciskiem „+” w aplikacji albo na Androidzie prosto z menedżera plików, z plików pobranych w przeglądarce lub z załącznika e-maila, przez „Otwórz w Biblyx”. Spis treści prowadzi do dowolnego rozdziału w książkach EPUB, TXT i PDF; czytnik ma wyszukiwanie, zakładki, zakreślanie w czterech kolorach, jasny i ciemny motyw oraz automatyczne przewijanie. Jeśli biblioteka jest pusta, czeka w niej już 38 krótkich opowiadań i baśni w dziesięciu językach, więc pierwsze dotknięcie zajmuje mniej niż minutę.
+Pliki otwierasz przyciskiem „+” w aplikacji albo na Androidzie prosto z menedżera plików, z plików pobranych w przeglądarce lub z załącznika e-maila, przez „Otwórz w Biblyx”. Spis treści prowadzi do dowolnego rozdziału w książkach EPUB, TXT i PDF; czytnik ma wyszukiwanie, zakładki, zakreślanie w czterech kolorach, jasny i ciemny motyw oraz automatyczne przewijanie. Jeśli biblioteka jest pusta, czeka w niej już 50 krótkich opowiadań i baśni w czternastu językach, więc pierwsze dotknięcie zajmuje mniej niż minutę.
 
 Uczciwe ograniczenie: książki kupione w Kindle, Apple Books czy Legimi i te wypożyczone z bibliotek cyfrowych są przypisane do tamtych aplikacji i nie otworzą się ani w Biblyx, ani w żadnym innym czytniku.
 
