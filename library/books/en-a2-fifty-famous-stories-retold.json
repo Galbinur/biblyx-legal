@@ -1,0 +1,301 @@
+{
+ "id": "en-a2-fifty-famous-stories-retold",
+ "lang": "en",
+ "lang_slug": "english",
+ "level": "A2",
+ "kind": "original",
+ "title": "Fifty Famous Stories Retold",
+ "author": "James Baldwin",
+ "original": null,
+ "creators": [
+  {
+   "role": "creators",
+   "name": "James Baldwin",
+   "died": null
+  }
+ ],
+ "first_published": 1889,
+ "words": 31377,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "King Alfred and the Cakes",
+   "words": 512
+  },
+  {
+   "n": 2,
+   "title": "King Alfred and the Beggar",
+   "words": 543
+  },
+  {
+   "n": 3,
+   "title": "King Canute on the Seashore",
+   "words": 412
+  },
+  {
+   "n": 4,
+   "title": "The Sons of William the Conqueror",
+   "words": 865
+  },
+  {
+   "n": 5,
+   "title": "The White Ship",
+   "words": 788
+  },
+  {
+   "n": 6,
+   "title": "King John and the Abbot",
+   "words": 1222
+  },
+  {
+   "n": 7,
+   "title": "A Story of Robin Hood",
+   "words": 970
+  },
+  {
+   "n": 8,
+   "title": "Bruce and the Spider",
+   "words": 377
+  },
+  {
+   "n": 9,
+   "title": "The Black Douglas",
+   "words": 640
+  },
+  {
+   "n": 10,
+   "title": "Three Men of Gotham",
+   "words": 342
+  },
+  {
+   "n": 11,
+   "title": "Other Wise Men of Gotham",
+   "words": 923
+  },
+  {
+   "n": 12,
+   "title": "The Miller of the Dee",
+   "words": 390
+  },
+  {
+   "n": 13,
+   "title": "Sir Philip Sidney",
+   "words": 309
+  },
+  {
+   "n": 14,
+   "title": "The Ungrateful Soldier",
+   "words": 335
+  },
+  {
+   "n": 15,
+   "title": "Sir Humphrey Gilbert",
+   "words": 268
+  },
+  {
+   "n": 16,
+   "title": "Sir Walter Raleigh",
+   "words": 745
+  },
+  {
+   "n": 17,
+   "title": "Pocahontas",
+   "words": 318
+  },
+  {
+   "n": 18,
+   "title": "George Washington and his Hatchet",
+   "words": 241
+  },
+  {
+   "n": 19,
+   "title": "Grace Darling",
+   "words": 572
+  },
+  {
+   "n": 20,
+   "title": "The Story of William Tell",
+   "words": 442
+  },
+  {
+   "n": 21,
+   "title": "Arnold Winkelried",
+   "words": 468
+  },
+  {
+   "n": 22,
+   "title": "The Bell of Atri",
+   "words": 1295
+  },
+  {
+   "n": 23,
+   "title": "How Napoleon Crossed the Alps",
+   "words": 231
+  },
+  {
+   "n": 24,
+   "title": "The Story of Cincinnatus",
+   "words": 1005
+  },
+  {
+   "n": 25,
+   "title": "The Story of Regulus",
+   "words": 657
+  },
+  {
+   "n": 26,
+   "title": "Cornelia's Jewels",
+   "words": 507
+  },
+  {
+   "n": 27,
+   "title": "Androclus and the Lion",
+   "words": 675
+  },
+  {
+   "n": 28,
+   "title": "Horatius at the Bridge",
+   "words": 718
+  },
+  {
+   "n": 29,
+   "title": "Julius Cæsar",
+   "words": 357
+  },
+  {
+   "n": 30,
+   "title": "The Sword of Damocles",
+   "words": 484
+  },
+  {
+   "n": 31,
+   "title": "Damon and Pythias",
+   "words": 483
+  },
+  {
+   "n": 32,
+   "title": "A Laconic Answer",
+   "words": 267
+  },
+  {
+   "n": 33,
+   "title": "The Ungrateful Guest",
+   "words": 358
+  },
+  {
+   "n": 34,
+   "title": "Alexander and Bucephalus",
+   "words": 406
+  },
+  {
+   "n": 35,
+   "title": "Diogenes the Wise Man",
+   "words": 360
+  },
+  {
+   "n": 36,
+   "title": "The Brave Three Hundred",
+   "words": 400
+  },
+  {
+   "n": 37,
+   "title": "Socrates and his House",
+   "words": 131
+  },
+  {
+   "n": 38,
+   "title": "The King and his Hawk",
+   "words": 862
+  },
+  {
+   "n": 39,
+   "title": "Doctor Goldsmith",
+   "words": 284
+  },
+  {
+   "n": 40,
+   "title": "The Kingdoms",
+   "words": 549
+  },
+  {
+   "n": 41,
+   "title": "The Barmecide Feast",
+   "words": 747
+  },
+  {
+   "n": 42,
+   "title": "The Endless Tale",
+   "words": 646
+  },
+  {
+   "n": 43,
+   "title": "The Blind Men and the Elephant",
+   "words": 412
+  },
+  {
+   "n": 44,
+   "title": "Maximilian and the Goose Boy",
+   "words": 904
+  },
+  {
+   "n": 45,
+   "title": "The Inchcape Rock",
+   "words": 659
+  },
+  {
+   "n": 46,
+   "title": "Whittington and his Cat",
+   "words": 2716
+  },
+  {
+   "n": 47,
+   "title": "Casabianca",
+   "words": 522
+  },
+  {
+   "n": 48,
+   "title": "Antonio Canova",
+   "words": 1022
+  },
+  {
+   "n": 49,
+   "title": "Picciola",
+   "words": 1051
+  },
+  {
+   "n": 50,
+   "title": "Mignon",
+   "words": 987
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "King Alfred and the Cakes",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "Many years ago there lived in England a wise and good king whose name was Alfred. No other man ever did so much for his country as he; and people now, all over the world, speak of him as Alfred the Great."
+   },
+   {
+    "kind": "p",
+    "text": "In those days a king did not have a very easy life. There was war almost all the time, and no one else could lead his army into battle so well as he. And so, between ruling and fighting, he had a busy time of it indeed."
+   },
+   {
+    "kind": "p",
+    "text": "A fierce, rude people, called the Danes, had come from over the sea, and were fighting the English. There were so many of them, and they were so bold and strong, that for a long time they gained every battle. If they kept on, they would soon be the masters of the whole country."
+   }
+  ],
+  "words": 143
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/en/en-a2-fifty-famous-stories-retold.epub",
+  "bytes": 518781,
+  "sha256": "1c9aeb4cfcd10ff5fdf35f7cbf5489f53b4863ce4879e41d9f2c3c5f9c507a0d"
+ },
+ "audio": null,
+ "cover": "/assets/library/covers/en-a2-fifty-famous-stories-retold.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>First published: 1889</p>\n<p>Copyright status: Biblyx chose this work with a selection rule: every author and translator of the original text died before 1926, and the work was first published before 1930. On that basis we believe the original text is in the public domain in the United States and in countries where copyright lasts up to 100 years after the author's death. This is our assessment, not a legal guarantee: copyright rules differ between countries and can change, so if you plan to reuse the text, check the rules where you live.</p>\n<h3>This Biblyx edition</h3>\n<p>Text: transcribed from the original printed edition; notes and page numbers removed.</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, such as the cover design. It does not cover the text of the work, whose status is described above. Biblyx claims no copyright in the public-domain text.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": false,
+ "description": null,
+ "url": "/library/english/en-a2-fifty-famous-stories-retold/"
+}

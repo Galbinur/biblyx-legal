@@ -1,0 +1,112 @@
+{
+ "id": "en-b1-giants-ogres-and-clever-girls",
+ "lang": "en",
+ "lang_slug": "english",
+ "level": "B1",
+ "kind": "original",
+ "title": "Giants, Ogres and Clever Girls",
+ "author": "African Storybook",
+ "original": null,
+ "creators": [
+  {
+   "role": "creators",
+   "name": "South African, San and Ugandan folktales and ASP authors; ill. Jemma Kahn, Catherine Groenewald, Wiehan de Jager, Manyeka Arts Trust, Natalie Propa",
+   "died": null
+  }
+ ],
+ "first_published": null,
+ "words": 8174,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Demane and Demazane",
+   "words": 851
+  },
+  {
+   "n": 2,
+   "title": "Tselane and the giant",
+   "words": 733
+  },
+  {
+   "n": 3,
+   "title": "Nonkungu and the imbulu",
+   "words": 681
+  },
+  {
+   "n": 4,
+   "title": "Katitu Momambo, the clever little girl",
+   "words": 1210
+  },
+  {
+   "n": 5,
+   "title": "Dima and Owl",
+   "words": 1106
+  },
+  {
+   "n": 6,
+   "title": "The generous fish",
+   "words": 1068
+  },
+  {
+   "n": 7,
+   "title": "The Tree That Saved the Village of Ombalantu",
+   "words": 689
+  },
+  {
+   "n": 8,
+   "title": "King Kayanja and his daughter",
+   "words": 739
+  },
+  {
+   "n": 9,
+   "title": "Refiloe and the washed chickens",
+   "words": 1097
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "Demane and Demazane",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "Once upon a time, there was a boy called Demane."
+   },
+   {
+    "kind": "p",
+    "text": "He had a twin sister called Demazane."
+   },
+   {
+    "kind": "p",
+    "text": "When their mother and father died, they went to stay with their uncle. But they were badly treated."
+   },
+   {
+    "kind": "p",
+    "text": "They were beaten with long sticks, and given thin porridge only once a day for food. So they ran away."
+   },
+   {
+    "kind": "p",
+    "text": "They found a cave to live in. They were scared because they had heard that there were cannibals living in the hills. So they made a strong door to cover the entrance, with only two holes to let in air and light."
+   },
+   {
+    "kind": "p",
+    "text": "Demane warned his sister, \"Stay in the cave while I am out hunting, and don't cook any meat. Cannibals love the smell of cooking meat.\""
+   },
+   {
+    "kind": "p",
+    "text": "Each evening Demane brought back and animal or bird he had killed."
+   }
+  ],
+  "words": 134
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/en/en-b1-giants-ogres-and-clever-girls.epub",
+  "bytes": 471846,
+  "sha256": "a86fd749a1951184d6da86436fba9846143c148cdd13c7ba8ebe27d55f1ed74b"
+ },
+ "audio": null,
+ "cover": "/assets/library/covers/en-b1-giants-ogres-and-clever-girls.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Copyright status: not in the public domain. The stories belong to their authors and translators and are used under the Creative Commons licences named for each story below.</p>\n<h3>This Biblyx edition</h3>\n<h3>Stories and credits</h3>\n<p class=\"small\"><b>Demane and Demazane</b>. Author: South African Folktale. © African Storybook Initiative 2014. Source: <a href=\"https://www.africanstorybook.org/newviewer/index.php?id=39449\">https://www.africanstorybook.org/newviewer/index.php?id=39449</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>.</p>\n<p class=\"small\"><b>Tselane and the giant</b>. Author: Lorato Trok. © African Storybook Initiative 2014. Source: <a href=\"https://www.africanstorybook.org/newviewer/index.php?id=1890\">https://www.africanstorybook.org/newviewer/index.php?id=1890</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>.</p>\n<p class=\"small\"><b>Nonkungu and the imbulu</b>. Author: Alan Kenyon, Viv Kenyon. © African Storybook Initiative 2014. Source: <a href=\"https://www.africanstorybook.org/newviewer/index.php?id=1877\">https://www.africanstorybook.org/newviewer/index.php?id=1877</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>.</p>\n<p class=\"small\"><b>Katitu Momambo, the clever little girl</b>. Author: Traditional San story. © Manyeka Arts Trust 2014. Source: <a href=\"https://www.africanstorybook.org/newviewer/index.php?id=5860\">https://www.africanstorybook.org/newviewer/index.php?id=5860</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>.</p>\n<p class=\"small\"><b>Dima and Owl</b>. Author: Traditional San story. © Manyeka Arts Trust 2014. Source: <a href=\"https://www.africanstorybook.org/newviewer/index.php?id=5290\">https://www.africanstorybook.org/newviewer/index.php?id=5290</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>.</p>\n<p class=\"small\"><b>The generous fish</b>. Author: Kholeka Mabeta. © African Storybook Initiative 2014. Source: <a href=\"https://www.africanstorybook.org/newviewer/index.php?id=1885\">https://www.africanstorybook.org/newviewer/index.php?id=1885</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>.</p>\n<p class=\"small\"><b>The Tree That Saved the Village of Ombalantu</b>. Author: Karen von Wiese, Beryl Salt, Muhdni Grimwood, Barbara Meyerowitz. Translation: Sheila Drew. © Karen Von Wiese, Beryl Salt, Muhdni Grimwood, Barbara Meyerowitz 1988. Source: <a href=\"https://www.africanstorybook.org/newviewer/index.php?id=2724\">https://www.africanstorybook.org/newviewer/index.php?id=2724</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>.</p>\n<p class=\"small\"><b>King Kayanja and his daughter</b>. Author: Amana Yunus. © African Storybook Initiative 2014. Source: <a href=\"https://www.africanstorybook.org/newviewer/index.php?id=10210\">https://www.africanstorybook.org/newviewer/index.php?id=10210</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>.</p>\n<p class=\"small\"><b>Refiloe and the washed chickens</b>. Author: Marion Drew. © African Storybook Initiative 2014. Source: <a href=\"https://www.africanstorybook.org/newviewer/index.php?id=1024\">https://www.africanstorybook.org/newviewer/index.php?id=1024</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>.</p>\n<p class=\"small\">Changes by Biblyx: the stories were collected into one book and converted to EPUB; the pictures, page numbers and credit pages were left out (the credits are on this page). No illustrations from the source are used; the cover is Biblyx's own. The authors, translators and the African Storybook and Global Storybooks projects do not endorse this edition.</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, such as the cover design. It does not cover the stories, which are used under the licences named above. Biblyx claims no copyright in the CC BY stories; their licences apply to them as stated above.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": true,
+ "description": null,
+ "url": "/library/english/en-b1-giants-ogres-and-clever-girls/"
+}

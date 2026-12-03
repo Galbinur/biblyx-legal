@@ -1,0 +1,164 @@
+{
+ "id": "en-b2-the-picture-of-dorian-gray",
+ "lang": "en",
+ "lang_slug": "english",
+ "level": "B2",
+ "kind": "original",
+ "title": "The Picture of Dorian Gray",
+ "author": "Oscar Wilde",
+ "original": null,
+ "creators": [
+  {
+   "role": "author",
+   "name": "Oscar Wilde",
+   "died": 1900
+  }
+ ],
+ "first_published": 1890,
+ "words": 78865,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Preface",
+   "words": 381
+  },
+  {
+   "n": 2,
+   "title": "I",
+   "words": 4912
+  },
+  {
+   "n": 3,
+   "title": "II",
+   "words": 5601
+  },
+  {
+   "n": 4,
+   "title": "III",
+   "words": 4424
+  },
+  {
+   "n": 5,
+   "title": "IV",
+   "words": 5556
+  },
+  {
+   "n": 6,
+   "title": "V",
+   "words": 4373
+  },
+  {
+   "n": 7,
+   "title": "VI",
+   "words": 2818
+  },
+  {
+   "n": 8,
+   "title": "VII",
+   "words": 4417
+  },
+  {
+   "n": 9,
+   "title": "VIII",
+   "words": 5278
+  },
+  {
+   "n": 10,
+   "title": "IX",
+   "words": 3889
+  },
+  {
+   "n": 11,
+   "title": "X",
+   "words": 3222
+  },
+  {
+   "n": 12,
+   "title": "XI",
+   "words": 7348
+  },
+  {
+   "n": 13,
+   "title": "XII",
+   "words": 2758
+  },
+  {
+   "n": 14,
+   "title": "XIII",
+   "words": 2501
+  },
+  {
+   "n": 15,
+   "title": "XIV",
+   "words": 4528
+  },
+  {
+   "n": 16,
+   "title": "XV",
+   "words": 3136
+  },
+  {
+   "n": 17,
+   "title": "XVI",
+   "words": 3105
+  },
+  {
+   "n": 18,
+   "title": "XVII",
+   "words": 1792
+  },
+  {
+   "n": 19,
+   "title": "XVIII",
+   "words": 3322
+  },
+  {
+   "n": 20,
+   "title": "XIX",
+   "words": 3584
+  },
+  {
+   "n": 21,
+   "title": "XX",
+   "words": 1920
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "Preface",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "The artist is the creator of beautiful things. To reveal art and conceal the artist is art’s aim. The critic is he who can translate into another manner or a new material his impression of beautiful things."
+   },
+   {
+    "kind": "p",
+    "text": "The highest as the lowest form of criticism is a mode of autobiography. Those who find ugly meanings in beautiful things are corrupt without being charming. This is a fault."
+   },
+   {
+    "kind": "p",
+    "text": "Those who find beautiful meanings in beautiful things are the cultivated. For these there is hope. They are the elect to whom beautiful things mean only beauty."
+   },
+   {
+    "kind": "p",
+    "text": "There is no such thing as a moral or an immoral book. Books are well written, or badly written. That is all."
+   },
+   {
+    "kind": "p",
+    "text": "The nineteenth century dislike of realism is the rage of Caliban seeing his own face in a glass."
+   }
+  ],
+  "words": 134
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/en/en-b2-the-picture-of-dorian-gray.epub",
+  "bytes": 605788,
+  "sha256": "7d02327fd2f2d00ad1e9d888c6a27580c97f31c07e31d12f951649eb5aff3707"
+ },
+ "audio": null,
+ "cover": "/assets/library/covers/en-b2-the-picture-of-dorian-gray.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Author: Oscar Wilde (died 1900)</p>\n<p>First published: 1890</p>\n<p>Copyright status: Biblyx chose this work with a selection rule: every author and translator of the original text died before 1926, and the work was first published before 1930. On that basis we believe the original text is in the public domain in the United States and in countries where copyright lasts up to 100 years after the author's death. This is our assessment, not a legal guarantee: copyright rules differ between countries and can change, so if you plan to reuse the text, check the rules where you live.</p>\n<h3>This Biblyx edition</h3>\n<p>Text: based on the Standard Ebooks edition (<a href=\"https://standardebooks.org/ebooks/oscar-wilde/the-picture-of-dorian-gray\">https://standardebooks.org/ebooks/oscar-wilde/the-picture-of-dorian-gray</a>), dedicated to the public domain (CC0).</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, such as the cover design. It does not cover the text of the work, whose status is described above. Biblyx claims no copyright in the public-domain text.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": false,
+ "description": null,
+ "url": "/library/english/en-b2-the-picture-of-dorian-gray/"
+}

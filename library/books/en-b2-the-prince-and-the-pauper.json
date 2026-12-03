@@ -1,0 +1,223 @@
+{
+ "id": "en-b2-the-prince-and-the-pauper",
+ "lang": "en",
+ "lang_slug": "english",
+ "level": "B2",
+ "kind": "original",
+ "title": "The Prince and the Pauper",
+ "author": "Mark Twain",
+ "original": null,
+ "creators": [
+  {
+   "role": "author",
+   "name": "Mark Twain",
+   "died": 1910
+  }
+ ],
+ "first_published": 1881,
+ "words": 66582,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Preface",
+   "words": 116
+  },
+  {
+   "n": 2,
+   "title": "I: The Birth of the Prince and the Pauper",
+   "words": 258
+  },
+  {
+   "n": 3,
+   "title": "II: Tom’s Early Life",
+   "words": 1617
+  },
+  {
+   "n": 4,
+   "title": "III: Tom’s Meeting with the Prince",
+   "words": 2163
+  },
+  {
+   "n": 5,
+   "title": "IV: The Prince’s Troubles Begin",
+   "words": 1221
+  },
+  {
+   "n": 6,
+   "title": "V: Tom as a Patrician",
+   "words": 2350
+  },
+  {
+   "n": 7,
+   "title": "VI: Tom Receives Instructions",
+   "words": 2547
+  },
+  {
+   "n": 8,
+   "title": "VII: Tom’s First Royal Dinner",
+   "words": 1210
+  },
+  {
+   "n": 9,
+   "title": "VIII: The Question of the Seal",
+   "words": 840
+  },
+  {
+   "n": 10,
+   "title": "IX: The River Pageant",
+   "words": 890
+  },
+  {
+   "n": 11,
+   "title": "X: The Prince in the Toils",
+   "words": 2897
+  },
+  {
+   "n": 12,
+   "title": "XI: At Guildhall",
+   "words": 1577
+  },
+  {
+   "n": 13,
+   "title": "XII: The Prince and His Deliverer",
+   "words": 3867
+  },
+  {
+   "n": 14,
+   "title": "XIII: The Disappearance of the Prince",
+   "words": 1405
+  },
+  {
+   "n": 15,
+   "title": "XIV: “Le Roi Est Mort—Vive le Roi”",
+   "words": 3773
+  },
+  {
+   "n": 16,
+   "title": "XV: Tom as King",
+   "words": 3563
+  },
+  {
+   "n": 17,
+   "title": "XVI: The State Dinner",
+   "words": 941
+  },
+  {
+   "n": 18,
+   "title": "XVII: Foo-Foo the First",
+   "words": 3446
+  },
+  {
+   "n": 19,
+   "title": "XVIII: The Prince with the Tramps",
+   "words": 2809
+  },
+  {
+   "n": 20,
+   "title": "XIX: The Prince with the Peasants",
+   "words": 1960
+  },
+  {
+   "n": 21,
+   "title": "XX: The Prince and the Hermit",
+   "words": 2206
+  },
+  {
+   "n": 22,
+   "title": "XXI: Hendon to the Rescue",
+   "words": 1431
+  },
+  {
+   "n": 23,
+   "title": "XXII: A Victim of Treachery",
+   "words": 1953
+  },
+  {
+   "n": 24,
+   "title": "XXIII: The Prince a Prisoner",
+   "words": 1110
+  },
+  {
+   "n": 25,
+   "title": "XXIV: The Escape",
+   "words": 923
+  },
+  {
+   "n": 26,
+   "title": "XXV: Hendon Hall",
+   "words": 2332
+  },
+  {
+   "n": 27,
+   "title": "XXVI: Disowned",
+   "words": 1369
+  },
+  {
+   "n": 28,
+   "title": "XXVII: In Prison",
+   "words": 3334
+  },
+  {
+   "n": 29,
+   "title": "XXVIII: The Sacrifice",
+   "words": 1234
+  },
+  {
+   "n": 30,
+   "title": "XXIX: To London",
+   "words": 712
+  },
+  {
+   "n": 31,
+   "title": "XXX: Tom’s Progress",
+   "words": 855
+  },
+  {
+   "n": 32,
+   "title": "XXXI: The Recognition Procession",
+   "words": 2067
+  },
+  {
+   "n": 33,
+   "title": "XXXII: Coronation Day",
+   "words": 3994
+  },
+  {
+   "n": 34,
+   "title": "XXXIII: Edward as King",
+   "words": 2551
+  },
+  {
+   "n": 35,
+   "title": "Conclusion: Justice and Retribution",
+   "words": 904
+  },
+  {
+   "n": 36,
+   "title": "General Note",
+   "words": 157
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "Preface",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "I will set down a tale as it was told to me by one who had it of his father, which latter had it of his father, this last having in like manner had it of his father—and so on, back and still back, three hundred years and more, the fathers transmitting it to the sons and so preserving it. It may be history, it may be only a legend, a tradition. It may have happened, it may not have happened: but it could have happened. It may be that the wise and the learned believed it in the old days; it may be that only the unlearned and the simple loved it and credited it."
+   }
+  ],
+  "words": 116
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/en/en-b2-the-prince-and-the-pauper.epub",
+  "bytes": 611117,
+  "sha256": "f7c0239d38d62ba3d17c1fd2bc4effd95692246907562cf2abd49a049dd7d06c"
+ },
+ "audio": null,
+ "cover": "/assets/library/covers/en-b2-the-prince-and-the-pauper.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Author: Mark Twain (died 1910)</p>\n<p>First published: 1881</p>\n<p>Copyright status: Biblyx chose this work with a selection rule: every author and translator of the original text died before 1926, and the work was first published before 1930. On that basis we believe the original text is in the public domain in the United States and in countries where copyright lasts up to 100 years after the author's death. This is our assessment, not a legal guarantee: copyright rules differ between countries and can change, so if you plan to reuse the text, check the rules where you live.</p>\n<h3>This Biblyx edition</h3>\n<p>Text: based on the Standard Ebooks edition (<a href=\"https://standardebooks.org/ebooks/mark-twain/the-prince-and-the-pauper\">https://standardebooks.org/ebooks/mark-twain/the-prince-and-the-pauper</a>), dedicated to the public domain (CC0).</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, such as the cover design. It does not cover the text of the work, whose status is described above. Biblyx claims no copyright in the public-domain text.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": false,
+ "description": null,
+ "url": "/library/english/en-b2-the-prince-and-the-pauper/"
+}

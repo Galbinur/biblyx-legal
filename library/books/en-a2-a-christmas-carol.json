@@ -1,0 +1,349 @@
+{
+ "id": "en-a2-a-christmas-carol",
+ "lang": "en",
+ "lang_slug": "english",
+ "level": "A2",
+ "kind": "simplified",
+ "title": "A Christmas Carol",
+ "author": "Charles Dickens",
+ "original": "A Christmas Carol, Charles Dickens (1843)",
+ "creators": [
+  {
+   "role": "author",
+   "name": "Charles Dickens",
+   "died": 1870
+  }
+ ],
+ "first_published": 1843,
+ "words": 12618,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Christmas Eve",
+   "words": 1019
+  },
+  {
+   "n": 2,
+   "title": "Two Gentlemen at the Door",
+   "words": 625
+  },
+  {
+   "n": 3,
+   "title": "The Face in the Knocker",
+   "words": 641
+  },
+  {
+   "n": 4,
+   "title": "Marley's Ghost",
+   "words": 1046
+  },
+  {
+   "n": 5,
+   "title": "The Ghost of Christmas Past",
+   "words": 1018
+  },
+  {
+   "n": 6,
+   "title": "Old Fezziwig's Party",
+   "words": 643
+  },
+  {
+   "n": 7,
+   "title": "Belle",
+   "words": 614
+  },
+  {
+   "n": 8,
+   "title": "The Ghost of Christmas Present",
+   "words": 545
+  },
+  {
+   "n": 9,
+   "title": "The Cratchits' Christmas Dinner",
+   "words": 1427
+  },
+  {
+   "n": 10,
+   "title": "Fred's Party",
+   "words": 821
+  },
+  {
+   "n": 11,
+   "title": "Ignorance and Want",
+   "words": 394
+  },
+  {
+   "n": 12,
+   "title": "The Silent Spirit",
+   "words": 1083
+  },
+  {
+   "n": 13,
+   "title": "Two Homes",
+   "words": 905
+  },
+  {
+   "n": 14,
+   "title": "The Name on the Stone",
+   "words": 468
+  },
+  {
+   "n": 15,
+   "title": "Christmas Morning",
+   "words": 1369
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "Christmas Eve",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "Marley was dead. That is the first thing you must know, and there is no question about it. Old Jacob Marley died seven years before this story begins, and Scrooge himself signed the papers at his funeral. Marley was as dead as a doornail, as the English say."
+   },
+   {
+    "kind": "p",
+    "text": "Scrooge and Marley were business partners for many years. Scrooge was Marley's only friend, and the only person at his funeral. But he was not too sad to work. On the day of the funeral, he made a very good deal and earned some money."
+   },
+   {
+    "kind": "p",
+    "text": "Above the door of their office, the old sign still said “Scrooge and Marley”. Scrooge never painted out his partner's name. Sometimes new people called him Mr Scrooge, and sometimes they called him Mr Marley. He answered to both names. It was all the same to him."
+   },
+   {
+    "kind": "p",
+    "text": "Oh, but he was a hard man, Scrooge! He took and took, and he held on tight, and he never gave anything to anybody. He was as hard and sharp as a stone, and as closed and lonely as an oyster in its shell. The cold inside him made his old face cold too. His nose was thin and pointed, his eyes were red, and his thin lips were blue."
+   },
+   {
+    "kind": "p",
+    "text": "He carried his own cold weather with him everywhere. His office was cold on the hottest days of summer, and it was not one degree warmer at Christmas. Nobody ever stopped him in the street to say, “My dear Scrooge, how are you? When are you coming to see me?” Beggars never asked him for a penny, and children never asked him the time."
+   },
+   {
+    "kind": "p",
+    "text": "Even the dogs of blind men seemed to know him. When they saw him coming, they pulled their owners into doorways, away from him. But what did Scrooge care? He liked it that way."
+   },
+   {
+    "kind": "p",
+    "text": "Once upon a time, on Christmas Eve, of all the good days in the year, old Scrooge sat working in his counting-house. That was the old name for an office where men counted money. It was cold, grey weather, and the fog was thick. The church clocks of the City of London said only three o'clock, but it was already dark. In the windows of the offices next door, candles were burning like red spots in the brown air."
+   },
+   {
+    "kind": "p",
+    "text": "The door of Scrooge's room was open, so he could watch his clerk. The clerk was the man who wrote his letters, and his name was Bob Cratchit. He sat in a small, dark room like a box. Scrooge had a very small fire, but Bob's fire was much smaller. It looked like one single piece of coal."
+   },
+   {
+    "kind": "p",
+    "text": "Bob could not put more coal on it, because Scrooge kept the coal box in his own room. So Bob put on his long white scarf and tried to warm his hands over his candle."
+   },
+   {
+    "kind": "p",
+    "text": "“A merry Christmas, uncle! God save you!” cried a happy voice."
+   },
+   {
+    "kind": "p",
+    "text": "It was Scrooge's nephew, Fred. He came in so quickly that Scrooge did not hear him at the door. His face was red and handsome from his fast walk in the cold, and his eyes were shining."
+   },
+   {
+    "kind": "p",
+    "text": "“Bah!” said Scrooge. “Humbug!”"
+   },
+   {
+    "kind": "p",
+    "text": "Humbug was Scrooge's favourite word. It meant nonsense, or a stupid lie."
+   },
+   {
+    "kind": "p",
+    "text": "“Christmas a humbug, uncle?” said Fred. “You don't mean that, I'm sure.”"
+   },
+   {
+    "kind": "p",
+    "text": "“I do,” said Scrooge. “Merry Christmas! Why should you be merry? You're poor enough.”"
+   },
+   {
+    "kind": "p",
+    "text": "“Well then,” said Fred happily, “why should you be sad? You're rich enough.”"
+   },
+   {
+    "kind": "p",
+    "text": "Scrooge had no better answer ready, so he said “Bah!” again, and then “Humbug!”"
+   },
+   {
+    "kind": "p",
+    "text": "“Don't be cross, uncle,” said Fred."
+   },
+   {
+    "kind": "p",
+    "text": "“What else can I be,” said Scrooge, “when I live in a world full of fools? What is Christmas to you? You have bills to pay and no money to pay them, and you're a year older and not one penny richer. Every fool who walks around saying ‘Merry Christmas’ must go into the pot and boil with his own Christmas pudding! He must!”"
+   },
+   {
+    "kind": "p",
+    "text": "“Uncle!” said Fred."
+   },
+   {
+    "kind": "p",
+    "text": "“Nephew,” said Scrooge coldly, “keep Christmas in your way, and let me keep it in mine.”"
+   },
+   {
+    "kind": "p",
+    "text": "“But you don't keep it,” said Fred. “Christmas never put a piece of gold in my pocket, uncle, but I always think of it as a kind, forgiving, happy time. It's the one time in the year when people open their hearts to each other. They see that poorer people are travelling with them on the same road of life, and are not strangers. So I believe that Christmas has done me good, and it will do me good, and I say, God bless it!”"
+   },
+   {
+    "kind": "p",
+    "text": "In his little room, Bob Cratchit clapped his hands. Then he remembered where he was. He quickly began to poke the fire, and he put out the last little flame for ever."
+   },
+   {
+    "kind": "p",
+    "text": "“One more sound from you,” said Scrooge to Bob, “and you'll keep your Christmas by losing your job!”"
+   },
+   {
+    "kind": "p",
+    "text": "“Don't be angry, uncle,” said Fred. “Come and have dinner with us tomorrow.”"
+   },
+   {
+    "kind": "p",
+    "text": "Scrooge said no, in very rude words."
+   },
+   {
+    "kind": "p",
+    "text": "“But why?” cried Fred. “Why?”"
+   },
+   {
+    "kind": "p",
+    "text": "“Why did you get married?” said Scrooge."
+   },
+   {
+    "kind": "p",
+    "text": "“Because I fell in love.”"
+   },
+   {
+    "kind": "p",
+    "text": "“Because you fell in love!” said Scrooge. It seemed that this was the only thing in the world sillier than a merry Christmas. “Good afternoon!”"
+   },
+   {
+    "kind": "p",
+    "text": "“I want nothing from you. I ask nothing of you. Why can't we be friends?” said Fred."
+   }
+  ],
+  "words": 900
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/en/en-a2-a-christmas-carol.epub",
+  "bytes": 476820,
+  "sha256": "408ee8b013579e47aac8407fda62f099a8a7b2b3f4a18a7b07ab26c8f108a944"
+ },
+ "audio": {
+  "voice": "Alexander",
+  "narration": "AI narration (ElevenLabs)",
+  "duration": 4666.6,
+  "chapters": [
+   {
+    "n": 1,
+    "title": "Christmas Eve",
+    "duration": 382.96,
+    "mp3": "https://library.biblyx.com/audio/en/en-a2-a-christmas-carol/ch001.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a2-a-christmas-carol/ch001.json"
+   },
+   {
+    "n": 2,
+    "title": "Two Gentlemen at the Door",
+    "duration": 232.44,
+    "mp3": "https://library.biblyx.com/audio/en/en-a2-a-christmas-carol/ch002.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a2-a-christmas-carol/ch002.json"
+   },
+   {
+    "n": 3,
+    "title": "The Face in the Knocker",
+    "duration": 238.92,
+    "mp3": "https://library.biblyx.com/audio/en/en-a2-a-christmas-carol/ch003.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a2-a-christmas-carol/ch003.json"
+   },
+   {
+    "n": 4,
+    "title": "Marley's Ghost",
+    "duration": 386.25,
+    "mp3": "https://library.biblyx.com/audio/en/en-a2-a-christmas-carol/ch004.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a2-a-christmas-carol/ch004.json"
+   },
+   {
+    "n": 5,
+    "title": "The Ghost of Christmas Past",
+    "duration": 388.52,
+    "mp3": "https://library.biblyx.com/audio/en/en-a2-a-christmas-carol/ch005.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a2-a-christmas-carol/ch005.json"
+   },
+   {
+    "n": 6,
+    "title": "Old Fezziwig's Party",
+    "duration": 241.14,
+    "mp3": "https://library.biblyx.com/audio/en/en-a2-a-christmas-carol/ch006.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a2-a-christmas-carol/ch006.json"
+   },
+   {
+    "n": 7,
+    "title": "Belle",
+    "duration": 224.86,
+    "mp3": "https://library.biblyx.com/audio/en/en-a2-a-christmas-carol/ch007.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a2-a-christmas-carol/ch007.json"
+   },
+   {
+    "n": 8,
+    "title": "The Ghost of Christmas Present",
+    "duration": 207.41,
+    "mp3": "https://library.biblyx.com/audio/en/en-a2-a-christmas-carol/ch008.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a2-a-christmas-carol/ch008.json"
+   },
+   {
+    "n": 9,
+    "title": "The Cratchits' Christmas Dinner",
+    "duration": 527.36,
+    "mp3": "https://library.biblyx.com/audio/en/en-a2-a-christmas-carol/ch009.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a2-a-christmas-carol/ch009.json"
+   },
+   {
+    "n": 10,
+    "title": "Fred's Party",
+    "duration": 300.8,
+    "mp3": "https://library.biblyx.com/audio/en/en-a2-a-christmas-carol/ch010.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a2-a-christmas-carol/ch010.json"
+   },
+   {
+    "n": 11,
+    "title": "Ignorance and Want",
+    "duration": 150.02,
+    "mp3": "https://library.biblyx.com/audio/en/en-a2-a-christmas-carol/ch011.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a2-a-christmas-carol/ch011.json"
+   },
+   {
+    "n": 12,
+    "title": "The Silent Spirit",
+    "duration": 394.97,
+    "mp3": "https://library.biblyx.com/audio/en/en-a2-a-christmas-carol/ch012.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a2-a-christmas-carol/ch012.json"
+   },
+   {
+    "n": 13,
+    "title": "Two Homes",
+    "duration": 328.62,
+    "mp3": "https://library.biblyx.com/audio/en/en-a2-a-christmas-carol/ch013.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a2-a-christmas-carol/ch013.json"
+   },
+   {
+    "n": 14,
+    "title": "The Name on the Stone",
+    "duration": 163.32,
+    "mp3": "https://library.biblyx.com/audio/en/en-a2-a-christmas-carol/ch014.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a2-a-christmas-carol/ch014.json"
+   },
+   {
+    "n": 15,
+    "title": "Christmas Morning",
+    "duration": 498.96,
+    "mp3": "https://library.biblyx.com/audio/en/en-a2-a-christmas-carol/ch015.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a2-a-christmas-carol/ch015.json"
+   }
+  ]
+ },
+ "cover": "/assets/library/covers/en-a2-a-christmas-carol.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Title: A Christmas Carol, Charles Dickens (1843)</p>\n<p>Author: Charles Dickens (died 1870)</p>\n<p>First published: 1843</p>\n<p>Copyright status: Biblyx chose this work with a selection rule: every author and translator of the original text died before 1926, and the work was first published before 1930. On that basis we believe the original text is in the public domain in the United States and in countries where copyright lasts up to 100 years after the author's death. This is our assessment, not a legal guarantee: copyright rules differ between countries and can change, so if you plan to reuse the text, check the rules where you live.</p>\n<h3>This Biblyx edition</h3>\n<p>This book is an adaptation. The easy-language retelling is a new text written by Biblyx for language learners, based on the original work named above. It is not the author's original text and does not reproduce it.</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, namely the easy-language text and the cover design. It does not cover the original work, whose status is described above. Biblyx claims no copyright in the original work.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": false,
+ "description": null,
+ "url": "/library/english/en-a2-a-christmas-carol/"
+}

@@ -1,0 +1,52 @@
+{
+ "id": "pl-b2-latarnik",
+ "lang": "pl",
+ "lang_slug": "polish",
+ "level": "B2",
+ "kind": "original",
+ "title": "Latarnik",
+ "author": "Henryk Sienkiewicz",
+ "original": null,
+ "creators": [
+  {
+   "role": "author",
+   "name": "Henryk Sienkiewicz",
+   "died": 1916
+  }
+ ],
+ "first_published": null,
+ "words": 4714,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Latarnik",
+   "words": 4714
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "Latarnik",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "Indeks stron"
+   },
+   {
+    "kind": "p",
+    "text": "Artykuł w Wikipedii"
+   }
+  ],
+  "words": 5
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/pl/pl-b2-latarnik.epub",
+  "bytes": 394597,
+  "sha256": "1e3a5196dc2be0045e8ed316cdac9f861c2d464c441c3af1408a873f4cd9ba48"
+ },
+ "audio": null,
+ "cover": "/assets/library/covers/pl-b2-latarnik.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Author: Henryk Sienkiewicz (died 1916)</p>\n<p>Copyright status: Biblyx chose this work with a selection rule: every author and translator of the original text died before 1926, and the work was first published before 1930. On that basis we believe the original text is in the public domain in the United States and in countries where copyright lasts up to 100 years after the author's death. This is our assessment, not a legal guarantee: copyright rules differ between countries and can change, so if you plan to reuse the text, check the rules where you live.</p>\n<h3>This Biblyx edition</h3>\n<p>Text: <a href=\"https://pl.wikisource.org/wiki/Latarnik\">https://pl.wikisource.org/wiki/Latarnik</a>. Editors' notes, page numbers and headers removed.</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, such as the cover design. It does not cover the text of the work, whose status is described above. Biblyx claims no copyright in the public-domain text.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": false,
+ "description": null,
+ "url": "/library/polish/pl-b2-latarnik/"
+}

@@ -1,0 +1,57 @@
+{
+ "id": "pt-b1-contos-curtos-o-tesouro-conto-de-escola",
+ "lang": "pt",
+ "lang_slug": "portuguese",
+ "level": "B1",
+ "kind": "original",
+ "title": "Contos curtos",
+ "author": "Eça de Queirós",
+ "original": null,
+ "creators": [
+  {
+   "role": "author",
+   "name": "Eça de Queirós",
+   "died": 1900
+  }
+ ],
+ "first_published": null,
+ "words": 5187,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "O Tesouro",
+   "words": 2326
+  },
+  {
+   "n": 2,
+   "title": "Conto de Escola",
+   "words": 2861
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "O Tesouro",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "Os três irmãos de Medranhos, Rui, Guanes e Rostabal, eram então, em todo o Reino das Astúrias, os fidalgos mais famintos e os mais remendados."
+   },
+   {
+    "kind": "p",
+    "text": "Nos Paços de Medranhos, a que o vento da serra levara vidraça e telha, passavam eles as tardes desse Inverno, engelhados nos seus pelotes de camelão, batendo as solas rotas sobre as lajes da cozinha, diante da vasta lareira negra, onde desde há muito não estalava lume, nem fervia a panela de ferro. Ao escurecer devoravam uma côdea de pão negro, esfregada com alho. Depois, sem candeia, através do pátio, fendendo a neve, iam dormir à estrebaria, para aproveitar o calor das três éguas lazarentas que, esfaimadas como eles, roíam as traves da manjedoura. E a miséria tornara estes senhores mais bravios que lobos."
+   }
+  ],
+  "words": 129
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/pt/pt-b1-contos-curtos-o-tesouro-conto-de-escola.epub",
+  "bytes": 449710,
+  "sha256": "ab64bbf12a2170d316e63170aa08e298017bcef788ee08c27a3237ec1b8c2e2b"
+ },
+ "audio": null,
+ "cover": "/assets/library/covers/pt-b1-contos-curtos-o-tesouro-conto-de-escola.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Author: Eça de Queirós (died 1900)</p>\n<p>Copyright status: Biblyx chose this work with a selection rule: every author and translator of the original text died before 1926, and the work was first published before 1930. On that basis we believe the original text is in the public domain in the United States and in countries where copyright lasts up to 100 years after the author's death. This is our assessment, not a legal guarantee: copyright rules differ between countries and can change, so if you plan to reuse the text, check the rules where you live.</p>\n<h3>This Biblyx edition</h3>\n<p>Text: <a href=\"https://pt.wikisource.org/wiki/O_Tesouro\">https://pt.wikisource.org/wiki/O_Tesouro</a>; <a href=\"https://pt.wikisource.org/wiki/Conto_de_Escola\">https://pt.wikisource.org/wiki/Conto_de_Escola</a>. Editors' notes, page numbers and headers removed.</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, such as the cover design. It does not cover the text of the work, whose status is described above. Biblyx claims no copyright in the public-domain text.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": false,
+ "description": null,
+ "url": "/library/portuguese/pt-b1-contos-curtos-o-tesouro-conto-de-escola/"
+}

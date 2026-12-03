@@ -1,0 +1,92 @@
+{
+ "id": "es-b1-raton-perez",
+ "lang": "es",
+ "lang_slug": "spanish",
+ "level": "B1",
+ "kind": "original",
+ "title": "Ratón Pérez",
+ "author": "Luis Coloma",
+ "original": null,
+ "creators": [
+  {
+   "role": "author",
+   "name": "Luis Coloma",
+   "died": 1915
+  }
+ ],
+ "first_published": null,
+ "words": 3978,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Ratón Pérez",
+   "words": 3978
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "Ratón Pérez",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "de la Real Academia Española."
+   },
+   {
+    "kind": "p",
+    "text": "Dibujos de M. Pedrero."
+   },
+   {
+    "kind": "p",
+    "text": "MADRID"
+   },
+   {
+    "kind": "p",
+    "text": "Administración de RAZÓN Y FE"
+   },
+   {
+    "kind": "p",
+    "text": "Plaza de Santo Domingo, 14, bajo."
+   },
+   {
+    "kind": "p",
+    "text": "RATÓN PÉREZ"
+   },
+   {
+    "kind": "p",
+    "text": "A SU ALTEZA REAL EL SERENISIMO SEÑOR PRÍNCIPE DE ASTURIAS, DON ALFONSO DE BORBÓN Y BATTENBERG."
+   },
+   {
+    "kind": "p",
+    "text": "Señor:"
+   },
+   {
+    "kind": "p",
+    "text": "Hace cerca de veinte años que escribí estas páginas para S. M. el Rey D. Alfonso XIII, vuestro augusto padre. Permitidme, Señor, que, al reimprimirlas hoy, las dedique á V. A., deseoso de que arraigue en vuestra alma, tan honda y fructuosamente como arraigó en vuestro padre, la sencilla y sublime idea de la verdadera fraternidad humana."
+   },
+   {
+    "kind": "p",
+    "text": "Que Dios bendiga á V. A. como de todo corazón lo pide diariamente, su affmo. en Cristo,"
+   },
+   {
+    "kind": "p",
+    "text": "Luis Coloma, S. J."
+   },
+   {
+    "kind": "p",
+    "text": "Sembrad en los niños la idea, aunque no la entiendan: los años se encargarán de descifrarla en su entendimiento y hacerla florecer en su corazón."
+   }
+  ],
+  "words": 143
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/es/es-b1-raton-perez.epub",
+  "bytes": 402960,
+  "sha256": "475f375bd5b5e35ffd29c19c1b24332c3d64b9fd59771d9aa3fa4bf90ba3fed4"
+ },
+ "audio": null,
+ "cover": "/assets/library/covers/es-b1-raton-perez.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Author: Luis Coloma (died 1915)</p>\n<p>Copyright status: Biblyx chose this work with a selection rule: every author and translator of the original text died before 1926, and the work was first published before 1930. On that basis we believe the original text is in the public domain in the United States and in countries where copyright lasts up to 100 years after the author's death. This is our assessment, not a legal guarantee: copyright rules differ between countries and can change, so if you plan to reuse the text, check the rules where you live.</p>\n<h3>This Biblyx edition</h3>\n<p>Text: <a href=\"https://es.wikisource.org/wiki/Rat%C3%B3n_P%C3%A9rez\">https://es.wikisource.org/wiki/Ratón_Pérez</a>. Editors' notes, page numbers and headers removed.</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, such as the cover design. It does not cover the text of the work, whose status is described above. Biblyx claims no copyright in the public-domain text.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": false,
+ "description": null,
+ "url": "/library/spanish/es-b1-raton-perez/"
+}

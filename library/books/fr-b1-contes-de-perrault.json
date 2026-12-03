@@ -1,0 +1,96 @@
+{
+ "id": "fr-b1-contes-de-perrault",
+ "lang": "fr",
+ "lang_slug": "french",
+ "level": "B1",
+ "kind": "original",
+ "title": "Contes de Perrault",
+ "author": "Charles Perrault",
+ "original": null,
+ "creators": [
+  {
+   "role": "author",
+   "name": "Charles Perrault",
+   "died": 1703
+  }
+ ],
+ "first_published": 1697,
+ "words": 19279,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "La Barbe-Bleue",
+   "words": 1778
+  },
+  {
+   "n": 2,
+   "title": "Le maître Chat ou le Chat Botté",
+   "words": 1577
+  },
+  {
+   "n": 3,
+   "title": "La Belle au Bois dormant",
+   "words": 3099
+  },
+  {
+   "n": 4,
+   "title": "Les Fées",
+   "words": 860
+  },
+  {
+   "n": 5,
+   "title": "Cendrillon ou la petite Pantoufle de verre",
+   "words": 2183
+  },
+  {
+   "n": 6,
+   "title": "Riquet à la Houppe",
+   "words": 2326
+  },
+  {
+   "n": 7,
+   "title": "Le Petit Poucet",
+   "words": 3541
+  },
+  {
+   "n": 8,
+   "title": "Peau d’Âne",
+   "words": 2966
+  },
+  {
+   "n": 9,
+   "title": "Les souhaits ridicules",
+   "words": 949
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "La Barbe-Bleue",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "CONTE."
+   },
+   {
+    "kind": "p",
+    "text": "Il était une fois un homme qui avait de belles maisons à la ville et à la campagne, de la vaisselle d’or et d’argent, des meubles en broderies, et des carrosses tout dorés. Mais, par malheur, cet homme avait la barbe bleue : cela le rendait si laid et si terrible, qu’il n’était personne qui ne s’enfuît de devant lui."
+   },
+   {
+    "kind": "p",
+    "text": "Une de ses voisines, dame de qualité, avait deux filles. Il lui en demanda une en mariage. Elles n’en voulaient point toutes deux, ne pouvant se résoudre à prendre un homme qui eût la barbe bleue. Ce qui les dégoûtait encore, c’est qu’il avait déjà épousé plusieurs femmes, et qu’on ne savait ce que ces femmes étaient devenues."
+   }
+  ],
+  "words": 119
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/fr/fr-b1-contes-de-perrault.epub",
+  "bytes": 450374,
+  "sha256": "1a795a4d2ef0e61be72d09125d3a0ea35f2063a36d94d162be50416ea89522d9"
+ },
+ "audio": null,
+ "cover": "/assets/library/covers/fr-b1-contes-de-perrault.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Author: Charles Perrault (died 1703)</p>\n<p>First published: 1697</p>\n<p>Copyright status: Biblyx chose this work with a selection rule: every author and translator of the original text died before 1926, and the work was first published before 1930. On that basis we believe the original text is in the public domain in the United States and in countries where copyright lasts up to 100 years after the author's death. This is our assessment, not a legal guarantee: copyright rules differ between countries and can change, so if you plan to reuse the text, check the rules where you live.</p>\n<h3>This Biblyx edition</h3>\n<p>Text: <a href=\"https://fr.wikisource.org/wiki/Contes_de_Perrault_%28%C3%A9d._1902%29\">https://fr.wikisource.org/wiki/Contes_de_Perrault_(éd._1902)</a>; <a href=\"https://fr.wikisource.org/wiki/Contes_de_Perrault_%28%C3%A9d._1902%29/La_Barbe-Bleue\">https://fr.wikisource.org/wiki/Contes_de_Perrault_(éd._1902)/La_Barbe-Bleue</a>; <a href=\"https://fr.wikisource.org/wiki/Contes_de_Perrault_%28%C3%A9d._1902%29/Le_ma%C3%AEtre_Chat_ou_le_Chat_bott%C3%A9\">https://fr.wikisource.org/wiki/Contes_de_Perrault_(éd._1902)/Le_maître_Chat_ou_le_Chat_botté</a>; <a href=\"https://fr.wikisource.org/wiki/Contes_de_Perrault_%28%C3%A9d._1902%29/La_Belle_au_Bois_dormant\">https://fr.wikisource.org/wiki/Contes_de_Perrault_(éd._1902)/La_Belle_au_Bois_dormant</a>; <a href=\"https://fr.wikisource.org/wiki/Contes_de_Perrault_%28%C3%A9d._1902%29/Les_F%C3%A9es\">https://fr.wikisource.org/wiki/Contes_de_Perrault_(éd._1902)/Les_Fées</a>; <a href=\"https://fr.wikisource.org/wiki/Contes_de_Perrault_%28%C3%A9d._1902%29/Cendrillon_ou_la_petite_Pantoufle_de_verre\">https://fr.wikisource.org/wiki/Contes_de_Perrault_(éd._1902)/Cendrillon_ou_la_petite_Pantoufle_de_verre</a>; <a href=\"https://fr.wikisource.org/wiki/Contes_de_Perrault_%28%C3%A9d._1902%29/Riquet_%C3%A0_la_Houppe\">https://fr.wikisource.org/wiki/Contes_de_Perrault_(éd._1902)/Riquet_à_la_Houppe</a>; <a href=\"https://fr.wikisource.org/wiki/Contes_de_Perrault_%28%C3%A9d._1902%29/Le_Petit_Poucet\">https://fr.wikisource.org/wiki/Contes_de_Perrault_(éd._1902)/Le_Petit_Poucet</a>. Editors' notes, page numbers and headers removed.</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, such as the cover design. It does not cover the text of the work, whose status is described above. Biblyx claims no copyright in the public-domain text.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": false,
+ "description": null,
+ "url": "/library/french/fr-b1-contes-de-perrault/"
+}

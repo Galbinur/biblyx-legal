@@ -1,0 +1,301 @@
+{
+ "id": "ru-b1-n101",
+ "lang": "ru",
+ "lang_slug": "russian",
+ "level": "B1",
+ "kind": "original",
+ "title": "Третья русская книга для чтения",
+ "author": "Л. Н. Толстой",
+ "original": null,
+ "creators": [
+  {
+   "role": "creators",
+   "name": "Лев Николаевич Толстой",
+   "died": null
+  }
+ ],
+ "first_published": 1875,
+ "words": 17972,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Царь и сокол",
+   "words": 208
+  },
+  {
+   "n": 2,
+   "title": "Лисица",
+   "words": 62
+  },
+  {
+   "n": 3,
+   "title": "Строгое наказание",
+   "words": 145
+  },
+  {
+   "n": 4,
+   "title": "Дикий и ручной осел",
+   "words": 54
+  },
+  {
+   "n": 5,
+   "title": "Заяц и гончая собака",
+   "words": 89
+  },
+  {
+   "n": 6,
+   "title": "Олень",
+   "words": 87
+  },
+  {
+   "n": 7,
+   "title": "Зайцы",
+   "words": 194
+  },
+  {
+   "n": 8,
+   "title": "Собака и волк",
+   "words": 87
+  },
+  {
+   "n": 9,
+   "title": "Царские братья",
+   "words": 106
+  },
+  {
+   "n": 10,
+   "title": "Слепой и молоко",
+   "words": 101
+  },
+  {
+   "n": 11,
+   "title": "Русак",
+   "words": 373
+  },
+  {
+   "n": 12,
+   "title": "Волк и лук",
+   "words": 154
+  },
+  {
+   "n": 13,
+   "title": "Как мужик гусей делил",
+   "words": 259
+  },
+  {
+   "n": 14,
+   "title": "Комар и лев",
+   "words": 105
+  },
+  {
+   "n": 15,
+   "title": "Яблони",
+   "words": 333
+  },
+  {
+   "n": 16,
+   "title": "Лошадь и хозяева",
+   "words": 97
+  },
+  {
+   "n": 17,
+   "title": "Клопы",
+   "words": 227
+  },
+  {
+   "n": 18,
+   "title": "Старик и смерть",
+   "words": 38
+  },
+  {
+   "n": 19,
+   "title": "Как гуси рим спасли",
+   "words": 238
+  },
+  {
+   "n": 20,
+   "title": "Отчего в морозы трещат деревья?",
+   "words": 187
+  },
+  {
+   "n": 21,
+   "title": "Сырость",
+   "words": 133
+  },
+  {
+   "n": 22,
+   "title": "Сырость",
+   "words": 207
+  },
+  {
+   "n": 23,
+   "title": "Разная связь частиц",
+   "words": 187
+  },
+  {
+   "n": 24,
+   "title": "Праведный судья",
+   "words": 883
+  },
+  {
+   "n": 25,
+   "title": "Олень и виноградник",
+   "words": 52
+  },
+  {
+   "n": 26,
+   "title": "Царский сын и его товарищи",
+   "words": 942
+  },
+  {
+   "n": 27,
+   "title": "Галчонок",
+   "words": 187
+  },
+  {
+   "n": 28,
+   "title": "Как я выучился ездить верхом",
+   "words": 645
+  },
+  {
+   "n": 29,
+   "title": "Топор и пила",
+   "words": 135
+  },
+  {
+   "n": 30,
+   "title": "Солдаткино житье",
+   "words": 1608
+  },
+  {
+   "n": 31,
+   "title": "Кот и мыши",
+   "words": 77
+  },
+  {
+   "n": 32,
+   "title": "Лед, вода и пар",
+   "words": 695
+  },
+  {
+   "n": 33,
+   "title": "Перепелка и перепелята",
+   "words": 81
+  },
+  {
+   "n": 34,
+   "title": "Булька",
+   "words": 303
+  },
+  {
+   "n": 35,
+   "title": "Булька и кабан",
+   "words": 657
+  },
+  {
+   "n": 36,
+   "title": "Фазаны",
+   "words": 416
+  },
+  {
+   "n": 37,
+   "title": "Мильтон и булька",
+   "words": 281
+  },
+  {
+   "n": 38,
+   "title": "Черепаха",
+   "words": 396
+  },
+  {
+   "n": 39,
+   "title": "Булька и волк",
+   "words": 567
+  },
+  {
+   "n": 40,
+   "title": "Что случилось с булькой в пятигорске",
+   "words": 614
+  },
+  {
+   "n": 41,
+   "title": "Конец бульки и мильтона",
+   "words": 339
+  },
+  {
+   "n": 42,
+   "title": "Птицы и сети",
+   "words": 85
+  },
+  {
+   "n": 43,
+   "title": "Чутье",
+   "words": 484
+  },
+  {
+   "n": 44,
+   "title": "Собаки и повар",
+   "words": 73
+  },
+  {
+   "n": 45,
+   "title": "Основание рима",
+   "words": 488
+  },
+  {
+   "n": 46,
+   "title": "Бог правду видит, да не скоро скажет",
+   "words": 2301
+  },
+  {
+   "n": 47,
+   "title": "Кристаллы",
+   "words": 601
+  },
+  {
+   "n": 48,
+   "title": "Волк и коза",
+   "words": 56
+  },
+  {
+   "n": 49,
+   "title": "Поликрат самосский",
+   "words": 568
+  },
+  {
+   "n": 50,
+   "title": "Вольга-богатырь",
+   "words": 767
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "Царь и сокол",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "(Басня)"
+   },
+   {
+    "kind": "p",
+    "text": "Один царь на охоте пустил за зайцем любимого сокола и поскакал."
+   },
+   {
+    "kind": "p",
+    "text": "Сокол поймал зайца. Царь отнял зайца и стал искать воды, где бы напиться. В бугре царь нашел воду. Только она по капле капала. Вот царь достал чашу с седла и подставил под воду. Вода текла по капле, и когда чаша набралась полная, царь поднял ее ко рту и хотел пить. Вдруг сокол встрепенулся на руке у царя, забил крыльями и выплеснул воду. Царь опять подставил чашу. Он долго ждал, пока она наберется вровень с краями, и опять, когда он стал подносить ее ко рту, сокол затрепыхался и разлил воду."
+   }
+  ],
+  "words": 101
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/ru/ru-b1-n101.epub",
+  "bytes": 477532,
+  "sha256": "989bcc07461f8260760f0a37f86d64ec72a1ff4de018ab41a86fa9728ed9f85c"
+ },
+ "audio": null,
+ "cover": "/assets/library/covers/ru-b1-n101.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>First published: 1875</p>\n<p>Copyright status: Biblyx chose this work with a selection rule: every author and translator of the original text died before 1926, and the work was first published before 1930. On that basis we believe the original text is in the public domain in the United States and in countries where copyright lasts up to 100 years after the author's death. This is our assessment, not a legal guarantee: copyright rules differ between countries and can change, so if you plan to reuse the text, check the rules where you live.</p>\n<h3>This Biblyx edition</h3>\n<p>Text: <a href=\"https://ru.wikisource.org/wiki/%D0%A2%D1%80%D0%B5%D1%82%D1%8C%D1%8F_%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B3%D0%B0_%D0%B4%D0%BB%D1%8F_%D1%87%D1%82%D0%B5%D0%BD%D0%B8%D1%8F_%28%D0%A2%D0%BE%D0%BB%D1%81%D1%82%D0%BE%D0%B9%29\">https://ru.wikisource.org/wiki/Третья_русская_книга_для_чтения_(Толстой)</a>; <a href=\"https://ru.wikisource.org/wiki/%D0%A2%D1%80%D0%B5%D1%82%D1%8C%D1%8F_%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B3%D0%B0_%D0%B4%D0%BB%D1%8F_%D1%87%D1%82%D0%B5%D0%BD%D0%B8%D1%8F_%28%D0%A2%D0%BE%D0%BB%D1%81%D1%82%D0%BE%D0%B9%29\">https://ru.wikisource.org/wiki/Третья_русская_книга_для_чтения_(Толстой)</a>; <a href=\"https://ru.wikisource.org/wiki/%D0%A2%D1%80%D0%B5%D1%82%D1%8C%D1%8F_%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B3%D0%B0_%D0%B4%D0%BB%D1%8F_%D1%87%D1%82%D0%B5%D0%BD%D0%B8%D1%8F_%28%D0%A2%D0%BE%D0%BB%D1%81%D1%82%D0%BE%D0%B9%29\">https://ru.wikisource.org/wiki/Третья_русская_книга_для_чтения_(Толстой)</a>; <a href=\"https://ru.wikisource.org/wiki/%D0%A2%D1%80%D0%B5%D1%82%D1%8C%D1%8F_%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B3%D0%B0_%D0%B4%D0%BB%D1%8F_%D1%87%D1%82%D0%B5%D0%BD%D0%B8%D1%8F_%28%D0%A2%D0%BE%D0%BB%D1%81%D1%82%D0%BE%D0%B9%29\">https://ru.wikisource.org/wiki/Третья_русская_книга_для_чтения_(Толстой)</a>; <a href=\"https://ru.wikisource.org/wiki/%D0%A2%D1%80%D0%B5%D1%82%D1%8C%D1%8F_%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B3%D0%B0_%D0%B4%D0%BB%D1%8F_%D1%87%D1%82%D0%B5%D0%BD%D0%B8%D1%8F_%28%D0%A2%D0%BE%D0%BB%D1%81%D1%82%D0%BE%D0%B9%29\">https://ru.wikisource.org/wiki/Третья_русская_книга_для_чтения_(Толстой)</a>; <a href=\"https://ru.wikisource.org/wiki/%D0%A2%D1%80%D0%B5%D1%82%D1%8C%D1%8F_%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B3%D0%B0_%D0%B4%D0%BB%D1%8F_%D1%87%D1%82%D0%B5%D0%BD%D0%B8%D1%8F_%28%D0%A2%D0%BE%D0%BB%D1%81%D1%82%D0%BE%D0%B9%29\">https://ru.wikisource.org/wiki/Третья_русская_книга_для_чтения_(Толстой)</a>; <a href=\"https://ru.wikisource.org/wiki/%D0%A2%D1%80%D0%B5%D1%82%D1%8C%D1%8F_%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B3%D0%B0_%D0%B4%D0%BB%D1%8F_%D1%87%D1%82%D0%B5%D0%BD%D0%B8%D1%8F_%28%D0%A2%D0%BE%D0%BB%D1%81%D1%82%D0%BE%D0%B9%29\">https://ru.wikisource.org/wiki/Третья_русская_книга_для_чтения_(Толстой)</a>; <a href=\"https://ru.wikisource.org/wiki/%D0%A2%D1%80%D0%B5%D1%82%D1%8C%D1%8F_%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B3%D0%B0_%D0%B4%D0%BB%D1%8F_%D1%87%D1%82%D0%B5%D0%BD%D0%B8%D1%8F_%28%D0%A2%D0%BE%D0%BB%D1%81%D1%82%D0%BE%D0%B9%29\">https://ru.wikisource.org/wiki/Третья_русская_книга_для_чтения_(Толстой)</a>. Editors' notes, page numbers and headers removed.</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, such as the cover design. It does not cover the text of the work, whose status is described above. Biblyx claims no copyright in the public-domain text.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": false,
+ "description": null,
+ "url": "/library/russian/ru-b1-n101/"
+}

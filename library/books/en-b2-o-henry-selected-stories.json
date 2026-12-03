@@ -1,0 +1,118 @@
+{
+ "id": "en-b2-o-henry-selected-stories",
+ "lang": "en",
+ "lang_slug": "english",
+ "level": "B2",
+ "kind": "original",
+ "title": "O. Henry",
+ "author": "O. Henry",
+ "original": null,
+ "creators": [
+  {
+   "role": "author",
+   "name": "O. Henry",
+   "died": 1910
+  }
+ ],
+ "first_published": 1904,
+ "words": 32443,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Hearts and Hands",
+   "words": 865
+  },
+  {
+   "n": 2,
+   "title": "A Retrieved Reformation",
+   "words": 2800
+  },
+  {
+   "n": 3,
+   "title": "After Twenty Years",
+   "words": 1261
+  },
+  {
+   "n": 4,
+   "title": "Witches’ Loaves",
+   "words": 1249
+  },
+  {
+   "n": 5,
+   "title": "The Romance of a Busy Broker",
+   "words": 1368
+  },
+  {
+   "n": 6,
+   "title": "One Thousand Dollars",
+   "words": 2143
+  },
+  {
+   "n": 7,
+   "title": "The Furnished Room",
+   "words": 2452
+  },
+  {
+   "n": 8,
+   "title": "The Cop and the Anthem",
+   "words": 2264
+  },
+  {
+   "n": 9,
+   "title": "The Green Door",
+   "words": 2735
+  },
+  {
+   "n": 10,
+   "title": "A Service of Love",
+   "words": 2079
+  },
+  {
+   "n": 11,
+   "title": "Mammon and the Archer",
+   "words": 2294
+  },
+  {
+   "n": 12,
+   "title": "Springtime à la Carte",
+   "words": 2175
+  },
+  {
+   "n": 13,
+   "title": "The Skylight Room",
+   "words": 2265
+  },
+  {
+   "n": 14,
+   "title": "The Last Leaf",
+   "words": 2342
+  },
+  {
+   "n": 15,
+   "title": "The Ransom of Red Chief",
+   "words": 4151
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "Hearts and Hands",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "At Denver there was an influx of passengers into the coaches on the eastbound B. & M. express. In one coach there sat a very pretty young woman dressed in elegant taste and surrounded by all the luxurious comforts of an experienced traveler. Among the newcomers were two young men, one of handsome presence with a bold, frank countenance and manner; the other a ruffled, glum-faced person, heavily built and roughly dressed. The two were handcuffed together."
+   }
+  ],
+  "words": 77
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/en/en-b2-o-henry-selected-stories.epub",
+  "bytes": 534110,
+  "sha256": "20e120a585254f66b0ea154d2ded8521f3c2b34fddfaf25d64cf0e04ddd1d30a"
+ },
+ "audio": null,
+ "cover": "/assets/library/covers/en-b2-o-henry-selected-stories.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Author: O. Henry (died 1910)</p>\n<p>First published: 1904</p>\n<p>Copyright status: Biblyx chose this work with a selection rule: every author and translator of the original text died before 1926, and the work was first published before 1930. On that basis we believe the original text is in the public domain in the United States and in countries where copyright lasts up to 100 years after the author's death. This is our assessment, not a legal guarantee: copyright rules differ between countries and can change, so if you plan to reuse the text, check the rules where you live.</p>\n<h3>This Biblyx edition</h3>\n<p>Text: based on the Standard Ebooks edition (<a href=\"https://standardebooks.org/ebooks/o-henry/short-fiction\">https://standardebooks.org/ebooks/o-henry/short-fiction</a>), dedicated to the public domain (CC0).</p>\n<p class=\"small\">The Gift of the Magi is left out (app starter story).</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, such as the cover design. It does not cover the text of the work, whose status is described above. Biblyx claims no copyright in the public-domain text.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": false,
+ "description": null,
+ "url": "/library/english/en-b2-o-henry-selected-stories/"
+}

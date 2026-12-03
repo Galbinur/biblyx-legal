@@ -1,0 +1,88 @@
+{
+ "id": "en-a2-anansi-the-spider-stories-from-ghana",
+ "lang": "en",
+ "lang_slug": "english",
+ "level": "A2",
+ "kind": "original",
+ "title": "Anansi the Spider",
+ "author": "African Storybook",
+ "original": null,
+ "creators": [
+  {
+   "role": "creators",
+   "name": "Ghanaian folktales retold for ASP; ill. Wiehan de Jager",
+   "died": null
+  }
+ ],
+ "first_published": null,
+ "words": 2699,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Anansi and Turtle",
+   "words": 569
+  },
+  {
+   "n": 2,
+   "title": "How Stories Came to People",
+   "words": 630
+  },
+  {
+   "n": 3,
+   "title": "Anansi, the Crows, and the Crocodiles",
+   "words": 708
+  },
+  {
+   "n": 4,
+   "title": "Anansi and Vulture",
+   "words": 507
+  },
+  {
+   "n": 5,
+   "title": "Anansi and wisdom",
+   "words": 285
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "Anansi and Turtle",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "One day, Anansi the spider picked up some yams in his garden. They were very beautiful and very good yams."
+   },
+   {
+    "kind": "p",
+    "text": "He cooked them carefully on the fire. Then he sat down to eat them."
+   },
+   {
+    "kind": "p",
+    "text": "As Anansi was about to eat the first bite, he heard someone knock on the door. \"Oh no !\" Anansi thought. \"Who could it be?\" But he opened the door."
+   },
+   {
+    "kind": "p",
+    "text": "It was Turtle who looked very tired. \"Anansi, please let me in. I've walked so far today and I'm so tired and hungry,\" Turtle said."
+   },
+   {
+    "kind": "p",
+    "text": "So what could Anansi do except let him in?"
+   },
+   {
+    "kind": "p",
+    "text": "Anansi was too selfish to share his beautiful and good yams with anyone. So he came up with a nasty plan."
+   }
+  ],
+  "words": 119
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/en/en-a2-anansi-the-spider-stories-from-ghana.epub",
+  "bytes": 404808,
+  "sha256": "10d52ac16e0439bec700cbbcaf074c21a1ece5925ad8e3de47fa449dcfb224d0"
+ },
+ "audio": null,
+ "cover": "/assets/library/covers/en-a2-anansi-the-spider-stories-from-ghana.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Copyright status: not in the public domain. The stories belong to their authors and translators and are used under the Creative Commons licences named for each story below.</p>\n<h3>This Biblyx edition</h3>\n<h3>Stories and credits</h3>\n<p class=\"small\"><b>Anansi and Turtle</b>. Author: Ghanaian folktale. Translation: African Storybook. © African Storybook Initiative 2014. Source: <a href=\"https://www.africanstorybook.org/newviewer/index.php?id=40170\">https://www.africanstorybook.org/newviewer/index.php?id=40170</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>.</p>\n<p class=\"small\"><b>How Stories Came to People</b>. Author: Ghanaian folktale. © African Storybook Initiative 2014. Source: <a href=\"https://www.africanstorybook.org/newviewer/index.php?id=1943\">https://www.africanstorybook.org/newviewer/index.php?id=1943</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>.</p>\n<p class=\"small\"><b>Anansi, the Crows, and the Crocodiles</b>. Author: Ghanaian folktale. © African Storybook Initiative 2014. Source: <a href=\"https://www.africanstorybook.org/newviewer/index.php?id=1946\">https://www.africanstorybook.org/newviewer/index.php?id=1946</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>.</p>\n<p class=\"small\"><b>Anansi and Vulture</b>. Author: Ghanaian folktale. © African Storybook Initiative 2014. Source: <a href=\"https://www.africanstorybook.org/newviewer/index.php?id=996\">https://www.africanstorybook.org/newviewer/index.php?id=996</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>.</p>\n<p class=\"small\"><b>Anansi and wisdom</b>. Author: Ghanaian folktale. © African Storybook Initiative 2014. Source: <a href=\"https://www.africanstorybook.org/newviewer/index.php?id=1938\">https://www.africanstorybook.org/newviewer/index.php?id=1938</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>.</p>\n<p class=\"small\">Changes by Biblyx: the stories were collected into one book and converted to EPUB; the pictures, page numbers and credit pages were left out (the credits are on this page). No illustrations from the source are used; the cover is Biblyx's own. The authors, translators and the African Storybook and Global Storybooks projects do not endorse this edition.</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, such as the cover design. It does not cover the stories, which are used under the licences named above. Biblyx claims no copyright in the CC BY stories; their licences apply to them as stated above.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": true,
+ "description": null,
+ "url": "/library/english/en-a2-anansi-the-spider-stories-from-ghana/"
+}

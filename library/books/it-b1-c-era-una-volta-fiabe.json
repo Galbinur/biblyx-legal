@@ -1,0 +1,150 @@
+{
+ "id": "it-b1-c-era-una-volta-fiabe",
+ "lang": "it",
+ "lang_slug": "italian",
+ "level": "B1",
+ "kind": "original",
+ "title": "C'era una volta... Fiabe",
+ "author": "Luigi Capuana",
+ "original": null,
+ "creators": [
+  {
+   "role": "author",
+   "name": "Luigi Capuana",
+   "died": 1915
+  },
+  {
+   "role": "creators",
+   "name": "Luigi Capuana; illustrations Enrico Mazzanti",
+   "died": null
+  }
+ ],
+ "first_published": null,
+ "words": 33447,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Le arance d'oro",
+   "words": 1846
+  },
+  {
+   "n": 2,
+   "title": "Ranocchino",
+   "words": 2204
+  },
+  {
+   "n": 3,
+   "title": "Senza-orecchie",
+   "words": 1421
+  },
+  {
+   "n": 4,
+   "title": "Il lupo mannaro",
+   "words": 2579
+  },
+  {
+   "n": 5,
+   "title": "Cecina",
+   "words": 1943
+  },
+  {
+   "n": 6,
+   "title": "L'albero che parla",
+   "words": 1642
+  },
+  {
+   "n": 7,
+   "title": "I tre anelli",
+   "words": 1487
+  },
+  {
+   "n": 8,
+   "title": "La vecchina",
+   "words": 1618
+  },
+  {
+   "n": 9,
+   "title": "La fontana della bellezza",
+   "words": 2309
+  },
+  {
+   "n": 10,
+   "title": "Il cavallo di bronzo",
+   "words": 1900
+  },
+  {
+   "n": 11,
+   "title": "L'uovo nero",
+   "words": 2013
+  },
+  {
+   "n": 12,
+   "title": "La figlia del re",
+   "words": 1792
+  },
+  {
+   "n": 13,
+   "title": "Serpentina",
+   "words": 1486
+  },
+  {
+   "n": 14,
+   "title": "Il soldo bucato",
+   "words": 1568
+  },
+  {
+   "n": 15,
+   "title": "Tì, tìriti, tì",
+   "words": 2047
+  },
+  {
+   "n": 16,
+   "title": "Testa-di-rospo",
+   "words": 1971
+  },
+  {
+   "n": 17,
+   "title": "Topolino",
+   "words": 1913
+  },
+  {
+   "n": 18,
+   "title": "Il racconta-fiabe",
+   "words": 1708
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "Le arance d'oro",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "Si racconta che c’era una volta un Re, il quale avea dietro il palazzo reale un magnifico giardino. Non vi mancava albero di sorta; ma il più raro e il più pregiato, era quello che produceva le arance d’oro."
+   },
+   {
+    "kind": "p",
+    "text": "Quando arrivava la stagione delle arance, il Re vi metteva a guardia una sentinella, notte e giorno; e tutte le mattine scendeva lui stesso a osservare coi suoi occhi se mai mancasse una foglia."
+   },
+   {
+    "kind": "p",
+    "text": "Una mattina va in giardino, e trova la sentinella addormentata. Guarda l’albero.... Le arance d’oro non c’eran più!"
+   },
+   {
+    "kind": "p",
+    "text": "— Sentinella sciagurata, pagherai colla tua testa."
+   }
+  ],
+  "words": 98
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/it/it-b1-c-era-una-volta-fiabe.epub",
+  "bytes": 497727,
+  "sha256": "ffddd0dda7909c19f97d426e880affab27953edf98b297768c851f7997aca32f"
+ },
+ "audio": null,
+ "cover": "/assets/library/covers/it-b1-c-era-una-volta-fiabe.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Author: Luigi Capuana (died 1915)</p>\n<p>Copyright status: Biblyx chose this work with a selection rule: every author and translator of the original text died before 1926, and the work was first published before 1930. On that basis we believe the original text is in the public domain in the United States and in countries where copyright lasts up to 100 years after the author's death. This is our assessment, not a legal guarantee: copyright rules differ between countries and can change, so if you plan to reuse the text, check the rules where you live.</p>\n<h3>This Biblyx edition</h3>\n<p>Text: <a href=\"https://it.wikisource.org/wiki/C%27era_una_volta..._Fiabe\">https://it.wikisource.org/wiki/C&#x27;era_una_volta..._Fiabe</a>; <a href=\"https://it.wikisource.org/wiki/C%27era_una_volta..._Fiabe/Le_arance_d%27oro\">https://it.wikisource.org/wiki/C&#x27;era_una_volta..._Fiabe/Le_arance_d&#x27;oro</a>; <a href=\"https://it.wikisource.org/wiki/C%27era_una_volta..._Fiabe/Ranocchino\">https://it.wikisource.org/wiki/C&#x27;era_una_volta..._Fiabe/Ranocchino</a>; <a href=\"https://it.wikisource.org/wiki/C%27era_una_volta..._Fiabe/Senza-orecchie\">https://it.wikisource.org/wiki/C&#x27;era_una_volta..._Fiabe/Senza-orecchie</a>; <a href=\"https://it.wikisource.org/wiki/C%27era_una_volta..._Fiabe/Il_lupo_mannaro\">https://it.wikisource.org/wiki/C&#x27;era_una_volta..._Fiabe/Il_lupo_mannaro</a>; <a href=\"https://it.wikisource.org/wiki/C%27era_una_volta..._Fiabe/Cecina\">https://it.wikisource.org/wiki/C&#x27;era_una_volta..._Fiabe/Cecina</a>; <a href=\"https://it.wikisource.org/wiki/C%27era_una_volta..._Fiabe/L%27albero_che_parla\">https://it.wikisource.org/wiki/C&#x27;era_una_volta..._Fiabe/L&#x27;albero_che_parla</a>; <a href=\"https://it.wikisource.org/wiki/C%27era_una_volta..._Fiabe/I_tre_anelli\">https://it.wikisource.org/wiki/C&#x27;era_una_volta..._Fiabe/I_tre_anelli</a>. Editors' notes, page numbers and headers removed.</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, such as the cover design. It does not cover the text of the work, whose status is described above. Biblyx claims no copyright in the public-domain text.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": false,
+ "description": null,
+ "url": "/library/italian/it-b1-c-era-una-volta-fiabe/"
+}

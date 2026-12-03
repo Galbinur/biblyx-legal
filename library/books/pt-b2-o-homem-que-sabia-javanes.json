@@ -1,0 +1,64 @@
+{
+ "id": "pt-b2-o-homem-que-sabia-javanes",
+ "lang": "pt",
+ "lang_slug": "portuguese",
+ "level": "B2",
+ "kind": "original",
+ "title": "O Homem que Sabia Javanês",
+ "author": "Lima Barreto",
+ "original": null,
+ "creators": [
+  {
+   "role": "author",
+   "name": "Lima Barreto",
+   "died": 1922
+  }
+ ],
+ "first_published": null,
+ "words": 3124,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "O homem que sabia javanês",
+   "words": 3124
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "O homem que sabia javanês",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "EM UMA confeitaria, certa vez, ao meu amigo Castro, contava eu as partidas que havia pregado às convicções e às respeitabilidades, para poder viver."
+   },
+   {
+    "kind": "p",
+    "text": "Houve mesmo, uma dada ocasião, quando estive em Manaus, em que fui obrigado a esconder a minha qualidade de bacharel, para mais confiança obter dos clientes, que afluíam ao meu escritório de feiticeiro e adivinho. Contava eu isso."
+   },
+   {
+    "kind": "p",
+    "text": "O meu amigo ouvia-me calado, embevecido, gostando daquele meu Gil Blas vivido, até que, em uma pausa da conversa, ao esgotarmos os copos, observou a esmo:"
+   },
+   {
+    "kind": "p",
+    "text": "— Tens levado uma vida bem engraçada, Castelo!"
+   },
+   {
+    "kind": "p",
+    "text": "— Só assim se pode viver... Isto de uma ocupação única: sair de casa a certas horas, voltar a outras, aborrece, não achas? Não sei como me tenho agüentado lá, no consulado!"
+   }
+  ],
+  "words": 128
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/pt/pt-b2-o-homem-que-sabia-javanes.epub",
+  "bytes": 378802,
+  "sha256": "8a8be5dd8b6f4829bc25c6963d938d66e6fa2eecced59a0e736f4c6515730fca"
+ },
+ "audio": null,
+ "cover": "/assets/library/covers/pt-b2-o-homem-que-sabia-javanes.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Author: Lima Barreto (died 1922)</p>\n<p>Copyright status: Biblyx chose this work with a selection rule: every author and translator of the original text died before 1926, and the work was first published before 1930. On that basis we believe the original text is in the public domain in the United States and in countries where copyright lasts up to 100 years after the author's death. This is our assessment, not a legal guarantee: copyright rules differ between countries and can change, so if you plan to reuse the text, check the rules where you live.</p>\n<h3>This Biblyx edition</h3>\n<p>Text: <a href=\"https://pt.wikisource.org/wiki/O_homem_que_sabia_javan%C3%AAs\">https://pt.wikisource.org/wiki/O_homem_que_sabia_javanês</a>. Editors' notes, page numbers and headers removed.</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, such as the cover design. It does not cover the text of the work, whose status is described above. Biblyx claims no copyright in the public-domain text.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": false,
+ "description": null,
+ "url": "/library/portuguese/pt-b2-o-homem-que-sabia-javanes/"
+}

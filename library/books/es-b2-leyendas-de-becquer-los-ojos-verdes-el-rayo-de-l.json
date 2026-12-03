@@ -1,0 +1,72 @@
+{
+ "id": "es-b2-leyendas-de-becquer-los-ojos-verdes-el-rayo-de-l",
+ "lang": "es",
+ "lang_slug": "spanish",
+ "level": "B2",
+ "kind": "original",
+ "title": "Leyendas de Bécquer",
+ "author": "Gustavo Adolfo Bécquer",
+ "original": null,
+ "creators": [
+  {
+   "role": "author",
+   "name": "Gustavo Adolfo Bécquer",
+   "died": 1870
+  },
+  {
+   "role": "author",
+   "name": "Gustavo Adolfo Bécquer",
+   "died": 1870
+  }
+ ],
+ "first_published": null,
+ "words": 13776,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Los ojos verdes",
+   "words": 2688
+  },
+  {
+   "n": 2,
+   "title": "El rayo de luna",
+   "words": 3552
+  },
+  {
+   "n": 3,
+   "title": "Maese Pérez el organista",
+   "words": 5241
+  },
+  {
+   "n": 4,
+   "title": "La ajorca de oro",
+   "words": 2295
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "Los ojos verdes",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "ace mucho tiempo que tenía ganas de escribir cualquier cosa con este título. Hoy, que se me ha presentado ocasión, lo he puesto con letras grandes en la primera cuartilla de papel, y luego he dejado á capricho volar la pluma."
+   },
+   {
+    "kind": "p",
+    "text": "Yo creo que he visto unos ojos como los que he pintado en esta leyenda. No sé si en sueños, pero yo los he visto. De seguro no los podré describir tales cuales ellos eran, luminosos, trasparentes como las gotas de la lluvia que se resbalan sobre las hojas de los árboles después de una tempestad de verano. De todos modos, cuento con la imaginación de mis lectores para hacerme comprender en este que pudiéramos llamar boceto de un cuadro que pintaré algún día."
+   }
+  ],
+  "words": 125
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/es/es-b2-leyendas-de-becquer-los-ojos-verdes-el-rayo-de-l.epub",
+  "bytes": 464990,
+  "sha256": "b7c66e62c353f6be4ba58644074cb6dcd489e87aee378f561cacc34c7f2ad0ae"
+ },
+ "audio": null,
+ "cover": "/assets/library/covers/es-b2-leyendas-de-becquer-los-ojos-verdes-el-rayo-de-l.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Author: Gustavo Adolfo Bécquer (died 1870)</p>\n<p>Author: Gustavo Adolfo Bécquer (died 1870)</p>\n<p>Copyright status: Biblyx chose this work with a selection rule: every author and translator of the original text died before 1926, and the work was first published before 1930. On that basis we believe the original text is in the public domain in the United States and in countries where copyright lasts up to 100 years after the author's death. This is our assessment, not a legal guarantee: copyright rules differ between countries and can change, so if you plan to reuse the text, check the rules where you live.</p>\n<h3>This Biblyx edition</h3>\n<p>Text: <a href=\"https://es.wikisource.org/wiki/Los_ojos_verdes\">https://es.wikisource.org/wiki/Los_ojos_verdes</a>; <a href=\"https://es.wikisource.org/wiki/El_rayo_de_luna\">https://es.wikisource.org/wiki/El_rayo_de_luna</a>; <a href=\"https://es.wikisource.org/wiki/Maese_P%C3%A9rez_el_organista\">https://es.wikisource.org/wiki/Maese_Pérez_el_organista</a>; <a href=\"https://es.wikisource.org/wiki/La_ajorca_de_oro\">https://es.wikisource.org/wiki/La_ajorca_de_oro</a>. Editors' notes, page numbers and headers removed.</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, such as the cover design. It does not cover the text of the work, whose status is described above. Biblyx claims no copyright in the public-domain text.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": false,
+ "description": null,
+ "url": "/library/spanish/es-b2-leyendas-de-becquer-los-ojos-verdes-el-rayo-de-l/"
+}

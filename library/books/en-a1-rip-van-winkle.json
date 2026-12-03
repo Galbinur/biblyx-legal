@@ -1,0 +1,237 @@
+{
+ "id": "en-a1-rip-van-winkle",
+ "lang": "en",
+ "lang_slug": "english",
+ "level": "A1",
+ "kind": "simplified",
+ "title": "Rip Van Winkle",
+ "author": "Washington Irving",
+ "original": "Rip Van Winkle, in The Sketch Book, Washington Irving (1819)",
+ "creators": [
+  {
+   "role": "author",
+   "name": "Washington Irving",
+   "died": 1859
+  }
+ ],
+ "first_published": 1819,
+ "words": 4872,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "The Village under the Mountains",
+   "words": 249
+  },
+  {
+   "n": 2,
+   "title": "Everybody Likes Rip",
+   "words": 330
+  },
+  {
+   "n": 3,
+   "title": "Dame Van Winkle and Wolf",
+   "words": 210
+  },
+  {
+   "n": 4,
+   "title": "The Bench at the Inn",
+   "words": 327
+  },
+  {
+   "n": 5,
+   "title": "A Voice on the Mountain",
+   "words": 400
+  },
+  {
+   "n": 6,
+   "title": "The Little Old Man",
+   "words": 246
+  },
+  {
+   "n": 7,
+   "title": "The Silent Game",
+   "words": 399
+  },
+  {
+   "n": 8,
+   "title": "A Bright Morning",
+   "words": 451
+  },
+  {
+   "n": 9,
+   "title": "A Strange Village",
+   "words": 342
+  },
+  {
+   "n": 10,
+   "title": "General Washington",
+   "words": 288
+  },
+  {
+   "n": 11,
+   "title": "Who Is Rip Van Winkle?",
+   "words": 625
+  },
+  {
+   "n": 12,
+   "title": "Judith",
+   "words": 352
+  },
+  {
+   "n": 13,
+   "title": "Hendrick Hudson",
+   "words": 238
+  },
+  {
+   "n": 14,
+   "title": "Before the War",
+   "words": 415
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "The Village under the Mountains",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "If you go up the Hudson River by boat, you can see the Kaatskill mountains. They stand to the west of the river, high and beautiful. They change all the time, with every season, every kind of weather and every hour of the day."
+   },
+   {
+    "kind": "p",
+    "text": "On a fine evening the mountains are blue and purple against the clear sky. Sometimes there are gray clouds on their tops, like a hat. In the last light of the sun, these clouds shine like a crown of gold. The women on the farms look at the mountains every morning. From their colors, they know the weather for the day."
+   },
+   {
+    "kind": "p",
+    "text": "At the foot of the mountains there is a little village. Its roofs shine among the trees, and smoke goes up from its chimneys. It is a very old village. Dutch people built it long ago, when they first came to this country from Holland."
+   },
+   {
+    "kind": "p",
+    "text": "Some of the first houses are still there. They have walls of small yellow bricks from Holland, little windows and pointed roofs. On top of each roof, a metal bird turns in the wind."
+   },
+   {
+    "kind": "p",
+    "text": "Our story is from long ago. At that time America is not a free country. It belongs to the King of England."
+   },
+   {
+    "kind": "p",
+    "text": "In one of these old houses lives a man called Rip Van Winkle. The house is small and old, and its roof is bad. Rip is a simple, kind man and a good neighbor. But at home, he is afraid of his wife."
+   }
+  ],
+  "words": 249
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/en/en-a1-rip-van-winkle.epub",
+  "bytes": 422490,
+  "sha256": "ace82b1f6c7e551200ab9fe19090ca8548822a162bbfe1efb5cad04b25b7eed3"
+ },
+ "audio": {
+  "voice": "Alexander",
+  "narration": "AI narration (ElevenLabs)",
+  "duration": 1807.5,
+  "chapters": [
+   {
+    "n": 1,
+    "title": "The Village under the Mountains",
+    "duration": 91.66,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-rip-van-winkle/ch001.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-rip-van-winkle/ch001.json"
+   },
+   {
+    "n": 2,
+    "title": "Everybody Likes Rip",
+    "duration": 121.18,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-rip-van-winkle/ch002.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-rip-van-winkle/ch002.json"
+   },
+   {
+    "n": 3,
+    "title": "Dame Van Winkle and Wolf",
+    "duration": 80.67,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-rip-van-winkle/ch003.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-rip-van-winkle/ch003.json"
+   },
+   {
+    "n": 4,
+    "title": "The Bench at the Inn",
+    "duration": 118.62,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-rip-van-winkle/ch004.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-rip-van-winkle/ch004.json"
+   },
+   {
+    "n": 5,
+    "title": "A Voice on the Mountain",
+    "duration": 152.84,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-rip-van-winkle/ch005.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-rip-van-winkle/ch005.json"
+   },
+   {
+    "n": 6,
+    "title": "The Little Old Man",
+    "duration": 90.33,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-rip-van-winkle/ch006.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-rip-van-winkle/ch006.json"
+   },
+   {
+    "n": 7,
+    "title": "The Silent Game",
+    "duration": 152.66,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-rip-van-winkle/ch007.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-rip-van-winkle/ch007.json"
+   },
+   {
+    "n": 8,
+    "title": "A Bright Morning",
+    "duration": 159.95,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-rip-van-winkle/ch008.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-rip-van-winkle/ch008.json"
+   },
+   {
+    "n": 9,
+    "title": "A Strange Village",
+    "duration": 129.78,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-rip-van-winkle/ch009.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-rip-van-winkle/ch009.json"
+   },
+   {
+    "n": 10,
+    "title": "General Washington",
+    "duration": 108.64,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-rip-van-winkle/ch010.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-rip-van-winkle/ch010.json"
+   },
+   {
+    "n": 11,
+    "title": "Who Is Rip Van Winkle?",
+    "duration": 235.0,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-rip-van-winkle/ch011.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-rip-van-winkle/ch011.json"
+   },
+   {
+    "n": 12,
+    "title": "Judith",
+    "duration": 132.02,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-rip-van-winkle/ch012.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-rip-van-winkle/ch012.json"
+   },
+   {
+    "n": 13,
+    "title": "Hendrick Hudson",
+    "duration": 87.41,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-rip-van-winkle/ch013.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-rip-van-winkle/ch013.json"
+   },
+   {
+    "n": 14,
+    "title": "Before the War",
+    "duration": 146.78,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-rip-van-winkle/ch014.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-rip-van-winkle/ch014.json"
+   }
+  ]
+ },
+ "cover": "/assets/library/covers/en-a1-rip-van-winkle.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Title: Rip Van Winkle, in The Sketch Book, Washington Irving (1819)</p>\n<p>Author: Washington Irving (died 1859)</p>\n<p>First published: 1819</p>\n<p>Copyright status: Biblyx chose this work with a selection rule: every author and translator of the original text died before 1926, and the work was first published before 1930. On that basis we believe the original text is in the public domain in the United States and in countries where copyright lasts up to 100 years after the author's death. This is our assessment, not a legal guarantee: copyright rules differ between countries and can change, so if you plan to reuse the text, check the rules where you live.</p>\n<h3>This Biblyx edition</h3>\n<p>This book is an adaptation. The easy-language retelling is a new text written by Biblyx for language learners, based on the original work named above. It is not the author's original text and does not reproduce it.</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, namely the easy-language text and the cover design. It does not cover the original work, whose status is described above. Biblyx claims no copyright in the original work.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": false,
+ "description": null,
+ "url": "/library/english/en-a1-rip-van-winkle/"
+}

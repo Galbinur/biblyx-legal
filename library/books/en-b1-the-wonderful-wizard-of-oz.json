@@ -1,0 +1,172 @@
+{
+ "id": "en-b1-the-wonderful-wizard-of-oz",
+ "lang": "en",
+ "lang_slug": "english",
+ "level": "B1",
+ "kind": "original",
+ "title": "The Wonderful Wizard of Oz",
+ "author": "L. Frank Baum",
+ "original": null,
+ "creators": [
+  {
+   "role": "author",
+   "name": "L. Frank Baum",
+   "died": 1919
+  }
+ ],
+ "first_published": 1900,
+ "words": 39300,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Introduction",
+   "words": 183
+  },
+  {
+   "n": 2,
+   "title": "I: The Cyclone",
+   "words": 1141
+  },
+  {
+   "n": 3,
+   "title": "II: The Council with the Munchkins",
+   "words": 1997
+  },
+  {
+   "n": 4,
+   "title": "III: How Dorothy Saved the Scarecrow",
+   "words": 1955
+  },
+  {
+   "n": 5,
+   "title": "IV: The Road Through the Forest",
+   "words": 1442
+  },
+  {
+   "n": 6,
+   "title": "V: The Rescue of the Tin Woodman",
+   "words": 2053
+  },
+  {
+   "n": 7,
+   "title": "VI: The Cowardly Lion",
+   "words": 1495
+  },
+  {
+   "n": 8,
+   "title": "VII: The Journey to the Great Oz",
+   "words": 1798
+  },
+  {
+   "n": 9,
+   "title": "VIII: The Deadly Poppy Field",
+   "words": 1924
+  },
+  {
+   "n": 10,
+   "title": "IX: The Queen of the Field Mice",
+   "words": 1382
+  },
+  {
+   "n": 11,
+   "title": "X: The Guardian of the Gate",
+   "words": 1950
+  },
+  {
+   "n": 12,
+   "title": "XI: The Wonderful City of Oz",
+   "words": 3602
+  },
+  {
+   "n": 13,
+   "title": "XII: The Search for the Wicked Witch",
+   "words": 3666
+  },
+  {
+   "n": 14,
+   "title": "XIII: The Rescue",
+   "words": 1188
+  },
+  {
+   "n": 15,
+   "title": "XIV: The Winged Monkeys",
+   "words": 1883
+  },
+  {
+   "n": 16,
+   "title": "XV: The Discovery of Oz, the Terrible",
+   "words": 2753
+  },
+  {
+   "n": 17,
+   "title": "XVI: The Magic Art of the Great Humbug",
+   "words": 921
+  },
+  {
+   "n": 18,
+   "title": "XVII: How the Balloon Was Launched",
+   "words": 1151
+  },
+  {
+   "n": 19,
+   "title": "XVIII: Away to the South",
+   "words": 1162
+  },
+  {
+   "n": 20,
+   "title": "XIX: Attacked by the Fighting Trees",
+   "words": 1011
+  },
+  {
+   "n": 21,
+   "title": "XX: The Dainty China Country",
+   "words": 1500
+  },
+  {
+   "n": 22,
+   "title": "XXI: The Lion Becomes the King of Beasts",
+   "words": 891
+  },
+  {
+   "n": 23,
+   "title": "XXII: The Country of the Quadlings",
+   "words": 931
+  },
+  {
+   "n": 24,
+   "title": "XXIII: Glinda the Good Witch Grants Dorothy’s Wish",
+   "words": 1247
+  },
+  {
+   "n": 25,
+   "title": "XXIV: Home Again",
+   "words": 74
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "Introduction",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "Folklore, legends, myths and fairy tales have followed childhood through the ages, for every healthy youngster has a wholesome and instinctive love for stories fantastic, marvelous and manifestly unreal. The winged fairies of Grimm and Andersen have brought more happiness to childish hearts than all other human creations."
+   },
+   {
+    "kind": "p",
+    "text": "Yet the old time fairy tale, having served for generations, may now be classed as “historical” in the children’s library; for the time has come for a series of newer “wonder tales” in which the stereotyped genie, dwarf and fairy are eliminated, together with all the horrible and bloodcurdling incidents devised by their authors to point a fearsome moral to each tale. Modern education includes morality; therefore the modern child seeks only entertainment in its wonder tales and gladly dispenses with all disagreeable incident."
+   }
+  ],
+  "words": 132
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/en/en-b1-the-wonderful-wizard-of-oz.epub",
+  "bytes": 525420,
+  "sha256": "352c16b84e56a594dcfc164e87cfc77c8dae31003598bb4ccf60b1d1d0c62446"
+ },
+ "audio": null,
+ "cover": "/assets/library/covers/en-b1-the-wonderful-wizard-of-oz.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Author: L. Frank Baum (died 1919)</p>\n<p>First published: 1900</p>\n<p>Copyright status: Biblyx chose this work with a selection rule: every author and translator of the original text died before 1926, and the work was first published before 1930. On that basis we believe the original text is in the public domain in the United States and in countries where copyright lasts up to 100 years after the author's death. This is our assessment, not a legal guarantee: copyright rules differ between countries and can change, so if you plan to reuse the text, check the rules where you live.</p>\n<h3>This Biblyx edition</h3>\n<p>Text: based on the Standard Ebooks edition (<a href=\"https://standardebooks.org/ebooks/l-frank-baum/the-wonderful-wizard-of-oz\">https://standardebooks.org/ebooks/l-frank-baum/the-wonderful-wizard-of-oz</a>), dedicated to the public domain (CC0).</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, such as the cover design. It does not cover the text of the work, whose status is described above. Biblyx claims no copyright in the public-domain text.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": false,
+ "description": null,
+ "url": "/library/english/en-b1-the-wonderful-wizard-of-oz/"
+}

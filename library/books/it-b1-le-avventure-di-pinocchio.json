@@ -1,0 +1,247 @@
+{
+ "id": "it-b1-le-avventure-di-pinocchio",
+ "lang": "it",
+ "lang_slug": "italian",
+ "level": "B1",
+ "kind": "original",
+ "title": "Le avventure di Pinocchio",
+ "author": "Carlo Collodi",
+ "original": null,
+ "creators": [
+  {
+   "role": "author",
+   "name": "Carlo Collodi",
+   "died": 1890
+  }
+ ],
+ "first_published": null,
+ "words": 42318,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Capitolo 1",
+   "words": 677
+  },
+  {
+   "n": 2,
+   "title": "Capitolo 2",
+   "words": 681
+  },
+  {
+   "n": 3,
+   "title": "Capitolo 3",
+   "words": 1096
+  },
+  {
+   "n": 4,
+   "title": "Capitolo 4",
+   "words": 627
+  },
+  {
+   "n": 5,
+   "title": "Capitolo 5",
+   "words": 642
+  },
+  {
+   "n": 6,
+   "title": "Capitolo 6",
+   "words": 427
+  },
+  {
+   "n": 7,
+   "title": "Capitolo 7",
+   "words": 937
+  },
+  {
+   "n": 8,
+   "title": "Capitolo 8",
+   "words": 672
+  },
+  {
+   "n": 9,
+   "title": "Capitolo 9",
+   "words": 672
+  },
+  {
+   "n": 10,
+   "title": "Capitolo 10",
+   "words": 683
+  },
+  {
+   "n": 11,
+   "title": "Capitolo 11",
+   "words": 880
+  },
+  {
+   "n": 12,
+   "title": "Capitolo 12",
+   "words": 1258
+  },
+  {
+   "n": 13,
+   "title": "Capitolo 13",
+   "words": 902
+  },
+  {
+   "n": 14,
+   "title": "Capitolo 14",
+   "words": 967
+  },
+  {
+   "n": 15,
+   "title": "Capitolo 15",
+   "words": 707
+  },
+  {
+   "n": 16,
+   "title": "Capitolo 16",
+   "words": 982
+  },
+  {
+   "n": 17,
+   "title": "Capitolo 17",
+   "words": 1402
+  },
+  {
+   "n": 18,
+   "title": "Capitolo 18",
+   "words": 1313
+  },
+  {
+   "n": 19,
+   "title": "Capitolo 19",
+   "words": 982
+  },
+  {
+   "n": 20,
+   "title": "Capitolo 20",
+   "words": 815
+  },
+  {
+   "n": 21,
+   "title": "Capitolo 21",
+   "words": 729
+  },
+  {
+   "n": 22,
+   "title": "Capitolo 22",
+   "words": 855
+  },
+  {
+   "n": 23,
+   "title": "Capitolo 23",
+   "words": 1473
+  },
+  {
+   "n": 24,
+   "title": "Capitolo 24",
+   "words": 1671
+  },
+  {
+   "n": 25,
+   "title": "Capitolo 25",
+   "words": 805
+  },
+  {
+   "n": 26,
+   "title": "Capitolo 26",
+   "words": 778
+  },
+  {
+   "n": 27,
+   "title": "Capitolo 27",
+   "words": 1783
+  },
+  {
+   "n": 28,
+   "title": "Capitolo 28",
+   "words": 1366
+  },
+  {
+   "n": 29,
+   "title": "Capitolo 29",
+   "words": 2060
+  },
+  {
+   "n": 30,
+   "title": "Capitolo 30",
+   "words": 1305
+  },
+  {
+   "n": 31,
+   "title": "Capitolo 31",
+   "words": 1789
+  },
+  {
+   "n": 32,
+   "title": "Capitolo 32",
+   "words": 1540
+  },
+  {
+   "n": 33,
+   "title": "Capitolo 33",
+   "words": 2146
+  },
+  {
+   "n": 34,
+   "title": "Capitolo 34",
+   "words": 2018
+  },
+  {
+   "n": 35,
+   "title": "Capitolo 35",
+   "words": 1663
+  },
+  {
+   "n": 36,
+   "title": "Capitolo 36",
+   "words": 3015
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "Capitolo 1",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "Come andò che Maestro Ciliegia, falegname"
+   },
+   {
+    "kind": "p",
+    "text": "trovò un pezzo di legno che piangeva e rideva come un bambino."
+   },
+   {
+    "kind": "p",
+    "text": "— C’era una volta...."
+   },
+   {
+    "kind": "p",
+    "text": "— Un re! — diranno subito i miei piccoli lettori."
+   },
+   {
+    "kind": "p",
+    "text": "— No, ragazzi, avete sbagliato. C’era una volta un pezzo di legno."
+   },
+   {
+    "kind": "p",
+    "text": "Non era un legno di lusso, ma un semplice pezzo da catasta, di quelli che d’inverno si mettono nelle stufe e nei caminetti per accendere il fuoco e per riscaldare le stanze."
+   },
+   {
+    "kind": "p",
+    "text": "Non so come andasse, ma il fatto gli è che un bel giorno questo pezzo di legno capitò nella bottega di un vecchio falegname, il quale aveva nome mastr’Antonio, se non che tutti lo chiamavano maestro Ciliegia, per via della punta del .... sentì una vocina sottile sottile. suo naso, che era sempre lustra e paonazza, come una ciliegia matura."
+   }
+  ],
+  "words": 136
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/it/it-b1-le-avventure-di-pinocchio.epub",
+  "bytes": 519003,
+  "sha256": "10c764173956bc6ef2508bb7e98e77dc3aa49068b3fa45733266adeb854b33d9"
+ },
+ "audio": null,
+ "cover": "/assets/library/covers/it-b1-le-avventure-di-pinocchio.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Author: Carlo Collodi (died 1890)</p>\n<p>Copyright status: Biblyx chose this work with a selection rule: every author and translator of the original text died before 1926, and the work was first published before 1930. On that basis we believe the original text is in the public domain in the United States and in countries where copyright lasts up to 100 years after the author's death. This is our assessment, not a legal guarantee: copyright rules differ between countries and can change, so if you plan to reuse the text, check the rules where you live.</p>\n<h3>This Biblyx edition</h3>\n<p>Text: <a href=\"https://it.wikisource.org/wiki/Le_avventure_di_Pinocchio\">https://it.wikisource.org/wiki/Le_avventure_di_Pinocchio</a>; <a href=\"https://it.wikisource.org/wiki/Le_avventure_di_Pinocchio/Capitolo_1\">https://it.wikisource.org/wiki/Le_avventure_di_Pinocchio/Capitolo_1</a>; <a href=\"https://it.wikisource.org/wiki/Le_avventure_di_Pinocchio/Capitolo_2\">https://it.wikisource.org/wiki/Le_avventure_di_Pinocchio/Capitolo_2</a>; <a href=\"https://it.wikisource.org/wiki/Le_avventure_di_Pinocchio/Capitolo_3\">https://it.wikisource.org/wiki/Le_avventure_di_Pinocchio/Capitolo_3</a>; <a href=\"https://it.wikisource.org/wiki/Le_avventure_di_Pinocchio/Capitolo_4\">https://it.wikisource.org/wiki/Le_avventure_di_Pinocchio/Capitolo_4</a>; <a href=\"https://it.wikisource.org/wiki/Le_avventure_di_Pinocchio/Capitolo_5\">https://it.wikisource.org/wiki/Le_avventure_di_Pinocchio/Capitolo_5</a>; <a href=\"https://it.wikisource.org/wiki/Le_avventure_di_Pinocchio/Capitolo_6\">https://it.wikisource.org/wiki/Le_avventure_di_Pinocchio/Capitolo_6</a>; <a href=\"https://it.wikisource.org/wiki/Le_avventure_di_Pinocchio/Capitolo_7\">https://it.wikisource.org/wiki/Le_avventure_di_Pinocchio/Capitolo_7</a>. Editors' notes, page numbers and headers removed.</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, such as the cover design. It does not cover the text of the work, whose status is described above. Biblyx claims no copyright in the public-domain text.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": false,
+ "description": null,
+ "url": "/library/italian/it-b1-le-avventure-di-pinocchio/"
+}

@@ -1,0 +1,105 @@
+{
+ "id": "pl-b1-nasza-szkapa",
+ "lang": "pl",
+ "lang_slug": "polish",
+ "level": "B1",
+ "kind": "original",
+ "title": "Nasza szkapa",
+ "author": "Maria Konopnicka",
+ "original": null,
+ "creators": [
+  {
+   "role": "author",
+   "name": "Maria Konopnicka",
+   "died": 1910
+  },
+  {
+   "role": "creators",
+   "name": "Maria Konopnicka",
+   "died": null
+  }
+ ],
+ "first_published": null,
+ "words": 10092,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Nasza szkapa",
+   "words": 10092
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "Nasza szkapa",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "Indeks stron"
+   },
+   {
+    "kind": "p",
+    "text": "BIBLIOTECZKA UNIWERSYTETÓW LUDOWYCH I MŁODZIEŻY SZKOLNEJ — 3."
+   },
+   {
+    "kind": "p",
+    "text": "MARYA KONOPNICKA"
+   },
+   {
+    "kind": "p",
+    "text": "NASZA SZKAPA"
+   },
+   {
+    "kind": "p",
+    "text": "WYDANIE CZWARTE"
+   },
+   {
+    "kind": "p",
+    "text": "NAKŁAD GEBETHNERA I WOLFFA"
+   },
+   {
+    "kind": "p",
+    "text": "WARSZAWA ========== LUBLIN ========= ŁÓDŹ"
+   },
+   {
+    "kind": "p",
+    "text": "KRAKÓW ============= G. GEBETHNER I SPÓŁKA"
+   },
+   {
+    "kind": "p",
+    "text": "NEW YORK ◽THE POLISH BOOK IMPORT. CO, INC."
+   },
+   {
+    "kind": "p",
+    "text": "POZNAŃ === KSIĘGARNIA M. NIEMIERKIEWICZA"
+   },
+   {
+    "kind": "p",
+    "text": "KRAKÓW — DRUK W. L. ANCZYCA I SPÓŁKI."
+   },
+   {
+    "kind": "p",
+    "text": "Zaczęło się to od starego łóżka, cośmy na niem we trzech sypiali."
+   },
+   {
+    "kind": "p",
+    "text": "Tego dnia ojciec zły czegoś z rzeki wrócił i, siadłszy na ławie, ręką głowę potarł. Pytała się matka raz i drugi, co mu, ale dopiero za trzecim razem odpowiedział, że się ta robota koło żwiru skończyła i że szkapa tylko piasek wozić będzie. Zaraz mnie Felek szturchnął w bok, a matka jęknęła z cicha."
+   },
+   {
+    "kind": "p",
+    "text": "Miał ojciec nad wieczorem po doktora iść, ale mu jakoś niesporo było. Chodził, medytował, po kątach pozierał, aż stanął przed matką i rzekł:"
+   }
+  ],
+  "words": 141
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/pl/pl-b1-nasza-szkapa.epub",
+  "bytes": 447388,
+  "sha256": "f2e5160639c9692c451738d76088758df3e3f9c9ac2615bd6d4ebba30738d578"
+ },
+ "audio": null,
+ "cover": "/assets/library/covers/pl-b1-nasza-szkapa.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Author: Maria Konopnicka (died 1910)</p>\n<p>Copyright status: Biblyx chose this work with a selection rule: every author and translator of the original text died before 1926, and the work was first published before 1930. On that basis we believe the original text is in the public domain in the United States and in countries where copyright lasts up to 100 years after the author's death. This is our assessment, not a legal guarantee: copyright rules differ between countries and can change, so if you plan to reuse the text, check the rules where you live.</p>\n<h3>This Biblyx edition</h3>\n<p>Text: <a href=\"https://pl.wikisource.org/wiki/Nasza_szkapa\">https://pl.wikisource.org/wiki/Nasza_szkapa</a>. Editors' notes, page numbers and headers removed.</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, such as the cover design. It does not cover the text of the work, whose status is described above. Biblyx claims no copyright in the public-domain text.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": false,
+ "description": null,
+ "url": "/library/polish/pl-b1-nasza-szkapa/"
+}

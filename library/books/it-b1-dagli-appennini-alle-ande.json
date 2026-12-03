@@ -1,0 +1,52 @@
+{
+ "id": "it-b1-dagli-appennini-alle-ande",
+ "lang": "it",
+ "lang_slug": "italian",
+ "level": "B1",
+ "kind": "original",
+ "title": "Dagli Appennini alle Ande",
+ "author": "Edmondo De Amicis",
+ "original": null,
+ "creators": [
+  {
+   "role": "author",
+   "name": "Edmondo De Amicis",
+   "died": 1908
+  }
+ ],
+ "first_published": null,
+ "words": 10153,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Dagli Appennini alle Ande",
+   "words": 10153
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "Dagli Appennini alle Ande",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "(Racconto mensile)"
+   },
+   {
+    "kind": "p",
+    "text": "Molti anni fa un ragazzo genovese di tredici anni, figliuolo d’un operaio, andò da Genova in America, — solo, — per cercare sua madre."
+   }
+  ],
+  "words": 26
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/it/it-b1-dagli-appennini-alle-ande.epub",
+  "bytes": 429332,
+  "sha256": "9dd62b2f12ea0c26a6c26592cf0fba68c9d5d59e5c6a2730ca7e521e60eccb6d"
+ },
+ "audio": null,
+ "cover": "/assets/library/covers/it-b1-dagli-appennini-alle-ande.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Author: Edmondo De Amicis (died 1908)</p>\n<p>Copyright status: Biblyx chose this work with a selection rule: every author and translator of the original text died before 1926, and the work was first published before 1930. On that basis we believe the original text is in the public domain in the United States and in countries where copyright lasts up to 100 years after the author's death. This is our assessment, not a legal guarantee: copyright rules differ between countries and can change, so if you plan to reuse the text, check the rules where you live.</p>\n<h3>This Biblyx edition</h3>\n<p>Text: <a href=\"https://it.wikisource.org/wiki/Cuore_%281889%29/Maggio/Dagli_Appennini_alle_Ande\">https://it.wikisource.org/wiki/Cuore_(1889)/Maggio/Dagli_Appennini_alle_Ande</a>. Editors' notes, page numbers and headers removed.</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, such as the cover design. It does not cover the text of the work, whose status is described above. Biblyx claims no copyright in the public-domain text.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": false,
+ "description": null,
+ "url": "/library/italian/it-b1-dagli-appennini-alle-ande/"
+}

@@ -1,0 +1,48 @@
+{
+ "id": "fr-b1-la-belle-et-la-bete",
+ "lang": "fr",
+ "lang_slug": "french",
+ "level": "B1",
+ "kind": "original",
+ "title": "La Belle et la Bête",
+ "author": "Jeanne-Marie Leprince de Beaumont",
+ "original": null,
+ "creators": [
+  {
+   "role": "author",
+   "name": "Jeanne-Marie Leprince de Beaumont",
+   "died": 1780
+  }
+ ],
+ "first_published": null,
+ "words": 5448,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "La Belle et la Bête",
+   "words": 5448
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "La Belle et la Bête",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "CONTE."
+   }
+  ],
+  "words": 1
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/fr/fr-b1-la-belle-et-la-bete.epub",
+  "bytes": 433663,
+  "sha256": "bc7271e9d3f37cd9924ace7b4cc761f5cc22d7f6bf97a25c2be4fee62a786d80"
+ },
+ "audio": null,
+ "cover": "/assets/library/covers/fr-b1-la-belle-et-la-bete.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Author: Jeanne-Marie Leprince de Beaumont (died 1780)</p>\n<p>Copyright status: Biblyx chose this work with a selection rule: every author and translator of the original text died before 1926, and the work was first published before 1930. On that basis we believe the original text is in the public domain in the United States and in countries where copyright lasts up to 100 years after the author's death. This is our assessment, not a legal guarantee: copyright rules differ between countries and can change, so if you plan to reuse the text, check the rules where you live.</p>\n<h3>This Biblyx edition</h3>\n<p>Text: <a href=\"https://fr.wikisource.org/wiki/Contes_moraux_pour_l%E2%80%99instruction_de_la_jeunesse/La_Belle_et_la_B%C3%AAte\">https://fr.wikisource.org/wiki/Contes_moraux_pour_l’instruction_de_la_jeunesse/La_Belle_et_la_Bête</a>. Editors' notes, page numbers and headers removed.</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, such as the cover design. It does not cover the text of the work, whose status is described above. Biblyx claims no copyright in the public-domain text.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": false,
+ "description": null,
+ "url": "/library/french/fr-b1-la-belle-et-la-bete/"
+}

@@ -1,0 +1,257 @@
+{
+ "id": "fr-a1-contes-de-perrault-tres-faciles",
+ "lang": "fr",
+ "lang_slug": "french",
+ "level": "A1",
+ "kind": "simplified",
+ "title": "Contes de Perrault – très faciles (Cendrillon, Le Chat botté, Le Petit Poucet)",
+ "author": "Charles Perrault",
+ "original": "Histoires ou contes du temps passé, Charles Perrault (1697)",
+ "creators": [
+  {
+   "role": "author",
+   "name": "Charles Perrault",
+   "died": 1703
+  }
+ ],
+ "first_published": 1697,
+ "words": 7326,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Cendrillon",
+   "words": 285
+  },
+  {
+   "n": 2,
+   "title": "Le bal du prince",
+   "words": 321
+  },
+  {
+   "n": 3,
+   "title": "La marraine fée",
+   "words": 577
+  },
+  {
+   "n": 4,
+   "title": "La belle inconnue",
+   "words": 528
+  },
+  {
+   "n": 5,
+   "title": "Minuit",
+   "words": 273
+  },
+  {
+   "n": 6,
+   "title": "La pantoufle de verre",
+   "words": 341
+  },
+  {
+   "n": 7,
+   "title": "Le Chat botté",
+   "words": 361
+  },
+  {
+   "n": 8,
+   "title": "Monsieur le marquis de Carabas",
+   "words": 266
+  },
+  {
+   "n": 9,
+   "title": "Au secours !",
+   "words": 503
+  },
+  {
+   "n": 10,
+   "title": "Le château de l'ogre",
+   "words": 525
+  },
+  {
+   "n": 11,
+   "title": "Le Petit Poucet",
+   "words": 436
+  },
+  {
+   "n": 12,
+   "title": "Les petits cailloux blancs",
+   "words": 562
+  },
+  {
+   "n": 13,
+   "title": "Le pain et les oiseaux",
+   "words": 591
+  },
+  {
+   "n": 14,
+   "title": "Les couronnes d'or",
+   "words": 864
+  },
+  {
+   "n": 15,
+   "title": "Les bottes de sept lieues",
+   "words": 893
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "Cendrillon",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "Il était une fois un gentilhomme, un homme noble. Sa femme est morte, et il épouse une autre femme. Sa nouvelle femme est très fière et très dure. C'est la femme la plus fière du monde. Elle a deux filles, et ses filles sont comme elle en tout."
+   },
+   {
+    "kind": "p",
+    "text": "Le gentilhomme, lui, a une fille. Elle est jeune, douce et très bonne. Elle a la bonté de sa mère, la meilleure personne du monde."
+   },
+   {
+    "kind": "p",
+    "text": "Tout de suite après le mariage, la belle-mère montre son mauvais caractère. Elle déteste la jeune fille, parce que la jeune fille est trop bonne. À côté d'elle, ses deux filles ont l'air encore plus méchantes."
+   },
+   {
+    "kind": "p",
+    "text": "Alors la belle-mère lui donne le travail le plus sale de la maison. La jeune fille lave la vaisselle et les escaliers. Elle nettoie la chambre de Madame et les chambres des deux demoiselles."
+   },
+   {
+    "kind": "p",
+    "text": "La nuit, elle dort tout en haut de la maison, sous le toit, sur un vieux lit de paille. Les deux sœurs, elles, ont de belles chambres avec des lits à la mode. Elles ont aussi de grands miroirs, et elles se voient des pieds à la tête."
+   },
+   {
+    "kind": "p",
+    "text": "La pauvre fille ne dit rien, même à son père. Si elle parle, son père va être en colère contre elle. Dans la maison, c'est sa nouvelle femme qui décide de tout."
+   },
+   {
+    "kind": "p",
+    "text": "Le soir, après son travail, elle va dans le coin de la cheminée. Elle s'assoit dans les cendres, la poussière grise du feu. Alors, dans la maison, on l'appelle Cucendron. La plus jeune des deux sœurs est un peu moins méchante. Elle l'appelle Cendrillon."
+   },
+   {
+    "kind": "p",
+    "text": "Avec ses vieux habits, Cendrillon est pourtant cent fois plus belle que ses sœurs dans leurs robes magnifiques."
+   }
+  ],
+  "words": 285
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/fr/fr-a1-contes-de-perrault-tres-faciles.epub",
+  "bytes": 420099,
+  "sha256": "e4270bf0a43d39fc294ffec841a525f70d74d24fd2ef658fa7702f79da2aa5ce"
+ },
+ "audio": {
+  "voice": "Céline",
+  "narration": "AI narration (ElevenLabs)",
+  "duration": 2517.3,
+  "chapters": [
+   {
+    "n": 1,
+    "title": "Cendrillon",
+    "duration": 105.72,
+    "mp3": "https://library.biblyx.com/audio/fr/fr-a1-contes-de-perrault-tres-faciles/ch001.mp3",
+    "timing": "https://library.biblyx.com/audio/fr/fr-a1-contes-de-perrault-tres-faciles/ch001.json"
+   },
+   {
+    "n": 2,
+    "title": "Le bal du prince",
+    "duration": 113.97,
+    "mp3": "https://library.biblyx.com/audio/fr/fr-a1-contes-de-perrault-tres-faciles/ch002.mp3",
+    "timing": "https://library.biblyx.com/audio/fr/fr-a1-contes-de-perrault-tres-faciles/ch002.json"
+   },
+   {
+    "n": 3,
+    "title": "La marraine fée",
+    "duration": 205.32,
+    "mp3": "https://library.biblyx.com/audio/fr/fr-a1-contes-de-perrault-tres-faciles/ch003.mp3",
+    "timing": "https://library.biblyx.com/audio/fr/fr-a1-contes-de-perrault-tres-faciles/ch003.json"
+   },
+   {
+    "n": 4,
+    "title": "La belle inconnue",
+    "duration": 183.28,
+    "mp3": "https://library.biblyx.com/audio/fr/fr-a1-contes-de-perrault-tres-faciles/ch004.mp3",
+    "timing": "https://library.biblyx.com/audio/fr/fr-a1-contes-de-perrault-tres-faciles/ch004.json"
+   },
+   {
+    "n": 5,
+    "title": "Minuit",
+    "duration": 90.88,
+    "mp3": "https://library.biblyx.com/audio/fr/fr-a1-contes-de-perrault-tres-faciles/ch005.mp3",
+    "timing": "https://library.biblyx.com/audio/fr/fr-a1-contes-de-perrault-tres-faciles/ch005.json"
+   },
+   {
+    "n": 6,
+    "title": "La pantoufle de verre",
+    "duration": 128.21,
+    "mp3": "https://library.biblyx.com/audio/fr/fr-a1-contes-de-perrault-tres-faciles/ch006.mp3",
+    "timing": "https://library.biblyx.com/audio/fr/fr-a1-contes-de-perrault-tres-faciles/ch006.json"
+   },
+   {
+    "n": 7,
+    "title": "Le Chat botté",
+    "duration": 122.96,
+    "mp3": "https://library.biblyx.com/audio/fr/fr-a1-contes-de-perrault-tres-faciles/ch007.mp3",
+    "timing": "https://library.biblyx.com/audio/fr/fr-a1-contes-de-perrault-tres-faciles/ch007.json"
+   },
+   {
+    "n": 8,
+    "title": "Monsieur le marquis de Carabas",
+    "duration": 88.11,
+    "mp3": "https://library.biblyx.com/audio/fr/fr-a1-contes-de-perrault-tres-faciles/ch008.mp3",
+    "timing": "https://library.biblyx.com/audio/fr/fr-a1-contes-de-perrault-tres-faciles/ch008.json"
+   },
+   {
+    "n": 9,
+    "title": "Au secours !",
+    "duration": 166.19,
+    "mp3": "https://library.biblyx.com/audio/fr/fr-a1-contes-de-perrault-tres-faciles/ch009.mp3",
+    "timing": "https://library.biblyx.com/audio/fr/fr-a1-contes-de-perrault-tres-faciles/ch009.json"
+   },
+   {
+    "n": 10,
+    "title": "Le château de l'ogre",
+    "duration": 177.06,
+    "mp3": "https://library.biblyx.com/audio/fr/fr-a1-contes-de-perrault-tres-faciles/ch010.mp3",
+    "timing": "https://library.biblyx.com/audio/fr/fr-a1-contes-de-perrault-tres-faciles/ch010.json"
+   },
+   {
+    "n": 11,
+    "title": "Le Petit Poucet",
+    "duration": 145.63,
+    "mp3": "https://library.biblyx.com/audio/fr/fr-a1-contes-de-perrault-tres-faciles/ch011.mp3",
+    "timing": "https://library.biblyx.com/audio/fr/fr-a1-contes-de-perrault-tres-faciles/ch011.json"
+   },
+   {
+    "n": 12,
+    "title": "Les petits cailloux blancs",
+    "duration": 189.49,
+    "mp3": "https://library.biblyx.com/audio/fr/fr-a1-contes-de-perrault-tres-faciles/ch012.mp3",
+    "timing": "https://library.biblyx.com/audio/fr/fr-a1-contes-de-perrault-tres-faciles/ch012.json"
+   },
+   {
+    "n": 13,
+    "title": "Le pain et les oiseaux",
+    "duration": 205.92,
+    "mp3": "https://library.biblyx.com/audio/fr/fr-a1-contes-de-perrault-tres-faciles/ch013.mp3",
+    "timing": "https://library.biblyx.com/audio/fr/fr-a1-contes-de-perrault-tres-faciles/ch013.json"
+   },
+   {
+    "n": 14,
+    "title": "Les couronnes d'or",
+    "duration": 289.78,
+    "mp3": "https://library.biblyx.com/audio/fr/fr-a1-contes-de-perrault-tres-faciles/ch014.mp3",
+    "timing": "https://library.biblyx.com/audio/fr/fr-a1-contes-de-perrault-tres-faciles/ch014.json"
+   },
+   {
+    "n": 15,
+    "title": "Les bottes de sept lieues",
+    "duration": 304.8,
+    "mp3": "https://library.biblyx.com/audio/fr/fr-a1-contes-de-perrault-tres-faciles/ch015.mp3",
+    "timing": "https://library.biblyx.com/audio/fr/fr-a1-contes-de-perrault-tres-faciles/ch015.json"
+   }
+  ]
+ },
+ "cover": "/assets/library/covers/fr-a1-contes-de-perrault-tres-faciles.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Title: Histoires ou contes du temps passé, Charles Perrault (1697)</p>\n<p>Author: Charles Perrault (died 1703)</p>\n<p>First published: 1697</p>\n<p>Copyright status: Biblyx chose this work with a selection rule: every author and translator of the original text died before 1926, and the work was first published before 1930. On that basis we believe the original text is in the public domain in the United States and in countries where copyright lasts up to 100 years after the author's death. This is our assessment, not a legal guarantee: copyright rules differ between countries and can change, so if you plan to reuse the text, check the rules where you live.</p>\n<h3>This Biblyx edition</h3>\n<p>This book is an adaptation. The easy-language retelling is a new text written by Biblyx for language learners, based on the original work named above. It is not the author's original text and does not reproduce it.</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, namely the easy-language text and the cover design. It does not cover the original work, whose status is described above. Biblyx claims no copyright in the original work.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": false,
+ "description": null,
+ "url": "/library/french/fr-a1-contes-de-perrault-tres-faciles/"
+}

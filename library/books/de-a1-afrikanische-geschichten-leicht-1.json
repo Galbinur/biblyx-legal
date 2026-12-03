@@ -1,0 +1,233 @@
+{
+ "id": "de-a1-afrikanische-geschichten-leicht-1",
+ "lang": "de",
+ "lang_slug": "german",
+ "level": "A1",
+ "kind": "original",
+ "title": "Afrikanische Geschichten 1",
+ "author": "African Storybook",
+ "original": null,
+ "creators": [
+  {
+   "role": "creators",
+   "name": "ASP authors; German: Anna Westpfahl et al. (Global Storybooks)",
+   "died": null
+  }
+ ],
+ "first_published": null,
+ "words": 1909,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Ein sehr großer Mann",
+   "words": 82
+  },
+  {
+   "n": 2,
+   "title": "Ziege, Hund und Kuh",
+   "words": 141
+  },
+  {
+   "n": 3,
+   "title": "Anansi und die Weisheit",
+   "words": 247
+  },
+  {
+   "n": 4,
+   "title": "Entscheidung",
+   "words": 189
+  },
+  {
+   "n": 5,
+   "title": "Khalai spricht mit Pflanzen",
+   "words": 155
+  },
+  {
+   "n": 6,
+   "title": "Zama ist toll!",
+   "words": 132
+  },
+  {
+   "n": 7,
+   "title": "Warum Flußpferde keine Haare haben",
+   "words": 205
+  },
+  {
+   "n": 8,
+   "title": "Das Huhn und der Tausendfüßler",
+   "words": 293
+  },
+  {
+   "n": 9,
+   "title": "Tingi und die Kühe",
+   "words": 80
+  },
+  {
+   "n": 10,
+   "title": "Tom der Bananenverkäufer",
+   "words": 140
+  },
+  {
+   "n": 11,
+   "title": "Kinder aus Wachs",
+   "words": 118
+  },
+  {
+   "n": 12,
+   "title": "Strafe",
+   "words": 127
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "Ein sehr großer Mann",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "Seine Hacke war zu kurz."
+   },
+   {
+    "kind": "p",
+    "text": "Sein Türrahmen war zu niedrig."
+   },
+   {
+    "kind": "p",
+    "text": "Sein Bett war zu kurz."
+   },
+   {
+    "kind": "p",
+    "text": "Sein Fahrrad war zu klein."
+   },
+   {
+    "kind": "p",
+    "text": "Dieser Mann war zu groß!"
+   },
+   {
+    "kind": "p",
+    "text": "Er bastelte einen sehr langen Griff für die Hacke."
+   },
+   {
+    "kind": "p",
+    "text": "Er stellte sehr hohe Türrahmen her."
+   },
+   {
+    "kind": "p",
+    "text": "Er stellte ein sehr langes Bett her."
+   },
+   {
+    "kind": "p",
+    "text": "Er kaufte ein sehr großes Fahrrad."
+   },
+   {
+    "kind": "p",
+    "text": "Er saß auf einem sehr hohen Stuhl. Er aß mit einer sehr langen Gabel."
+   },
+   {
+    "kind": "p",
+    "text": "Er verließ sein Haus und lebte in einem großen Wald. Er lebte viele Jahre lang."
+   }
+  ],
+  "words": 82
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/de/de-a1-afrikanische-geschichten-leicht-1.epub",
+  "bytes": 397622,
+  "sha256": "ab4dbd274f34cfb1615d6fc395f9dadfef3ee17727219163d8faaa800e977c22"
+ },
+ "audio": {
+  "voice": "Finn",
+  "narration": "AI narration (ElevenLabs)",
+  "duration": 806.0,
+  "chapters": [
+   {
+    "n": 1,
+    "title": "Ein sehr großer Mann",
+    "duration": 38.35,
+    "mp3": "https://library.biblyx.com/audio/de/de-a1-afrikanische-geschichten-leicht-1/ch001.mp3",
+    "timing": "https://library.biblyx.com/audio/de/de-a1-afrikanische-geschichten-leicht-1/ch001.json"
+   },
+   {
+    "n": 2,
+    "title": "Ziege, Hund und Kuh",
+    "duration": 53.39,
+    "mp3": "https://library.biblyx.com/audio/de/de-a1-afrikanische-geschichten-leicht-1/ch002.mp3",
+    "timing": "https://library.biblyx.com/audio/de/de-a1-afrikanische-geschichten-leicht-1/ch002.json"
+   },
+   {
+    "n": 3,
+    "title": "Anansi und die Weisheit",
+    "duration": 99.79,
+    "mp3": "https://library.biblyx.com/audio/de/de-a1-afrikanische-geschichten-leicht-1/ch003.mp3",
+    "timing": "https://library.biblyx.com/audio/de/de-a1-afrikanische-geschichten-leicht-1/ch003.json"
+   },
+   {
+    "n": 4,
+    "title": "Entscheidung",
+    "duration": 77.71,
+    "mp3": "https://library.biblyx.com/audio/de/de-a1-afrikanische-geschichten-leicht-1/ch004.mp3",
+    "timing": "https://library.biblyx.com/audio/de/de-a1-afrikanische-geschichten-leicht-1/ch004.json"
+   },
+   {
+    "n": 5,
+    "title": "Khalai spricht mit Pflanzen",
+    "duration": 64.91,
+    "mp3": "https://library.biblyx.com/audio/de/de-a1-afrikanische-geschichten-leicht-1/ch005.mp3",
+    "timing": "https://library.biblyx.com/audio/de/de-a1-afrikanische-geschichten-leicht-1/ch005.json"
+   },
+   {
+    "n": 6,
+    "title": "Zama ist toll!",
+    "duration": 51.57,
+    "mp3": "https://library.biblyx.com/audio/de/de-a1-afrikanische-geschichten-leicht-1/ch006.mp3",
+    "timing": "https://library.biblyx.com/audio/de/de-a1-afrikanische-geschichten-leicht-1/ch006.json"
+   },
+   {
+    "n": 7,
+    "title": "Warum Flußpferde keine Haare haben",
+    "duration": 88.19,
+    "mp3": "https://library.biblyx.com/audio/de/de-a1-afrikanische-geschichten-leicht-1/ch007.mp3",
+    "timing": "https://library.biblyx.com/audio/de/de-a1-afrikanische-geschichten-leicht-1/ch007.json"
+   },
+   {
+    "n": 8,
+    "title": "Das Huhn und der Tausendfüßler",
+    "duration": 137.33,
+    "mp3": "https://library.biblyx.com/audio/de/de-a1-afrikanische-geschichten-leicht-1/ch008.mp3",
+    "timing": "https://library.biblyx.com/audio/de/de-a1-afrikanische-geschichten-leicht-1/ch008.json"
+   },
+   {
+    "n": 9,
+    "title": "Tingi und die Kühe",
+    "duration": 33.41,
+    "mp3": "https://library.biblyx.com/audio/de/de-a1-afrikanische-geschichten-leicht-1/ch009.mp3",
+    "timing": "https://library.biblyx.com/audio/de/de-a1-afrikanische-geschichten-leicht-1/ch009.json"
+   },
+   {
+    "n": 10,
+    "title": "Tom der Bananenverkäufer",
+    "duration": 57.08,
+    "mp3": "https://library.biblyx.com/audio/de/de-a1-afrikanische-geschichten-leicht-1/ch010.mp3",
+    "timing": "https://library.biblyx.com/audio/de/de-a1-afrikanische-geschichten-leicht-1/ch010.json"
+   },
+   {
+    "n": 11,
+    "title": "Kinder aus Wachs",
+    "duration": 49.95,
+    "mp3": "https://library.biblyx.com/audio/de/de-a1-afrikanische-geschichten-leicht-1/ch011.mp3",
+    "timing": "https://library.biblyx.com/audio/de/de-a1-afrikanische-geschichten-leicht-1/ch011.json"
+   },
+   {
+    "n": 12,
+    "title": "Strafe",
+    "duration": 54.36,
+    "mp3": "https://library.biblyx.com/audio/de/de-a1-afrikanische-geschichten-leicht-1/ch012.mp3",
+    "timing": "https://library.biblyx.com/audio/de/de-a1-afrikanische-geschichten-leicht-1/ch012.json"
+   }
+  ]
+ },
+ "cover": "/assets/library/covers/de-a1-afrikanische-geschichten-leicht-1.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Copyright status: not in the public domain. The stories belong to their authors and translators and are used under the Creative Commons licences named for each story below.</p>\n<h3>This Biblyx edition</h3>\n<h3>Stories and credits</h3>\n<p class=\"small\"><b>Ein sehr großer Mann</b>. Author: Cornelius Gulere. Translation: Lisa Birkner. Source: <a href=\"https://global-asp.github.io/stories/de/0001_ein-sehr-großer-mann.html\">https://global-asp.github.io/stories/de/0001_ein-sehr-großer-mann.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/very-tall-man\">http://africanstorybook.org/stories/very-tall-man</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>Ziege, Hund und Kuh</b>. Author: Fabian Wakholi. Translation: Anna Westpfahl. Source: <a href=\"https://global-asp.github.io/stories/de/0004_ziege-hund-und-kuh.html\">https://global-asp.github.io/stories/de/0004_ziege-hund-und-kuh.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/goat-dog-and-cow\">http://africanstorybook.org/stories/goat-dog-and-cow</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>Anansi und die Weisheit</b>. Author: Ghanaian folktale. Translation: Anna Westpfahl. Source: <a href=\"https://global-asp.github.io/stories/de/0006_anansi-und-die-weisheit.html\">https://global-asp.github.io/stories/de/0006_anansi-und-die-weisheit.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/anansi-and-wisdom\">http://africanstorybook.org/stories/anansi-and-wisdom</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>Entscheidung</b>. Author: Ursula Nafula. Translation: Anna Westpfahl. Source: <a href=\"https://global-asp.github.io/stories/de/0027_entscheidung.html\">https://global-asp.github.io/stories/de/0027_entscheidung.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/decision\">http://africanstorybook.org/stories/decision</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>Khalai spricht mit Pflanzen</b>. Author: Ursula Nafula. Translation: Anna Westpfahl. Source: <a href=\"https://global-asp.github.io/stories/de/0089_khalai-spricht-mit-pflanzen.html\">https://global-asp.github.io/stories/de/0089_khalai-spricht-mit-pflanzen.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/khalai-talks-plants\">http://africanstorybook.org/stories/khalai-talks-plants</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>Zama ist toll!</b>. Author: Michael Oguttu. Translation: Lisa Birkner. Source: <a href=\"https://global-asp.github.io/stories/de/0095_zama-ist-toll.html\">https://global-asp.github.io/stories/de/0095_zama-ist-toll.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/zama-great\">http://africanstorybook.org/stories/zama-great</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>Warum Flußpferde keine Haare haben</b>. Author: Basilio Gimo, David Ker. Translation: Anna Westpfahl. Source: <a href=\"https://global-asp.github.io/stories/de/0111_warum-flußpferde-keine-haare-haben.html\">https://global-asp.github.io/stories/de/0111_warum-flußpferde-keine-haare-haben.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/why-hippos-have-no-hair\">http://africanstorybook.org/stories/why-hippos-have-no-hair</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>Das Huhn und der Tausendfüßler</b>. Author: Winny Asara. Translation: Lisa Birkner. Source: <a href=\"https://global-asp.github.io/stories/de/0141_das-huhn-und-der-tausendfüßler.html\">https://global-asp.github.io/stories/de/0141_das-huhn-und-der-tausendfüßler.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/chicken-and-millipede\">http://africanstorybook.org/stories/chicken-and-millipede</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>Tingi und die Kühe</b>. Author: Ingrid Schechter. Translation: Anna Westpfahl. Source: <a href=\"https://global-asp.github.io/stories/de/0210_tingi-und-die-kühe.html\">https://global-asp.github.io/stories/de/0210_tingi-und-die-kühe.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/tingi-and-cows\">http://africanstorybook.org/stories/tingi-and-cows</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>Tom der Bananenverkäufer</b>. Author: Humphreys Odunga. Translation: Anna Westpfahl. Source: <a href=\"https://global-asp.github.io/stories/de/0296_tom-der-bananenverkäufer.html\">https://global-asp.github.io/stories/de/0296_tom-der-bananenverkäufer.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/tom-banana-seller\">http://africanstorybook.org/stories/tom-banana-seller</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>Kinder aus Wachs</b>. Author: Southern African Folktale. Translation: Anna Westpfahl. Source: <a href=\"https://global-asp.github.io/stories/de/0337_kinder-aus-wachs.html\">https://global-asp.github.io/stories/de/0337_kinder-aus-wachs.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/children-wax\">http://africanstorybook.org/stories/children-wax</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>Strafe</b>. Author: Adelheid Marie Bwire. Translation: Anna Westpfahl. Source: <a href=\"https://global-asp.github.io/stories/de/0342_strafe.html\">https://global-asp.github.io/stories/de/0342_strafe.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/punishment\">http://africanstorybook.org/stories/punishment</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\">Changes by Biblyx: the stories were collected into one book and converted to EPUB; the pictures, page numbers and credit pages were left out (the credits are on this page). No illustrations from the source are used; the cover is Biblyx's own. The authors, translators and the African Storybook and Global Storybooks projects do not endorse this edition.</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, such as the cover design. It does not cover the stories, which are used under the licences named above. Biblyx claims no copyright in the CC BY stories; their licences apply to them as stated above.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": true,
+ "description": null,
+ "url": "/library/german/de-a1-afrikanische-geschichten-leicht-1/"
+}

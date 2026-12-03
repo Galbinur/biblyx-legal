@@ -1,0 +1,108 @@
+{
+ "id": "fr-b1-nouvelles-de-maupassant-pierrot-aux-champs-mon-o",
+ "lang": "fr",
+ "lang_slug": "french",
+ "level": "B1",
+ "kind": "original",
+ "title": "Nouvelles de Maupassant",
+ "author": "Guy de Maupassant",
+ "original": null,
+ "creators": [
+  {
+   "role": "author",
+   "name": "Guy de Maupassant",
+   "died": 1893
+  },
+  {
+   "role": "author",
+   "name": "Guy de Maupassant",
+   "died": 1893
+  },
+  {
+   "role": "author",
+   "name": "Guy de Maupassant",
+   "died": 1893
+  },
+  {
+   "role": "author",
+   "name": "Guy de Maupassant",
+   "died": 1893
+  },
+  {
+   "role": "author",
+   "name": "Guy de Maupassant",
+   "died": 1893
+  }
+ ],
+ "first_published": null,
+ "words": 11918,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Pierrot",
+   "words": 1834
+  },
+  {
+   "n": 2,
+   "title": "Aux champs",
+   "words": 2006
+  },
+  {
+   "n": 3,
+   "title": "Mon oncle Jules",
+   "words": 2629
+  },
+  {
+   "n": 4,
+   "title": "La Ficelle",
+   "words": 2286
+  },
+  {
+   "n": 5,
+   "title": "Le Papa de Simon",
+   "words": 3163
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "Pierrot",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "À Henry Roujon."
+   },
+   {
+    "kind": "p",
+    "text": "M Lefèvre était une dame de campagne, une veuve, une de ces demi-paysannes à rubans et à chapeaux falbalas, de ces personnes qui parlent avec des cuirs, prennent en public des airs grandioses, et cachent une âme de brute prétentieuse sous des dehors comiques et chamarrés, comme elles dissimulent leurs grosses mains rouges sous des gants de soie écrue."
+   },
+   {
+    "kind": "p",
+    "text": "Elle avait pour servante une brave campagnarde toute simple, nommée Rose."
+   },
+   {
+    "kind": "p",
+    "text": "Les deux femmes habitaient une petite maison à volets verts, le long d’une route, en Normandie, au centre du pays de Caux."
+   },
+   {
+    "kind": "p",
+    "text": "Comme elles possédaient, devant l’habitation, un étroit jardin, elles cultivaient quelques légumes."
+   },
+   {
+    "kind": "p",
+    "text": "Or, une nuit, on lui vola une douzaine d’oignons."
+   }
+  ],
+  "words": 116
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/fr/fr-b1-nouvelles-de-maupassant-pierrot-aux-champs-mon-o.epub",
+  "bytes": 478769,
+  "sha256": "5aa08c702cd456af8871b800d3a50f5edc537758121b31d4b68167293821a08f"
+ },
+ "audio": null,
+ "cover": "/assets/library/covers/fr-b1-nouvelles-de-maupassant-pierrot-aux-champs-mon-o.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Author: Guy de Maupassant (died 1893)</p>\n<p>Author: Guy de Maupassant (died 1893)</p>\n<p>Author: Guy de Maupassant (died 1893)</p>\n<p>Author: Guy de Maupassant (died 1893)</p>\n<p>Author: Guy de Maupassant (died 1893)</p>\n<p>Copyright status: Biblyx chose this work with a selection rule: every author and translator of the original text died before 1926, and the work was first published before 1930. On that basis we believe the original text is in the public domain in the United States and in countries where copyright lasts up to 100 years after the author's death. This is our assessment, not a legal guarantee: copyright rules differ between countries and can change, so if you plan to reuse the text, check the rules where you live.</p>\n<h3>This Biblyx edition</h3>\n<p>Text: <a href=\"https://fr.wikisource.org/wiki/Contes_de_la_b%C3%A9casse_%28Havard%2C_1894%29/Pierrot\">https://fr.wikisource.org/wiki/Contes_de_la_bécasse_(Havard,_1894)/Pierrot</a>; <a href=\"https://fr.wikisource.org/wiki/Contes_de_la_b%C3%A9casse_%28Havard%2C_1894%29/Aux_champs\">https://fr.wikisource.org/wiki/Contes_de_la_bécasse_(Havard,_1894)/Aux_champs</a>; <a href=\"https://fr.wikisource.org/wiki/Miss_Harriet_%28recueil%29/%C3%89dition_Conard%2C_1910/Mon_oncle_Jules\">https://fr.wikisource.org/wiki/Miss_Harriet_(recueil)/Édition_Conard,_1910/Mon_oncle_Jules</a>; <a href=\"https://fr.wikisource.org/wiki/Miss_Harriet_%28recueil%29/%C3%89dition_Conard%2C_1910/La_Ficelle\">https://fr.wikisource.org/wiki/Miss_Harriet_(recueil)/Édition_Conard,_1910/La_Ficelle</a>; <a href=\"https://fr.wikisource.org/wiki/La_Maison_Tellier_%28recueil%2C_Ollendorff_1891%29/Le_Papa_de_Simon\">https://fr.wikisource.org/wiki/La_Maison_Tellier_(recueil,_Ollendorff_1891)/Le_Papa_de_Simon</a>. Editors' notes, page numbers and headers removed.</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, such as the cover design. It does not cover the text of the work, whose status is described above. Biblyx claims no copyright in the public-domain text.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": false,
+ "description": null,
+ "url": "/library/french/fr-b1-nouvelles-de-maupassant-pierrot-aux-champs-mon-o/"
+}

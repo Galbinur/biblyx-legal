@@ -1,0 +1,93 @@
+{
+ "id": "pl-b1-antek",
+ "lang": "pl",
+ "lang_slug": "polish",
+ "level": "B1",
+ "kind": "original",
+ "title": "Antek",
+ "author": "Bolesław Prus",
+ "original": null,
+ "creators": [
+  {
+   "role": "author",
+   "name": "Bolesław Prus",
+   "died": 1912
+  },
+  {
+   "role": "creators",
+   "name": "Bolesław Prus",
+   "died": null
+  }
+ ],
+ "first_published": null,
+ "words": 7973,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Antek",
+   "words": 7973
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "Antek",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "Indeks stron"
+   },
+   {
+    "kind": "p",
+    "text": "Artykuł w Wikipedii"
+   },
+   {
+    "kind": "p",
+    "text": "ANTEK"
+   },
+   {
+    "kind": "p",
+    "text": "przez"
+   },
+   {
+    "kind": "p",
+    "text": "BOLESŁAWA PRUSA."
+   },
+   {
+    "kind": "p",
+    "text": "WARSZAWA"
+   },
+   {
+    "kind": "p",
+    "text": "Druk M. Lewińskiego Marszałkowska № 141."
+   },
+   {
+    "kind": "p",
+    "text": "Дозволено Цензурою,"
+   },
+   {
+    "kind": "p",
+    "text": "Варшава, 27 Октября 1898 года."
+   },
+   {
+    "kind": "p",
+    "text": "Bolesław Prus."
+   },
+   {
+    "kind": "p",
+    "text": "Wielki nasz powieściopisarz i znakomity feljetonista, Aleksander Głowacki, pisujący pod pseudonimem Bolesław Prus, urodził się w r. 1847, znajduje się w pełni sił męzkich i obdarzy jeszcze z pewnością literaturę naszą niejednem arcydziełem."
+   }
+  ],
+  "words": 58
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/pl/pl-b1-antek.epub",
+  "bytes": 461071,
+  "sha256": "c064cfad3b1aef73179080f11ca644fe8d4898eb96e1f1aa05b73115c0d55df8"
+ },
+ "audio": null,
+ "cover": "/assets/library/covers/pl-b1-antek.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Author: Bolesław Prus (died 1912)</p>\n<p>Copyright status: Biblyx chose this work with a selection rule: every author and translator of the original text died before 1926, and the work was first published before 1930. On that basis we believe the original text is in the public domain in the United States and in countries where copyright lasts up to 100 years after the author's death. This is our assessment, not a legal guarantee: copyright rules differ between countries and can change, so if you plan to reuse the text, check the rules where you live.</p>\n<h3>This Biblyx edition</h3>\n<p>Text: <a href=\"https://pl.wikisource.org/wiki/Antek_%281899%29\">https://pl.wikisource.org/wiki/Antek_(1899)</a>. Editors' notes, page numbers and headers removed.</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, such as the cover design. It does not cover the text of the work, whose status is described above. Biblyx claims no copyright in the public-domain text.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": false,
+ "description": null,
+ "url": "/library/polish/pl-b1-antek/"
+}

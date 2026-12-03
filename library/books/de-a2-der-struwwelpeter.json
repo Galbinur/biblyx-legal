@@ -1,0 +1,123 @@
+{
+ "id": "de-a2-der-struwwelpeter",
+ "lang": "de",
+ "lang_slug": "german",
+ "level": "A2",
+ "kind": "original",
+ "title": "Der Struwwelpeter",
+ "author": "Heinrich Hoffmann",
+ "original": null,
+ "creators": [
+  {
+   "role": "author",
+   "name": "Heinrich Hoffmann",
+   "died": 1894
+  },
+  {
+   "role": "creators",
+   "name": "Heinrich Hoffmann, author and illustrator",
+   "died": null
+  }
+ ],
+ "first_published": null,
+ "words": 1816,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Vorspruch",
+   "words": 59
+  },
+  {
+   "n": 2,
+   "title": "Struwwelpeter",
+   "words": 47
+  },
+  {
+   "n": 3,
+   "title": "Die Geschichte vom bösen Friederich",
+   "words": 178
+  },
+  {
+   "n": 4,
+   "title": "Die gar traurige Geschichte mit dem Feuerzeug",
+   "words": 274
+  },
+  {
+   "n": 5,
+   "title": "Die Geschichte von den schwarzen Buben",
+   "words": 225
+  },
+  {
+   "n": 6,
+   "title": "Die Geschichte vom wilden Jäger",
+   "words": 227
+  },
+  {
+   "n": 7,
+   "title": "Die Geschichte vom Daumenlutscher",
+   "words": 136
+  },
+  {
+   "n": 8,
+   "title": "Die Geschichte vom Suppen-Kaspar",
+   "words": 150
+  },
+  {
+   "n": 9,
+   "title": "Die Geschichte vom Zappel-Philipp",
+   "words": 173
+  },
+  {
+   "n": 10,
+   "title": "Die Geschichte vom Hanns Guck-in-die-Luft",
+   "words": 223
+  },
+  {
+   "n": 11,
+   "title": "Die Geschichte vom fliegenden Robert",
+   "words": 124
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "Vorspruch",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "Der Struwwelpeter"
+   },
+   {
+    "kind": "p",
+    "text": "oder"
+   },
+   {
+    "kind": "p",
+    "text": "Lustige Geschichten"
+   },
+   {
+    "kind": "p",
+    "text": "und"
+   },
+   {
+    "kind": "p",
+    "text": "drollige Bilder."
+   },
+   {
+    "kind": "verse",
+    "text": "Wenn die Kinder artig sind\nKommt zu ihnen das Christkind;\nWenn sie ihre Suppe essen\nUnd das Brot auch nicht vergessen,\nWenn sie, ohne Lärm zu machen,\nStill sind bei den Siebensachen,\nBeim Spaziergehn auf den Gassen\nVon Mama sich führen lassen,\nBringt es ihnen Gut’s genug\nUnd ein schönes Bilderbuch."
+   }
+  ],
+  "words": 59
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/de/de-a2-der-struwwelpeter.epub",
+  "bytes": 424299,
+  "sha256": "e50e8f4a3f6acb4a3b4ca45e04d264ec96792d40c8ed0457dfdf3f9191f105c4"
+ },
+ "audio": null,
+ "cover": "/assets/library/covers/de-a2-der-struwwelpeter.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Author: Heinrich Hoffmann (died 1894)</p>\n<p>Copyright status: Biblyx chose this work with a selection rule: every author and translator of the original text died before 1926, and the work was first published before 1930. On that basis we believe the original text is in the public domain in the United States and in countries where copyright lasts up to 100 years after the author's death. This is our assessment, not a legal guarantee: copyright rules differ between countries and can change, so if you plan to reuse the text, check the rules where you live.</p>\n<h3>This Biblyx edition</h3>\n<p>Text: <a href=\"https://de.wikisource.org/wiki/Der_Struwwelpeter/Vorspruch\">https://de.wikisource.org/wiki/Der_Struwwelpeter/Vorspruch</a>; <a href=\"https://de.wikisource.org/wiki/Der_Struwwelpeter/Struwwelpeter\">https://de.wikisource.org/wiki/Der_Struwwelpeter/Struwwelpeter</a>; <a href=\"https://de.wikisource.org/wiki/Der_Struwwelpeter/Die_Geschichte_vom_b%C3%B6sen_Friederich\">https://de.wikisource.org/wiki/Der_Struwwelpeter/Die_Geschichte_vom_bösen_Friederich</a>; <a href=\"https://de.wikisource.org/wiki/Der_Struwwelpeter/Die_gar_traurige_Geschichte_mit_dem_Feuerzeug\">https://de.wikisource.org/wiki/Der_Struwwelpeter/Die_gar_traurige_Geschichte_mit_dem_Feuerzeug</a>; <a href=\"https://de.wikisource.org/wiki/Der_Struwwelpeter/Die_Geschichte_von_den_schwarzen_Buben\">https://de.wikisource.org/wiki/Der_Struwwelpeter/Die_Geschichte_von_den_schwarzen_Buben</a>; <a href=\"https://de.wikisource.org/wiki/Der_Struwwelpeter/Die_Geschichte_vom_wilden_J%C3%A4ger\">https://de.wikisource.org/wiki/Der_Struwwelpeter/Die_Geschichte_vom_wilden_Jäger</a>; <a href=\"https://de.wikisource.org/wiki/Der_Struwwelpeter/Die_Geschichte_vom_Daumenlutscher\">https://de.wikisource.org/wiki/Der_Struwwelpeter/Die_Geschichte_vom_Daumenlutscher</a>; <a href=\"https://de.wikisource.org/wiki/Der_Struwwelpeter/Die_Geschichte_vom_Suppen-Kaspar\">https://de.wikisource.org/wiki/Der_Struwwelpeter/Die_Geschichte_vom_Suppen-Kaspar</a>. Editors' notes, page numbers and headers removed.</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, such as the cover design. It does not cover the text of the work, whose status is described above. Biblyx claims no copyright in the public-domain text.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": false,
+ "description": null,
+ "url": "/library/german/de-a2-der-struwwelpeter/"
+}

@@ -1,0 +1,83 @@
+{
+ "id": "de-b1-grimms-marchen",
+ "lang": "de",
+ "lang_slug": "german",
+ "level": "B1",
+ "kind": "original",
+ "title": "Grimms Märchen",
+ "author": "Brüder Grimm",
+ "original": null,
+ "creators": [
+  {
+   "role": "author",
+   "name": "Jacob Grimm",
+   "died": 1863
+  },
+  {
+   "role": "author",
+   "name": "Wilhelm Grimm",
+   "died": 1859
+  }
+ ],
+ "first_published": 1812,
+ "words": 13495,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Dornröschen",
+   "words": 1221
+  },
+  {
+   "n": 2,
+   "title": "Sneewittchen",
+   "words": 2840
+  },
+  {
+   "n": 3,
+   "title": "Aschenputtel",
+   "words": 2421
+  },
+  {
+   "n": 4,
+   "title": "Das tapfere Schneiderlein",
+   "words": 3009
+  },
+  {
+   "n": 5,
+   "title": "Die goldene Gans",
+   "words": 1449
+  },
+  {
+   "n": 6,
+   "title": "Brüderchen und Schwesterchen",
+   "words": 2255
+  },
+  {
+   "n": 7,
+   "title": "Die Sternthaler",
+   "words": 300
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "Dornröschen",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "Dornröschen."
+   }
+  ],
+  "words": 1
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/de/de-b1-grimms-marchen.epub",
+  "bytes": 462290,
+  "sha256": "79d8c0a2bd50294c5218fcd851b9d9cc382984ff8e7aab90041d176dba488e29"
+ },
+ "audio": null,
+ "cover": "/assets/library/covers/de-b1-grimms-marchen.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Author: Jacob Grimm (died 1863)</p>\n<p>Author: Wilhelm Grimm (died 1859)</p>\n<p>First published: 1812 (vol. 2 1815; text follows the 1857 edition)</p>\n<p>Copyright status: Biblyx chose this work with a selection rule: every author and translator of the original text died before 1926, and the work was first published before 1930. On that basis we believe the original text is in the public domain in the United States and in countries where copyright lasts up to 100 years after the author's death. This is our assessment, not a legal guarantee: copyright rules differ between countries and can change, so if you plan to reuse the text, check the rules where you live.</p>\n<h3>This Biblyx edition</h3>\n<p>Text: <a href=\"https://de.wikisource.org/wiki/Dornr%C3%B6schen_%281857%29\">https://de.wikisource.org/wiki/Dornröschen_(1857)</a>; <a href=\"https://de.wikisource.org/wiki/Sneewittchen_%281857%29\">https://de.wikisource.org/wiki/Sneewittchen_(1857)</a>; <a href=\"https://de.wikisource.org/wiki/Aschenputtel_%281857%29\">https://de.wikisource.org/wiki/Aschenputtel_(1857)</a>; <a href=\"https://de.wikisource.org/wiki/Das_tapfere_Schneiderlein_%281857%29\">https://de.wikisource.org/wiki/Das_tapfere_Schneiderlein_(1857)</a>; <a href=\"https://de.wikisource.org/wiki/Die_goldene_Gans_%281857%29\">https://de.wikisource.org/wiki/Die_goldene_Gans_(1857)</a>; <a href=\"https://de.wikisource.org/wiki/Br%C3%BCderchen_und_Schwesterchen_%281857%29\">https://de.wikisource.org/wiki/Brüderchen_und_Schwesterchen_(1857)</a>; <a href=\"https://de.wikisource.org/wiki/Die_Sternthaler_%281857%29\">https://de.wikisource.org/wiki/Die_Sternthaler_(1857)</a>. Editors' notes, page numbers and headers removed.</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, such as the cover design. It does not cover the text of the work, whose status is described above. Biblyx claims no copyright in the public-domain text.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": false,
+ "description": null,
+ "url": "/library/german/de-b1-grimms-marchen/"
+}

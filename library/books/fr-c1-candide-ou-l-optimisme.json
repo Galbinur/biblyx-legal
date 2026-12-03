@@ -1,0 +1,193 @@
+{
+ "id": "fr-c1-candide-ou-l-optimisme",
+ "lang": "fr",
+ "lang_slug": "french",
+ "level": "C1",
+ "kind": "original",
+ "title": "Candide, ou l'Optimisme",
+ "author": "Voltaire",
+ "original": null,
+ "creators": [
+  {
+   "role": "author",
+   "name": "Voltaire",
+   "died": 1778
+  }
+ ],
+ "first_published": null,
+ "words": 32965,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Chap. I.",
+   "words": 775
+  },
+  {
+   "n": 2,
+   "title": "CHAPITRE II.",
+   "words": 774
+  },
+  {
+   "n": 3,
+   "title": "CHAPITRE III.",
+   "words": 765
+  },
+  {
+   "n": 4,
+   "title": "CHAPITRE IV.",
+   "words": 1068
+  },
+  {
+   "n": 5,
+   "title": "CHAPITRE V.",
+   "words": 944
+  },
+  {
+   "n": 6,
+   "title": "CHAPITRE VI.",
+   "words": 387
+  },
+  {
+   "n": 7,
+   "title": "CHAPITRE VII.",
+   "words": 698
+  },
+  {
+   "n": 8,
+   "title": "CHAPITRE VIII.",
+   "words": 1062
+  },
+  {
+   "n": 9,
+   "title": "CHAPITRE IX.",
+   "words": 529
+  },
+  {
+   "n": 10,
+   "title": "CHAPITRE X.",
+   "words": 657
+  },
+  {
+   "n": 11,
+   "title": "CHAPITRE XI.",
+   "words": 1150
+  },
+  {
+   "n": 12,
+   "title": "CHAPITRE XII.",
+   "words": 1283
+  },
+  {
+   "n": 13,
+   "title": "CHAPITRE XIII.",
+   "words": 762
+  },
+  {
+   "n": 14,
+   "title": "CHAPITRE XIV.",
+   "words": 1157
+  },
+  {
+   "n": 15,
+   "title": "CHAPITRE XV.",
+   "words": 715
+  },
+  {
+   "n": 16,
+   "title": "CHAPITRE XVI.",
+   "words": 1254
+  },
+  {
+   "n": 17,
+   "title": "CHAPITRE XVII.",
+   "words": 1196
+  },
+  {
+   "n": 18,
+   "title": "CHAPITRE XVIII.",
+   "words": 1896
+  },
+  {
+   "n": 19,
+   "title": "CHAPITRE XIX.",
+   "words": 1746
+  },
+  {
+   "n": 20,
+   "title": "CHAPITRE XX.",
+   "words": 842
+  },
+  {
+   "n": 21,
+   "title": "CHAPITRE XXI.",
+   "words": 565
+  },
+  {
+   "n": 22,
+   "title": "CHAPITRE XXII.",
+   "words": 3485
+  },
+  {
+   "n": 23,
+   "title": "CHAPITRE XXIII.",
+   "words": 458
+  },
+  {
+   "n": 24,
+   "title": "CHAPITRE XXIV.",
+   "words": 1623
+  },
+  {
+   "n": 25,
+   "title": "CHAPITRE XXV.",
+   "words": 1861
+  },
+  {
+   "n": 26,
+   "title": "CHAPITRE XXVI.",
+   "words": 1150
+  },
+  {
+   "n": 27,
+   "title": "CHAPITRE XXVII.",
+   "words": 1276
+  },
+  {
+   "n": 28,
+   "title": "CHAPITRE XXVIII.",
+   "words": 929
+  },
+  {
+   "n": 29,
+   "title": "CHAPITRE XXIX.",
+   "words": 367
+  },
+  {
+   "n": 30,
+   "title": "CHAPITRE XXX.",
+   "words": 1591
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "Chap. I.",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "Il y avait en Vestphalie, dans le château de M. le baron de Thunder-ten-tronckh, un jeune garçon à qui la nature avait donné les mœurs les plus douces. Sa physionomie annonçait son âme. Il avait le jugement assez droit, avec l’esprit le plus simple ; c’est, je crois, pour cette raison qu’on le nommait Candide. Les anciens domestiques de la maison soupçonnaient qu’il était fils de la sœur de monsieur le baron et d’un bon et honnête gentilhomme du voisinage, que cette demoiselle ne voulut jamais épouser parce qu’il n’avait pu prouver que soixante et onze quartiers, et que le reste de son arbre généalogique avait été perdu par l’injure du temps."
+   }
+  ],
+  "words": 112
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/fr/fr-c1-candide-ou-l-optimisme.epub",
+  "bytes": 514972,
+  "sha256": "5ab35871ef53f485485c6dbc6cb85f175a52fdf2f890df8c30def435252d00ad"
+ },
+ "audio": null,
+ "cover": "/assets/library/covers/fr-c1-candide-ou-l-optimisme.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Author: Voltaire (died 1778)</p>\n<p>Copyright status: Biblyx chose this work with a selection rule: every author and translator of the original text died before 1926, and the work was first published before 1930. On that basis we believe the original text is in the public domain in the United States and in countries where copyright lasts up to 100 years after the author's death. This is our assessment, not a legal guarantee: copyright rules differ between countries and can change, so if you plan to reuse the text, check the rules where you live.</p>\n<h3>This Biblyx edition</h3>\n<p>Text: <a href=\"https://fr.wikisource.org/wiki/Candide%2C_ou_l%E2%80%99Optimisme/Garnier_1877\">https://fr.wikisource.org/wiki/Candide,_ou_l’Optimisme/Garnier_1877</a>; <a href=\"https://fr.wikisource.org/wiki/Candide%2C_ou_l%E2%80%99Optimisme/Garnier_1877/Chapitre_1\">https://fr.wikisource.org/wiki/Candide,_ou_l’Optimisme/Garnier_1877/Chapitre_1</a>; <a href=\"https://fr.wikisource.org/wiki/Candide%2C_ou_l%E2%80%99Optimisme/Garnier_1877/Chapitre_2\">https://fr.wikisource.org/wiki/Candide,_ou_l’Optimisme/Garnier_1877/Chapitre_2</a>; <a href=\"https://fr.wikisource.org/wiki/Candide%2C_ou_l%E2%80%99Optimisme/Garnier_1877/Chapitre_3\">https://fr.wikisource.org/wiki/Candide,_ou_l’Optimisme/Garnier_1877/Chapitre_3</a>; <a href=\"https://fr.wikisource.org/wiki/Candide%2C_ou_l%E2%80%99Optimisme/Garnier_1877/Chapitre_4\">https://fr.wikisource.org/wiki/Candide,_ou_l’Optimisme/Garnier_1877/Chapitre_4</a>; <a href=\"https://fr.wikisource.org/wiki/Candide%2C_ou_l%E2%80%99Optimisme/Garnier_1877/Chapitre_5\">https://fr.wikisource.org/wiki/Candide,_ou_l’Optimisme/Garnier_1877/Chapitre_5</a>; <a href=\"https://fr.wikisource.org/wiki/Candide%2C_ou_l%E2%80%99Optimisme/Garnier_1877/Chapitre_6\">https://fr.wikisource.org/wiki/Candide,_ou_l’Optimisme/Garnier_1877/Chapitre_6</a>; <a href=\"https://fr.wikisource.org/wiki/Candide%2C_ou_l%E2%80%99Optimisme/Garnier_1877/Chapitre_7\">https://fr.wikisource.org/wiki/Candide,_ou_l’Optimisme/Garnier_1877/Chapitre_7</a>. Editors' notes, page numbers and headers removed.</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, such as the cover design. It does not cover the text of the work, whose status is described above. Biblyx claims no copyright in the public-domain text.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": false,
+ "description": null,
+ "url": "/library/french/fr-c1-candide-ou-l-optimisme/"
+}

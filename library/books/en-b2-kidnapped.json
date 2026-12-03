@@ -1,0 +1,202 @@
+{
+ "id": "en-b2-kidnapped",
+ "lang": "en",
+ "lang_slug": "english",
+ "level": "B2",
+ "kind": "original",
+ "title": "Kidnapped",
+ "author": "Robert Louis Stevenson",
+ "original": null,
+ "creators": [
+  {
+   "role": "author",
+   "name": "Robert Louis Stevenson",
+   "died": 1894
+  }
+ ],
+ "first_published": 1886,
+ "words": 79747,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "I: I Set Off Upon My Journey to the House of Shaws",
+   "words": 1721
+  },
+  {
+   "n": 2,
+   "title": "II: I Come to My Journey’s End",
+   "words": 1932
+  },
+  {
+   "n": 3,
+   "title": "III: I Make Acquaintance of My Uncle",
+   "words": 2653
+  },
+  {
+   "n": 4,
+   "title": "IV: I Run a Great Danger in the House of Shaws",
+   "words": 2972
+  },
+  {
+   "n": 5,
+   "title": "V: I Go to the Queen’s Ferry",
+   "words": 2399
+  },
+  {
+   "n": 6,
+   "title": "VI: What Befell at the Queen’s Ferry",
+   "words": 1867
+  },
+  {
+   "n": 7,
+   "title": "VII: I Go to Sea in the Brig Covenant of Dysart",
+   "words": 2700
+  },
+  {
+   "n": 8,
+   "title": "VIII: The Roundhouse",
+   "words": 1929
+  },
+  {
+   "n": 9,
+   "title": "IX: The Man with the Belt of Gold",
+   "words": 3305
+  },
+  {
+   "n": 10,
+   "title": "X: The Siege of the Roundhouse",
+   "words": 2550
+  },
+  {
+   "n": 11,
+   "title": "XI: The Captain Knuckles Under",
+   "words": 1576
+  },
+  {
+   "n": 12,
+   "title": "XII: I Hear of the “Red Fox”",
+   "words": 3265
+  },
+  {
+   "n": 13,
+   "title": "XIII: The Loss of the Brig",
+   "words": 2140
+  },
+  {
+   "n": 14,
+   "title": "XIV: The Islet",
+   "words": 3526
+  },
+  {
+   "n": 15,
+   "title": "XV: The Lad with the Silver Button: Through the Isle of Mull",
+   "words": 3032
+  },
+  {
+   "n": 16,
+   "title": "XVI: The Lad with the Silver Button: Across Morven",
+   "words": 2775
+  },
+  {
+   "n": 17,
+   "title": "XVII: The Death of the Red Fox",
+   "words": 2118
+  },
+  {
+   "n": 18,
+   "title": "XVIII: I Talk with Alan in the Wood of Lettermore",
+   "words": 3010
+  },
+  {
+   "n": 19,
+   "title": "XIX: The House of Fear",
+   "words": 2381
+  },
+  {
+   "n": 20,
+   "title": "XX: The Flight in the Heather: The Rocks",
+   "words": 3322
+  },
+  {
+   "n": 21,
+   "title": "XXI: The Flight in the Heather: The Heugh of Corrynakiegh",
+   "words": 2721
+  },
+  {
+   "n": 22,
+   "title": "XXII: The Flight in the Heather: The Moor",
+   "words": 2941
+  },
+  {
+   "n": 23,
+   "title": "XXIII: Cluny’s Cage",
+   "words": 3131
+  },
+  {
+   "n": 24,
+   "title": "XXIV: The Flight in the Heather: The Quarrel",
+   "words": 3795
+  },
+  {
+   "n": 25,
+   "title": "XXV: In Balquhidder",
+   "words": 2524
+  },
+  {
+   "n": 26,
+   "title": "XXVI: End of the Flight: We Pass the Forth",
+   "words": 3962
+  },
+  {
+   "n": 27,
+   "title": "XXVII: I Come to Mr. Rankeillor",
+   "words": 2846
+  },
+  {
+   "n": 28,
+   "title": "XXVIII: I Go in Quest of My Inheritance",
+   "words": 2732
+  },
+  {
+   "n": 29,
+   "title": "XXIX: I Come Into My Kingdom",
+   "words": 2385
+  },
+  {
+   "n": 30,
+   "title": "XXX: Goodbye",
+   "words": 1400
+  },
+  {
+   "n": 31,
+   "title": "Afterword",
+   "words": 137
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "I: I Set Off Upon My Journey to the House of Shaws",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "I will begin the story of my adventures with a certain morning early in the month of June, the year of grace 1751, when I took the key for the last time out of the door of my father’s house. The sun began to shine upon the summit of the hills as I went down the road; and by the time I had come as far as the manse, the blackbirds were whistling in the garden lilacs, and the mist that hung around the valley in the time of the dawn was beginning to arise and die away."
+   },
+   {
+    "kind": "p",
+    "text": "Mr. Campbell, the minister of Essendean, was waiting for me by the garden gate, good man! He asked me if I had breakfasted; and hearing that I lacked for nothing, he took my hand in both of his and clapped it kindly under his arm."
+   }
+  ],
+  "words": 143
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/en/en-b2-kidnapped.epub",
+  "bytes": 617031,
+  "sha256": "9c56c4f41d90e33c7ee9c338fa1b0591af1a17904a3f56a88bc1f8ffcba021f3"
+ },
+ "audio": null,
+ "cover": "/assets/library/covers/en-b2-kidnapped.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Author: Robert Louis Stevenson (died 1894)</p>\n<p>First published: 1886</p>\n<p>Copyright status: Biblyx chose this work with a selection rule: every author and translator of the original text died before 1926, and the work was first published before 1930. On that basis we believe the original text is in the public domain in the United States and in countries where copyright lasts up to 100 years after the author's death. This is our assessment, not a legal guarantee: copyright rules differ between countries and can change, so if you plan to reuse the text, check the rules where you live.</p>\n<h3>This Biblyx edition</h3>\n<p>Text: based on the Standard Ebooks edition (<a href=\"https://standardebooks.org/ebooks/robert-louis-stevenson/kidnapped\">https://standardebooks.org/ebooks/robert-louis-stevenson/kidnapped</a>), dedicated to the public domain (CC0).</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, such as the cover design. It does not cover the text of the work, whose status is described above. Biblyx claims no copyright in the public-domain text.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": false,
+ "description": null,
+ "url": "/library/english/en-b2-kidnapped/"
+}

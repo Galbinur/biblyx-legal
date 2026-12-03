@@ -1,0 +1,48 @@
+{
+ "id": "de-b1-die-geschichte-von-dem-kleinen-muck",
+ "lang": "de",
+ "lang_slug": "german",
+ "level": "B1",
+ "kind": "original",
+ "title": "Die Geschichte von dem kleinen Muck",
+ "author": "Wilhelm Hauff",
+ "original": null,
+ "creators": [
+  {
+   "role": "author",
+   "name": "Wilhelm Hauff",
+   "died": 1827
+  }
+ ],
+ "first_published": null,
+ "words": 6390,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Die Geschichte von dem kleinen Muck",
+   "words": 6390
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "Die Geschichte von dem kleinen Muck",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "In Nicea, meiner lieben Vaterstadt, wohnte ein Mann, den man den kleinen Muck hieß. Ich kann mir ihn, ob ich gleich damals noch sehr jung war, noch recht wohl denken, besonders weil ich einmal von meinem Vater wegen seiner halb tot geprügelt wurde. Der kleine Muck nämlich war schon ein alter Geselle, als ich ihn kannte; doch war er nur drei bis vier Schuh hoch, dabei hatte er eine sonderbare Gestalt; denn sein Leib, so klein und zierlich er war, mußte einen Kopf tragen, viel größer und dicker als der Kopf anderer Leute; er wohnte ganz allein in einem großen Haus und kochte sich sogar selbst; auch hätte man in der Stadt nicht gewußt, ob er lebe oder gestorben sei, denn er ging nur alle vier Wochen einmal aus, wenn nicht um die Mittagsstunde ein mächtiger Dampf aus dem Hause aufgestiegen wäre; doch sah man ihn oft abends auf seinem Dache auf- und abgehen, von der Straße aus glaubte man aber, nur sein großer Kopf allein laufe auf dem Dache umher. Ich und meine Kameraden waren böse Buben, die jedermann gerne neckten und belachten; daher war es uns allemal ein Festtag, wenn der kleine Muck ausging; wir versammelten uns an dem bestimmten Tage vor seinem Haus und warteten, bis er herauskam; wenn dann die Thüre aufging, und zuerst der große Kopf mit dem noch größeren Turban herausguckte, wenn das übrige Körperlein nachfolgte, angethan mit einem abgeschabten Mäntelein, weiten Beinkleidern und einem breiten Gürtel, an welchem ein langer Dolch hing, so lang, daß man nicht wußte, ob Muck an dem Dolch, oder der Dolch an Muck stak; wenn er so heraustrat, da ertönte die Luft von unserem Freudengeschrei, wir warfen unsere Mützen in die Höhe und tanzten wie toll um ihn her. Der kleine Muck aber grüßte uns mit ernsthaftem Kopfnicken und ging mit langsamen Schritten die Straße hinab; dabei schlurfte er mit den Füßen, denn er hatte große, weite Pantoffeln an, wie ich sie noch nie gesehen. Wir Knaben liefen hinter ihm her und schrien immer: „Kleiner Muck, kleiner Muck!“ Auch hatten wir ein lustiges Verslein, das wir, ihm zu Ehren, hie und da sangen; es hieß:"
+   }
+  ],
+  "words": 357
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/de/de-b1-die-geschichte-von-dem-kleinen-muck.epub",
+  "bytes": 411338,
+  "sha256": "f1fe1bf7887f9d557c6df1166ed7da1b0401cefc15ebf64bdb1f057b23069174"
+ },
+ "audio": null,
+ "cover": "/assets/library/covers/de-b1-die-geschichte-von-dem-kleinen-muck.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Author: Wilhelm Hauff (died 1827)</p>\n<p>Copyright status: Biblyx chose this work with a selection rule: every author and translator of the original text died before 1926, and the work was first published before 1930. On that basis we believe the original text is in the public domain in the United States and in countries where copyright lasts up to 100 years after the author's death. This is our assessment, not a legal guarantee: copyright rules differ between countries and can change, so if you plan to reuse the text, check the rules where you live.</p>\n<h3>This Biblyx edition</h3>\n<p>Text: <a href=\"https://de.wikisource.org/wiki/Die_Geschichte_von_dem_kleinen_Muck\">https://de.wikisource.org/wiki/Die_Geschichte_von_dem_kleinen_Muck</a>. Editors' notes, page numbers and headers removed.</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, such as the cover design. It does not cover the text of the work, whose status is described above. Biblyx claims no copyright in the public-domain text.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": false,
+ "description": null,
+ "url": "/library/german/de-b1-die-geschichte-von-dem-kleinen-muck/"
+}

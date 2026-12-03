@@ -1,0 +1,96 @@
+{
+ "id": "de-c1-der-schimmelreiter",
+ "lang": "de",
+ "lang_slug": "german",
+ "level": "C1",
+ "kind": "original",
+ "title": "Der Schimmelreiter",
+ "author": "Theodor Storm",
+ "original": null,
+ "creators": [
+  {
+   "role": "author",
+   "name": "Theodor Storm",
+   "died": 1888
+  }
+ ],
+ "first_published": null,
+ "words": 38774,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Der Schimmelreiter",
+   "words": 38774
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "Der Schimmelreiter",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "Der"
+   },
+   {
+    "kind": "p",
+    "text": "Schimmelreiter."
+   },
+   {
+    "kind": "p",
+    "text": "Novelle"
+   },
+   {
+    "kind": "p",
+    "text": "von"
+   },
+   {
+    "kind": "p",
+    "text": "Theodor Storm."
+   },
+   {
+    "kind": "p",
+    "text": "Berlin."
+   },
+   {
+    "kind": "p",
+    "text": "Verlag von Gebrüder Paetel."
+   },
+   {
+    "kind": "p",
+    "text": "Alle Rechte, vornehmlich das der Uebersetzung in fremde Sprachen, vorbehalten."
+   },
+   {
+    "kind": "p",
+    "text": "Meinem Sohn"
+   },
+   {
+    "kind": "p",
+    "text": "Ernst Storm,"
+   },
+   {
+    "kind": "p",
+    "text": "Rechtsanwalt und Notar"
+   },
+   {
+    "kind": "p",
+    "text": "in Husum"
+   },
+   {
+    "kind": "p",
+    "text": "zugeeignet."
+   }
+  ],
+  "words": 31
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/de/de-c1-der-schimmelreiter.epub",
+  "bytes": 513620,
+  "sha256": "b46bf64a7dc629ffab233c9d32c780ec0554198f3398d46fcaec7645ca93ad8a"
+ },
+ "audio": null,
+ "cover": "/assets/library/covers/de-c1-der-schimmelreiter.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Author: Theodor Storm (died 1888)</p>\n<p>Copyright status: Biblyx chose this work with a selection rule: every author and translator of the original text died before 1926, and the work was first published before 1930. On that basis we believe the original text is in the public domain in the United States and in countries where copyright lasts up to 100 years after the author's death. This is our assessment, not a legal guarantee: copyright rules differ between countries and can change, so if you plan to reuse the text, check the rules where you live.</p>\n<h3>This Biblyx edition</h3>\n<p>Text: <a href=\"https://de.wikisource.org/wiki/Der_Schimmelreiter\">https://de.wikisource.org/wiki/Der_Schimmelreiter</a>. Editors' notes, page numbers and headers removed.</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, such as the cover design. It does not cover the text of the work, whose status is described above. Biblyx claims no copyright in the public-domain text.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": false,
+ "description": null,
+ "url": "/library/german/de-c1-der-schimmelreiter/"
+}

@@ -1,0 +1,63 @@
+{
+ "id": "it-c1-cavalleria-rusticana-la-lupa-rosso-malpelo",
+ "lang": "it",
+ "lang_slug": "italian",
+ "level": "C1",
+ "kind": "original",
+ "title": "Cavalleria rusticana, La Lupa, Rosso Malpelo",
+ "author": "Giovanni Verga",
+ "original": null,
+ "creators": [
+  {
+   "role": "author",
+   "name": "Giovanni Verga",
+   "died": 1922
+  },
+  {
+   "role": "author",
+   "name": "Giovanni Verga",
+   "died": 1922
+  }
+ ],
+ "first_published": null,
+ "words": 9024,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Cavalleria rusticana",
+   "words": 1945
+  },
+  {
+   "n": 2,
+   "title": "La Lupa",
+   "words": 1498
+  },
+  {
+   "n": 3,
+   "title": "Rosso Malpelo",
+   "words": 5581
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "Cavalleria rusticana",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "Turiddu Macca, il figlio della gnà Nunzia, come tornò da fare il soldato, ogni domenica si pavoneggiava in piazza coll’uniforme da bersagliere e il berretto rosso, che sembrava quella della buona ventura, quando mette su banco colla gabbia dei canarini. Le ragazze se lo rubavano cogli occhi, mentre andavano a messa col naso dentro la mantellina, e i monelli gli ronzavano attorno come le mosche. Egli aveva portato anche una pipa col re a cavallo che pareva vivo, e accendeva gli zolfanelli sul dietro dei calzoni, levando la gamba, come se desse una pedata. Ma con tutto ciò Lola di massaro Angelo non si era fatta vedere nè alla messa, nè sul ballatoio, chè si era fatta sposa con uno di Licodia, il quale faceva il carrettiere e aveva quattro muli di Sortino in stalla. Dapprima Turiddu come lo seppe, santo diavolone! voleva trargli fuori le budella della pancia, voleva trargli, a quel di Licodia! però non ne fece nulla, e si sfogò coll’andare a cantare tutte le canzoni di sdegno che sapeva sotto la finestra della bella."
+   }
+  ],
+  "words": 178
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/it/it-c1-cavalleria-rusticana-la-lupa-rosso-malpelo.epub",
+  "bytes": 461621,
+  "sha256": "2c9f3bced24f93d214439087ad49f96b784bd782f51ee444606a00036d46367c"
+ },
+ "audio": null,
+ "cover": "/assets/library/covers/it-c1-cavalleria-rusticana-la-lupa-rosso-malpelo.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Author: Giovanni Verga (died 1922)</p>\n<p>Author: Giovanni Verga (died 1922)</p>\n<p>Copyright status: Biblyx chose this work with a selection rule: every author and translator of the original text died before 1926, and the work was first published before 1930. On that basis we believe the original text is in the public domain in the United States and in countries where copyright lasts up to 100 years after the author's death. This is our assessment, not a legal guarantee: copyright rules differ between countries and can change, so if you plan to reuse the text, check the rules where you live.</p>\n<h3>This Biblyx edition</h3>\n<p>Text: <a href=\"https://it.wikisource.org/wiki/Vita_dei_campi_%281881%29/Cavalleria_rusticana\">https://it.wikisource.org/wiki/Vita_dei_campi_(1881)/Cavalleria_rusticana</a>; <a href=\"https://it.wikisource.org/wiki/Vita_dei_campi_%281881%29/La_Lupa\">https://it.wikisource.org/wiki/Vita_dei_campi_(1881)/La_Lupa</a>; <a href=\"https://it.wikisource.org/wiki/Vita_dei_campi_%281881%29/Rosso_Malpelo\">https://it.wikisource.org/wiki/Vita_dei_campi_(1881)/Rosso_Malpelo</a>. Editors' notes, page numbers and headers removed.</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, such as the cover design. It does not cover the text of the work, whose status is described above. Biblyx claims no copyright in the public-domain text.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": false,
+ "description": null,
+ "url": "/library/italian/it-c1-cavalleria-rusticana-la-lupa-rosso-malpelo/"
+}

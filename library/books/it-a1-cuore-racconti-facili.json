@@ -1,0 +1,249 @@
+{
+ "id": "it-a1-cuore-racconti-facili",
+ "lang": "it",
+ "lang_slug": "italian",
+ "level": "A1",
+ "kind": "simplified",
+ "title": "Cuore – racconti facili",
+ "author": "Edmondo De Amicis",
+ "original": "Cuore, Edmondo De Amicis (1886)",
+ "creators": [
+  {
+   "role": "author",
+   "name": "Edmondo De Amicis",
+   "died": 1908
+  }
+ ],
+ "first_published": 1886,
+ "words": 4286,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Il ragazzo sulla nave",
+   "words": 281
+  },
+  {
+   "n": 2,
+   "title": "I soldi sul tavolo",
+   "words": 330
+  },
+  {
+   "n": 3,
+   "title": "Le strisce di carta",
+   "words": 331
+  },
+  {
+   "n": 4,
+   "title": "Una notte, il padre",
+   "words": 345
+  },
+  {
+   "n": 5,
+   "title": "La casa sulla collina",
+   "words": 332
+  },
+  {
+   "n": 6,
+   "title": "Io sono solo un capitano",
+   "words": 331
+  },
+  {
+   "n": 7,
+   "title": "Ciccillo all'ospedale",
+   "words": 254
+  },
+  {
+   "n": 8,
+   "title": "Cinque giorni e cinque notti",
+   "words": 280
+  },
+  {
+   "n": 9,
+   "title": "Addio, povero tata",
+   "words": 149
+  },
+  {
+   "n": 10,
+   "title": "Una sera con la nonna",
+   "words": 299
+  },
+  {
+   "n": 11,
+   "title": "Due uomini nel buio",
+   "words": 338
+  },
+  {
+   "n": 12,
+   "title": "La medaglia",
+   "words": 376
+  },
+  {
+   "n": 13,
+   "title": "Mario e Giulietta",
+   "words": 289
+  },
+  {
+   "n": 14,
+   "title": "La tempesta",
+   "words": 351
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "Il ragazzo sulla nave",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "Ogni mese, nella scuola di Enrico a Torino, il maestro racconta una storia vera. È sempre la storia di un ragazzo coraggioso. Ecco alcune di queste storie. Una volta Enrico vede la storia con i suoi occhi."
+   },
+   {
+    "kind": "p",
+    "text": "Una grande nave parte da Barcellona, in Spagna. Va a Genova, in Italia. Sulla nave ci sono francesi, italiani, spagnoli e svizzeri."
+   },
+   {
+    "kind": "p",
+    "text": "C'è anche un ragazzo di undici anni. Viaggia solo. I suoi vestiti sono vecchi e rotti. Non parla con nessuno. Guarda tutti con occhi scuri e duri, come un animale del bosco."
+   },
+   {
+    "kind": "p",
+    "text": "La sua storia è molto triste. Due anni fa i suoi genitori lo hanno venduto. Sono contadini poveri, di un paese vicino a Padova. Il ragazzo è andato via con il capo di un gruppo di acrobati."
+   },
+   {
+    "kind": "p",
+    "text": "Gli acrobati sono artisti di strada. Fanno salti e giochi nelle piazze, per la gente."
+   },
+   {
+    "kind": "p",
+    "text": "Il capo è un uomo cattivo. Per insegnare i salti al ragazzo, lo picchia e gli dà calci. E gli dà poco da mangiare. Insieme viaggiano per la Francia e per la Spagna."
+   },
+   {
+    "kind": "p",
+    "text": "A Barcellona il ragazzo è stanco di questa vita. Ha sempre fame e sempre paura. Un giorno scappa e va dal console italiano. Il console lavora per l'Italia in un paese straniero e aiuta gli italiani."
+   },
+   {
+    "kind": "p",
+    "text": "Il console vuole aiutare il ragazzo. Lo mette su questa nave con una lettera per la polizia di Genova. A Genova la polizia deve riportare il ragazzo dai suoi genitori. Sì, dagli stessi genitori che lo hanno venduto."
+   },
+   {
+    "kind": "p",
+    "text": "Il ragazzo ha un letto in seconda classe. Davanti al letto c'è una tenda. Molti viaggiatori lo guardano con curiosità. Qualcuno gli fa una domanda. Lui risponde poco, o non risponde."
+   }
+  ],
+  "words": 281
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/it/it-a1-cuore-racconti-facili.epub",
+  "bytes": 421624,
+  "sha256": "684c2ee14fbb5f9dc133286763378c4f5d70e2501494ad49b024f80bb9c6da42"
+ },
+ "audio": {
+  "voice": "Marco",
+  "narration": "AI narration (ElevenLabs)",
+  "duration": 1755.1,
+  "chapters": [
+   {
+    "n": 1,
+    "title": "Il ragazzo sulla nave",
+    "duration": 114.44,
+    "mp3": "https://library.biblyx.com/audio/it/it-a1-cuore-racconti-facili/ch001.mp3",
+    "timing": "https://library.biblyx.com/audio/it/it-a1-cuore-racconti-facili/ch001.json"
+   },
+   {
+    "n": 2,
+    "title": "I soldi sul tavolo",
+    "duration": 132.75,
+    "mp3": "https://library.biblyx.com/audio/it/it-a1-cuore-racconti-facili/ch002.mp3",
+    "timing": "https://library.biblyx.com/audio/it/it-a1-cuore-racconti-facili/ch002.json"
+   },
+   {
+    "n": 3,
+    "title": "Le strisce di carta",
+    "duration": 138.68,
+    "mp3": "https://library.biblyx.com/audio/it/it-a1-cuore-racconti-facili/ch003.mp3",
+    "timing": "https://library.biblyx.com/audio/it/it-a1-cuore-racconti-facili/ch003.json"
+   },
+   {
+    "n": 4,
+    "title": "Una notte, il padre",
+    "duration": 138.37,
+    "mp3": "https://library.biblyx.com/audio/it/it-a1-cuore-racconti-facili/ch004.mp3",
+    "timing": "https://library.biblyx.com/audio/it/it-a1-cuore-racconti-facili/ch004.json"
+   },
+   {
+    "n": 5,
+    "title": "La casa sulla collina",
+    "duration": 140.12,
+    "mp3": "https://library.biblyx.com/audio/it/it-a1-cuore-racconti-facili/ch005.mp3",
+    "timing": "https://library.biblyx.com/audio/it/it-a1-cuore-racconti-facili/ch005.json"
+   },
+   {
+    "n": 6,
+    "title": "Io sono solo un capitano",
+    "duration": 132.13,
+    "mp3": "https://library.biblyx.com/audio/it/it-a1-cuore-racconti-facili/ch006.mp3",
+    "timing": "https://library.biblyx.com/audio/it/it-a1-cuore-racconti-facili/ch006.json"
+   },
+   {
+    "n": 7,
+    "title": "Ciccillo all'ospedale",
+    "duration": 97.65,
+    "mp3": "https://library.biblyx.com/audio/it/it-a1-cuore-racconti-facili/ch007.mp3",
+    "timing": "https://library.biblyx.com/audio/it/it-a1-cuore-racconti-facili/ch007.json"
+   },
+   {
+    "n": 8,
+    "title": "Cinque giorni e cinque notti",
+    "duration": 112.51,
+    "mp3": "https://library.biblyx.com/audio/it/it-a1-cuore-racconti-facili/ch008.mp3",
+    "timing": "https://library.biblyx.com/audio/it/it-a1-cuore-racconti-facili/ch008.json"
+   },
+   {
+    "n": 9,
+    "title": "Addio, povero tata",
+    "duration": 62.67,
+    "mp3": "https://library.biblyx.com/audio/it/it-a1-cuore-racconti-facili/ch009.mp3",
+    "timing": "https://library.biblyx.com/audio/it/it-a1-cuore-racconti-facili/ch009.json"
+   },
+   {
+    "n": 10,
+    "title": "Una sera con la nonna",
+    "duration": 122.28,
+    "mp3": "https://library.biblyx.com/audio/it/it-a1-cuore-racconti-facili/ch010.mp3",
+    "timing": "https://library.biblyx.com/audio/it/it-a1-cuore-racconti-facili/ch010.json"
+   },
+   {
+    "n": 11,
+    "title": "Due uomini nel buio",
+    "duration": 149.79,
+    "mp3": "https://library.biblyx.com/audio/it/it-a1-cuore-racconti-facili/ch011.mp3",
+    "timing": "https://library.biblyx.com/audio/it/it-a1-cuore-racconti-facili/ch011.json"
+   },
+   {
+    "n": 12,
+    "title": "La medaglia",
+    "duration": 153.63,
+    "mp3": "https://library.biblyx.com/audio/it/it-a1-cuore-racconti-facili/ch012.mp3",
+    "timing": "https://library.biblyx.com/audio/it/it-a1-cuore-racconti-facili/ch012.json"
+   },
+   {
+    "n": 13,
+    "title": "Mario e Giulietta",
+    "duration": 115.07,
+    "mp3": "https://library.biblyx.com/audio/it/it-a1-cuore-racconti-facili/ch013.mp3",
+    "timing": "https://library.biblyx.com/audio/it/it-a1-cuore-racconti-facili/ch013.json"
+   },
+   {
+    "n": 14,
+    "title": "La tempesta",
+    "duration": 145.01,
+    "mp3": "https://library.biblyx.com/audio/it/it-a1-cuore-racconti-facili/ch014.mp3",
+    "timing": "https://library.biblyx.com/audio/it/it-a1-cuore-racconti-facili/ch014.json"
+   }
+  ]
+ },
+ "cover": "/assets/library/covers/it-a1-cuore-racconti-facili.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Title: Cuore, Edmondo De Amicis (1886)</p>\n<p>Author: Edmondo De Amicis (died 1908)</p>\n<p>First published: 1886</p>\n<p>Copyright status: Biblyx chose this work with a selection rule: every author and translator of the original text died before 1926, and the work was first published before 1930. On that basis we believe the original text is in the public domain in the United States and in countries where copyright lasts up to 100 years after the author's death. This is our assessment, not a legal guarantee: copyright rules differ between countries and can change, so if you plan to reuse the text, check the rules where you live.</p>\n<h3>This Biblyx edition</h3>\n<p>This book is an adaptation. The easy-language retelling is a new text written by Biblyx for language learners, based on the original work named above. It is not the author's original text and does not reproduce it.</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, namely the easy-language text and the cover design. It does not cover the original work, whose status is described above. Biblyx claims no copyright in the original work.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": false,
+ "description": null,
+ "url": "/library/italian/it-a1-cuore-racconti-facili/"
+}

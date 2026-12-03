@@ -1,0 +1,321 @@
+{
+ "id": "en-a2-treasure-island",
+ "lang": "en",
+ "lang_slug": "english",
+ "level": "A2",
+ "kind": "simplified",
+ "title": "Treasure Island",
+ "author": "Robert Louis Stevenson",
+ "original": "Treasure Island, Robert Louis Stevenson (1883)",
+ "creators": [
+  {
+   "role": "author",
+   "name": "Robert Louis Stevenson",
+   "died": 1894
+  }
+ ],
+ "first_published": 1883,
+ "words": 13235,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "The Old Sea Dog",
+   "words": 909
+  },
+  {
+   "n": 2,
+   "title": "Black Dog",
+   "words": 978
+  },
+  {
+   "n": 3,
+   "title": "The Black Spot",
+   "words": 1152
+  },
+  {
+   "n": 4,
+   "title": "The Map",
+   "words": 497
+  },
+  {
+   "n": 5,
+   "title": "Long John Silver",
+   "words": 673
+  },
+  {
+   "n": 6,
+   "title": "The Apple Barrel",
+   "words": 1068
+  },
+  {
+   "n": 7,
+   "title": "The First Blow",
+   "words": 798
+  },
+  {
+   "n": 8,
+   "title": "Ben Gunn",
+   "words": 653
+  },
+  {
+   "n": 9,
+   "title": "The Stockade",
+   "words": 757
+  },
+  {
+   "n": 10,
+   "title": "The Attack",
+   "words": 932
+  },
+  {
+   "n": 11,
+   "title": "Alone at Sea",
+   "words": 561
+  },
+  {
+   "n": 12,
+   "title": "Israel Hands",
+   "words": 1052
+  },
+  {
+   "n": 13,
+   "title": "Captain Silver",
+   "words": 927
+  },
+  {
+   "n": 14,
+   "title": "Flint's Pointer",
+   "words": 900
+  },
+  {
+   "n": 15,
+   "title": "Pieces of Eight",
+   "words": 1378
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "The Old Sea Dog",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "Squire Trelawney, Doctor Livesey and the other gentlemen asked me to write down the whole story of Treasure Island. I will tell everything except where the island is, because there is still treasure there. My name is Jim Hawkins. The story begins many years ago, when my father kept the Admiral Benbow inn, and the old seaman with the scar on his face first came to stay with us."
+   },
+   {
+    "kind": "p",
+    "text": "An inn is a small hotel with a bar. Ours stood alone above a little bay by the sea, which we called the cove."
+   },
+   {
+    "kind": "p",
+    "text": "I remember him as if it was yesterday. He came slowly to the inn door, and a man behind him pushed his sea chest in a small cart. He was tall, strong and heavy, with skin as brown as a nut. His hands were rough, with black, broken nails, and across one cheek there was a white scar from a sword."
+   },
+   {
+    "kind": "p",
+    "text": "He looked round the cove and up at the cliffs. Then he began to sing the old sea song that he sang so often afterwards:"
+   },
+   {
+    "kind": "p",
+    "text": "“Fifteen men on the dead man's chest, Yo-ho-ho, and a bottle of rum!”"
+   },
+   {
+    "kind": "p",
+    "text": "His voice was high and old and broken. He knocked on our door with a thick stick, and when my father came, he asked roughly for a glass of rum. Rum is a strong drink which sailors love."
+   },
+   {
+    "kind": "p",
+    "text": "“This is a good place,” he said. “Do many people come here, mate?”"
+   },
+   {
+    "kind": "p",
+    "text": "My father told him no, very few people came."
+   },
+   {
+    "kind": "p",
+    "text": "“Well then, this is the place for me,” he said. “Rum and bacon and eggs is all I want, and that hill up there, so I can watch the ships. You can call me captain.” He threw three or four gold coins on the floor. “Tell me when I've eaten and drunk all that.”"
+   },
+   {
+    "kind": "p",
+    "text": "He was a very silent man. All day he walked along the cliffs with a brass telescope, and all evening he sat in the corner by the fire and drank strong rum and water. When people spoke to him, he usually did not answer. He only looked up angrily and blew through his nose like a ship's horn in the fog."
+   },
+   {
+    "kind": "p",
+    "text": "Every day, when he came back from his walk, he asked one question. Did any seamen go past on the road? At first we thought that he wanted friends. But soon we understood that he was afraid of them and wanted to keep away from them."
+   },
+   {
+    "kind": "p",
+    "text": "One day he took me to one side. “I'll give you a little silver coin on the first day of every month,” he said. “But you must watch for a seaman with one leg. When you see him, tell me at once.”"
+   },
+   {
+    "kind": "p",
+    "text": "How that one-legged man filled my dreams! On stormy nights, when the wind shook the house and the sea roared in the cove, I saw him in a hundred different shapes. Sometimes his leg was cut off at the knee, sometimes at the hip. He ran and jumped after me over walls and fields, and it was the worst of all my nightmares."
+   },
+   {
+    "kind": "p",
+    "text": "On some nights the captain drank more rum than his head could carry. Then he sang his wild old sea songs, and everybody in the room had to sing with him. Our neighbours sang as loudly as they could, because they were afraid of him. His stories frightened them most of all. They were terrible stories about hanging, about storms at sea, and about walking the plank, when pirates made their prisoners walk off a board into the sea."
+   },
+   {
+    "kind": "p",
+    "text": "The captain stayed week after week, and then month after month. Soon his gold was all gone, but my father was afraid to ask for more money. My poor father was already ill, and I am sure that this fear made his illness worse."
+   },
+   {
+    "kind": "p",
+    "text": "Only one person was never afraid of the captain. One evening Doctor Livesey came to see my father. Then he sat in the parlour, our sitting room for guests, and smoked his pipe while he waited for his horse. The doctor was neat and bright, with white powder in his hair and friendly black eyes. Next to him, our dirty old pirate looked like a scarecrow."
+   },
+   {
+    "kind": "p",
+    "text": "Suddenly the captain hit the table with his hand. That meant “Silence!”, and everybody stopped talking at once. Everybody except Doctor Livesey."
+   },
+   {
+    "kind": "p",
+    "text": "“Silence there, between decks!” shouted the captain, with a bad word."
+   },
+   {
+    "kind": "p",
+    "text": "“Are you speaking to me, sir?” asked the doctor. “I have only one thing to say to you. If you keep on drinking rum, there will soon be one dirty, wicked man less in the world!”"
+   },
+   {
+    "kind": "p",
+    "text": "The old man was wild with anger. He jumped up, opened a sailor's knife and said that he was going to pin the doctor to the wall with it."
+   },
+   {
+    "kind": "p",
+    "text": "The doctor did not even move. “If you don't put that knife in your pocket at once,” he said calmly, “I promise you that a court will send you to hang.”"
+   },
+   {
+    "kind": "p",
+    "text": "The two men looked at each other for a while. Then the captain put his knife away and sat down, making low, angry noises, like a beaten dog."
+   },
+   {
+    "kind": "p",
+    "text": "Doctor Livesey was also a magistrate, a kind of judge."
+   },
+   {
+    "kind": "p",
+    "text": "“I'm not only a doctor,” he said. “I'm a magistrate too. If I hear one complaint against you, I'll make you leave this place.”"
+   }
+  ],
+  "words": 898
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/en/en-a2-treasure-island.epub",
+  "bytes": 462664,
+  "sha256": "8193cac06db5f2045ac56b5dd2e8cf031f96934de0ba2334e7ab053f84d340a9"
+ },
+ "audio": {
+  "voice": "Jon",
+  "narration": "AI narration (ElevenLabs)",
+  "duration": 5049.6,
+  "chapters": [
+   {
+    "n": 1,
+    "title": "The Old Sea Dog",
+    "duration": 347.66,
+    "mp3": "https://library.biblyx.com/audio/en/en-a2-treasure-island/ch001.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a2-treasure-island/ch001.json"
+   },
+   {
+    "n": 2,
+    "title": "Black Dog",
+    "duration": 378.7,
+    "mp3": "https://library.biblyx.com/audio/en/en-a2-treasure-island/ch002.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a2-treasure-island/ch002.json"
+   },
+   {
+    "n": 3,
+    "title": "The Black Spot",
+    "duration": 437.45,
+    "mp3": "https://library.biblyx.com/audio/en/en-a2-treasure-island/ch003.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a2-treasure-island/ch003.json"
+   },
+   {
+    "n": 4,
+    "title": "The Map",
+    "duration": 193.18,
+    "mp3": "https://library.biblyx.com/audio/en/en-a2-treasure-island/ch004.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a2-treasure-island/ch004.json"
+   },
+   {
+    "n": 5,
+    "title": "Long John Silver",
+    "duration": 253.15,
+    "mp3": "https://library.biblyx.com/audio/en/en-a2-treasure-island/ch005.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a2-treasure-island/ch005.json"
+   },
+   {
+    "n": 6,
+    "title": "The Apple Barrel",
+    "duration": 404.11,
+    "mp3": "https://library.biblyx.com/audio/en/en-a2-treasure-island/ch006.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a2-treasure-island/ch006.json"
+   },
+   {
+    "n": 7,
+    "title": "The First Blow",
+    "duration": 308.3,
+    "mp3": "https://library.biblyx.com/audio/en/en-a2-treasure-island/ch007.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a2-treasure-island/ch007.json"
+   },
+   {
+    "n": 8,
+    "title": "Ben Gunn",
+    "duration": 256.16,
+    "mp3": "https://library.biblyx.com/audio/en/en-a2-treasure-island/ch008.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a2-treasure-island/ch008.json"
+   },
+   {
+    "n": 9,
+    "title": "The Stockade",
+    "duration": 279.46,
+    "mp3": "https://library.biblyx.com/audio/en/en-a2-treasure-island/ch009.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a2-treasure-island/ch009.json"
+   },
+   {
+    "n": 10,
+    "title": "The Attack",
+    "duration": 352.6,
+    "mp3": "https://library.biblyx.com/audio/en/en-a2-treasure-island/ch010.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a2-treasure-island/ch010.json"
+   },
+   {
+    "n": 11,
+    "title": "Alone at Sea",
+    "duration": 208.88,
+    "mp3": "https://library.biblyx.com/audio/en/en-a2-treasure-island/ch011.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a2-treasure-island/ch011.json"
+   },
+   {
+    "n": 12,
+    "title": "Israel Hands",
+    "duration": 392.75,
+    "mp3": "https://library.biblyx.com/audio/en/en-a2-treasure-island/ch012.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a2-treasure-island/ch012.json"
+   },
+   {
+    "n": 13,
+    "title": "Captain Silver",
+    "duration": 361.14,
+    "mp3": "https://library.biblyx.com/audio/en/en-a2-treasure-island/ch013.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a2-treasure-island/ch013.json"
+   },
+   {
+    "n": 14,
+    "title": "Flint's Pointer",
+    "duration": 352.16,
+    "mp3": "https://library.biblyx.com/audio/en/en-a2-treasure-island/ch014.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a2-treasure-island/ch014.json"
+   },
+   {
+    "n": 15,
+    "title": "Pieces of Eight",
+    "duration": 523.89,
+    "mp3": "https://library.biblyx.com/audio/en/en-a2-treasure-island/ch015.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a2-treasure-island/ch015.json"
+   }
+  ]
+ },
+ "cover": "/assets/library/covers/en-a2-treasure-island.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Title: Treasure Island, Robert Louis Stevenson (1883)</p>\n<p>Author: Robert Louis Stevenson (died 1894)</p>\n<p>First published: 1883</p>\n<p>Copyright status: Biblyx chose this work with a selection rule: every author and translator of the original text died before 1926, and the work was first published before 1930. On that basis we believe the original text is in the public domain in the United States and in countries where copyright lasts up to 100 years after the author's death. This is our assessment, not a legal guarantee: copyright rules differ between countries and can change, so if you plan to reuse the text, check the rules where you live.</p>\n<h3>This Biblyx edition</h3>\n<p>This book is an adaptation. The easy-language retelling is a new text written by Biblyx for language learners, based on the original work named above. It is not the author's original text and does not reproduce it.</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, namely the easy-language text and the cover design. It does not cover the original work, whose status is described above. Biblyx claims no copyright in the original work.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": false,
+ "description": null,
+ "url": "/library/english/en-a2-treasure-island/"
+}

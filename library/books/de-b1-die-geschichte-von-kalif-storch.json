@@ -1,0 +1,48 @@
+{
+ "id": "de-b1-die-geschichte-von-kalif-storch",
+ "lang": "de",
+ "lang_slug": "german",
+ "level": "B1",
+ "kind": "original",
+ "title": "Die Geschichte von Kalif Storch",
+ "author": "Wilhelm Hauff",
+ "original": null,
+ "creators": [
+  {
+   "role": "author",
+   "name": "Wilhelm Hauff",
+   "died": 1827
+  }
+ ],
+ "first_published": null,
+ "words": 3580,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Die Geschichte von Kalif Storch",
+   "words": 3580
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "Die Geschichte von Kalif Storch",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "Der Kalif Chasid zu Bagdad saß einmal an einem schönen Nachmittag behaglich auf seinem Sofa; er hatte ein wenig geschlafen, denn es war ein heißer Tag, und sah nun nach seinem Schläfchen recht heiter aus. Er rauchte aus einer langen Pfeife von Rosenholz, trank hie und da ein wenig Kaffee, den ihm ein Sklave einschenkte, und strich sich allemal vergnügt den Bart, wenn es ihm geschmeckt hatte. Kurz, man sah dem Kalifen an, daß es ihm recht wohl war. Um diese Stunde konnte man gar gut mit ihm reden; weil er da immer recht mild und leutselig war, deswegen besuchte ihn auch sein Großwesir Mansor alle Tage um diese Zeit. An diesem Nachmittag nun kam er auch, sah aber sehr nachdenklich aus, ganz gegen seine Gewohnheit. Der Kalif that die Pfeife ein wenig aus dem Mund und sprach: „Warum machst du ein so nachdenkliches Gesicht, Großwesir?“"
+   }
+  ],
+  "words": 146
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/de/de-b1-die-geschichte-von-kalif-storch.epub",
+  "bytes": 383437,
+  "sha256": "75ca4288b406ea86aa79694a6f1def65ebd6e0ff7a912b59fb7cebc2fa57ec6b"
+ },
+ "audio": null,
+ "cover": "/assets/library/covers/de-b1-die-geschichte-von-kalif-storch.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Author: Wilhelm Hauff (died 1827)</p>\n<p>Copyright status: Biblyx chose this work with a selection rule: every author and translator of the original text died before 1926, and the work was first published before 1930. On that basis we believe the original text is in the public domain in the United States and in countries where copyright lasts up to 100 years after the author's death. This is our assessment, not a legal guarantee: copyright rules differ between countries and can change, so if you plan to reuse the text, check the rules where you live.</p>\n<h3>This Biblyx edition</h3>\n<p>Text: <a href=\"https://de.wikisource.org/wiki/Die_Geschichte_von_Kalif_Storch\">https://de.wikisource.org/wiki/Die_Geschichte_von_Kalif_Storch</a>. Editors' notes, page numbers and headers removed.</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, such as the cover design. It does not cover the text of the work, whose status is described above. Biblyx claims no copyright in the public-domain text.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": false,
+ "description": null,
+ "url": "/library/german/de-b1-die-geschichte-von-kalif-storch/"
+}

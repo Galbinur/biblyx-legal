@@ -1,0 +1,249 @@
+{
+ "id": "en-a1-alice-in-wonderland",
+ "lang": "en",
+ "lang_slug": "english",
+ "level": "A1",
+ "kind": "simplified",
+ "title": "Alice in Wonderland",
+ "author": "Lewis Carroll",
+ "original": "Alice's Adventures in Wonderland, Lewis Carroll (1865)",
+ "creators": [
+  {
+   "role": "author",
+   "name": "Lewis Carroll",
+   "died": 1898
+  }
+ ],
+ "first_published": 1865,
+ "words": 7424,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Down the Rabbit Hole",
+   "words": 401
+  },
+  {
+   "n": 2,
+   "title": "Drink Me, Eat Me",
+   "words": 245
+  },
+  {
+   "n": 3,
+   "title": "The Pool of Tears",
+   "words": 580
+  },
+  {
+   "n": 4,
+   "title": "A Race and a Long Tale",
+   "words": 548
+  },
+  {
+   "n": 5,
+   "title": "The Rabbit's House",
+   "words": 589
+  },
+  {
+   "n": 6,
+   "title": "The Caterpillar",
+   "words": 555
+  },
+  {
+   "n": 7,
+   "title": "Pig and Pepper",
+   "words": 513
+  },
+  {
+   "n": 8,
+   "title": "The Cheshire Cat",
+   "words": 406
+  },
+  {
+   "n": 9,
+   "title": "A Mad Tea Party",
+   "words": 869
+  },
+  {
+   "n": 10,
+   "title": "The Queen's Croquet Game",
+   "words": 762
+  },
+  {
+   "n": 11,
+   "title": "The Mock Turtle",
+   "words": 568
+  },
+  {
+   "n": 12,
+   "title": "Who Stole the Tarts?",
+   "words": 648
+  },
+  {
+   "n": 13,
+   "title": "A Pack of Cards",
+   "words": 740
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "Down the Rabbit Hole",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "It is a hot summer day. Alice is sitting on the grass with her big sister. Her sister is reading a book with no pictures and nobody talking in it."
+   },
+   {
+    "kind": "p",
+    "text": "“What good is a book like that?” thinks Alice. She is tired and sleepy."
+   },
+   {
+    "kind": "p",
+    "text": "Suddenly a White Rabbit with pink eyes runs past her. “Oh dear! Oh dear!” he says. “I am going to be late!”"
+   },
+   {
+    "kind": "p",
+    "text": "Then the Rabbit takes a watch out of his jacket pocket. He looks at it and hurries on. Alice jumps up. A rabbit with a jacket? A rabbit with a watch? She runs across the field after him, just in time to see him go down a big rabbit hole."
+   },
+   {
+    "kind": "p",
+    "text": "Alice goes down the hole after him. She does not stop to think. How is she going to get out again?"
+   },
+   {
+    "kind": "p",
+    "text": "The hole goes straight on for a while, like a tunnel. Then suddenly it goes down, and Alice falls. She falls very slowly, so she has time to look around. The walls are full of cupboards, shelves of books, maps and pictures. She takes a jar from a shelf. It says “Orange Jam,” but it is empty."
+   },
+   {
+    "kind": "p",
+    "text": "Down, down, down. Alice thinks of Dinah, her cat. “Dinah is going to miss me tonight,” she says. “There are no mice in the air, Dinah. But you can catch a bat. Do cats eat bats, I wonder?”"
+   },
+   {
+    "kind": "p",
+    "text": "She is getting very sleepy. “Do cats eat bats?” she says in a dreamy voice. “Do bats eat cats?”"
+   },
+   {
+    "kind": "p",
+    "text": "Thump! She lands on a pile of dry leaves. She is not hurt. In front of her is another tunnel, and there is the White Rabbit, running fast."
+   },
+   {
+    "kind": "p",
+    "text": "“Oh, my ears and whiskers,” he says, “how late it is getting!” He turns a corner, and he is gone."
+   },
+   {
+    "kind": "p",
+    "text": "Alice is in a long, low hall with doors all around it. All the doors are locked. In the middle stands a little glass table, and on it there is a tiny gold key. Behind a curtain Alice finds a very small door, not much taller than a cat. The gold key opens it!"
+   },
+   {
+    "kind": "p",
+    "text": "Alice kneels down and looks through. At the end of a little passage there is a garden. It is the most beautiful garden in the world, with bright flowers and cool fountains. Oh, she wants to go there! But she cannot even get her head through the door."
+   }
+  ],
+  "words": 401
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/en/en-a1-alice-in-wonderland.epub",
+  "bytes": 421512,
+  "sha256": "1fe7100f860f7d46a35a06536f3cb369a90cfa3dd30776a4d0c9df9bfb07e85d"
+ },
+ "audio": {
+  "voice": "Katherine",
+  "narration": "AI narration (ElevenLabs)",
+  "duration": 2864.3,
+  "chapters": [
+   {
+    "n": 1,
+    "title": "Down the Rabbit Hole",
+    "duration": 150.05,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-alice-in-wonderland/ch001.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-alice-in-wonderland/ch001.json"
+   },
+   {
+    "n": 2,
+    "title": "Drink Me, Eat Me",
+    "duration": 97.72,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-alice-in-wonderland/ch002.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-alice-in-wonderland/ch002.json"
+   },
+   {
+    "n": 3,
+    "title": "The Pool of Tears",
+    "duration": 222.17,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-alice-in-wonderland/ch003.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-alice-in-wonderland/ch003.json"
+   },
+   {
+    "n": 4,
+    "title": "A Race and a Long Tale",
+    "duration": 212.95,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-alice-in-wonderland/ch004.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-alice-in-wonderland/ch004.json"
+   },
+   {
+    "n": 5,
+    "title": "The Rabbit's House",
+    "duration": 222.96,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-alice-in-wonderland/ch005.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-alice-in-wonderland/ch005.json"
+   },
+   {
+    "n": 6,
+    "title": "The Caterpillar",
+    "duration": 218.33,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-alice-in-wonderland/ch006.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-alice-in-wonderland/ch006.json"
+   },
+   {
+    "n": 7,
+    "title": "Pig and Pepper",
+    "duration": 201.43,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-alice-in-wonderland/ch007.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-alice-in-wonderland/ch007.json"
+   },
+   {
+    "n": 8,
+    "title": "The Cheshire Cat",
+    "duration": 151.95,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-alice-in-wonderland/ch008.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-alice-in-wonderland/ch008.json"
+   },
+   {
+    "n": 9,
+    "title": "A Mad Tea Party",
+    "duration": 332.28,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-alice-in-wonderland/ch009.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-alice-in-wonderland/ch009.json"
+   },
+   {
+    "n": 10,
+    "title": "The Queen's Croquet Game",
+    "duration": 297.77,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-alice-in-wonderland/ch010.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-alice-in-wonderland/ch010.json"
+   },
+   {
+    "n": 11,
+    "title": "The Mock Turtle",
+    "duration": 220.55,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-alice-in-wonderland/ch011.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-alice-in-wonderland/ch011.json"
+   },
+   {
+    "n": 12,
+    "title": "Who Stole the Tarts?",
+    "duration": 244.17,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-alice-in-wonderland/ch012.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-alice-in-wonderland/ch012.json"
+   },
+   {
+    "n": 13,
+    "title": "A Pack of Cards",
+    "duration": 292.0,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-alice-in-wonderland/ch013.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-alice-in-wonderland/ch013.json"
+   }
+  ]
+ },
+ "cover": "/assets/library/covers/en-a1-alice-in-wonderland.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Title: Alice&#x27;s Adventures in Wonderland, Lewis Carroll (1865)</p>\n<p>Author: Lewis Carroll (died 1898)</p>\n<p>First published: 1865</p>\n<p>Copyright status: Biblyx chose this work with a selection rule: every author and translator of the original text died before 1926, and the work was first published before 1930. On that basis we believe the original text is in the public domain in the United States and in countries where copyright lasts up to 100 years after the author's death. This is our assessment, not a legal guarantee: copyright rules differ between countries and can change, so if you plan to reuse the text, check the rules where you live.</p>\n<h3>This Biblyx edition</h3>\n<p>This book is an adaptation. The easy-language retelling is a new text written by Biblyx for language learners, based on the original work named above. It is not the author's original text and does not reproduce it.</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, namely the easy-language text and the cover design. It does not cover the original work, whose status is described above. Biblyx claims no copyright in the original work.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": false,
+ "description": null,
+ "url": "/library/english/en-a1-alice-in-wonderland/"
+}

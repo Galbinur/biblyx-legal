@@ -1,0 +1,233 @@
+{
+ "id": "ko-a1-n120",
+ "lang": "ko",
+ "lang_slug": "korean",
+ "level": "A1",
+ "kind": "original",
+ "title": "쉬운 아프리카 이야기 1",
+ "author": "African Storybook",
+ "original": null,
+ "creators": [
+  {
+   "role": "creators",
+   "name": "per story: see stories[].credits",
+   "died": null
+  }
+ ],
+ "first_published": null,
+ "words": 670,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "아주 키가 큰 아저씨",
+   "words": 59
+  },
+  {
+   "n": 2,
+   "title": "뭐 하고 있니?",
+   "words": 28
+  },
+  {
+   "n": 3,
+   "title": "나는 책 읽기를 좋아해요!",
+   "words": 23
+  },
+  {
+   "n": 4,
+   "title": "자마는 대단해요!",
+   "words": 102
+  },
+  {
+   "n": 5,
+   "title": "배고픈 악어",
+   "words": 27
+  },
+  {
+   "n": 6,
+   "title": "틴지와 소들",
+   "words": 50
+  },
+  {
+   "n": 7,
+   "title": "나의 그림책",
+   "words": 4
+  },
+  {
+   "n": 8,
+   "title": "바나나 장수 톰",
+   "words": 106
+  },
+  {
+   "n": 9,
+   "title": "불",
+   "words": 19
+  },
+  {
+   "n": 10,
+   "title": "동물을 세다",
+   "words": 51
+  },
+  {
+   "n": 11,
+   "title": "밀랍 아이들",
+   "words": 98
+  },
+  {
+   "n": 12,
+   "title": "벌",
+   "words": 103
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "아주 키가 큰 아저씨",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "아저씨의 괭이는 너무 짧았어요."
+   },
+   {
+    "kind": "p",
+    "text": "아저씨의 문은 너무 낮았어요."
+   },
+   {
+    "kind": "p",
+    "text": "침대는 너무 작았어요."
+   },
+   {
+    "kind": "p",
+    "text": "자전거도 너무 작았어요."
+   },
+   {
+    "kind": "p",
+    "text": "아저씨께서는 키가 너무 컸어요!"
+   },
+   {
+    "kind": "p",
+    "text": "아저씨께서는 아주 긴 괭이를 만들었어요."
+   },
+   {
+    "kind": "p",
+    "text": "아저씨께서는 문을 아주 높게 만들었어요."
+   },
+   {
+    "kind": "p",
+    "text": "아저씨께서는 아주 긴 침대를 만들었어요."
+   },
+   {
+    "kind": "p",
+    "text": "아저씨께서는 아주 높은 자전거를 만들었어요."
+   },
+   {
+    "kind": "p",
+    "text": "아저씨께서는 아주 높은 의자에 앉았어요. 그는 아주 긴 포크로 밥을 먹었어요."
+   },
+   {
+    "kind": "p",
+    "text": "아저씨께서는 집을 떠나서 큰 숲 속에 살았어요. 아저씨께서는 오래오래 살았어요."
+   }
+  ],
+  "words": 59
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/ko/ko-a1-n120.epub",
+  "bytes": 391250,
+  "sha256": "911be0de99eee350c4437685c524e15bfd4a81b3d44675233d6f3f3ec072be7e"
+ },
+ "audio": {
+  "voice": "Mina",
+  "narration": "AI narration (ElevenLabs)",
+  "duration": 449.2,
+  "chapters": [
+   {
+    "n": 1,
+    "title": "아주 키가 큰 아저씨",
+    "duration": 48.43,
+    "mp3": "https://library.biblyx.com/audio/ko/ko-a1-n120/ch001.mp3",
+    "timing": "https://library.biblyx.com/audio/ko/ko-a1-n120/ch001.json"
+   },
+   {
+    "n": 2,
+    "title": "뭐 하고 있니?",
+    "duration": 17.4,
+    "mp3": "https://library.biblyx.com/audio/ko/ko-a1-n120/ch002.mp3",
+    "timing": "https://library.biblyx.com/audio/ko/ko-a1-n120/ch002.json"
+   },
+   {
+    "n": 3,
+    "title": "나는 책 읽기를 좋아해요!",
+    "duration": 20.43,
+    "mp3": "https://library.biblyx.com/audio/ko/ko-a1-n120/ch003.mp3",
+    "timing": "https://library.biblyx.com/audio/ko/ko-a1-n120/ch003.json"
+   },
+   {
+    "n": 4,
+    "title": "자마는 대단해요!",
+    "duration": 60.68,
+    "mp3": "https://library.biblyx.com/audio/ko/ko-a1-n120/ch004.mp3",
+    "timing": "https://library.biblyx.com/audio/ko/ko-a1-n120/ch004.json"
+   },
+   {
+    "n": 5,
+    "title": "배고픈 악어",
+    "duration": 20.19,
+    "mp3": "https://library.biblyx.com/audio/ko/ko-a1-n120/ch005.mp3",
+    "timing": "https://library.biblyx.com/audio/ko/ko-a1-n120/ch005.json"
+   },
+   {
+    "n": 6,
+    "title": "틴지와 소들",
+    "duration": 36.36,
+    "mp3": "https://library.biblyx.com/audio/ko/ko-a1-n120/ch006.mp3",
+    "timing": "https://library.biblyx.com/audio/ko/ko-a1-n120/ch006.json"
+   },
+   {
+    "n": 7,
+    "title": "나의 그림책",
+    "duration": 3.08,
+    "mp3": "https://library.biblyx.com/audio/ko/ko-a1-n120/ch007.mp3",
+    "timing": "https://library.biblyx.com/audio/ko/ko-a1-n120/ch007.json"
+   },
+   {
+    "n": 8,
+    "title": "바나나 장수 톰",
+    "duration": 65.88,
+    "mp3": "https://library.biblyx.com/audio/ko/ko-a1-n120/ch008.mp3",
+    "timing": "https://library.biblyx.com/audio/ko/ko-a1-n120/ch008.json"
+   },
+   {
+    "n": 9,
+    "title": "불",
+    "duration": 13.48,
+    "mp3": "https://library.biblyx.com/audio/ko/ko-a1-n120/ch009.mp3",
+    "timing": "https://library.biblyx.com/audio/ko/ko-a1-n120/ch009.json"
+   },
+   {
+    "n": 10,
+    "title": "동물을 세다",
+    "duration": 37.25,
+    "mp3": "https://library.biblyx.com/audio/ko/ko-a1-n120/ch010.mp3",
+    "timing": "https://library.biblyx.com/audio/ko/ko-a1-n120/ch010.json"
+   },
+   {
+    "n": 11,
+    "title": "밀랍 아이들",
+    "duration": 60.03,
+    "mp3": "https://library.biblyx.com/audio/ko/ko-a1-n120/ch011.mp3",
+    "timing": "https://library.biblyx.com/audio/ko/ko-a1-n120/ch011.json"
+   },
+   {
+    "n": 12,
+    "title": "벌",
+    "duration": 66.04,
+    "mp3": "https://library.biblyx.com/audio/ko/ko-a1-n120/ch012.mp3",
+    "timing": "https://library.biblyx.com/audio/ko/ko-a1-n120/ch012.json"
+   }
+  ]
+ },
+ "cover": "/assets/library/covers/ko-a1-n120.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Copyright status: not in the public domain. The stories belong to their authors and translators and are used under the Creative Commons licences named for each story below.</p>\n<h3>This Biblyx edition</h3>\n<h3>Stories and credits</h3>\n<p class=\"small\"><b>아주 키가 큰 아저씨</b>. Author: Cornelius Gulere. Translation: Michelle Kim. Source: <a href=\"https://global-asp.github.io/stories/ko/0001_아주-키가-큰-아저씨.html\">https://global-asp.github.io/stories/ko/0001_아주-키가-큰-아저씨.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/very-tall-man\">http://africanstorybook.org/stories/very-tall-man</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>뭐 하고 있니?</b>. Author: Nina Orange. Translation: Jong Yong Park. Source: <a href=\"https://global-asp.github.io/stories/ko/0008_뭐-하고-있니.html\">https://global-asp.github.io/stories/ko/0008_뭐-하고-있니.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/what-are-you-doing\">http://africanstorybook.org/stories/what-are-you-doing</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>나는 책 읽기를 좋아해요!</b>. Author: Letta Machoga. Translation: Michelle Kim. Source: <a href=\"https://global-asp.github.io/stories/ko/0087_나는-책-읽기를-좋아해요.html\">https://global-asp.github.io/stories/ko/0087_나는-책-읽기를-좋아해요.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/i-read\">http://africanstorybook.org/stories/i-read</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>자마는 대단해요!</b>. Author: Michael Oguttu. Translation: Michelle Kim. Source: <a href=\"https://global-asp.github.io/stories/ko/0095_자마는-대단해요.html\">https://global-asp.github.io/stories/ko/0095_자마는-대단해요.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/zama-great\">http://africanstorybook.org/stories/zama-great</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>배고픈 악어</b>. Author: Christian G. Translation: Michelle Kim. Source: <a href=\"https://global-asp.github.io/stories/ko/0156_배고픈-악어.html\">https://global-asp.github.io/stories/ko/0156_배고픈-악어.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/hungry-crocodile\">http://africanstorybook.org/stories/hungry-crocodile</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>틴지와 소들</b>. Author: Ingrid Schechter. Translation: Michelle Kim. Source: <a href=\"https://global-asp.github.io/stories/ko/0210_틴지와-소들.html\">https://global-asp.github.io/stories/ko/0210_틴지와-소들.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/tingi-and-cows\">http://africanstorybook.org/stories/tingi-and-cows</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>나의 그림책</b>. Author: Oku Modesto. Translation: Yein. Source: <a href=\"https://global-asp.github.io/stories/ko/0253_나의-그림책.html\">https://global-asp.github.io/stories/ko/0253_나의-그림책.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/my-picture-book-0\">http://africanstorybook.org/stories/my-picture-book-0</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>바나나 장수 톰</b>. Author: Humphreys Odunga. Translation: Jong Yong Park. Source: <a href=\"https://global-asp.github.io/stories/ko/0296_바나나-장수-톰.html\">https://global-asp.github.io/stories/ko/0296_바나나-장수-톰.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/tom-banana-seller\">http://africanstorybook.org/stories/tom-banana-seller</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>불</b>. Author: Deborah Namugosa, Beatrice Nabune, Alison Tukei, Rose Sabano. Translation: Michelle Kim. Source: <a href=\"https://global-asp.github.io/stories/ko/0302_불.html\">https://global-asp.github.io/stories/ko/0302_불.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/fire\">http://africanstorybook.org/stories/fire</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>동물을 세다</b>. Author: Zanele Buthelezi, Thembani Dladla, Clare Verbeek. Translation: Scarlet Kim (김새봄). Source: <a href=\"https://global-asp.github.io/stories/ko/0327_동물을-세다.html\">https://global-asp.github.io/stories/ko/0327_동물을-세다.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/counting-animals\">http://africanstorybook.org/stories/counting-animals</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>밀랍 아이들</b>. Author: Southern African Folktale. Translation: Jong Yong Park. Source: <a href=\"https://global-asp.github.io/stories/ko/0337_밀랍-아이들.html\">https://global-asp.github.io/stories/ko/0337_밀랍-아이들.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/children-wax\">http://africanstorybook.org/stories/children-wax</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>벌</b>. Author: Adelheid Marie Bwire. Translation: Jong Yong Park. Source: <a href=\"https://global-asp.github.io/stories/ko/0342_벌.html\">https://global-asp.github.io/stories/ko/0342_벌.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/punishment\">http://africanstorybook.org/stories/punishment</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\">Changes by Biblyx: the stories were collected into one book and converted to EPUB; the pictures, page numbers and credit pages were left out (the credits are on this page). No illustrations from the source are used; the cover is Biblyx's own. The authors, translators and the African Storybook and Global Storybooks projects do not endorse this edition.</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, such as the cover design. It does not cover the stories, which are used under the licences named above. Biblyx claims no copyright in the CC BY stories; their licences apply to them as stated above.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": true,
+ "description": null,
+ "url": "/library/korean/ko-a1-n120/"
+}

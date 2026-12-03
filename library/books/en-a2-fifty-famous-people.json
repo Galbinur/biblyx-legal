@@ -1,0 +1,288 @@
+{
+ "id": "en-a2-fifty-famous-people",
+ "lang": "en",
+ "lang_slug": "english",
+ "level": "A2",
+ "kind": "original",
+ "title": "Fifty Famous People",
+ "author": "James Baldwin",
+ "original": null,
+ "creators": [
+  {
+   "role": "creators",
+   "name": "James Baldwin",
+   "died": null
+  }
+ ],
+ "first_published": 1912,
+ "words": 30802,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Saving the Birds",
+   "words": 908
+  },
+  {
+   "n": 2,
+   "title": "Speaking a Piece",
+   "words": 613
+  },
+  {
+   "n": 3,
+   "title": "Writing a Composition",
+   "words": 601
+  },
+  {
+   "n": 4,
+   "title": "The Whistle",
+   "words": 551
+  },
+  {
+   "n": 5,
+   "title": "The Ettrick Shepherd",
+   "words": 787
+  },
+  {
+   "n": 6,
+   "title": "The Caliph and the Poet",
+   "words": 330
+  },
+  {
+   "n": 7,
+   "title": "\"becos! Becos! Becos!\"",
+   "words": 625
+  },
+  {
+   "n": 8,
+   "title": "A Lesson in Humility",
+   "words": 297
+  },
+  {
+   "n": 9,
+   "title": "The Midnight Ride",
+   "words": 957
+  },
+  {
+   "n": 10,
+   "title": "The Boy and the Wolf",
+   "words": 823
+  },
+  {
+   "n": 11,
+   "title": "Another Wolf Story",
+   "words": 739
+  },
+  {
+   "n": 12,
+   "title": "The Horseshoe Nails",
+   "words": 469
+  },
+  {
+   "n": 13,
+   "title": "The Landlord's Mistake",
+   "words": 607
+  },
+  {
+   "n": 14,
+   "title": "A Lesson in Manners",
+   "words": 407
+  },
+  {
+   "n": 15,
+   "title": "Going to Sea",
+   "words": 435
+  },
+  {
+   "n": 16,
+   "title": "The Shepherd-boy Painter",
+   "words": 551
+  },
+  {
+   "n": 17,
+   "title": "Two Great Painters",
+   "words": 263
+  },
+  {
+   "n": 18,
+   "title": "The King and the Bees",
+   "words": 455
+  },
+  {
+   "n": 19,
+   "title": "Our First Great Painter",
+   "words": 697
+  },
+  {
+   "n": 20,
+   "title": "The Young Scout",
+   "words": 446
+  },
+  {
+   "n": 21,
+   "title": "The Lad who Rode Sidesaddle",
+   "words": 492
+  },
+  {
+   "n": 22,
+   "title": "The Whisperers",
+   "words": 825
+  },
+  {
+   "n": 23,
+   "title": "How a Prince Learned to Read",
+   "words": 558
+  },
+  {
+   "n": 24,
+   "title": "\"read, and You Will Know\"",
+   "words": 324
+  },
+  {
+   "n": 25,
+   "title": "The Young Cupbearer",
+   "words": 887
+  },
+  {
+   "n": 26,
+   "title": "The Sons of the Caliph",
+   "words": 338
+  },
+  {
+   "n": 27,
+   "title": "The Boy and the Robbers",
+   "words": 1132
+  },
+  {
+   "n": 28,
+   "title": "The General and the Fox",
+   "words": 527
+  },
+  {
+   "n": 29,
+   "title": "The Bomb",
+   "words": 1049
+  },
+  {
+   "n": 30,
+   "title": "Saved by a Dolphin",
+   "words": 1250
+  },
+  {
+   "n": 31,
+   "title": "A Clever Slave",
+   "words": 501
+  },
+  {
+   "n": 32,
+   "title": "One of Aesop's Fables",
+   "words": 140
+  },
+  {
+   "n": 33,
+   "title": "The Dark Day",
+   "words": 428
+  },
+  {
+   "n": 34,
+   "title": "The Surly Guest",
+   "words": 406
+  },
+  {
+   "n": 35,
+   "title": "The Story of a Great Story",
+   "words": 1121
+  },
+  {
+   "n": 36,
+   "title": "The King and the Page",
+   "words": 478
+  },
+  {
+   "n": 37,
+   "title": "The Hunted King",
+   "words": 904
+  },
+  {
+   "n": 38,
+   "title": "Why He Carried the Turkey",
+   "words": 526
+  },
+  {
+   "n": 39,
+   "title": "The Paddle-wheel Boat",
+   "words": 574
+  },
+  {
+   "n": 40,
+   "title": "The Caliph and the Gardener",
+   "words": 1117
+  },
+  {
+   "n": 41,
+   "title": "The Cowherd who Became a Poet",
+   "words": 1023
+  },
+  {
+   "n": 42,
+   "title": "The Lover of Men",
+   "words": 825
+  },
+  {
+   "n": 43,
+   "title": "The Charcoal Man and the King",
+   "words": 1721
+  },
+  {
+   "n": 44,
+   "title": "Which Was the King?",
+   "words": 295
+  },
+  {
+   "n": 45,
+   "title": "The Golden Tripod",
+   "words": 1800
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "Saving the Birds",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "One day in spring four men were riding on horseback along a country road. These men were lawyers, and they were going to the next town to attend court."
+   },
+   {
+    "kind": "p",
+    "text": "There had been a rain, and the ground was very soft. Water was dripping from the trees, and the grass was wet."
+   },
+   {
+    "kind": "p",
+    "text": "The four lawyers rode along, one behind another; for the pathway was narrow, and the mud on each side of it was deep. They rode slowly, and talked and laughed and were very jolly."
+   },
+   {
+    "kind": "p",
+    "text": "As they were passing through a grove of small trees, they heard a great fluttering over their heads and a feeble chirping in the grass by the roadside."
+   },
+   {
+    "kind": "p",
+    "text": "\"Stith! stith! stith!\" came from the leafy branches above them."
+   },
+   {
+    "kind": "p",
+    "text": "\"Cheep! cheep! cheep!\" came from the wet grass."
+   }
+  ],
+  "words": 131
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/en/en-a2-fifty-famous-people.epub",
+  "bytes": 520662,
+  "sha256": "9a144106e5603b004590bf442277baf6596e4a655cb1c43621a52982c0a504b1"
+ },
+ "audio": null,
+ "cover": "/assets/library/covers/en-a2-fifty-famous-people.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>First published: 1912</p>\n<p>Copyright status: Biblyx chose this work with a selection rule: every author and translator of the original text died before 1926, and the work was first published before 1930. On that basis we believe the original text is in the public domain in the United States and in countries where copyright lasts up to 100 years after the author's death. This is our assessment, not a legal guarantee: copyright rules differ between countries and can change, so if you plan to reuse the text, check the rules where you live.</p>\n<h3>This Biblyx edition</h3>\n<p>Text: transcribed from the original printed edition; notes and page numbers removed.</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, such as the cover design. It does not cover the text of the work, whose status is described above. Biblyx claims no copyright in the public-domain text.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": false,
+ "description": null,
+ "url": "/library/english/en-a2-fifty-famous-people/"
+}

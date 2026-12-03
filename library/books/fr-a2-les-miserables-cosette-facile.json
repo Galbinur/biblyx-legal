@@ -1,0 +1,389 @@
+{
+ "id": "fr-a2-les-miserables-cosette-facile",
+ "lang": "fr",
+ "lang_slug": "french",
+ "level": "A2",
+ "kind": "simplified",
+ "title": "Les Misérables : Cosette – facile",
+ "author": "Victor Hugo",
+ "original": "Les Misérables, Victor Hugo (1862)",
+ "creators": [
+  {
+   "role": "author",
+   "name": "Victor Hugo",
+   "died": 1885
+  }
+ ],
+ "first_published": 1862,
+ "words": 15270,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Deux jolis enfants",
+   "words": 1032
+  },
+  {
+   "n": 2,
+   "title": "L'Alouette",
+   "words": 720
+  },
+  {
+   "n": 3,
+   "title": "La promesse",
+   "words": 955
+  },
+  {
+   "n": 4,
+   "title": "La nuit de Noël",
+   "words": 837
+  },
+  {
+   "n": 5,
+   "title": "Seule dans le bois",
+   "words": 1103
+  },
+  {
+   "n": 6,
+   "title": "L'homme dans la nuit",
+   "words": 788
+  },
+  {
+   "n": 7,
+   "title": "Un voyageur pauvre",
+   "words": 1368
+  },
+  {
+   "n": 8,
+   "title": "Catherine",
+   "words": 1423
+  },
+  {
+   "n": 9,
+   "title": "Le sabot dans la cheminée",
+   "words": 1682
+  },
+  {
+   "n": 10,
+   "title": "Sur la route de Livry",
+   "words": 928
+  },
+  {
+   "n": 11,
+   "title": "La vieille maison du boulevard",
+   "words": 923
+  },
+  {
+   "n": 12,
+   "title": "La poursuite",
+   "words": 714
+  },
+  {
+   "n": 13,
+   "title": "L'homme à la clochette",
+   "words": 715
+  },
+  {
+   "n": 14,
+   "title": "Les années heureuses",
+   "words": 858
+  },
+  {
+   "n": 15,
+   "title": "Les deux chandeliers",
+   "words": 1224
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "Deux jolis enfants",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "Au début du dix-neuvième siècle, il y avait à Montfermeil, un village près de Paris, une petite auberge. Une auberge, c'est une maison où les voyageurs peuvent manger, boire et dormir. Celle-ci était pauvre et sale. Au-dessus de la porte, un vieux tableau portait ces mots : « Au Sergent de Waterloo ». Les patrons s'appelaient Thénardier, monsieur et madame Thénardier."
+   },
+   {
+    "kind": "p",
+    "text": "Un soir de printemps, en 1818, deux petites filles jouaient devant l'auberge. Dans la rue, il y avait une vieille charrette, et une grosse chaîne de fer, noire et vieille, pendait sous la charrette. Les deux petites étaient assises sur cette chaîne comme sur une balançoire. L'une avait deux ans et demi, l'autre un an et demi. Elles étaient propres, bien habillées, et elles riaient : c'était comme deux roses au milieu du vieux fer."
+   },
+   {
+    "kind": "p",
+    "text": "Leur mère était assise devant la porte. Avec une longue corde, elle balançait doucement ses filles, et elle chantait une vieille chanson d'amour."
+   },
+   {
+    "kind": "p",
+    "text": "Tout à coup, une voix a dit, tout près d'elle :"
+   },
+   {
+    "kind": "p",
+    "text": "« Vous avez là deux jolis enfants, madame. »"
+   },
+   {
+    "kind": "p",
+    "text": "La mère a tourné la tête. Une jeune femme était devant elle. Elle portait un gros sac qui semblait très lourd, et dans ses bras, il y avait une petite fille de deux ou trois ans. L'enfant dormait. Elle était rose et belle, avec des rubans et un petit bonnet de dentelle, comme une enfant de riches."
+   },
+   {
+    "kind": "p",
+    "text": "La jeune femme, elle, était habillée comme une pauvre ouvrière. Elle avait vingt-deux ans. Elle était pâle et fatiguée, et elle toussait un peu. Elle ne riait pas, et ses yeux semblaient pleins de larmes depuis longtemps. Elle s'appelait Fantine."
+   },
+   {
+    "kind": "p",
+    "text": "Fantine était seule au monde avec sa fille. Le père de l'enfant n'était plus avec elle, et il ne répondait jamais quand elle lui faisait écrire une lettre. À Paris, Fantine n'avait plus de travail. Elle a vendu ses affaires, et ce matin-là, elle a quitté Paris avec son enfant sur le dos. Elle voulait retourner dans la ville où elle était née, Montreuil-sur-Mer, dans le nord de la France, pour y trouver du travail."
+   },
+   {
+    "kind": "p",
+    "text": "Madame Thénardier l'a remerciée, et elle l'a fait asseoir sur le banc, à côté de la porte."
+   },
+   {
+    "kind": "p",
+    "text": "« Je m'appelle madame Thénardier, a dit la femme. Cette auberge est à nous. »"
+   },
+   {
+    "kind": "p",
+    "text": "Fantine a raconté son histoire, un peu changée : elle a dit que son mari était mort. Puis elle a donné un baiser à sa fille, et l'enfant s'est réveillée."
+   },
+   {
+    "kind": "p",
+    "text": "La petite a ouvert de grands yeux bleus, comme les yeux de sa mère. Elle a glissé par terre, et elle a vu les deux autres petites filles sur la chaîne. Alors elle s'est arrêtée, et elle a tiré la langue, parce qu'elle les trouvait merveilleuses."
+   },
+   {
+    "kind": "p",
+    "text": "Madame Thénardier a fait descendre ses filles."
+   },
+   {
+    "kind": "p",
+    "text": "« Amusez-vous toutes les trois », a-t-elle dit."
+   },
+   {
+    "kind": "p",
+    "text": "Une minute après, les trois enfants faisaient des trous dans la terre, avec un grand bonheur. Un gros ver est sorti de la terre. Elles avaient peur, et elles étaient très heureuses."
+   },
+   {
+    "kind": "p",
+    "text": "« Comment s'appelle votre petite ? » a demandé madame Thénardier."
+   },
+   {
+    "kind": "p",
+    "text": "« Cosette. »"
+   },
+   {
+    "kind": "p",
+    "text": "Son vrai nom était Euphrasie. Mais sa mère l'appelait Cosette, comme les mères donnent souvent un petit nom tendre à leurs enfants."
+   },
+   {
+    "kind": "p",
+    "text": "« Quel âge a-t-elle ? » a demandé madame Thénardier."
+   },
+   {
+    "kind": "p",
+    "text": "« Elle va avoir trois ans. »"
+   },
+   {
+    "kind": "p",
+    "text": "« Comme mon aînée, a dit madame Thénardier. Regardez les enfants ! Elles sont déjà amies. On dirait trois sœurs ! »"
+   },
+   {
+    "kind": "p",
+    "text": "Ces mots ont donné une idée à Fantine. Elle a pris la main de madame Thénardier, elle l'a regardée dans les yeux, et elle a dit :"
+   },
+   {
+    "kind": "p",
+    "text": "« Voulez-vous garder mon enfant ? »"
+   },
+   {
+    "kind": "p",
+    "text": "Madame Thénardier n'a dit ni oui ni non."
+   },
+   {
+    "kind": "p",
+    "text": "« Voyez-vous, a continué Fantine, je ne peux pas emmener ma fille au pays. Avec un enfant, on ne trouve pas de travail. C'est le bon Dieu qui m'a fait passer devant votre auberge. »"
+   },
+   {
+    "kind": "p",
+    "text": "Elle a ajouté :"
+   },
+   {
+    "kind": "p",
+    "text": "« Quand j'ai vu vos petites, si jolies, si propres, si contentes, j'ai pensé : voilà une bonne mère. Et je vais revenir bientôt. »"
+   },
+   {
+    "kind": "p",
+    "text": "« Il faut voir », a dit madame Thénardier."
+   },
+   {
+    "kind": "p",
+    "text": "« Je vais vous donner six francs par mois. »"
+   },
+   {
+    "kind": "p",
+    "text": "Alors une voix d'homme a crié, à l'intérieur de l'auberge :"
+   },
+   {
+    "kind": "p",
+    "text": "« Pas moins de sept francs. Et six mois payés d'avance. »"
+   },
+   {
+    "kind": "p",
+    "text": "« Six fois sept, quarante-deux », a dit madame Thénardier."
+   },
+   {
+    "kind": "p",
+    "text": "« Je les donnerai », a dit Fantine."
+   },
+   {
+    "kind": "p",
+    "text": "« Et quinze francs de plus pour les premières dépenses », a ajouté la voix d'homme."
+   },
+   {
+    "kind": "p",
+    "text": "« Ça fait cinquante-sept francs », a dit madame Thénardier. Et elle chantait encore sa chanson, tout bas."
+   },
+   {
+    "kind": "p",
+    "text": "« Je les donnerai, a dit Fantine. J'ai quatre-vingts francs. Il me restera assez d'argent pour rentrer au pays à pied. Là-bas, je vais gagner de l'argent, et je reviendrai vite chercher mon trésor. »"
+   },
+   {
+    "kind": "p",
+    "text": "« La petite a des vêtements ? » a demandé la voix d'homme."
+   },
+   {
+    "kind": "p",
+    "text": "« C'est mon mari », a expliqué madame Thénardier."
+   },
+   {
+    "kind": "p",
+    "text": "« Bien sûr qu'elle a des vêtements, mon pauvre trésor ! a dit Fantine. Des robes de soie comme une dame, et tout par douzaines. Tout est dans mon sac. »"
+   },
+   {
+    "kind": "p",
+    "text": "« Il faudra les laisser ici », a dit la voix."
+   },
+   {
+    "kind": "p",
+    "text": "« Bien sûr ! Je ne vais pas laisser ma fille toute nue ! »"
+   }
+  ],
+  "words": 895
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/fr/fr-a2-les-miserables-cosette-facile.epub",
+  "bytes": 411776,
+  "sha256": "0ce1750665719f40c7ef20c11447288c9cd49270685096d05556d7eaadd018b9"
+ },
+ "audio": {
+  "voice": "Céline",
+  "narration": "AI narration (ElevenLabs)",
+  "duration": 5259.0,
+  "chapters": [
+   {
+    "n": 1,
+    "title": "Deux jolis enfants",
+    "duration": 351.06,
+    "mp3": "https://library.biblyx.com/audio/fr/fr-a2-les-miserables-cosette-facile/ch001.mp3",
+    "timing": "https://library.biblyx.com/audio/fr/fr-a2-les-miserables-cosette-facile/ch001.json"
+   },
+   {
+    "n": 2,
+    "title": "L'Alouette",
+    "duration": 258.93,
+    "mp3": "https://library.biblyx.com/audio/fr/fr-a2-les-miserables-cosette-facile/ch002.mp3",
+    "timing": "https://library.biblyx.com/audio/fr/fr-a2-les-miserables-cosette-facile/ch002.json"
+   },
+   {
+    "n": 3,
+    "title": "La promesse",
+    "duration": 345.26,
+    "mp3": "https://library.biblyx.com/audio/fr/fr-a2-les-miserables-cosette-facile/ch003.mp3",
+    "timing": "https://library.biblyx.com/audio/fr/fr-a2-les-miserables-cosette-facile/ch003.json"
+   },
+   {
+    "n": 4,
+    "title": "La nuit de Noël",
+    "duration": 284.71,
+    "mp3": "https://library.biblyx.com/audio/fr/fr-a2-les-miserables-cosette-facile/ch004.mp3",
+    "timing": "https://library.biblyx.com/audio/fr/fr-a2-les-miserables-cosette-facile/ch004.json"
+   },
+   {
+    "n": 5,
+    "title": "Seule dans le bois",
+    "duration": 377.0,
+    "mp3": "https://library.biblyx.com/audio/fr/fr-a2-les-miserables-cosette-facile/ch005.mp3",
+    "timing": "https://library.biblyx.com/audio/fr/fr-a2-les-miserables-cosette-facile/ch005.json"
+   },
+   {
+    "n": 6,
+    "title": "L'homme dans la nuit",
+    "duration": 242.13,
+    "mp3": "https://library.biblyx.com/audio/fr/fr-a2-les-miserables-cosette-facile/ch006.mp3",
+    "timing": "https://library.biblyx.com/audio/fr/fr-a2-les-miserables-cosette-facile/ch006.json"
+   },
+   {
+    "n": 7,
+    "title": "Un voyageur pauvre",
+    "duration": 455.24,
+    "mp3": "https://library.biblyx.com/audio/fr/fr-a2-les-miserables-cosette-facile/ch007.mp3",
+    "timing": "https://library.biblyx.com/audio/fr/fr-a2-les-miserables-cosette-facile/ch007.json"
+   },
+   {
+    "n": 8,
+    "title": "Catherine",
+    "duration": 489.4,
+    "mp3": "https://library.biblyx.com/audio/fr/fr-a2-les-miserables-cosette-facile/ch008.mp3",
+    "timing": "https://library.biblyx.com/audio/fr/fr-a2-les-miserables-cosette-facile/ch008.json"
+   },
+   {
+    "n": 9,
+    "title": "Le sabot dans la cheminée",
+    "duration": 592.07,
+    "mp3": "https://library.biblyx.com/audio/fr/fr-a2-les-miserables-cosette-facile/ch009.mp3",
+    "timing": "https://library.biblyx.com/audio/fr/fr-a2-les-miserables-cosette-facile/ch009.json"
+   },
+   {
+    "n": 10,
+    "title": "Sur la route de Livry",
+    "duration": 315.32,
+    "mp3": "https://library.biblyx.com/audio/fr/fr-a2-les-miserables-cosette-facile/ch010.mp3",
+    "timing": "https://library.biblyx.com/audio/fr/fr-a2-les-miserables-cosette-facile/ch010.json"
+   },
+   {
+    "n": 11,
+    "title": "La vieille maison du boulevard",
+    "duration": 324.1,
+    "mp3": "https://library.biblyx.com/audio/fr/fr-a2-les-miserables-cosette-facile/ch011.mp3",
+    "timing": "https://library.biblyx.com/audio/fr/fr-a2-les-miserables-cosette-facile/ch011.json"
+   },
+   {
+    "n": 12,
+    "title": "La poursuite",
+    "duration": 237.77,
+    "mp3": "https://library.biblyx.com/audio/fr/fr-a2-les-miserables-cosette-facile/ch012.mp3",
+    "timing": "https://library.biblyx.com/audio/fr/fr-a2-les-miserables-cosette-facile/ch012.json"
+   },
+   {
+    "n": 13,
+    "title": "L'homme à la clochette",
+    "duration": 249.94,
+    "mp3": "https://library.biblyx.com/audio/fr/fr-a2-les-miserables-cosette-facile/ch013.mp3",
+    "timing": "https://library.biblyx.com/audio/fr/fr-a2-les-miserables-cosette-facile/ch013.json"
+   },
+   {
+    "n": 14,
+    "title": "Les années heureuses",
+    "duration": 314.31,
+    "mp3": "https://library.biblyx.com/audio/fr/fr-a2-les-miserables-cosette-facile/ch014.mp3",
+    "timing": "https://library.biblyx.com/audio/fr/fr-a2-les-miserables-cosette-facile/ch014.json"
+   },
+   {
+    "n": 15,
+    "title": "Les deux chandeliers",
+    "duration": 421.72,
+    "mp3": "https://library.biblyx.com/audio/fr/fr-a2-les-miserables-cosette-facile/ch015.mp3",
+    "timing": "https://library.biblyx.com/audio/fr/fr-a2-les-miserables-cosette-facile/ch015.json"
+   }
+  ]
+ },
+ "cover": "/assets/library/covers/fr-a2-les-miserables-cosette-facile.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Title: Les Misérables, Victor Hugo (1862)</p>\n<p>Author: Victor Hugo (died 1885)</p>\n<p>First published: 1862</p>\n<p>Copyright status: Biblyx chose this work with a selection rule: every author and translator of the original text died before 1926, and the work was first published before 1930. On that basis we believe the original text is in the public domain in the United States and in countries where copyright lasts up to 100 years after the author's death. This is our assessment, not a legal guarantee: copyright rules differ between countries and can change, so if you plan to reuse the text, check the rules where you live.</p>\n<h3>This Biblyx edition</h3>\n<p>This book is an adaptation. The easy-language retelling is a new text written by Biblyx for language learners, based on the original work named above. It is not the author's original text and does not reproduce it.</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, namely the easy-language text and the cover design. It does not cover the original work, whose status is described above. Biblyx claims no copyright in the original work.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": false,
+ "description": null,
+ "url": "/library/french/fr-a2-les-miserables-cosette-facile/"
+}

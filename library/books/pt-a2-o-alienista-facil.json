@@ -1,0 +1,317 @@
+{
+ "id": "pt-a2-o-alienista-facil",
+ "lang": "pt",
+ "lang_slug": "portuguese",
+ "level": "A2",
+ "kind": "simplified",
+ "title": "O Alienista – fácil",
+ "author": "Machado de Assis",
+ "original": "O Alienista, Machado de Assis (1882)",
+ "creators": [
+  {
+   "role": "author",
+   "name": "Machado de Assis",
+   "died": 1908
+  }
+ ],
+ "first_published": null,
+ "words": 13960,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "O médico de Itaguaí",
+   "words": 1117
+  },
+  {
+   "n": 2,
+   "title": "Os hóspedes da Casa Verde",
+   "words": 820
+  },
+  {
+   "n": 3,
+   "title": "Deus sabe o que faz",
+   "words": 720
+  },
+  {
+   "n": 4,
+   "title": "Uma ilha ou um continente",
+   "words": 847
+  },
+  {
+   "n": 5,
+   "title": "O Costa e a prima",
+   "words": 850
+  },
+  {
+   "n": 6,
+   "title": "O homem da casa bonita",
+   "words": 629
+  },
+  {
+   "n": 7,
+   "title": "A volta de Dona Evarista",
+   "words": 976
+  },
+  {
+   "n": 8,
+   "title": "A revolta dos Canjicas",
+   "words": 1673
+  },
+  {
+   "n": 9,
+   "title": "O Protetor da vila",
+   "words": 790
+  },
+  {
+   "n": 10,
+   "title": "Dois lindos casos",
+   "words": 938
+  },
+  {
+   "n": 11,
+   "title": "A ordem volta a Itaguaí",
+   "words": 1194
+  },
+  {
+   "n": 12,
+   "title": "O parágrafo quatro",
+   "words": 914
+  },
+  {
+   "n": 13,
+   "title": "Os novos loucos",
+   "words": 1023
+  },
+  {
+   "n": 14,
+   "title": "Santos remédios",
+   "words": 631
+  },
+  {
+   "n": 15,
+   "title": "Plus ultra",
+   "words": 838
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "O médico de Itaguaí",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "As crônicas da vila de Itaguaí, os velhos livros que contam a sua história, dizem que há muito tempo morou lá um médico chamado Simão Bacamarte. Ele era filho de uma família nobre da terra e era o maior médico do Brasil, de Portugal e da Espanha. Estudou em Coimbra e em Pádua, duas cidades com universidades famosas."
+   },
+   {
+    "kind": "p",
+    "text": "Aos trinta e quatro anos, voltou para o Brasil. O rei de Portugal pediu a ele para ficar em Coimbra, como chefe da universidade, ou em Lisboa, para ajudar no governo do reino. Mas o médico disse não."
+   },
+   {
+    "kind": "p",
+    "text": "— A ciência é o meu único trabalho — disse ele ao rei. — Itaguaí é o meu universo."
+   },
+   {
+    "kind": "p",
+    "text": "E foi morar em Itaguaí. Lá, deu o corpo e a alma à ciência. Passava os dias entre os doentes e os livros."
+   },
+   {
+    "kind": "p",
+    "text": "Aos quarenta anos, casou com Dona Evarista da Costa e Mascarenhas. Ela tinha vinte e cinco anos e era viúva: o primeiro marido, um juiz, já estava morto. Não era bonita nem simpática. Um tio do médico, homem muito franco, ficou surpreso com essa escolha e disse isso ao sobrinho."
+   },
+   {
+    "kind": "p",
+    "text": "Simão Bacamarte explicou as suas razões. Dona Evarista tinha um corpo excelente: fazia bem a digestão, dormia bem todas as noites, tinha um bom pulso e via muito bem. Por isso, podia dar a ele filhos fortes, saudáveis e inteligentes."
+   },
+   {
+    "kind": "p",
+    "text": "E o rosto feio da noiva? O médico não reclamava. Pelo contrário, agradecia a Deus, porque assim não corria o risco de olhar demais para a esposa e esquecer a ciência."
+   },
+   {
+    "kind": "p",
+    "text": "Mas Dona Evarista não deu filhos ao marido, nem fortes nem fracos. A ciência é paciente por natureza, e o nosso médico esperou três anos, depois quatro, depois cinco. Então fez um estudo profundo do assunto. Leu de novo todos os seus livros árabes, mandou cartas para universidades da Itália e da Alemanha e, no fim, deu à mulher uma dieta especial."
+   },
+   {
+    "kind": "p",
+    "text": "Mas a ilustre senhora gostava muito da boa carne de porco de Itaguaí e não ouviu os conselhos do marido. Por causa dessa resistência, o doutor Simão foi o último dos Bacamartes."
+   },
+   {
+    "kind": "p",
+    "text": "A ciência, porém, tem um dom maravilhoso: cura todas as tristezas. O médico mergulhou nos estudos e no trabalho. Foi então que uma parte da medicina chamou especialmente a sua atenção: as doenças da mente, a loucura. No Brasil e em Portugal, ninguém conhecia bem esse assunto, e Simão Bacamarte viu nele um caminho para a glória da ciência."
+   },
+   {
+    "kind": "p",
+    "text": "Ele tinha um amigo que comia muitas vezes na sua casa: Crispim Soares, o boticário da vila, o homem que preparava e vendia os remédios."
+   },
+   {
+    "kind": "p",
+    "text": "— A saúde da alma — disse o médico um dia — é o trabalho mais nobre do médico."
+   },
+   {
+    "kind": "p",
+    "text": "— Do verdadeiro médico — corrigiu Crispim Soares."
+   },
+   {
+    "kind": "p",
+    "text": "Naquele tempo, quem governava a vila era a Câmara, um pequeno grupo de homens importantes, os vereadores. As crônicas contam que a Câmara tinha muitos defeitos. Um deles era este: não cuidava dos loucos. Cada louco furioso ficava trancado num quarto da sua própria casa, sem cura e sem cuidado, até morrer. Os loucos calmos andavam soltos pelas ruas."
+   },
+   {
+    "kind": "p",
+    "text": "Simão Bacamarte quis mudar esse mau costume. Pediu à Câmara licença para construir uma grande casa e receber lá todos os loucos de Itaguaí e das outras vilas e cidades. As famílias iam pagar o tratamento. Para os loucos pobres, a Câmara ia pagar."
+   },
+   {
+    "kind": "p",
+    "text": "A proposta deixou toda a vila curiosa e encontrou muita resistência. Todos os loucos juntos, na mesma casa? Para muita gente, essa ideia já era um sinal de loucura. O padre Lopes, o vigário da vila, foi falar com a mulher do médico."
+   },
+   {
+    "kind": "p",
+    "text": "— Olhe, Dona Evarista — disse o padre. — Por que o seu marido não faz uma viagem ao Rio de Janeiro? Isso de estudar sempre, sempre, não é bom. A pessoa acaba perdendo o juízo."
+   },
+   {
+    "kind": "p",
+    "text": "Dona Evarista ficou com muito medo. Foi falar com o marido e disse que estava “com desejos”, como uma mulher grávida. O maior desejo era conhecer o Rio de Janeiro. Mas aquele grande homem entendeu logo a intenção da esposa. Sorriu e respondeu que ela não precisava ter medo."
+   },
+   {
+    "kind": "p",
+    "text": "Depois foi à Câmara, onde os vereadores discutiam a proposta, e falou tão bem que a maioria votou a favor. Os vereadores criaram também um imposto para pagar o tratamento dos loucos pobres. Não foi fácil escolher esse imposto, porque em Itaguaí tudo já pagava imposto."
+   },
+   {
+    "kind": "p",
+    "text": "Depois de longos estudos, decidiram assim: nos enterros, os cavalos que puxavam o carro do morto podiam levar penachos, enfeites de penas na cabeça. Mas a família pagava por isso à Câmara, e pagava mais por cada hora entre a morte e o fim do enterro."
+   },
+   {
+    "kind": "p",
+    "text": "Um dos vereadores não acreditava no projeto do médico."
+   },
+   {
+    "kind": "p",
+    "text": "— Não vale a pena fazer contas — disse ele. — O doutor Bacamarte não vai conseguir nada. Onde já se viu colocar todos os loucos dentro da mesma casa?"
+   },
+   {
+    "kind": "p",
+    "text": "O digno vereador estava enganado. O médico conseguiu tudo. Construiu a casa na Rua Nova, a rua mais bonita de Itaguaí naquele tempo. Tinha cinquenta janelas de cada lado, um pátio no centro e muitos quartos pequenos para os seus hóspedes."
+   }
+  ],
+  "words": 867
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/pt/pt-a2-o-alienista-facil.epub",
+  "bytes": 469441,
+  "sha256": "62aaac686d62b0c1163bd3ad3ea45fe80e4fe7acab2eb218fceb14f4652a2d35"
+ },
+ "audio": {
+  "voice": "Lax Whisper",
+  "narration": "AI narration (ElevenLabs)",
+  "duration": 5105.8,
+  "chapters": [
+   {
+    "n": 1,
+    "title": "O médico de Itaguaí",
+    "duration": 404.04,
+    "mp3": "https://library.biblyx.com/audio/pt/pt-a2-o-alienista-facil/ch001.mp3",
+    "timing": "https://library.biblyx.com/audio/pt/pt-a2-o-alienista-facil/ch001.json"
+   },
+   {
+    "n": 2,
+    "title": "Os hóspedes da Casa Verde",
+    "duration": 298.32,
+    "mp3": "https://library.biblyx.com/audio/pt/pt-a2-o-alienista-facil/ch002.mp3",
+    "timing": "https://library.biblyx.com/audio/pt/pt-a2-o-alienista-facil/ch002.json"
+   },
+   {
+    "n": 3,
+    "title": "Deus sabe o que faz",
+    "duration": 276.87,
+    "mp3": "https://library.biblyx.com/audio/pt/pt-a2-o-alienista-facil/ch003.mp3",
+    "timing": "https://library.biblyx.com/audio/pt/pt-a2-o-alienista-facil/ch003.json"
+   },
+   {
+    "n": 4,
+    "title": "Uma ilha ou um continente",
+    "duration": 305.61,
+    "mp3": "https://library.biblyx.com/audio/pt/pt-a2-o-alienista-facil/ch004.mp3",
+    "timing": "https://library.biblyx.com/audio/pt/pt-a2-o-alienista-facil/ch004.json"
+   },
+   {
+    "n": 5,
+    "title": "O Costa e a prima",
+    "duration": 305.27,
+    "mp3": "https://library.biblyx.com/audio/pt/pt-a2-o-alienista-facil/ch005.mp3",
+    "timing": "https://library.biblyx.com/audio/pt/pt-a2-o-alienista-facil/ch005.json"
+   },
+   {
+    "n": 6,
+    "title": "O homem da casa bonita",
+    "duration": 229.12,
+    "mp3": "https://library.biblyx.com/audio/pt/pt-a2-o-alienista-facil/ch006.mp3",
+    "timing": "https://library.biblyx.com/audio/pt/pt-a2-o-alienista-facil/ch006.json"
+   },
+   {
+    "n": 7,
+    "title": "A volta de Dona Evarista",
+    "duration": 362.19,
+    "mp3": "https://library.biblyx.com/audio/pt/pt-a2-o-alienista-facil/ch007.mp3",
+    "timing": "https://library.biblyx.com/audio/pt/pt-a2-o-alienista-facil/ch007.json"
+   },
+   {
+    "n": 8,
+    "title": "A revolta dos Canjicas",
+    "duration": 603.04,
+    "mp3": "https://library.biblyx.com/audio/pt/pt-a2-o-alienista-facil/ch008.mp3",
+    "timing": "https://library.biblyx.com/audio/pt/pt-a2-o-alienista-facil/ch008.json"
+   },
+   {
+    "n": 9,
+    "title": "O Protetor da vila",
+    "duration": 288.63,
+    "mp3": "https://library.biblyx.com/audio/pt/pt-a2-o-alienista-facil/ch009.mp3",
+    "timing": "https://library.biblyx.com/audio/pt/pt-a2-o-alienista-facil/ch009.json"
+   },
+   {
+    "n": 10,
+    "title": "Dois lindos casos",
+    "duration": 338.52,
+    "mp3": "https://library.biblyx.com/audio/pt/pt-a2-o-alienista-facil/ch010.mp3",
+    "timing": "https://library.biblyx.com/audio/pt/pt-a2-o-alienista-facil/ch010.json"
+   },
+   {
+    "n": 11,
+    "title": "A ordem volta a Itaguaí",
+    "duration": 430.11,
+    "mp3": "https://library.biblyx.com/audio/pt/pt-a2-o-alienista-facil/ch011.mp3",
+    "timing": "https://library.biblyx.com/audio/pt/pt-a2-o-alienista-facil/ch011.json"
+   },
+   {
+    "n": 12,
+    "title": "O parágrafo quatro",
+    "duration": 339.41,
+    "mp3": "https://library.biblyx.com/audio/pt/pt-a2-o-alienista-facil/ch012.mp3",
+    "timing": "https://library.biblyx.com/audio/pt/pt-a2-o-alienista-facil/ch012.json"
+   },
+   {
+    "n": 13,
+    "title": "Os novos loucos",
+    "duration": 379.92,
+    "mp3": "https://library.biblyx.com/audio/pt/pt-a2-o-alienista-facil/ch013.mp3",
+    "timing": "https://library.biblyx.com/audio/pt/pt-a2-o-alienista-facil/ch013.json"
+   },
+   {
+    "n": 14,
+    "title": "Santos remédios",
+    "duration": 231.29,
+    "mp3": "https://library.biblyx.com/audio/pt/pt-a2-o-alienista-facil/ch014.mp3",
+    "timing": "https://library.biblyx.com/audio/pt/pt-a2-o-alienista-facil/ch014.json"
+   },
+   {
+    "n": 15,
+    "title": "Plus ultra",
+    "duration": 313.44,
+    "mp3": "https://library.biblyx.com/audio/pt/pt-a2-o-alienista-facil/ch015.mp3",
+    "timing": "https://library.biblyx.com/audio/pt/pt-a2-o-alienista-facil/ch015.json"
+   }
+  ]
+ },
+ "cover": "/assets/library/covers/pt-a2-o-alienista-facil.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Title: O Alienista, Machado de Assis (1882)</p>\n<p>Author: Machado de Assis (died 1908)</p>\n<p>Copyright status: Biblyx chose this work with a selection rule: every author and translator of the original text died before 1926, and the work was first published before 1930. On that basis we believe the original text is in the public domain in the United States and in countries where copyright lasts up to 100 years after the author's death. This is our assessment, not a legal guarantee: copyright rules differ between countries and can change, so if you plan to reuse the text, check the rules where you live.</p>\n<h3>This Biblyx edition</h3>\n<p>This book is an adaptation. The easy-language retelling is a new text written by Biblyx for language learners, based on the original work named above. It is not the author's original text and does not reproduce it.</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, namely the easy-language text and the cover design. It does not cover the original work, whose status is described above. Biblyx claims no copyright in the original work.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": false,
+ "description": null,
+ "url": "/library/portuguese/pt-a2-o-alienista-facil/"
+}

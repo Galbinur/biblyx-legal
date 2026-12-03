@@ -1,0 +1,241 @@
+{
+ "id": "pt-a1-historias-africanas-faceis",
+ "lang": "pt",
+ "lang_slug": "portuguese",
+ "level": "A1",
+ "kind": "original",
+ "title": "Histórias africanas",
+ "author": "African Storybook",
+ "original": null,
+ "creators": [
+  {
+   "role": "creators",
+   "name": "ASP authors (many Mozambican folktales); Portuguese: Translators without Borders",
+   "died": null
+  }
+ ],
+ "first_published": null,
+ "words": 2105,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "O Leão Que Queria Amizade",
+   "words": 173
+  },
+  {
+   "n": 2,
+   "title": "A Hiena Doentia",
+   "words": 194
+  },
+  {
+   "n": 3,
+   "title": "Jaaka O Pescador",
+   "words": 95
+  },
+  {
+   "n": 4,
+   "title": "O Jogo Da Cozinha",
+   "words": 151
+  },
+  {
+   "n": 5,
+   "title": "Menina Telefone",
+   "words": 138
+  },
+  {
+   "n": 6,
+   "title": "O Elefante E O Camaleão",
+   "words": 188
+  },
+  {
+   "n": 7,
+   "title": "A Festa Nos Céus",
+   "words": 216
+  },
+  {
+   "n": 8,
+   "title": "Dia De Sorte Do Hamisi",
+   "words": 112
+  },
+  {
+   "n": 9,
+   "title": "Ratos!",
+   "words": 181
+  },
+  {
+   "n": 10,
+   "title": "Vaca Com Um Só Chifre",
+   "words": 94
+  },
+  {
+   "n": 11,
+   "title": "O Coelho Vai a Festa",
+   "words": 134
+  },
+  {
+   "n": 12,
+   "title": "O Homem Que Vivia Sozinho",
+   "words": 133
+  },
+  {
+   "n": 13,
+   "title": "O Porquê Do Sapo Ser Tão Feio",
+   "words": 127
+  },
+  {
+   "n": 14,
+   "title": "Professora Akinyi",
+   "words": 169
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "O Leão Que Queria Amizade",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "Era uma vez um leão que queria sair do mato e ter um amigo humano."
+   },
+   {
+    "kind": "p",
+    "text": "Assim, o leão e o homem tornaram-se amigos."
+   },
+   {
+    "kind": "p",
+    "text": "Comiam juntos e partilhavam carne. O leão percebeu que o homem gostava de carne e começou a temer que o ele o matasse."
+   },
+   {
+    "kind": "p",
+    "text": "O leão temia que talvez o homem o lanceasse com as suas lanças. O homem temia que o leão o comesse à noite enquanto ele dormia."
+   },
+   {
+    "kind": "p",
+    "text": "Uma noite, o homem sonhou que o leão estava a aproximar-se lentamente dele para o tentar comer."
+   },
+   {
+    "kind": "p",
+    "text": "O homem pegou na lança e gritou: \"Se me tentares comer, lanceio-te. O leão acordou e fugiu.\" \"Eu bem disse que um dia este homem me vai matar.\""
+   },
+   {
+    "kind": "p",
+    "text": "A partir desse dia, o homem e o leão deixaram de ser amigos. O leão mata humanos quando os encontra e os humanos matam leões se tiverem essa oportunidade."
+   }
+  ],
+  "words": 146
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/pt/pt-a1-historias-africanas-faceis.epub",
+  "bytes": 391256,
+  "sha256": "029ebbe91bbfca8809328a5d00f0aaf2e52982e4e224a5f14a32edd88682eb99"
+ },
+ "audio": {
+  "voice": "Carla",
+  "narration": "AI narration (ElevenLabs)",
+  "duration": 908.4,
+  "chapters": [
+   {
+    "n": 1,
+    "title": "O Leão Que Queria Amizade",
+    "duration": 72.44,
+    "mp3": "https://library.biblyx.com/audio/pt/pt-a1-historias-africanas-faceis/ch001.mp3",
+    "timing": "https://library.biblyx.com/audio/pt/pt-a1-historias-africanas-faceis/ch001.json"
+   },
+   {
+    "n": 2,
+    "title": "A Hiena Doentia",
+    "duration": 81.48,
+    "mp3": "https://library.biblyx.com/audio/pt/pt-a1-historias-africanas-faceis/ch002.mp3",
+    "timing": "https://library.biblyx.com/audio/pt/pt-a1-historias-africanas-faceis/ch002.json"
+   },
+   {
+    "n": 3,
+    "title": "Jaaka O Pescador",
+    "duration": 40.12,
+    "mp3": "https://library.biblyx.com/audio/pt/pt-a1-historias-africanas-faceis/ch003.mp3",
+    "timing": "https://library.biblyx.com/audio/pt/pt-a1-historias-africanas-faceis/ch003.json"
+   },
+   {
+    "n": 4,
+    "title": "O Jogo Da Cozinha",
+    "duration": 59.01,
+    "mp3": "https://library.biblyx.com/audio/pt/pt-a1-historias-africanas-faceis/ch004.mp3",
+    "timing": "https://library.biblyx.com/audio/pt/pt-a1-historias-africanas-faceis/ch004.json"
+   },
+   {
+    "n": 5,
+    "title": "Menina Telefone",
+    "duration": 59.48,
+    "mp3": "https://library.biblyx.com/audio/pt/pt-a1-historias-africanas-faceis/ch005.mp3",
+    "timing": "https://library.biblyx.com/audio/pt/pt-a1-historias-africanas-faceis/ch005.json"
+   },
+   {
+    "n": 6,
+    "title": "O Elefante E O Camaleão",
+    "duration": 80.27,
+    "mp3": "https://library.biblyx.com/audio/pt/pt-a1-historias-africanas-faceis/ch006.mp3",
+    "timing": "https://library.biblyx.com/audio/pt/pt-a1-historias-africanas-faceis/ch006.json"
+   },
+   {
+    "n": 7,
+    "title": "A Festa Nos Céus",
+    "duration": 91.17,
+    "mp3": "https://library.biblyx.com/audio/pt/pt-a1-historias-africanas-faceis/ch007.mp3",
+    "timing": "https://library.biblyx.com/audio/pt/pt-a1-historias-africanas-faceis/ch007.json"
+   },
+   {
+    "n": 8,
+    "title": "Dia De Sorte Do Hamisi",
+    "duration": 50.6,
+    "mp3": "https://library.biblyx.com/audio/pt/pt-a1-historias-africanas-faceis/ch008.mp3",
+    "timing": "https://library.biblyx.com/audio/pt/pt-a1-historias-africanas-faceis/ch008.json"
+   },
+   {
+    "n": 9,
+    "title": "Ratos!",
+    "duration": 74.45,
+    "mp3": "https://library.biblyx.com/audio/pt/pt-a1-historias-africanas-faceis/ch009.mp3",
+    "timing": "https://library.biblyx.com/audio/pt/pt-a1-historias-africanas-faceis/ch009.json"
+   },
+   {
+    "n": 10,
+    "title": "Vaca Com Um Só Chifre",
+    "duration": 40.83,
+    "mp3": "https://library.biblyx.com/audio/pt/pt-a1-historias-africanas-faceis/ch010.mp3",
+    "timing": "https://library.biblyx.com/audio/pt/pt-a1-historias-africanas-faceis/ch010.json"
+   },
+   {
+    "n": 11,
+    "title": "O Coelho Vai a Festa",
+    "duration": 64.13,
+    "mp3": "https://library.biblyx.com/audio/pt/pt-a1-historias-africanas-faceis/ch011.mp3",
+    "timing": "https://library.biblyx.com/audio/pt/pt-a1-historias-africanas-faceis/ch011.json"
+   },
+   {
+    "n": 12,
+    "title": "O Homem Que Vivia Sozinho",
+    "duration": 55.48,
+    "mp3": "https://library.biblyx.com/audio/pt/pt-a1-historias-africanas-faceis/ch012.mp3",
+    "timing": "https://library.biblyx.com/audio/pt/pt-a1-historias-africanas-faceis/ch012.json"
+   },
+   {
+    "n": 13,
+    "title": "O Porquê Do Sapo Ser Tão Feio",
+    "duration": 55.72,
+    "mp3": "https://library.biblyx.com/audio/pt/pt-a1-historias-africanas-faceis/ch013.mp3",
+    "timing": "https://library.biblyx.com/audio/pt/pt-a1-historias-africanas-faceis/ch013.json"
+   },
+   {
+    "n": 14,
+    "title": "Professora Akinyi",
+    "duration": 83.23,
+    "mp3": "https://library.biblyx.com/audio/pt/pt-a1-historias-africanas-faceis/ch014.mp3",
+    "timing": "https://library.biblyx.com/audio/pt/pt-a1-historias-africanas-faceis/ch014.json"
+   }
+  ]
+ },
+ "cover": "/assets/library/covers/pt-a1-historias-africanas-faceis.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Copyright status: not in the public domain. The stories belong to their authors and translators and are used under the Creative Commons licences named for each story below.</p>\n<h3>This Biblyx edition</h3>\n<h3>Stories and credits</h3>\n<p class=\"small\"><b>O Leão Que Queria Amizade</b>. Author: Joachim Muhindo. Translation: Translators without Borders, Isabel Coelho. © African Storybook Initiative 2014. Source: <a href=\"https://www.africanstorybook.org/newviewer/index.php?id=16723\">https://www.africanstorybook.org/newviewer/index.php?id=16723</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>.</p>\n<p class=\"small\"><b>A Hiena Doentia</b>. Author: Mozambican folktale. Translation: Jorge Eusébio Eusébio. © Mozambican Writers 2014. Source: <a href=\"https://www.africanstorybook.org/newviewer/index.php?id=8394\">https://www.africanstorybook.org/newviewer/index.php?id=8394</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>.</p>\n<p class=\"small\"><b>Jaaka O Pescador</b>. Author: Tom Sabwa, Children’s Development Center at Masese. Translation: Translators without Borders, Marcella Lang. © Ugandan Community Libraries Association (Ugcla) 2015. Source: <a href=\"https://www.africanstorybook.org/newviewer/index.php?id=16569\">https://www.africanstorybook.org/newviewer/index.php?id=16569</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>.</p>\n<p class=\"small\"><b>O Jogo Da Cozinha</b>. Author: Mozambican folktale. Translation: Jorge Eusébio Eusébio. © Mozambican Writers 2014. Source: <a href=\"https://www.africanstorybook.org/newviewer/index.php?id=7753\">https://www.africanstorybook.org/newviewer/index.php?id=7753</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>.</p>\n<p class=\"small\"><b>Menina Telefone</b>. Author: Ursula Nafula. Translation: Translators without Borders, Isabel Ferreira. © African Storybook Initiative 2015. Source: <a href=\"https://www.africanstorybook.org/newviewer/index.php?id=17046\">https://www.africanstorybook.org/newviewer/index.php?id=17046</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>.</p>\n<p class=\"small\"><b>O Elefante E O Camaleão</b>. Author: Stella Badaru. Translation: Translators without Borders, Debora Santos. © African Storybook Initiative 2015. Source: <a href=\"https://www.africanstorybook.org/newviewer/index.php?id=16414\">https://www.africanstorybook.org/newviewer/index.php?id=16414</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>.</p>\n<p class=\"small\"><b>A Festa Nos Céus</b>. Author: Basilio Gimo, Little Zebra Books. Translation: Little Zebra Books. © African Storybook Initiative 2019. Source: <a href=\"https://www.africanstorybook.org/newviewer/index.php?id=33667\">https://www.africanstorybook.org/newviewer/index.php?id=33667</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>.</p>\n<p class=\"small\"><b>Dia De Sorte Do Hamisi</b>. Author: Adelheid Marie Bwire. Translation: Translators without Borders, Marcella Selwyn. © African Storybook Initiative and Molteno Institute 2014. Source: <a href=\"https://www.africanstorybook.org/newviewer/index.php?id=16564\">https://www.africanstorybook.org/newviewer/index.php?id=16564</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>.</p>\n<p class=\"small\"><b>Ratos!</b>. Author: Lourenço Magaia Sabão. © Little Zebra Books 2015. Source: <a href=\"https://www.africanstorybook.org/newviewer/index.php?id=10461\">https://www.africanstorybook.org/newviewer/index.php?id=10461</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>.</p>\n<p class=\"small\"><b>Vaca Com Um Só Chifre</b>. Author: Sebongile Daniel, Mpho Ntlhanngoe, Khothatso Ranoosi. Translation: Translators without Borders, Nádia Morais. © African Storybook Initiative 2014. Source: <a href=\"https://www.africanstorybook.org/newviewer/index.php?id=16408\">https://www.africanstorybook.org/newviewer/index.php?id=16408</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>.</p>\n<p class=\"small\"><b>O Coelho Vai a Festa</b>. Author: Mozambican folktale. Translation: Jorge Eusébio Eusébio. © Mozambican Writers 2014. Source: <a href=\"https://www.africanstorybook.org/newviewer/index.php?id=10243\">https://www.africanstorybook.org/newviewer/index.php?id=10243</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>.</p>\n<p class=\"small\"><b>O Homem Que Vivia Sozinho</b>. Author: Carlos Kanembera. Translation: Translators without Borders, Isabel Ferreira. © Little Zebra Books 2014. Source: <a href=\"https://www.africanstorybook.org/newviewer/index.php?id=17035\">https://www.africanstorybook.org/newviewer/index.php?id=17035</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>.</p>\n<p class=\"small\"><b>O Porquê Do Sapo Ser Tão Feio</b>. Author: Mozambican folktale. Translation: Translators without Borders, Rossana Lima. © Mozambican Writers 2014. Source: <a href=\"https://www.africanstorybook.org/newviewer/index.php?id=19259\">https://www.africanstorybook.org/newviewer/index.php?id=19259</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>.</p>\n<p class=\"small\"><b>Professora Akinyi</b>. Author: Lawrence A. Konjuro. Translation: Translators without Borders, Isabel Ferreira. © African Storybook Initiative 2015. Source: <a href=\"https://www.africanstorybook.org/newviewer/index.php?id=18885\">https://www.africanstorybook.org/newviewer/index.php?id=18885</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>.</p>\n<p class=\"small\">Changes by Biblyx: the stories were collected into one book and converted to EPUB; the pictures, page numbers and credit pages were left out (the credits are on this page). No illustrations from the source are used; the cover is Biblyx's own. The authors, translators and the African Storybook and Global Storybooks projects do not endorse this edition.</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, such as the cover design. It does not cover the stories, which are used under the licences named above. Biblyx claims no copyright in the CC BY stories; their licences apply to them as stated above.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": true,
+ "description": null,
+ "url": "/library/portuguese/pt-a1-historias-africanas-faceis/"
+}

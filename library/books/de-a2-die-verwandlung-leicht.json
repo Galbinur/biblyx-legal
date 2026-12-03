@@ -1,0 +1,297 @@
+{
+ "id": "de-a2-die-verwandlung-leicht",
+ "lang": "de",
+ "lang_slug": "german",
+ "level": "A2",
+ "kind": "simplified",
+ "title": "Die Verwandlung – leicht",
+ "author": "Franz Kafka",
+ "original": "Die Verwandlung, Franz Kafka (1915)",
+ "creators": [
+  {
+   "role": "author",
+   "name": "Franz Kafka",
+   "died": 1924
+  }
+ ],
+ "first_published": null,
+ "words": 8989,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Ein Morgen im Bett",
+   "words": 682
+  },
+  {
+   "n": 2,
+   "title": "Der Prokurist",
+   "words": 874
+  },
+  {
+   "n": 3,
+   "title": "Die Tür geht auf",
+   "words": 926
+  },
+  {
+   "n": 4,
+   "title": "Milch und alter Käse",
+   "words": 661
+  },
+  {
+   "n": 5,
+   "title": "Hinter der Tür",
+   "words": 493
+  },
+  {
+   "n": 6,
+   "title": "Die Schwester",
+   "words": 388
+  },
+  {
+   "n": 7,
+   "title": "Das Bild an der Wand",
+   "words": 753
+  },
+  {
+   "n": 8,
+   "title": "Die Äpfel",
+   "words": 457
+  },
+  {
+   "n": 9,
+   "title": "Eine müde Familie",
+   "words": 484
+  },
+  {
+   "n": 10,
+   "title": "Drei Herren mit Bärten",
+   "words": 510
+  },
+  {
+   "n": 11,
+   "title": "Die Geige",
+   "words": 976
+  },
+  {
+   "n": 12,
+   "title": "„Weg muss es“",
+   "words": 686
+  },
+  {
+   "n": 13,
+   "title": "Ein Morgen im März",
+   "words": 1099
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "Ein Morgen im Bett",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "Als Gregor Samsa eines Morgens aus unruhigen Träumen aufwachte, lag er in seinem Bett und war ein riesiges Ungeziefer."
+   },
+   {
+    "kind": "p",
+    "text": "Ungeziefer, so nennen die Menschen kleine, hässliche Tiere wie Käfer, die niemand im Haus haben will. Aber Gregor war nicht klein. Er lag auf dem Rücken, und sein Rücken war hart wie eine Schale. Wenn er den Kopf ein wenig hob, sah er seinen braunen, runden Bauch mit vielen harten Streifen. Seine vielen Beine waren schrecklich dünn, und sie bewegten sich hilflos vor seinen Augen hin und her."
+   },
+   {
+    "kind": "p",
+    "text": "„Was ist mit mir passiert?“, dachte er."
+   },
+   {
+    "kind": "p",
+    "text": "Es war kein Traum. Er lag in seinem Zimmer, einem ganz normalen Menschenzimmer, nur ein bisschen zu klein. Auf dem Tisch lagen Muster von Stoffen, denn Gregor war Handelsreisender. Er fuhr mit dem Zug von Stadt zu Stadt und verkaufte Stoffe für seine Firma."
+   },
+   {
+    "kind": "p",
+    "text": "Über dem Tisch hing ein Bild in einem hübschen goldenen Rahmen. Gregor hatte es vor Kurzem aus einer Zeitschrift ausgeschnitten. Es zeigte eine Dame mit einem Hut aus Pelz und einem Schal aus Pelz. Sie hielt einen dicken Muff aus Pelz nach vorn, eine weiche Rolle für warme Hände im Winter. Ihr ganzer Unterarm verschwand darin."
+   },
+   {
+    "kind": "p",
+    "text": "Dann sah Gregor zum Fenster. Der Himmel war grau, und man hörte den Regen auf das Fensterbrett fallen. Das machte ihn ganz traurig."
+   },
+   {
+    "kind": "p",
+    "text": "„Vielleicht schlafe ich noch ein bisschen und vergesse diesen ganzen Unsinn“, dachte er."
+   },
+   {
+    "kind": "p",
+    "text": "Aber das ging nicht. Gregor schlief immer auf der rechten Seite, und jetzt konnte er sich nicht auf die Seite drehen. Er warf sich mit aller Kraft nach rechts, aber er schaukelte immer wieder auf den Rücken zurück. Er versuchte es bestimmt hundertmal, bis er einen leichten Schmerz in der Seite fühlte, den er noch nicht kannte."
+   },
+   {
+    "kind": "p",
+    "text": "„Ach Gott“, dachte er, „was für einen anstrengenden Beruf habe ich! Jeden Tag bin ich auf Reisen, das Essen ist schlecht, und ich treffe immer neue Menschen. Aber keiner wird jemals mein Freund. Nur wegen meiner Eltern kündige ich nicht. Sonst gehe ich sofort zum Chef und sage ihm meine ehrliche Meinung!“"
+   },
+   {
+    "kind": "p",
+    "text": "Kündigen heißt: seine Arbeit aufgeben. Aber Gregor durfte nicht kündigen. Seine Eltern hatten Schulden bei dem Chef, und Gregor bezahlte diese Schulden mit seiner Arbeit. Er brauchte dafür noch fünf oder sechs Jahre."
+   },
+   {
+    "kind": "p",
+    "text": "„Aber jetzt muss ich erst einmal aufstehen“, dachte er. „Mein Zug fährt um fünf.“"
+   },
+   {
+    "kind": "p",
+    "text": "Er sah zum Wecker auf dem Schrank. „Lieber Gott!“, dachte er. Es war schon nach halb sieben, fast Viertel vor sieben! Der Wecker stand auf vier Uhr. Hat er denn nicht geklingelt?"
+   },
+   {
+    "kind": "p",
+    "text": "Der nächste Zug fuhr um sieben, aber dafür musste Gregor sich schrecklich beeilen. Und der Chef war bestimmt schon böse. Ein Diener der Firma wartete jeden Morgen am Zug um fünf, und er meldete dem Chef sicher sofort: Samsa ist nicht gekommen."
+   },
+   {
+    "kind": "p",
+    "text": "Sollte Gregor sagen, dass er krank war? Aber in fünf Jahren war er nicht einmal krank, und eigentlich fühlte er sich auch jetzt gesund. Er hatte sogar großen Hunger."
+   },
+   {
+    "kind": "p",
+    "text": "Da klopfte es vorsichtig an die Tür hinter seinem Bett."
+   },
+   {
+    "kind": "p",
+    "text": "„Gregor“, rief die Mutter, „es ist Viertel vor sieben. Wolltest du nicht wegfahren?“"
+   },
+   {
+    "kind": "p",
+    "text": "Die liebe, sanfte Stimme! Gregor antwortete, und er erschrak. Es war noch seine alte Stimme, aber darin war ein hohes, trauriges Piepen, wie von tief unten. Am Anfang waren die Wörter klar, aber dann klangen sie ganz falsch."
+   },
+   {
+    "kind": "p",
+    "text": "„Ja, ja, danke, Mutter, ich stehe schon auf“, sagte Gregor."
+   },
+   {
+    "kind": "p",
+    "text": "Durch die Holztür hörte die Mutter den Unterschied wohl nicht, und sie ging weg. Aber jetzt wussten alle: Gregor ist noch zu Hause. Schon klopfte der Vater an der einen Seitentür, schwach, aber mit der Faust."
+   },
+   {
+    "kind": "p",
+    "text": "„Gregor, Gregor“, rief der Vater, „was ist denn?“"
+   },
+   {
+    "kind": "p",
+    "text": "An der anderen Seitentür fragte leise die Schwester: „Gregor? Geht es dir nicht gut? Brauchst du etwas?“"
+   },
+   {
+    "kind": "p",
+    "text": "„Ich bin gleich fertig“, antwortete Gregor nach beiden Seiten. Er sprach sehr deutlich und machte lange Pausen zwischen den Wörtern."
+   },
+   {
+    "kind": "p",
+    "text": "Der Vater ging zurück zu seinem Frühstück. Aber die Schwester flüsterte: „Gregor, mach auf, bitte!“"
+   },
+   {
+    "kind": "p",
+    "text": "Gregor machte nicht auf. Von den Reisen hatte er eine Gewohnheit: Nachts schloss er immer alle Türen ab, auch zu Hause. Darüber war er jetzt froh."
+   }
+  ],
+  "words": 682
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/de/de-a2-die-verwandlung-leicht.epub",
+  "bytes": 460410,
+  "sha256": "f70c4b72cdde100a97d40bae74088b6d77ba96873ef6633065038c9c28cae316"
+ },
+ "audio": {
+  "voice": "William",
+  "narration": "AI narration (ElevenLabs)",
+  "duration": 4017.1,
+  "chapters": [
+   {
+    "n": 1,
+    "title": "Ein Morgen im Bett",
+    "duration": 324.96,
+    "mp3": "https://library.biblyx.com/audio/de/de-a2-die-verwandlung-leicht/ch001.mp3",
+    "timing": "https://library.biblyx.com/audio/de/de-a2-die-verwandlung-leicht/ch001.json"
+   },
+   {
+    "n": 2,
+    "title": "Der Prokurist",
+    "duration": 380.45,
+    "mp3": "https://library.biblyx.com/audio/de/de-a2-die-verwandlung-leicht/ch002.mp3",
+    "timing": "https://library.biblyx.com/audio/de/de-a2-die-verwandlung-leicht/ch002.json"
+   },
+   {
+    "n": 3,
+    "title": "Die Tür geht auf",
+    "duration": 402.6,
+    "mp3": "https://library.biblyx.com/audio/de/de-a2-die-verwandlung-leicht/ch003.mp3",
+    "timing": "https://library.biblyx.com/audio/de/de-a2-die-verwandlung-leicht/ch003.json"
+   },
+   {
+    "n": 4,
+    "title": "Milch und alter Käse",
+    "duration": 304.72,
+    "mp3": "https://library.biblyx.com/audio/de/de-a2-die-verwandlung-leicht/ch004.mp3",
+    "timing": "https://library.biblyx.com/audio/de/de-a2-die-verwandlung-leicht/ch004.json"
+   },
+   {
+    "n": 5,
+    "title": "Hinter der Tür",
+    "duration": 223.84,
+    "mp3": "https://library.biblyx.com/audio/de/de-a2-die-verwandlung-leicht/ch005.mp3",
+    "timing": "https://library.biblyx.com/audio/de/de-a2-die-verwandlung-leicht/ch005.json"
+   },
+   {
+    "n": 6,
+    "title": "Die Schwester",
+    "duration": 176.35,
+    "mp3": "https://library.biblyx.com/audio/de/de-a2-die-verwandlung-leicht/ch006.mp3",
+    "timing": "https://library.biblyx.com/audio/de/de-a2-die-verwandlung-leicht/ch006.json"
+   },
+   {
+    "n": 7,
+    "title": "Das Bild an der Wand",
+    "duration": 331.28,
+    "mp3": "https://library.biblyx.com/audio/de/de-a2-die-verwandlung-leicht/ch007.mp3",
+    "timing": "https://library.biblyx.com/audio/de/de-a2-die-verwandlung-leicht/ch007.json"
+   },
+   {
+    "n": 8,
+    "title": "Die Äpfel",
+    "duration": 202.71,
+    "mp3": "https://library.biblyx.com/audio/de/de-a2-die-verwandlung-leicht/ch008.mp3",
+    "timing": "https://library.biblyx.com/audio/de/de-a2-die-verwandlung-leicht/ch008.json"
+   },
+   {
+    "n": 9,
+    "title": "Eine müde Familie",
+    "duration": 224.08,
+    "mp3": "https://library.biblyx.com/audio/de/de-a2-die-verwandlung-leicht/ch009.mp3",
+    "timing": "https://library.biblyx.com/audio/de/de-a2-die-verwandlung-leicht/ch009.json"
+   },
+   {
+    "n": 10,
+    "title": "Drei Herren mit Bärten",
+    "duration": 239.99,
+    "mp3": "https://library.biblyx.com/audio/de/de-a2-die-verwandlung-leicht/ch010.mp3",
+    "timing": "https://library.biblyx.com/audio/de/de-a2-die-verwandlung-leicht/ch010.json"
+   },
+   {
+    "n": 11,
+    "title": "Die Geige",
+    "duration": 429.32,
+    "mp3": "https://library.biblyx.com/audio/de/de-a2-die-verwandlung-leicht/ch011.mp3",
+    "timing": "https://library.biblyx.com/audio/de/de-a2-die-verwandlung-leicht/ch011.json"
+   },
+   {
+    "n": 12,
+    "title": "„Weg muss es“",
+    "duration": 288.63,
+    "mp3": "https://library.biblyx.com/audio/de/de-a2-die-verwandlung-leicht/ch012.mp3",
+    "timing": "https://library.biblyx.com/audio/de/de-a2-die-verwandlung-leicht/ch012.json"
+   },
+   {
+    "n": 13,
+    "title": "Ein Morgen im März",
+    "duration": 488.12,
+    "mp3": "https://library.biblyx.com/audio/de/de-a2-die-verwandlung-leicht/ch013.mp3",
+    "timing": "https://library.biblyx.com/audio/de/de-a2-die-verwandlung-leicht/ch013.json"
+   }
+  ]
+ },
+ "cover": "/assets/library/covers/de-a2-die-verwandlung-leicht.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Title: Die Verwandlung, Franz Kafka (1915)</p>\n<p>Author: Franz Kafka (died 1924)</p>\n<p>Copyright status: Biblyx chose this work with a selection rule: every author and translator of the original text died before 1926, and the work was first published before 1930. On that basis we believe the original text is in the public domain in the United States and in countries where copyright lasts up to 100 years after the author's death. This is our assessment, not a legal guarantee: copyright rules differ between countries and can change, so if you plan to reuse the text, check the rules where you live.</p>\n<h3>This Biblyx edition</h3>\n<p>This book is an adaptation. The easy-language retelling is a new text written by Biblyx for language learners, based on the original work named above. It is not the author's original text and does not reproduce it.</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, namely the easy-language text and the cover design. It does not cover the original work, whose status is described above. Biblyx claims no copyright in the original work.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": false,
+ "description": null,
+ "url": "/library/german/de-a2-die-verwandlung-leicht/"
+}

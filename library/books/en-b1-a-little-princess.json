@@ -1,0 +1,143 @@
+{
+ "id": "en-b1-a-little-princess",
+ "lang": "en",
+ "lang_slug": "english",
+ "level": "B1",
+ "kind": "original",
+ "title": "A Little Princess",
+ "author": "Frances Hodgson Burnett",
+ "original": null,
+ "creators": [
+  {
+   "role": "author",
+   "name": "Frances Hodgson Burnett",
+   "died": 1924
+  }
+ ],
+ "first_published": 1905,
+ "words": 66664,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "The Whole of the Story",
+   "words": 547
+  },
+  {
+   "n": 2,
+   "title": "I: Sara",
+   "words": 3509
+  },
+  {
+   "n": 3,
+   "title": "II: A French Lesson",
+   "words": 1905
+  },
+  {
+   "n": 4,
+   "title": "III: Ermengarde",
+   "words": 2370
+  },
+  {
+   "n": 5,
+   "title": "IV: Lottie",
+   "words": 2822
+  },
+  {
+   "n": 6,
+   "title": "V: Becky",
+   "words": 3342
+  },
+  {
+   "n": 7,
+   "title": "VI: The Diamond-Mines",
+   "words": 3379
+  },
+  {
+   "n": 8,
+   "title": "VII: The Diamond-Mines Again",
+   "words": 6150
+  },
+  {
+   "n": 9,
+   "title": "VIII: In the Attic",
+   "words": 3399
+  },
+  {
+   "n": 10,
+   "title": "IX: Melchisedec",
+   "words": 3749
+  },
+  {
+   "n": 11,
+   "title": "X: The Indian Gentleman",
+   "words": 4064
+  },
+  {
+   "n": 12,
+   "title": "XI: Ram Dass",
+   "words": 3095
+  },
+  {
+   "n": 13,
+   "title": "XII: The Other Side of the Wall",
+   "words": 2672
+  },
+  {
+   "n": 14,
+   "title": "XIII: One of the Populace",
+   "words": 3265
+  },
+  {
+   "n": 15,
+   "title": "XIV: What Melchisedec Heard and Saw",
+   "words": 1699
+  },
+  {
+   "n": 16,
+   "title": "XV: The Magic",
+   "words": 7530
+  },
+  {
+   "n": 17,
+   "title": "XVI: The Visitor",
+   "words": 5049
+  },
+  {
+   "n": 18,
+   "title": "XVII: “It Is the Child!”",
+   "words": 2198
+  },
+  {
+   "n": 19,
+   "title": "XVIII: “I Tried Not to Be”",
+   "words": 3661
+  },
+  {
+   "n": 20,
+   "title": "XIX: “Anne”",
+   "words": 2259
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "The Whole of the Story",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "I do not know whether many people realize how much more than is ever written there really is in a story—how many parts of it are never told—how much more really happened than there is in the book one holds in one’s hand and pores over. Stories are something like letters. When a letter is written, how often one remembers things omitted and says, “Ah, why did I not tell them that?” In writing a book one relates all that one remembers at the time, and if one told all that really happened perhaps the book would never end. Between the lines of every story there is another story, and that is one that is never heard and can only be guessed at by the people who are good at guessing. The person who writes the story may never know all of it, but sometimes he does and wishes he had the chance to begin again."
+   }
+  ],
+  "words": 156
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/en/en-b1-a-little-princess.epub",
+  "bytes": 561626,
+  "sha256": "63c81a2fbb82d05e29a5c0a824b76ab83bbb4810e06d8ddb14a7fb31aa823d30"
+ },
+ "audio": null,
+ "cover": "/assets/library/covers/en-b1-a-little-princess.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Author: Frances Hodgson Burnett (died 1924)</p>\n<p>First published: 1905</p>\n<p>Copyright status: Biblyx chose this work with a selection rule: every author and translator of the original text died before 1926, and the work was first published before 1930. On that basis we believe the original text is in the public domain in the United States and in countries where copyright lasts up to 100 years after the author's death. This is our assessment, not a legal guarantee: copyright rules differ between countries and can change, so if you plan to reuse the text, check the rules where you live.</p>\n<h3>This Biblyx edition</h3>\n<p>Text: based on the Standard Ebooks edition (<a href=\"https://standardebooks.org/ebooks/frances-hodgson-burnett/a-little-princess\">https://standardebooks.org/ebooks/frances-hodgson-burnett/a-little-princess</a>), dedicated to the public domain (CC0).</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, such as the cover design. It does not cover the text of the work, whose status is described above. Biblyx claims no copyright in the public-domain text.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": false,
+ "description": null,
+ "url": "/library/english/en-b1-a-little-princess/"
+}

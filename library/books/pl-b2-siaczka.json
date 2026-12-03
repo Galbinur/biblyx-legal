@@ -1,0 +1,48 @@
+{
+ "id": "pl-b2-siaczka",
+ "lang": "pl",
+ "lang_slug": "polish",
+ "level": "B2",
+ "kind": "original",
+ "title": "Siłaczka",
+ "author": "Stefan Żeromski",
+ "original": null,
+ "creators": [
+  {
+   "role": "author",
+   "name": "Stefan Żeromski",
+   "died": 1925
+  }
+ ],
+ "first_published": null,
+ "words": 6116,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Siłaczka",
+   "words": 6116
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "Siłaczka",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "W nienajlepszym humorze powrócił do domu doktór Paweł Obarecki z winta, za którego pośrednictwem składał uroczyście życzenia księdzu plebanowi wraz z aptekarzem, poczciarzem i sędzią w ciągu ośmiu godzin z rzędu. Powróciwszy, drzwi gabinetu zamknął tak szczelnie, aby się do niego nikt, nie wyłączając dwudziestoczteroletniej gospodyni, wedrzeć nie mógł, — usiadł przy stoliku i wpatrywał się przedewszystkiem z uporem w okno, bez żadnego zresztą wyraźnego powodu, następnie zaś zajął się bębnieniem palcami po stole. Czuł najwyraźniej, że opanowywać go zaczyna «metafizyka...»"
+   }
+  ],
+  "words": 81
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/pl/pl-b2-siaczka.epub",
+  "bytes": 432101,
+  "sha256": "68b146f57e8daaad10b9ab87038f65c4bc8a93b6ca9697ce8bbd116ef4771327"
+ },
+ "audio": null,
+ "cover": "/assets/library/covers/pl-b2-siaczka.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Author: Stefan Żeromski (died 1925)</p>\n<p>Copyright status: Biblyx chose this work with a selection rule: every author and translator of the original text died before 1926, and the work was first published before 1930. On that basis we believe the original text is in the public domain in the United States and in countries where copyright lasts up to 100 years after the author's death. This is our assessment, not a legal guarantee: copyright rules differ between countries and can change, so if you plan to reuse the text, check the rules where you live.</p>\n<h3>This Biblyx edition</h3>\n<p>Text: <a href=\"https://pl.wikisource.org/wiki/Si%C5%82aczka_%28%C5%BBeromski%2C_1925%29\">https://pl.wikisource.org/wiki/Siłaczka_(Żeromski,_1925)</a>. Editors' notes, page numbers and headers removed.</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, such as the cover design. It does not cover the text of the work, whose status is described above. Biblyx claims no copyright in the public-domain text.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": false,
+ "description": null,
+ "url": "/library/polish/pl-b2-siaczka/"
+}

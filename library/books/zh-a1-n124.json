@@ -1,0 +1,413 @@
+{
+ "id": "zh-a1-n124",
+ "lang": "zh",
+ "lang_slug": "chinese",
+ "level": "A1",
+ "kind": "original",
+ "title": "简单的非洲故事 1",
+ "author": "African Storybook",
+ "original": null,
+ "creators": [
+  {
+   "role": "creators",
+   "name": "per story: see stories[].credits",
+   "died": null
+  }
+ ],
+ "first_published": null,
+ "words": 2681,
+ "unit": "characters",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "一个很高的人",
+   "words": 122
+  },
+  {
+   "n": 2,
+   "title": "你在做什么？",
+   "words": 33
+  },
+  {
+   "n": 3,
+   "title": "萨内在商店",
+   "words": 62
+  },
+  {
+   "n": 4,
+   "title": "乔伊上学",
+   "words": 85
+  },
+  {
+   "n": 5,
+   "title": "我在学校做什么",
+   "words": 80
+  },
+  {
+   "n": 6,
+   "title": "我喜欢看书",
+   "words": 68
+  },
+  {
+   "n": 7,
+   "title": "赞玛很棒！",
+   "words": 185
+  },
+  {
+   "n": 8,
+   "title": "一头奶牛是我的朋友",
+   "words": 42
+  },
+  {
+   "n": 9,
+   "title": "我爱看书",
+   "words": 75
+  },
+  {
+   "n": 10,
+   "title": "玩的动作",
+   "words": 8
+  },
+  {
+   "n": 11,
+   "title": "奶奶",
+   "words": 35
+  },
+  {
+   "n": 12,
+   "title": "我和我的家人",
+   "words": 128
+  },
+  {
+   "n": 13,
+   "title": "很饿的鳄鱼",
+   "words": 54
+  },
+  {
+   "n": 14,
+   "title": "水果",
+   "words": 83
+  },
+  {
+   "n": 15,
+   "title": "丁吉和奶牛",
+   "words": 126
+  },
+  {
+   "n": 16,
+   "title": "我的小山羊",
+   "words": 49
+  },
+  {
+   "n": 17,
+   "title": "老鼠",
+   "words": 358
+  },
+  {
+   "n": 18,
+   "title": "我去动物园",
+   "words": 84
+  },
+  {
+   "n": 19,
+   "title": "我的绘本",
+   "words": 16
+  },
+  {
+   "n": 20,
+   "title": "卖香蕉的汤姆",
+   "words": 239
+  },
+  {
+   "n": 21,
+   "title": "火",
+   "words": 33
+  },
+  {
+   "n": 22,
+   "title": "你在做什么？",
+   "words": 46
+  },
+  {
+   "n": 23,
+   "title": "数数动物",
+   "words": 95
+  },
+  {
+   "n": 24,
+   "title": "雨",
+   "words": 73
+  },
+  {
+   "n": 25,
+   "title": "蜡做的孩子",
+   "words": 213
+  },
+  {
+   "n": 26,
+   "title": "惩罚",
+   "words": 226
+  },
+  {
+   "n": 27,
+   "title": "我的狗狗",
+   "words": 63
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "一个很高的人",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "他的锄头太短了。"
+   },
+   {
+    "kind": "p",
+    "text": "他的门口太低了。"
+   },
+   {
+    "kind": "p",
+    "text": "他的床太短了。"
+   },
+   {
+    "kind": "p",
+    "text": "他的自行车太短了。"
+   },
+   {
+    "kind": "p",
+    "text": "这个人太高了！"
+   },
+   {
+    "kind": "p",
+    "text": "他做了一个很长的锄柄。"
+   },
+   {
+    "kind": "p",
+    "text": "他做了一个很高的门框。"
+   },
+   {
+    "kind": "p",
+    "text": "他做了一张很长的床。"
+   },
+   {
+    "kind": "p",
+    "text": "他买了一辆很高的自行车。"
+   },
+   {
+    "kind": "p",
+    "text": "他坐在一把很高的椅子上。他用一把很长的叉子吃饭。"
+   },
+   {
+    "kind": "p",
+    "text": "他离开他的房子住进一个很大的森林里。他在那里住了很多年。"
+   }
+  ],
+  "words": 122
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/zh/zh-a1-n124.epub",
+  "bytes": 401350,
+  "sha256": "6e29e50abf6fcb47bfde46c8eae6a44fe6ca1b470d6b9ff089b0c5b5ff69f8c4"
+ },
+ "audio": {
+  "voice": "Yun",
+  "narration": "AI narration (ElevenLabs)",
+  "duration": 743.1,
+  "chapters": [
+   {
+    "n": 1,
+    "title": "一个很高的人",
+    "duration": 35.71,
+    "mp3": "https://library.biblyx.com/audio/zh/zh-a1-n124/ch001.mp3",
+    "timing": "https://library.biblyx.com/audio/zh/zh-a1-n124/ch001.json"
+   },
+   {
+    "n": 2,
+    "title": "你在做什么？",
+    "duration": 11.96,
+    "mp3": "https://library.biblyx.com/audio/zh/zh-a1-n124/ch002.mp3",
+    "timing": "https://library.biblyx.com/audio/zh/zh-a1-n124/ch002.json"
+   },
+   {
+    "n": 3,
+    "title": "萨内在商店",
+    "duration": 18.91,
+    "mp3": "https://library.biblyx.com/audio/zh/zh-a1-n124/ch003.mp3",
+    "timing": "https://library.biblyx.com/audio/zh/zh-a1-n124/ch003.json"
+   },
+   {
+    "n": 4,
+    "title": "乔伊上学",
+    "duration": 25.0,
+    "mp3": "https://library.biblyx.com/audio/zh/zh-a1-n124/ch004.mp3",
+    "timing": "https://library.biblyx.com/audio/zh/zh-a1-n124/ch004.json"
+   },
+   {
+    "n": 5,
+    "title": "我在学校做什么",
+    "duration": 22.36,
+    "mp3": "https://library.biblyx.com/audio/zh/zh-a1-n124/ch005.mp3",
+    "timing": "https://library.biblyx.com/audio/zh/zh-a1-n124/ch005.json"
+   },
+   {
+    "n": 6,
+    "title": "我喜欢看书",
+    "duration": 19.88,
+    "mp3": "https://library.biblyx.com/audio/zh/zh-a1-n124/ch006.mp3",
+    "timing": "https://library.biblyx.com/audio/zh/zh-a1-n124/ch006.json"
+   },
+   {
+    "n": 7,
+    "title": "赞玛很棒！",
+    "duration": 49.08,
+    "mp3": "https://library.biblyx.com/audio/zh/zh-a1-n124/ch007.mp3",
+    "timing": "https://library.biblyx.com/audio/zh/zh-a1-n124/ch007.json"
+   },
+   {
+    "n": 8,
+    "title": "一头奶牛是我的朋友",
+    "duration": 13.17,
+    "mp3": "https://library.biblyx.com/audio/zh/zh-a1-n124/ch008.mp3",
+    "timing": "https://library.biblyx.com/audio/zh/zh-a1-n124/ch008.json"
+   },
+   {
+    "n": 9,
+    "title": "我爱看书",
+    "duration": 21.0,
+    "mp3": "https://library.biblyx.com/audio/zh/zh-a1-n124/ch009.mp3",
+    "timing": "https://library.biblyx.com/audio/zh/zh-a1-n124/ch009.json"
+   },
+   {
+    "n": 10,
+    "title": "玩的动作",
+    "duration": 5.15,
+    "mp3": "https://library.biblyx.com/audio/zh/zh-a1-n124/ch010.mp3",
+    "timing": "https://library.biblyx.com/audio/zh/zh-a1-n124/ch010.json"
+   },
+   {
+    "n": 11,
+    "title": "奶奶",
+    "duration": 9.87,
+    "mp3": "https://library.biblyx.com/audio/zh/zh-a1-n124/ch011.mp3",
+    "timing": "https://library.biblyx.com/audio/zh/zh-a1-n124/ch011.json"
+   },
+   {
+    "n": 12,
+    "title": "我和我的家人",
+    "duration": 32.44,
+    "mp3": "https://library.biblyx.com/audio/zh/zh-a1-n124/ch012.mp3",
+    "timing": "https://library.biblyx.com/audio/zh/zh-a1-n124/ch012.json"
+   },
+   {
+    "n": 13,
+    "title": "很饿的鳄鱼",
+    "duration": 18.76,
+    "mp3": "https://library.biblyx.com/audio/zh/zh-a1-n124/ch013.mp3",
+    "timing": "https://library.biblyx.com/audio/zh/zh-a1-n124/ch013.json"
+   },
+   {
+    "n": 14,
+    "title": "水果",
+    "duration": 23.64,
+    "mp3": "https://library.biblyx.com/audio/zh/zh-a1-n124/ch014.mp3",
+    "timing": "https://library.biblyx.com/audio/zh/zh-a1-n124/ch014.json"
+   },
+   {
+    "n": 15,
+    "title": "丁吉和奶牛",
+    "duration": 34.77,
+    "mp3": "https://library.biblyx.com/audio/zh/zh-a1-n124/ch015.mp3",
+    "timing": "https://library.biblyx.com/audio/zh/zh-a1-n124/ch015.json"
+   },
+   {
+    "n": 16,
+    "title": "我的小山羊",
+    "duration": 13.64,
+    "mp3": "https://library.biblyx.com/audio/zh/zh-a1-n124/ch016.mp3",
+    "timing": "https://library.biblyx.com/audio/zh/zh-a1-n124/ch016.json"
+   },
+   {
+    "n": 17,
+    "title": "老鼠",
+    "duration": 89.31,
+    "mp3": "https://library.biblyx.com/audio/zh/zh-a1-n124/ch017.mp3",
+    "timing": "https://library.biblyx.com/audio/zh/zh-a1-n124/ch017.json"
+   },
+   {
+    "n": 18,
+    "title": "我去动物园",
+    "duration": 22.6,
+    "mp3": "https://library.biblyx.com/audio/zh/zh-a1-n124/ch018.mp3",
+    "timing": "https://library.biblyx.com/audio/zh/zh-a1-n124/ch018.json"
+   },
+   {
+    "n": 19,
+    "title": "我的绘本",
+    "duration": 6.61,
+    "mp3": "https://library.biblyx.com/audio/zh/zh-a1-n124/ch019.mp3",
+    "timing": "https://library.biblyx.com/audio/zh/zh-a1-n124/ch019.json"
+   },
+   {
+    "n": 20,
+    "title": "卖香蕉的汤姆",
+    "duration": 59.48,
+    "mp3": "https://library.biblyx.com/audio/zh/zh-a1-n124/ch020.mp3",
+    "timing": "https://library.biblyx.com/audio/zh/zh-a1-n124/ch020.json"
+   },
+   {
+    "n": 21,
+    "title": "火",
+    "duration": 12.83,
+    "mp3": "https://library.biblyx.com/audio/zh/zh-a1-n124/ch021.mp3",
+    "timing": "https://library.biblyx.com/audio/zh/zh-a1-n124/ch021.json"
+   },
+   {
+    "n": 22,
+    "title": "你在做什么？",
+    "duration": 15.57,
+    "mp3": "https://library.biblyx.com/audio/zh/zh-a1-n124/ch022.mp3",
+    "timing": "https://library.biblyx.com/audio/zh/zh-a1-n124/ch022.json"
+   },
+   {
+    "n": 23,
+    "title": "数数动物",
+    "duration": 27.4,
+    "mp3": "https://library.biblyx.com/audio/zh/zh-a1-n124/ch023.mp3",
+    "timing": "https://library.biblyx.com/audio/zh/zh-a1-n124/ch023.json"
+   },
+   {
+    "n": 24,
+    "title": "雨",
+    "duration": 19.88,
+    "mp3": "https://library.biblyx.com/audio/zh/zh-a1-n124/ch024.mp3",
+    "timing": "https://library.biblyx.com/audio/zh/zh-a1-n124/ch024.json"
+   },
+   {
+    "n": 25,
+    "title": "蜡做的孩子",
+    "duration": 56.61,
+    "mp3": "https://library.biblyx.com/audio/zh/zh-a1-n124/ch025.mp3",
+    "timing": "https://library.biblyx.com/audio/zh/zh-a1-n124/ch025.json"
+   },
+   {
+    "n": 26,
+    "title": "惩罚",
+    "duration": 59.32,
+    "mp3": "https://library.biblyx.com/audio/zh/zh-a1-n124/ch026.mp3",
+    "timing": "https://library.biblyx.com/audio/zh/zh-a1-n124/ch026.json"
+   },
+   {
+    "n": 27,
+    "title": "我的狗狗",
+    "duration": 18.13,
+    "mp3": "https://library.biblyx.com/audio/zh/zh-a1-n124/ch027.mp3",
+    "timing": "https://library.biblyx.com/audio/zh/zh-a1-n124/ch027.json"
+   }
+  ]
+ },
+ "cover": "/assets/library/covers/zh-a1-n124.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Copyright status: not in the public domain. The stories belong to their authors and translators and are used under the Creative Commons licences named for each story below.</p>\n<h3>This Biblyx edition</h3>\n<h3>Stories and credits</h3>\n<p class=\"small\"><b>一个很高的人</b>. Author: Cornelius Gulere. Translation: dohliam. Source: <a href=\"https://global-asp.github.io/stories/zh/0001_一个很高的人.html\">https://global-asp.github.io/stories/zh/0001_一个很高的人.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/very-tall-man\">http://africanstorybook.org/stories/very-tall-man</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>你在做什么？</b>. Author: Nina Orange. Translation: dohliam. Source: <a href=\"https://global-asp.github.io/stories/zh/0008_你在做什么.html\">https://global-asp.github.io/stories/zh/0008_你在做什么.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/what-are-you-doing\">http://africanstorybook.org/stories/what-are-you-doing</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>萨内在商店</b>. Author: Alice Kapolondo. Translation: Xingxing (Winny) Wang. Source: <a href=\"https://global-asp.github.io/stories/zh/0057_萨内在商店.html\">https://global-asp.github.io/stories/zh/0057_萨内在商店.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/sane-market\">http://africanstorybook.org/stories/sane-market</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>乔伊上学</b>. Author: Augustine Napagi. Translation: dohliam. Source: <a href=\"https://global-asp.github.io/stories/zh/0064_乔伊上学.html\">https://global-asp.github.io/stories/zh/0064_乔伊上学.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/joy-goes-school\">http://africanstorybook.org/stories/joy-goes-school</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>我在学校做什么</b>. Author: Ivan Higenyi. Translation: dohliam. Source: <a href=\"https://global-asp.github.io/stories/zh/0086_我在学校做什么.html\">https://global-asp.github.io/stories/zh/0086_我在学校做什么.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/things-i-do-school-0\">http://africanstorybook.org/stories/things-i-do-school-0</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>我喜欢看书</b>. Author: Letta Machoga. Translation: dohliam. Source: <a href=\"https://global-asp.github.io/stories/zh/0087_我喜欢看书.html\">https://global-asp.github.io/stories/zh/0087_我喜欢看书.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/i-read\">http://africanstorybook.org/stories/i-read</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>赞玛很棒！</b>. Author: Michael Oguttu. Translation: dohliam. Source: <a href=\"https://global-asp.github.io/stories/zh/0095_赞玛很棒.html\">https://global-asp.github.io/stories/zh/0095_赞玛很棒.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/zama-great\">http://africanstorybook.org/stories/zama-great</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>一头奶牛是我的朋友</b>. Author: Frista, Fatima. Translation: Xingxing (Winny) Wang. Source: <a href=\"https://global-asp.github.io/stories/zh/0098_一头奶牛是我的朋友.html\">https://global-asp.github.io/stories/zh/0098_一头奶牛是我的朋友.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/cow-my-friend\">http://africanstorybook.org/stories/cow-my-friend</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>我爱看书</b>. Author: Letta Machoga. Translation: dohliam. Source: <a href=\"https://global-asp.github.io/stories/zh/0122_我爱看书.html\">https://global-asp.github.io/stories/zh/0122_我爱看书.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/i-love-read\">http://africanstorybook.org/stories/i-love-read</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>玩的动作</b>. Author: Ajarubo Philiam. Translation: dohliam. Source: <a href=\"https://global-asp.github.io/stories/zh/0127_玩的动作.html\">https://global-asp.github.io/stories/zh/0127_玩的动作.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/different-plays\">http://africanstorybook.org/stories/different-plays</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>奶奶</b>. Author: Augustine Napagi. Translation: dohliam. Source: <a href=\"https://global-asp.github.io/stories/zh/0130_奶奶.html\">https://global-asp.github.io/stories/zh/0130_奶奶.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/my-grandma\">http://africanstorybook.org/stories/my-grandma</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>我和我的家人</b>. Author: Waako Joshua and Cornelius Gulere. Translation: dohliam. Source: <a href=\"https://global-asp.github.io/stories/zh/0147_我和我的家人.html\">https://global-asp.github.io/stories/zh/0147_我和我的家人.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/my-family-and-i\">http://africanstorybook.org/stories/my-family-and-i</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>很饿的鳄鱼</b>. Author: Christian G. Translation: dohliam. Source: <a href=\"https://global-asp.github.io/stories/zh/0156_很饿的鳄鱼.html\">https://global-asp.github.io/stories/zh/0156_很饿的鳄鱼.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/hungry-crocodile\">http://africanstorybook.org/stories/hungry-crocodile</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>水果</b>. Author: Ritah Katetemera. Translation: Xingxing (Winny) Wang. Source: <a href=\"https://global-asp.github.io/stories/zh/0172_水果.html\">https://global-asp.github.io/stories/zh/0172_水果.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/fruits\">http://africanstorybook.org/stories/fruits</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>丁吉和奶牛</b>. Author: Ingrid Schechter. Translation: Vicky Liu. Source: <a href=\"https://global-asp.github.io/stories/zh/0210_丁吉和奶牛.html\">https://global-asp.github.io/stories/zh/0210_丁吉和奶牛.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/tingi-and-cows\">http://africanstorybook.org/stories/tingi-and-cows</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>我的小山羊</b>. Author: Bukheye Mulongo. Translation: dohliam. Source: <a href=\"https://global-asp.github.io/stories/zh/0212_我的小山羊.html\">https://global-asp.github.io/stories/zh/0212_我的小山羊.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/my-little-goat-colour\">http://africanstorybook.org/stories/my-little-goat-colour</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>老鼠</b>. Author: Nambi Sseppuuya Community Resource Centre. Translation: Xiaoya YE. Source: <a href=\"https://global-asp.github.io/stories/zh/0214_老鼠.html\">https://global-asp.github.io/stories/zh/0214_老鼠.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/rat\">http://africanstorybook.org/stories/rat</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>我去动物园</b>. Author: Mmapule Nkuna. Translation: dohliam. Source: <a href=\"https://global-asp.github.io/stories/zh/0248_我去动物园.html\">https://global-asp.github.io/stories/zh/0248_我去动物园.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/my-trip-zoo\">http://africanstorybook.org/stories/my-trip-zoo</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>我的绘本</b>. Author: Oku Modesto. Translation: dohliam. Source: <a href=\"https://global-asp.github.io/stories/zh/0253_我的绘本.html\">https://global-asp.github.io/stories/zh/0253_我的绘本.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/my-picture-book-0\">http://africanstorybook.org/stories/my-picture-book-0</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>卖香蕉的汤姆</b>. Author: Humphreys Odunga. Translation: Vicky Liu. Source: <a href=\"https://global-asp.github.io/stories/zh/0296_卖香蕉的汤姆.html\">https://global-asp.github.io/stories/zh/0296_卖香蕉的汤姆.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/tom-banana-seller\">http://africanstorybook.org/stories/tom-banana-seller</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>火</b>. Author: Deborah Namugosa, Beatrice Nabune, Alison Tukei, Rose Sabano. Translation: dohliam. Source: <a href=\"https://global-asp.github.io/stories/zh/0302_火.html\">https://global-asp.github.io/stories/zh/0302_火.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/fire\">http://africanstorybook.org/stories/fire</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>你在做什么？</b>. Author: Nina Orange. Translation: Vicky Liu. Source: <a href=\"https://global-asp.github.io/stories/zh/0320_你在做什么.html\">https://global-asp.github.io/stories/zh/0320_你在做什么.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/what-are-you-doing-1\">http://africanstorybook.org/stories/what-are-you-doing-1</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>数数动物</b>. Author: Zanele Buthelezi, Thembani Dladla, Clare Verbeek. Translation: dohliam. Source: <a href=\"https://global-asp.github.io/stories/zh/0327_数数动物.html\">https://global-asp.github.io/stories/zh/0327_数数动物.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/counting-animals\">http://africanstorybook.org/stories/counting-animals</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>雨</b>. Author: Letta Machoga. Translation: dohliam. Source: <a href=\"https://global-asp.github.io/stories/zh/0331_雨.html\">https://global-asp.github.io/stories/zh/0331_雨.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/rain\">http://africanstorybook.org/stories/rain</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>蜡做的孩子</b>. Author: Southern African Folktale. Translation: Vicky Liu. Source: <a href=\"https://global-asp.github.io/stories/zh/0337_蜡做的孩子.html\">https://global-asp.github.io/stories/zh/0337_蜡做的孩子.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/children-wax\">http://africanstorybook.org/stories/children-wax</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>惩罚</b>. Author: Adelheid Marie Bwire. Translation: dohliam. Source: <a href=\"https://global-asp.github.io/stories/zh/0342_惩罚.html\">https://global-asp.github.io/stories/zh/0342_惩罚.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/punishment\">http://africanstorybook.org/stories/punishment</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>我的狗狗</b>. Author: Pinky Macheke. Translation: Xingxing (Winny) Wang. Source: <a href=\"https://global-asp.github.io/stories/zh/0359_我的狗狗.html\">https://global-asp.github.io/stories/zh/0359_我的狗狗.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/my-dog-0\">http://africanstorybook.org/stories/my-dog-0</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\">Changes by Biblyx: the stories were collected into one book and converted to EPUB; the pictures, page numbers and credit pages were left out (the credits are on this page). No illustrations from the source are used; the cover is Biblyx's own. The authors, translators and the African Storybook and Global Storybooks projects do not endorse this edition.</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, such as the cover design. It does not cover the stories, which are used under the licences named above. Biblyx claims no copyright in the CC BY stories; their licences apply to them as stated above.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": true,
+ "description": null,
+ "url": "/library/chinese/zh-a1-n124/"
+}

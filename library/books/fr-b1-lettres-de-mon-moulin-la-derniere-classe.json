@@ -1,0 +1,67 @@
+{
+ "id": "fr-b1-lettres-de-mon-moulin-la-derniere-classe",
+ "lang": "fr",
+ "lang_slug": "french",
+ "level": "B1",
+ "kind": "original",
+ "title": "Lettres de mon moulin",
+ "author": "Alphonse Daudet",
+ "original": null,
+ "creators": [
+  {
+   "role": "author",
+   "name": "Alphonse Daudet",
+   "died": 1897
+  }
+ ],
+ "first_published": null,
+ "words": 6228,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Le secret de maître Cornille",
+   "words": 2019
+  },
+  {
+   "n": 2,
+   "title": "La Mule du pape",
+   "words": 691
+  },
+  {
+   "n": 3,
+   "title": "Le curé de Cucugnan",
+   "words": 1803
+  },
+  {
+   "n": 4,
+   "title": "La Dernière classe",
+   "words": 1715
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "Le secret de maître Cornille",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "Francet Mamaï, un vieux joueur de fifre, qui vient de temps en temps faire la veillée chez moi, en buvant du vin cuit, m’a raconté l’autre soir un petit drame de village dont mon moulin a été témoin il y a quelque vingt ans. Le récit du bonhomme m’a touché, et je vais essayer de vous le redire tel que je l’ai entendu."
+   },
+   {
+    "kind": "p",
+    "text": "Imaginez-vous pour un moment, chers lecteurs, que vous êtes assis devant un pot de vin tout parfumé, et que c’est un vieux joueur de fifre qui vous parle."
+   }
+  ],
+  "words": 91
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/fr/fr-b1-lettres-de-mon-moulin-la-derniere-classe.epub",
+  "bytes": 439514,
+  "sha256": "ebb9a8fa2999cdeea672bef9aa22081b61c3193abd35028d40c7868c131e88d7"
+ },
+ "audio": null,
+ "cover": "/assets/library/covers/fr-b1-lettres-de-mon-moulin-la-derniere-classe.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Author: Alphonse Daudet (died 1897)</p>\n<p>Copyright status: Biblyx chose this work with a selection rule: every author and translator of the original text died before 1926, and the work was first published before 1930. On that basis we believe the original text is in the public domain in the United States and in countries where copyright lasts up to 100 years after the author's death. This is our assessment, not a legal guarantee: copyright rules differ between countries and can change, so if you plan to reuse the text, check the rules where you live.</p>\n<h3>This Biblyx edition</h3>\n<p>Text: <a href=\"https://fr.wikisource.org/wiki/Lettres_de_mon_moulin/Le_secret_de_ma%C3%AEtre_Cornille\">https://fr.wikisource.org/wiki/Lettres_de_mon_moulin/Le_secret_de_maître_Cornille</a>; <a href=\"https://fr.wikisource.org/wiki/Contes_en_vers_%28Voltaire%29/La_Mule_du_pape\">https://fr.wikisource.org/wiki/Contes_en_vers_(Voltaire)/La_Mule_du_pape</a>; <a href=\"https://fr.wikisource.org/wiki/Lettres_de_mon_moulin/Le_cur%C3%A9_de_Cucugnan\">https://fr.wikisource.org/wiki/Lettres_de_mon_moulin/Le_curé_de_Cucugnan</a>; <a href=\"https://fr.wikisource.org/wiki/Les_Contes_du_lundi/La_Derni%C3%A8re_classe\">https://fr.wikisource.org/wiki/Les_Contes_du_lundi/La_Dernière_classe</a>. Editors' notes, page numbers and headers removed.</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, such as the cover design. It does not cover the text of the work, whose status is described above. Biblyx claims no copyright in the public-domain text.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": false,
+ "description": null,
+ "url": "/library/french/fr-b1-lettres-de-mon-moulin-la-derniere-classe/"
+}

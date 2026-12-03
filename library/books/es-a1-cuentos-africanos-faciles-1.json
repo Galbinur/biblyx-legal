@@ -1,0 +1,233 @@
+{
+ "id": "es-a1-cuentos-africanos-faciles-1",
+ "lang": "es",
+ "lang_slug": "spanish",
+ "level": "A1",
+ "kind": "original",
+ "title": "Cuentos africanos 1",
+ "author": "African Storybook",
+ "original": null,
+ "creators": [
+  {
+   "role": "creators",
+   "name": "African Storybook authors (Cornelius Gulere, Fabian Wakholi, Ursula Nafula et al.); Spanish: Karina Vásquez, Espen Stranger-Johannessen; Global Storybooks",
+   "died": null
+  }
+ ],
+ "first_published": null,
+ "words": 1823,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Un hombre muy alto",
+   "words": 81
+  },
+  {
+   "n": 2,
+   "title": "La Cabra, el Perro y la Vaca",
+   "words": 159
+  },
+  {
+   "n": 3,
+   "title": "Tom, el vendedor de plátanos",
+   "words": 141
+  },
+  {
+   "n": 4,
+   "title": "Niños de cera",
+   "words": 144
+  },
+  {
+   "n": 5,
+   "title": "Castigo",
+   "words": 119
+  },
+  {
+   "n": 6,
+   "title": "Contando animales",
+   "words": 69
+  },
+  {
+   "n": 7,
+   "title": "¿Por qué los hipopótamos no tienen pelo?",
+   "words": 224
+  },
+  {
+   "n": 8,
+   "title": "Khalai le habla a las plantas",
+   "words": 169
+  },
+  {
+   "n": 9,
+   "title": "¡Zama es genial!",
+   "words": 144
+  },
+  {
+   "n": 10,
+   "title": "La decisión",
+   "words": 205
+  },
+  {
+   "n": 11,
+   "title": "Tingi y las vacas",
+   "words": 82
+  },
+  {
+   "n": 12,
+   "title": "El Pollo y el Milpiés",
+   "words": 286
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "Un hombre muy alto",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "Su azadón era demasiado corto."
+   },
+   {
+    "kind": "p",
+    "text": "Su puerta era demasiado baja."
+   },
+   {
+    "kind": "p",
+    "text": "Su cama era demasiado corta."
+   },
+   {
+    "kind": "p",
+    "text": "Su bicicleta era demasiado baja."
+   },
+   {
+    "kind": "p",
+    "text": "¡Este hombre era demasiado alto!"
+   },
+   {
+    "kind": "p",
+    "text": "Hizo un palo muy largo para el azadón."
+   },
+   {
+    "kind": "p",
+    "text": "Hizo marcos muy altos para las puertas."
+   },
+   {
+    "kind": "p",
+    "text": "Hizo una cama muy larga."
+   },
+   {
+    "kind": "p",
+    "text": "Se compró una bicicleta muy alta."
+   },
+   {
+    "kind": "p",
+    "text": "Se sentó en una silla muy alta y comió con un tenedor muy largo."
+   },
+   {
+    "kind": "p",
+    "text": "Se fue de su casa para vivir en un bosque grande y vivió por muchos años."
+   }
+  ],
+  "words": 81
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/es/es-a1-cuentos-africanos-faciles-1.epub",
+  "bytes": 389042,
+  "sha256": "18c7fd54f4d453b48764ef86d3ea12c9cfbd1f851559d77c28432e940a9a754f"
+ },
+ "audio": {
+  "voice": "Fiona",
+  "narration": "AI narration (ElevenLabs)",
+  "duration": 787.4,
+  "chapters": [
+   {
+    "n": 1,
+    "title": "Un hombre muy alto",
+    "duration": 39.39,
+    "mp3": "https://library.biblyx.com/audio/es/es-a1-cuentos-africanos-faciles-1/ch001.mp3",
+    "timing": "https://library.biblyx.com/audio/es/es-a1-cuentos-africanos-faciles-1/ch001.json"
+   },
+   {
+    "n": 2,
+    "title": "La Cabra, el Perro y la Vaca",
+    "duration": 62.28,
+    "mp3": "https://library.biblyx.com/audio/es/es-a1-cuentos-africanos-faciles-1/ch002.mp3",
+    "timing": "https://library.biblyx.com/audio/es/es-a1-cuentos-africanos-faciles-1/ch002.json"
+   },
+   {
+    "n": 3,
+    "title": "Tom, el vendedor de plátanos",
+    "duration": 61.88,
+    "mp3": "https://library.biblyx.com/audio/es/es-a1-cuentos-africanos-faciles-1/ch003.mp3",
+    "timing": "https://library.biblyx.com/audio/es/es-a1-cuentos-africanos-faciles-1/ch003.json"
+   },
+   {
+    "n": 4,
+    "title": "Niños de cera",
+    "duration": 55.25,
+    "mp3": "https://library.biblyx.com/audio/es/es-a1-cuentos-africanos-faciles-1/ch004.mp3",
+    "timing": "https://library.biblyx.com/audio/es/es-a1-cuentos-africanos-faciles-1/ch004.json"
+   },
+   {
+    "n": 5,
+    "title": "Castigo",
+    "duration": 58.51,
+    "mp3": "https://library.biblyx.com/audio/es/es-a1-cuentos-africanos-faciles-1/ch005.mp3",
+    "timing": "https://library.biblyx.com/audio/es/es-a1-cuentos-africanos-faciles-1/ch005.json"
+   },
+   {
+    "n": 6,
+    "title": "Contando animales",
+    "duration": 31.87,
+    "mp3": "https://library.biblyx.com/audio/es/es-a1-cuentos-africanos-faciles-1/ch006.mp3",
+    "timing": "https://library.biblyx.com/audio/es/es-a1-cuentos-africanos-faciles-1/ch006.json"
+   },
+   {
+    "n": 7,
+    "title": "¿Por qué los hipopótamos no tienen pelo?",
+    "duration": 89.97,
+    "mp3": "https://library.biblyx.com/audio/es/es-a1-cuentos-africanos-faciles-1/ch007.mp3",
+    "timing": "https://library.biblyx.com/audio/es/es-a1-cuentos-africanos-faciles-1/ch007.json"
+   },
+   {
+    "n": 8,
+    "title": "Khalai le habla a las plantas",
+    "duration": 69.64,
+    "mp3": "https://library.biblyx.com/audio/es/es-a1-cuentos-africanos-faciles-1/ch008.mp3",
+    "timing": "https://library.biblyx.com/audio/es/es-a1-cuentos-africanos-faciles-1/ch008.json"
+   },
+   {
+    "n": 9,
+    "title": "¡Zama es genial!",
+    "duration": 55.95,
+    "mp3": "https://library.biblyx.com/audio/es/es-a1-cuentos-africanos-faciles-1/ch009.mp3",
+    "timing": "https://library.biblyx.com/audio/es/es-a1-cuentos-africanos-faciles-1/ch009.json"
+   },
+   {
+    "n": 10,
+    "title": "La decisión",
+    "duration": 89.23,
+    "mp3": "https://library.biblyx.com/audio/es/es-a1-cuentos-africanos-faciles-1/ch010.mp3",
+    "timing": "https://library.biblyx.com/audio/es/es-a1-cuentos-africanos-faciles-1/ch010.json"
+   },
+   {
+    "n": 11,
+    "title": "Tingi y las vacas",
+    "duration": 37.56,
+    "mp3": "https://library.biblyx.com/audio/es/es-a1-cuentos-africanos-faciles-1/ch011.mp3",
+    "timing": "https://library.biblyx.com/audio/es/es-a1-cuentos-africanos-faciles-1/ch011.json"
+   },
+   {
+    "n": 12,
+    "title": "El Pollo y el Milpiés",
+    "duration": 135.89,
+    "mp3": "https://library.biblyx.com/audio/es/es-a1-cuentos-africanos-faciles-1/ch012.mp3",
+    "timing": "https://library.biblyx.com/audio/es/es-a1-cuentos-africanos-faciles-1/ch012.json"
+   }
+  ]
+ },
+ "cover": "/assets/library/covers/es-a1-cuentos-africanos-faciles-1.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Copyright status: not in the public domain. The stories belong to their authors and translators and are used under the Creative Commons licences named for each story below.</p>\n<h3>This Biblyx edition</h3>\n<h3>Stories and credits</h3>\n<p class=\"small\"><b>Un hombre muy alto</b>. Author: Cornelius Gulere. Translation: Karina Vásquez. Source: <a href=\"https://global-asp.github.io/stories/es/0001_un-hombre-muy-alto.html\">https://global-asp.github.io/stories/es/0001_un-hombre-muy-alto.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/very-tall-man\">http://africanstorybook.org/stories/very-tall-man</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>La Cabra, el Perro y la Vaca</b>. Author: Fabian Wakholi. Translation: Karina Vásquez. Source: <a href=\"https://global-asp.github.io/stories/es/0004_la-cabra-el-perro-y-la-vaca.html\">https://global-asp.github.io/stories/es/0004_la-cabra-el-perro-y-la-vaca.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/goat-dog-and-cow\">http://africanstorybook.org/stories/goat-dog-and-cow</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>Tom, el vendedor de plátanos</b>. Author: Humphreys Odunga. Translation: Karina Vásquez. Source: <a href=\"https://global-asp.github.io/stories/es/0296_tom-el-vendedor-de-platanos.html\">https://global-asp.github.io/stories/es/0296_tom-el-vendedor-de-platanos.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/tom-banana-seller\">http://africanstorybook.org/stories/tom-banana-seller</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>Niños de cera</b>. Author: Southern African Folktale. Translation: Karina Vásquez. Source: <a href=\"https://global-asp.github.io/stories/es/0337_niños-de-cera.html\">https://global-asp.github.io/stories/es/0337_niños-de-cera.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/children-wax\">http://africanstorybook.org/stories/children-wax</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>Castigo</b>. Author: Adelheid Marie Bwire. Translation: Karina Vásquez. Source: <a href=\"https://global-asp.github.io/stories/es/0342_castigo.html\">https://global-asp.github.io/stories/es/0342_castigo.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/punishment\">http://africanstorybook.org/stories/punishment</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>Contando animales</b>. Author: Zanele Buthelezi, Thembani Dladla, Clare Verbeek. Translation: Espen Stranger-Johannessen. Source: <a href=\"https://global-asp.github.io/stories/es/0327_contando-animales.html\">https://global-asp.github.io/stories/es/0327_contando-animales.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/counting-animals\">http://africanstorybook.org/stories/counting-animals</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>¿Por qué los hipopótamos no tienen pelo?</b>. Author: Basilio Gimo, David Ker. Translation: Karina Vásquez. Source: <a href=\"https://global-asp.github.io/stories/es/0111_por-qué-los-hipopótamos-no-tienen-pelo.html\">https://global-asp.github.io/stories/es/0111_por-qué-los-hipopótamos-no-tienen-pelo.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/why-hippos-have-no-hair\">http://africanstorybook.org/stories/why-hippos-have-no-hair</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>Khalai le habla a las plantas</b>. Author: Ursula Nafula. Translation: Karina Vásquez. Source: <a href=\"https://global-asp.github.io/stories/es/0089_khalai-le-habla-a-las-plantas.html\">https://global-asp.github.io/stories/es/0089_khalai-le-habla-a-las-plantas.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/khalai-talks-plants\">http://africanstorybook.org/stories/khalai-talks-plants</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>¡Zama es genial!</b>. Author: Michael Oguttu. Translation: Karina Vásquez. Source: <a href=\"https://global-asp.github.io/stories/es/0095_zama-es-genial.html\">https://global-asp.github.io/stories/es/0095_zama-es-genial.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/zama-great\">http://africanstorybook.org/stories/zama-great</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>La decisión</b>. Author: Ursula Nafula. Translation: Karina Vásquez. Source: <a href=\"https://global-asp.github.io/stories/es/0027_la-decisión.html\">https://global-asp.github.io/stories/es/0027_la-decisión.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/decision\">http://africanstorybook.org/stories/decision</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>Tingi y las vacas</b>. Author: Ingrid Schechter. Translation: Espen Stranger-Johannessen. Source: <a href=\"https://global-asp.github.io/stories/es/0210_tingi-y-las-vacas.html\">https://global-asp.github.io/stories/es/0210_tingi-y-las-vacas.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/tingi-and-cows\">http://africanstorybook.org/stories/tingi-and-cows</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>El Pollo y el Milpiés</b>. Author: Winny Asara. Translation: Karina Vásquez. Source: <a href=\"https://global-asp.github.io/stories/es/0141_el-pollo-y-el-milpiés.html\">https://global-asp.github.io/stories/es/0141_el-pollo-y-el-milpiés.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/chicken-and-millipede\">http://africanstorybook.org/stories/chicken-and-millipede</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\">Changes by Biblyx: the stories were collected into one book and converted to EPUB; the pictures, page numbers and credit pages were left out (the credits are on this page). No illustrations from the source are used; the cover is Biblyx's own. The authors, translators and the African Storybook and Global Storybooks projects do not endorse this edition.</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, such as the cover design. It does not cover the stories, which are used under the licences named above. Biblyx claims no copyright in the CC BY stories; their licences apply to them as stated above.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": true,
+ "description": null,
+ "url": "/library/spanish/es-a1-cuentos-africanos-faciles-1/"
+}

@@ -1,0 +1,353 @@
+{
+ "id": "en-a1-robin-hood",
+ "lang": "en",
+ "lang_slug": "english",
+ "level": "A1",
+ "kind": "simplified",
+ "title": "Robin Hood",
+ "author": "Howard Pyle",
+ "original": "The Merry Adventures of Robin Hood, Howard Pyle (1883)",
+ "creators": [
+  {
+   "role": "author",
+   "name": "Howard Pyle",
+   "died": 1911
+  }
+ ],
+ "first_published": 1883,
+ "words": 15355,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "The King's Deer",
+   "words": 958
+  },
+  {
+   "n": 2,
+   "title": "The Fight on the Bridge",
+   "words": 980
+  },
+  {
+   "n": 3,
+   "title": "A New Name",
+   "words": 294
+  },
+  {
+   "n": 4,
+   "title": "The Golden Arrow",
+   "words": 1239
+  },
+  {
+   "n": 5,
+   "title": "A Message for the Sheriff",
+   "words": 370
+  },
+  {
+   "n": 6,
+   "title": "Allan a Dale",
+   "words": 1237
+  },
+  {
+   "n": 7,
+   "title": "The Friar of Fountain Dale",
+   "words": 1667
+  },
+  {
+   "n": 8,
+   "title": "The Wedding",
+   "words": 1610
+  },
+  {
+   "n": 9,
+   "title": "The Sad Knight",
+   "words": 686
+  },
+  {
+   "n": 10,
+   "title": "The Bishop's Box",
+   "words": 1150
+  },
+  {
+   "n": 11,
+   "title": "Sir Richard Pays",
+   "words": 974
+  },
+  {
+   "n": 12,
+   "title": "Seven Black Friars",
+   "words": 973
+  },
+  {
+   "n": 13,
+   "title": "The King's Blow",
+   "words": 1360
+  },
+  {
+   "n": 14,
+   "title": "Robin's Horn",
+   "words": 677
+  },
+  {
+   "n": 15,
+   "title": "The Last Arrow",
+   "words": 1180
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "The King's Deer",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "Long ago, good King Henry is king of England. In those days a famous outlaw, a man outside the law, lives in Sherwood Forest, near the town of Nottingham. His name is Robin Hood. No man in the world can shoot an arrow like him."
+   },
+   {
+    "kind": "p",
+    "text": "A hundred and forty merry men live with him in the forest. People call them merry men because they love fun and laughter. They wear green clothes, they eat the King's deer, and they play games with bows and long sticks."
+   },
+   {
+    "kind": "p",
+    "text": "Robin and his men live outside the law. But the poor people of the country love them. Nobody comes to Robin for help and goes away with empty hands."
+   },
+   {
+    "kind": "p",
+    "text": "How does Robin come to live in the forest? Here is the story."
+   },
+   {
+    "kind": "p",
+    "text": "Robin is eighteen years old, strong and brave. One spring the Sheriff of Nottingham has a shooting match. The Sheriff is the King's man in Nottingham, and he must keep the law there. The best archer at the match is going to win a big barrel of ale, a kind of beer."
+   },
+   {
+    "kind": "p",
+    "text": "An archer is a man who shoots with a bow and arrows."
+   },
+   {
+    "kind": "p",
+    "text": "“I am going too,” says Robin. He takes his good bow and twenty arrows, and he walks from his village, Locksley, through Sherwood Forest to Nottingham."
+   },
+   {
+    "kind": "p",
+    "text": "It is early morning in May. The bushes are green, and there are flowers in every field. The birds are singing, and Robin whistles as he walks."
+   },
+   {
+    "kind": "p",
+    "text": "Suddenly he sees some foresters under a big oak tree. Foresters are the King's men in the forest. They look after the King's deer. There are fifteen of them, all in green. They are sitting around a huge meat pie, and they eat it with their hands. They drink ale from big horns."
+   },
+   {
+    "kind": "p",
+    "text": "One of them calls out with his mouth full. “Hey, little boy! Where are you going with your cheap little bow?”"
+   },
+   {
+    "kind": "p",
+    "text": "Robin gets angry. No young man likes to hear “little boy.”"
+   },
+   {
+    "kind": "p",
+    "text": "“My bow and my arrows are as good as yours,” he says. “I am going to the shooting match in Nottingham.”"
+   },
+   {
+    "kind": "p",
+    "text": "“Listen to the baby!” says another man. “His mother's milk is still on his lips! You can't even pull a real bow, boy.”"
+   },
+   {
+    "kind": "p",
+    "text": "They all laugh. Now Robin is really angry. “Look over there,” he says. “At the end of the field there are some deer. They are very far away. I bet you twenty marks that I can kill the best one.”"
+   },
+   {
+    "kind": "p",
+    "text": "A mark is old English money."
+   },
+   {
+    "kind": "p",
+    "text": "“Done!” cries the first man. “Here is my money. You can't do it.”"
+   },
+   {
+    "kind": "p",
+    "text": "Robin takes his bow. He puts an arrow on the string and pulls it back to his ear. The string sings, and the arrow flies down the field like a bird. The finest deer of all jumps high in the air. Then it falls dead on the green grass."
+   },
+   {
+    "kind": "p",
+    "text": "“Ha!” cries Robin. “How do you like that shot? The money is mine.”"
+   },
+   {
+    "kind": "p",
+    "text": "Now the foresters are angry, and the first man is the angriest of all."
+   },
+   {
+    "kind": "p",
+    "text": "“The money is not yours!” he shouts. “Go away now, or I am going to beat you!”"
+   },
+   {
+    "kind": "p",
+    "text": "“That was the King's deer,” says another man. “For that, the King's law can take your ears!”"
+   },
+   {
+    "kind": "p",
+    "text": "“Catch him!” cries a third."
+   },
+   {
+    "kind": "p",
+    "text": "“No, let him go,” says a fourth. “He is very young.”"
+   },
+   {
+    "kind": "p",
+    "text": "Robin says nothing. He looks hard at the foresters, and then he turns and walks away. But his young heart is hot with anger."
+   },
+   {
+    "kind": "p",
+    "text": "The first forester is still angry too, and his head is full of ale. Suddenly he jumps up, takes his bow and shoots an arrow after Robin. The arrow flies past Robin's head, very close. Robin turns round, and quickly he shoots an arrow back."
+   },
+   {
+    "kind": "p",
+    "text": "“You said I am no archer!” he cries. “Say it again now!”"
+   },
+   {
+    "kind": "p",
+    "text": "His arrow flies straight. The forester falls on his face, and he does not move again. Before the others can do anything, Robin runs into the forest and is gone."
+   },
+   {
+    "kind": "p",
+    "text": "Robin runs and runs through the trees. The sun is still shining, but for him the whole world is dark now. He killed a man."
+   },
+   {
+    "kind": "p",
+    "text": "“Oh, why did you speak to me?” he cries. “Why did I come this way? I was quick with my bow, and now I am sorry for ever!” Then he remembers an old saying: what is done is done, and nobody can put a broken egg together again."
+   },
+   {
+    "kind": "p",
+    "text": "Now Robin can never go back home to Locksley. He is an outlaw now. He killed a man, and he killed the King's deer. The King promises two hundred pounds for him, dead or alive."
+   },
+   {
+    "kind": "p",
+    "text": "The Sheriff of Nottingham makes a promise: “I am going to catch this Robin Hood myself.” He wants the two hundred pounds. And the dead forester was a man of his own family."
+   },
+   {
+    "kind": "p",
+    "text": "For a year Robin hides in Sherwood Forest. In that year other men come to him. Some of them shot a deer in winter because they were hungry. Some lost their farms to the King. Some lost everything to a rich lord or a rich man of the church. Soon there are a hundred men in the forest, and they choose Robin as their leader."
+   }
+  ],
+  "words": 876
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/en/en-a1-robin-hood.epub",
+  "bytes": 483123,
+  "sha256": "f7856d2b60944e9b2b41e868ced778ca47bb51dbb8e2b1a80202cd2de9bb3381"
+ },
+ "audio": {
+  "voice": "Alexander",
+  "narration": "AI narration (ElevenLabs)",
+  "duration": 5611.3,
+  "chapters": [
+   {
+    "n": 1,
+    "title": "The King's Deer",
+    "duration": 356.52,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-robin-hood/ch001.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-robin-hood/ch001.json"
+   },
+   {
+    "n": 2,
+    "title": "The Fight on the Bridge",
+    "duration": 358.43,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-robin-hood/ch002.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-robin-hood/ch002.json"
+   },
+   {
+    "n": 3,
+    "title": "A New Name",
+    "duration": 110.08,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-robin-hood/ch003.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-robin-hood/ch003.json"
+   },
+   {
+    "n": 4,
+    "title": "The Golden Arrow",
+    "duration": 463.83,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-robin-hood/ch004.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-robin-hood/ch004.json"
+   },
+   {
+    "n": 5,
+    "title": "A Message for the Sheriff",
+    "duration": 131.94,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-robin-hood/ch005.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-robin-hood/ch005.json"
+   },
+   {
+    "n": 6,
+    "title": "Allan a Dale",
+    "duration": 455.05,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-robin-hood/ch006.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-robin-hood/ch006.json"
+   },
+   {
+    "n": 7,
+    "title": "The Friar of Fountain Dale",
+    "duration": 602.83,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-robin-hood/ch007.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-robin-hood/ch007.json"
+   },
+   {
+    "n": 8,
+    "title": "The Wedding",
+    "duration": 583.11,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-robin-hood/ch008.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-robin-hood/ch008.json"
+   },
+   {
+    "n": 9,
+    "title": "The Sad Knight",
+    "duration": 245.68,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-robin-hood/ch009.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-robin-hood/ch009.json"
+   },
+   {
+    "n": 10,
+    "title": "The Bishop's Box",
+    "duration": 425.72,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-robin-hood/ch010.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-robin-hood/ch010.json"
+   },
+   {
+    "n": 11,
+    "title": "Sir Richard Pays",
+    "duration": 352.57,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-robin-hood/ch011.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-robin-hood/ch011.json"
+   },
+   {
+    "n": 12,
+    "title": "Seven Black Friars",
+    "duration": 351.06,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-robin-hood/ch012.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-robin-hood/ch012.json"
+   },
+   {
+    "n": 13,
+    "title": "The King's Blow",
+    "duration": 493.53,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-robin-hood/ch013.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-robin-hood/ch013.json"
+   },
+   {
+    "n": 14,
+    "title": "Robin's Horn",
+    "duration": 251.98,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-robin-hood/ch014.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-robin-hood/ch014.json"
+   },
+   {
+    "n": 15,
+    "title": "The Last Arrow",
+    "duration": 428.93,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-robin-hood/ch015.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-robin-hood/ch015.json"
+   }
+  ]
+ },
+ "cover": "/assets/library/covers/en-a1-robin-hood.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Title: The Merry Adventures of Robin Hood, Howard Pyle (1883)</p>\n<p>Author: Howard Pyle (died 1911)</p>\n<p>First published: 1883</p>\n<p>Copyright status: Biblyx chose this work with a selection rule: every author and translator of the original text died before 1926, and the work was first published before 1930. On that basis we believe the original text is in the public domain in the United States and in countries where copyright lasts up to 100 years after the author's death. This is our assessment, not a legal guarantee: copyright rules differ between countries and can change, so if you plan to reuse the text, check the rules where you live.</p>\n<h3>This Biblyx edition</h3>\n<p>This book is an adaptation. The easy-language retelling is a new text written by Biblyx for language learners, based on the original work named above. It is not the author's original text and does not reproduce it.</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, namely the easy-language text and the cover design. It does not cover the original work, whose status is described above. Biblyx claims no copyright in the original work.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": false,
+ "description": null,
+ "url": "/library/english/en-a1-robin-hood/"
+}

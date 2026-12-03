@@ -1,0 +1,193 @@
+{
+ "id": "en-c1-frankenstein",
+ "lang": "en",
+ "lang_slug": "english",
+ "level": "C1",
+ "kind": "original",
+ "title": "Frankenstein",
+ "author": "Mary Shelley",
+ "original": null,
+ "creators": [
+  {
+   "role": "author",
+   "name": "Mary Shelley",
+   "died": 1851
+  }
+ ],
+ "first_published": 1818,
+ "words": 77650,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Introduction",
+   "words": 2243
+  },
+  {
+   "n": 2,
+   "title": "Preface",
+   "words": 570
+  },
+  {
+   "n": 3,
+   "title": "Letter I",
+   "words": 1197
+  },
+  {
+   "n": 4,
+   "title": "Letter II",
+   "words": 1310
+  },
+  {
+   "n": 5,
+   "title": "Letter III",
+   "words": 302
+  },
+  {
+   "n": 6,
+   "title": "Letter IV",
+   "words": 2723
+  },
+  {
+   "n": 7,
+   "title": "Chapter I",
+   "words": 1764
+  },
+  {
+   "n": 8,
+   "title": "Chapter II",
+   "words": 2201
+  },
+  {
+   "n": 9,
+   "title": "Chapter III",
+   "words": 2671
+  },
+  {
+   "n": 10,
+   "title": "Chapter IV",
+   "words": 2532
+  },
+  {
+   "n": 11,
+   "title": "Chapter V",
+   "words": 2348
+  },
+  {
+   "n": 12,
+   "title": "Chapter VI",
+   "words": 2711
+  },
+  {
+   "n": 13,
+   "title": "Chapter VII",
+   "words": 3561
+  },
+  {
+   "n": 14,
+   "title": "Chapter VIII",
+   "words": 3082
+  },
+  {
+   "n": 15,
+   "title": "Chapter IX",
+   "words": 2206
+  },
+  {
+   "n": 16,
+   "title": "Chapter X",
+   "words": 2353
+  },
+  {
+   "n": 17,
+   "title": "Chapter XI",
+   "words": 2901
+  },
+  {
+   "n": 18,
+   "title": "Chapter XII",
+   "words": 2068
+  },
+  {
+   "n": 19,
+   "title": "Chapter XIII",
+   "words": 2029
+  },
+  {
+   "n": 20,
+   "title": "Chapter XIV",
+   "words": 1853
+  },
+  {
+   "n": 21,
+   "title": "Chapter XV",
+   "words": 3017
+  },
+  {
+   "n": 22,
+   "title": "Chapter XVI",
+   "words": 3195
+  },
+  {
+   "n": 23,
+   "title": "Chapter XVII",
+   "words": 1913
+  },
+  {
+   "n": 24,
+   "title": "Chapter XVIII",
+   "words": 2835
+  },
+  {
+   "n": 25,
+   "title": "Chapter XIX",
+   "words": 2604
+  },
+  {
+   "n": 26,
+   "title": "Chapter XX",
+   "words": 3513
+  },
+  {
+   "n": 27,
+   "title": "Chapter XXI",
+   "words": 3731
+  },
+  {
+   "n": 28,
+   "title": "Chapter XXII",
+   "words": 3412
+  },
+  {
+   "n": 29,
+   "title": "Chapter XXIII",
+   "words": 2589
+  },
+  {
+   "n": 30,
+   "title": "Chapter XXIV",
+   "words": 8216
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "Introduction",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "The Publishers of the Standard Novels, in selecting Frankenstein for one of their series, expressed a wish that I should furnish them with some account of the origin of the story. I am the more willing to comply, because I shall thus give a general answer to the question, so very frequently asked me—“How I, when a young girl, came to think of, and to dilate upon, so very hideous an idea?” It is true that I am very averse to bringing myself forward in print; but as my account will only appear as an appendage to a former production, and as it will be confined to such topics as have connection with my authorship alone, I can scarcely accuse myself of a personal intrusion."
+   }
+  ],
+  "words": 125
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/en/en-c1-frankenstein.epub",
+  "bytes": 555775,
+  "sha256": "681a904161f230ee7a5efeb1cdc1fa05ab61aee38a5d38cb519e97195fecd379"
+ },
+ "audio": null,
+ "cover": "/assets/library/covers/en-c1-frankenstein.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Author: Mary Shelley (died 1851)</p>\n<p>First published: 1818</p>\n<p>Copyright status: Biblyx chose this work with a selection rule: every author and translator of the original text died before 1926, and the work was first published before 1930. On that basis we believe the original text is in the public domain in the United States and in countries where copyright lasts up to 100 years after the author's death. This is our assessment, not a legal guarantee: copyright rules differ between countries and can change, so if you plan to reuse the text, check the rules where you live.</p>\n<h3>This Biblyx edition</h3>\n<p>Text: based on the Standard Ebooks edition (<a href=\"https://standardebooks.org/ebooks/mary-shelley/frankenstein\">https://standardebooks.org/ebooks/mary-shelley/frankenstein</a>), dedicated to the public domain (CC0).</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, such as the cover design. It does not cover the text of the work, whose status is described above. Biblyx claims no copyright in the public-domain text.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": false,
+ "description": null,
+ "url": "/library/english/en-c1-frankenstein/"
+}

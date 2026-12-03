@@ -1,0 +1,161 @@
+{
+ "id": "ko-a2-n121",
+ "lang": "ko",
+ "lang_slug": "korean",
+ "level": "A2",
+ "kind": "original",
+ "title": "아프리카 이야기 2",
+ "author": "African Storybook",
+ "original": null,
+ "creators": [
+  {
+   "role": "creators",
+   "name": "per story: see stories[].credits",
+   "died": null
+  }
+ ],
+ "first_published": null,
+ "words": 5672,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "염소, 개 그리고 소",
+   "words": 95
+  },
+  {
+   "n": 2,
+   "title": "아난시와 지혜",
+   "words": 173
+  },
+  {
+   "n": 3,
+   "title": "결정",
+   "words": 141
+  },
+  {
+   "n": 4,
+   "title": "심베그위레",
+   "words": 677
+  },
+  {
+   "n": 5,
+   "title": "노자벨레와 세 머리카락",
+   "words": 260
+  },
+  {
+   "n": 6,
+   "title": "꿀잡이새의 복수",
+   "words": 531
+  },
+  {
+   "n": 7,
+   "title": "칼라이는 식물에게 말해요",
+   "words": 124
+  },
+  {
+   "n": 8,
+   "title": "작은 씨앗: 완가리 마타이의 이야기",
+   "words": 294
+  },
+  {
+   "n": 9,
+   "title": "하마는 왜 털이 없을까요?",
+   "words": 165
+  },
+  {
+   "n": 10,
+   "title": "닭과 지네",
+   "words": 210
+  },
+  {
+   "n": 11,
+   "title": "닭과 독수리",
+   "words": 270
+  },
+  {
+   "n": 12,
+   "title": "당나귀 아이",
+   "words": 356
+  },
+  {
+   "n": 13,
+   "title": "할머니와 함께하는 휴가",
+   "words": 429
+  },
+  {
+   "n": 14,
+   "title": "마고즈위",
+   "words": 594
+  },
+  {
+   "n": 15,
+   "title": "부시의 누나가 말한 것",
+   "words": 343
+  },
+  {
+   "n": 16,
+   "title": "할머니의 바나나들",
+   "words": 397
+  },
+  {
+   "n": 17,
+   "title": "사키마의 노래",
+   "words": 330
+  },
+  {
+   "n": 18,
+   "title": "집으로부터 도시로 떠난 날",
+   "words": 283
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "염소, 개 그리고 소",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "염소, 개 그리고 소는 좋은 친구였어요. 어느 날 그들은 택시를 타고 여행을 떠났어요."
+   },
+   {
+    "kind": "p",
+    "text": "그들이 도착했을 때, 운전사가 택시 요금을 내라고 했어요. 소는 그녀의 요금을 냈어요."
+   },
+   {
+    "kind": "p",
+    "text": "개는 조금 더 냈어요, 왜냐하면 정확한 액수가 없었어요."
+   },
+   {
+    "kind": "p",
+    "text": "운전기사가 개에게 거스름 돈을 주려고 할때 염소가 아무것도 내지 않고 도망 쳤어요."
+   },
+   {
+    "kind": "p",
+    "text": "운전기사는 정말 화가 났어요. 그 운전기사는 개한테 거스름돈을 주지 않고 떠났어요."
+   },
+   {
+    "kind": "p",
+    "text": "그래서 아직도 개는 차를보면 거스름돈을 줘야하는 운전기사를 찾으려고 달려가요."
+   },
+   {
+    "kind": "p",
+    "text": "염소는 차 소리가 들리면 도망가요. 그녀는 요금을 내지 않은 죄로 체포가 될까봐무서워해요."
+   },
+   {
+    "kind": "p",
+    "text": "그리고 소는 차가 와도 아무렇지 않아요. 소는 자기가 요금을 다 냈다는 걸 알아서 여유롭게 차 앞에서 길도 건너요."
+   }
+  ],
+  "words": 95
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/ko/ko-a2-n121.epub",
+  "bytes": 445045,
+  "sha256": "e681439d3b440751071ff71793f0b99f83a0e09dee9832c5c99f4324ddb03ced"
+ },
+ "audio": null,
+ "cover": "/assets/library/covers/ko-a2-n121.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Copyright status: not in the public domain. The stories belong to their authors and translators and are used under the Creative Commons licences named for each story below.</p>\n<h3>This Biblyx edition</h3>\n<h3>Stories and credits</h3>\n<p class=\"small\"><b>염소, 개 그리고 소</b>. Author: Fabian Wakholi. Translation: Michelle Kim. Source: <a href=\"https://global-asp.github.io/stories/ko/0004_염소-개-그리고-소.html\">https://global-asp.github.io/stories/ko/0004_염소-개-그리고-소.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/goat-dog-and-cow\">http://africanstorybook.org/stories/goat-dog-and-cow</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>아난시와 지혜</b>. Author: Ghanaian folktale. Translation: Jong Yong Park. Source: <a href=\"https://global-asp.github.io/stories/ko/0006_아난시와-지혜.html\">https://global-asp.github.io/stories/ko/0006_아난시와-지혜.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/anansi-and-wisdom\">http://africanstorybook.org/stories/anansi-and-wisdom</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>결정</b>. Author: Ursula Nafula. Translation: Jong Yong Park. Source: <a href=\"https://global-asp.github.io/stories/ko/0027_결정.html\">https://global-asp.github.io/stories/ko/0027_결정.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/decision\">http://africanstorybook.org/stories/decision</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>심베그위레</b>. Author: Rukia Nantale. Translation: Michelle Kim. Source: <a href=\"https://global-asp.github.io/stories/ko/0052_심베그위레.html\">https://global-asp.github.io/stories/ko/0052_심베그위레.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/simbegwire\">http://africanstorybook.org/stories/simbegwire</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>노자벨레와 세 머리카락</b>. Author: Tessa Welch. Translation: Jong Yong Park. Source: <a href=\"https://global-asp.github.io/stories/ko/0066_노자벨레와-세-머리카락.html\">https://global-asp.github.io/stories/ko/0066_노자벨레와-세-머리카락.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/nozibele-and-three-hairs\">http://africanstorybook.org/stories/nozibele-and-three-hairs</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>꿀잡이새의 복수</b>. Author: Zulu folktale. Translation: Michelle Kim. Source: <a href=\"https://global-asp.github.io/stories/ko/0072_꿀잡이새의-복수.html\">https://global-asp.github.io/stories/ko/0072_꿀잡이새의-복수.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/honeyguide%E2%80%99s-revenge\">http://africanstorybook.org/stories/honeyguide%E2%80%99s-revenge</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>칼라이는 식물에게 말해요</b>. Author: Ursula Nafula. Translation: Jong Yong Park. Source: <a href=\"https://global-asp.github.io/stories/ko/0089_칼라이는-식물에게-말해요.html\">https://global-asp.github.io/stories/ko/0089_칼라이는-식물에게-말해요.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/khalai-talks-plants\">http://africanstorybook.org/stories/khalai-talks-plants</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>작은 씨앗: 완가리 마타이의 이야기</b>. Author: Nicola Rijsdijk. Translation: Michelle Kim. Source: <a href=\"https://global-asp.github.io/stories/ko/0110_작은-씨앗-완가리-마타이의-이야기.html\">https://global-asp.github.io/stories/ko/0110_작은-씨앗-완가리-마타이의-이야기.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/tiny-seed-story-wangari-maathai\">http://africanstorybook.org/stories/tiny-seed-story-wangari-maathai</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>하마는 왜 털이 없을까요?</b>. Author: Basilio Gimo, David Ker. Translation: Michelle Kim. Source: <a href=\"https://global-asp.github.io/stories/ko/0111_하마는-왜-털이-없을까요.html\">https://global-asp.github.io/stories/ko/0111_하마는-왜-털이-없을까요.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/why-hippos-have-no-hair\">http://africanstorybook.org/stories/why-hippos-have-no-hair</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>닭과 지네</b>. Author: Winny Asara. Translation: Michelle Kim. Source: <a href=\"https://global-asp.github.io/stories/ko/0141_닭과-지네.html\">https://global-asp.github.io/stories/ko/0141_닭과-지네.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/chicken-and-millipede\">http://africanstorybook.org/stories/chicken-and-millipede</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>닭과 독수리</b>. Author: Ann Nduku. Translation: Michelle Kim. Source: <a href=\"https://global-asp.github.io/stories/ko/0158_닭과-독수리.html\">https://global-asp.github.io/stories/ko/0158_닭과-독수리.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/hen-and-eagle\">http://africanstorybook.org/stories/hen-and-eagle</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>당나귀 아이</b>. Author: Lindiwe Matshikiza. Translation: Michelle Kim. Source: <a href=\"https://global-asp.github.io/stories/ko/0201_당나귀-아이-.html\">https://global-asp.github.io/stories/ko/0201_당나귀-아이-.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/donkey-child\">http://africanstorybook.org/stories/donkey-child</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>할머니와 함께하는 휴가</b>. Author: Violet Otieno. Translation: Scarlet Kim (김새봄). Source: <a href=\"https://global-asp.github.io/stories/ko/0243_할머니와-함께하는-휴가.html\">https://global-asp.github.io/stories/ko/0243_할머니와-함께하는-휴가.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/holidays-grandmother\">http://africanstorybook.org/stories/holidays-grandmother</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>마고즈위</b>. Author: Lesley Koyi. Translation: Scarlet Kim (김새봄). Source: <a href=\"https://global-asp.github.io/stories/ko/0262_마고즈위.html\">https://global-asp.github.io/stories/ko/0262_마고즈위.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/magozwe-0\">http://africanstorybook.org/stories/magozwe-0</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>부시의 누나가 말한 것</b>. Author: Nina Orange. Translation: Jong Yong Park. Source: <a href=\"https://global-asp.github.io/stories/ko/0291_부시의-누나가-말한-것.html\">https://global-asp.github.io/stories/ko/0291_부시의-누나가-말한-것.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/what-vusis-sister-said\">http://africanstorybook.org/stories/what-vusis-sister-said</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>할머니의 바나나들</b>. Author: Ursula Nafula. Translation: Michelle Kim. Source: <a href=\"https://global-asp.github.io/stories/ko/0294_할머니의-바나나들.html\">https://global-asp.github.io/stories/ko/0294_할머니의-바나나들.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/grandma%E2%80%99s-bananas\">http://africanstorybook.org/stories/grandma%E2%80%99s-bananas</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>사키마의 노래</b>. Author: Ursula Nafula. Translation: Jong Yong Park. Source: <a href=\"https://global-asp.github.io/stories/ko/0315_사키마의-노래.html\">https://global-asp.github.io/stories/ko/0315_사키마의-노래.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/sakima%E2%80%99s-song\">http://africanstorybook.org/stories/sakima%E2%80%99s-song</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>집으로부터 도시로 떠난 날</b>. Author: Lesley Koyi, Ursula Nafula. Translation: Jong Yong Park. Source: <a href=\"https://global-asp.github.io/stories/ko/0324_집으로부터-도시로-떠난-날.html\">https://global-asp.github.io/stories/ko/0324_집으로부터-도시로-떠난-날.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/day-i-left-home-city\">http://africanstorybook.org/stories/day-i-left-home-city</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\">Changes by Biblyx: the stories were collected into one book and converted to EPUB; the pictures, page numbers and credit pages were left out (the credits are on this page). No illustrations from the source are used; the cover is Biblyx's own. The authors, translators and the African Storybook and Global Storybooks projects do not endorse this edition.</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, such as the cover design. It does not cover the stories, which are used under the licences named above. Biblyx claims no copyright in the CC BY stories; their licences apply to them as stated above.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": true,
+ "description": null,
+ "url": "/library/korean/ko-a2-n121/"
+}

@@ -1,0 +1,70 @@
+{
+ "id": "es-b2-tradiciones-peruanas",
+ "lang": "es",
+ "lang_slug": "spanish",
+ "level": "B2",
+ "kind": "original",
+ "title": "Tradiciones peruanas",
+ "author": "Ricardo Palma",
+ "original": null,
+ "creators": [
+  {
+   "role": "author",
+   "name": "Ricardo Palma",
+   "died": 1919
+  }
+ ],
+ "first_published": 1872,
+ "words": 3722,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "La camisa de Margarita",
+   "words": 1125
+  },
+  {
+   "n": 2,
+   "title": "El alacrán de fray Gómez",
+   "words": 1554
+  },
+  {
+   "n": 3,
+   "title": "Los ratones de fray Martín",
+   "words": 1043
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "La camisa de Margarita",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "Probable es que algunos de mis lectores hayan oído decir a las viejas de Lima, cuando quieren ponderar lo subido de precio de un artículo:"
+   },
+   {
+    "kind": "p",
+    "text": "-¡Qué! Si esto es más caro que la camisa de Margarita Pareja."
+   },
+   {
+    "kind": "p",
+    "text": "Habríame quedado con la curiosidad de saber quién fue esa Margarita, cuya camisa anda en lenguas, si en La América, de Madrid, no hubiera tropezado con un artículo firmado por D. Ildefonso Antonio Bermejo (autor de un notable libro sobre el Paraguay) quien, aunque muy a la ligera habla de la niña y de su camisa, me puso en vía de desenredar el ovillo, alcanzando a sacar en limpio la historia que van ustedes a leer."
+   },
+   {
+    "kind": "p",
+    "text": "Margarita Pareja era (por los años de 1765) la hija más mimada de D. Raimundo Pareja, caballero de Santiago y colector general del Callao."
+   }
+  ],
+  "words": 137
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/es/es-b2-tradiciones-peruanas.epub",
+  "bytes": 446653,
+  "sha256": "2d5b42a33240ab8df3f7c7b06b75e0a828018407e2cbb2ceffdf45d8240256c9"
+ },
+ "audio": null,
+ "cover": "/assets/library/covers/es-b2-tradiciones-peruanas.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Author: Ricardo Palma (died 1919)</p>\n<p>First published: 1872</p>\n<p>Copyright status: Biblyx chose this work with a selection rule: every author and translator of the original text died before 1926, and the work was first published before 1930. On that basis we believe the original text is in the public domain in the United States and in countries where copyright lasts up to 100 years after the author's death. This is our assessment, not a legal guarantee: copyright rules differ between countries and can change, so if you plan to reuse the text, check the rules where you live.</p>\n<h3>This Biblyx edition</h3>\n<p>Text: <a href=\"https://es.wikisource.org/wiki/La_camisa_de_Margarita\">https://es.wikisource.org/wiki/La_camisa_de_Margarita</a>; <a href=\"https://es.wikisource.org/wiki/El_alacr%C3%A1n_de_fray_G%C3%B3mez\">https://es.wikisource.org/wiki/El_alacrán_de_fray_Gómez</a>; <a href=\"https://es.wikisource.org/wiki/Los_ratones_de_fray_Mart%C3%ADn\">https://es.wikisource.org/wiki/Los_ratones_de_fray_Martín</a>. Editors' notes, page numbers and headers removed.</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, such as the cover design. It does not cover the text of the work, whose status is described above. Biblyx claims no copyright in the public-domain text.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": false,
+ "description": null,
+ "url": "/library/spanish/es-b2-tradiciones-peruanas/"
+}

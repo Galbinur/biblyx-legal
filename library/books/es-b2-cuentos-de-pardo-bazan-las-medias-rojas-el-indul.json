@@ -1,0 +1,58 @@
+{
+ "id": "es-b2-cuentos-de-pardo-bazan-las-medias-rojas-el-indul",
+ "lang": "es",
+ "lang_slug": "spanish",
+ "level": "B2",
+ "kind": "original",
+ "title": "Cuentos de Pardo Bazán",
+ "author": "Emilia Pardo Bazán",
+ "original": null,
+ "creators": [
+  {
+   "role": "author",
+   "name": "Emilia Pardo Bazán",
+   "died": 1921
+  },
+  {
+   "role": "author",
+   "name": "Emilia Pardo Bazán",
+   "died": 1921
+  }
+ ],
+ "first_published": null,
+ "words": 3908,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Las medias rojas",
+   "words": 861
+  },
+  {
+   "n": 2,
+   "title": "El indulto",
+   "words": 3047
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "Las medias rojas",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "Cuando la rapaza entró, cargada con el haz de leña que acababa de merodear en el monte del señor amo, el tío Clodio no levantó la cabeza, entregado a la ocupación de picar un cigarro, sirviéndose, en vez de navaja, de una uña córnea, color de ámbar oscuro, porque la había tostado el fuego de las apuradas colillas."
+   }
+  ],
+  "words": 58
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/es/es-b2-cuentos-de-pardo-bazan-las-medias-rojas-el-indul.epub",
+  "bytes": 441416,
+  "sha256": "71d9eba293336d1ce7928471e1d93b22d5e21954f579dafbfc08305743cffb4c"
+ },
+ "audio": null,
+ "cover": "/assets/library/covers/es-b2-cuentos-de-pardo-bazan-las-medias-rojas-el-indul.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Author: Emilia Pardo Bazán (died 1921)</p>\n<p>Author: Emilia Pardo Bazán (died 1921)</p>\n<p>Copyright status: Biblyx chose this work with a selection rule: every author and translator of the original text died before 1926, and the work was first published before 1930. On that basis we believe the original text is in the public domain in the United States and in countries where copyright lasts up to 100 years after the author's death. This is our assessment, not a legal guarantee: copyright rules differ between countries and can change, so if you plan to reuse the text, check the rules where you live.</p>\n<h3>This Biblyx edition</h3>\n<p>Text: <a href=\"https://es.wikisource.org/wiki/Las_medias_rojas\">https://es.wikisource.org/wiki/Las_medias_rojas</a>; <a href=\"https://es.wikisource.org/wiki/El_indulto\">https://es.wikisource.org/wiki/El_indulto</a>. Editors' notes, page numbers and headers removed.</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, such as the cover design. It does not cover the text of the work, whose status is described above. Biblyx claims no copyright in the public-domain text.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": false,
+ "description": null,
+ "url": "/library/spanish/es-b2-cuentos-de-pardo-bazan-las-medias-rojas-el-indul/"
+}

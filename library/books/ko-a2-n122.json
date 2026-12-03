@@ -1,0 +1,273 @@
+{
+ "id": "ko-a2-n122",
+ "lang": "ko",
+ "lang_slug": "korean",
+ "level": "A2",
+ "kind": "simplified",
+ "title": "심청전",
+ "author": "한국 고전",
+ "original": "심청전 (작자 미상, 조선 후기)",
+ "creators": [
+  {
+   "role": "author",
+   "name": "anonymous (Joseon-era tale)",
+   "died": null
+  }
+ ],
+ "first_published": null,
+ "words": 6859,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "도화동의 심 봉사",
+   "words": 325
+  },
+  {
+   "n": 2,
+   "title": "어머니의 마지막 말",
+   "words": 444
+  },
+  {
+   "n": 3,
+   "title": "젖을 얻으러 다니는 아버지",
+   "words": 453
+  },
+  {
+   "n": 4,
+   "title": "장 승상 부인",
+   "words": 272
+  },
+  {
+   "n": 5,
+   "title": "공양미 삼백 섬",
+   "words": 737
+  },
+  {
+   "n": 6,
+   "title": "마지막 밤",
+   "words": 596
+  },
+  {
+   "n": 7,
+   "title": "눈물로 쓴 글",
+   "words": 358
+  },
+  {
+   "n": 8,
+   "title": "인당수",
+   "words": 330
+  },
+  {
+   "n": 9,
+   "title": "용궁에서 만난 어머니",
+   "words": 553
+  },
+  {
+   "n": 10,
+   "title": "뺑덕어미",
+   "words": 267
+  },
+  {
+   "n": 11,
+   "title": "연꽃 속의 아가씨",
+   "words": 482
+  },
+  {
+   "n": 12,
+   "title": "기러기에게 쓴 편지",
+   "words": 360
+  },
+  {
+   "n": 13,
+   "title": "황성 가는 길",
+   "words": 724
+  },
+  {
+   "n": 14,
+   "title": "안씨 맹인",
+   "words": 369
+  },
+  {
+   "n": 15,
+   "title": "아버지의 눈",
+   "words": 589
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "도화동의 심 봉사",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "옛날 송나라 때, 황주 도화동에 심학규라는 사람이 살았어요. 심학규의 집안은 원래 이름 있는 양반 집안이었어요. 하지만 집안은 점점 가난해졌고, 심학규는 스무 살이 되기 전에 눈이 멀었어요. 그래서 나라에서 벼슬을 할 수도 없었고, 도와줄 친척도 없었어요."
+   },
+   {
+    "kind": "p",
+    "text": "앞을 못 보는 사람을 맹인이라고 해요. 옛날에는 봉사라고도 불렀어요. 그래서 마을 사람들은 심학규를 심 봉사라고 불렀어요. 심 봉사는 가난했지만 바르고 깨끗하게 살았어요. 사람들은 모두 그를 훌륭한 사람이라고 했어요."
+   },
+   {
+    "kind": "p",
+    "text": "심 봉사의 아내 곽씨 부인은 마음이 착하고 솜씨가 좋은 여자였어요. 집에는 밭도 없고 일을 도와줄 사람도 없었어요. 그래서 곽씨 부인은 일 년 내내 남의 집 바느질과 빨래를 하고, 잔칫집 음식도 만들어 주었어요. 하루도 쉬지 않고 일해서 한 푼 두 푼 돈을 모았어요. 그 돈으로 앞을 못 보는 남편에게 따뜻한 밥을 해 드리고, 철마다 새 옷을 지어 드렸어요."
+   },
+   {
+    "kind": "p",
+    "text": "어느 날 심 봉사가 아내에게 말했어요."
+   },
+   {
+    "kind": "p",
+    "text": "\"여보, 당신은 하루도 쉬지 않고 나를 돌봐 줘요. 나는 편하지만, 당신이 고생하는 것을 생각하면 마음이 아파요. 그런데 우리 나이가 벌써 마흔인데 아직 자식이 하나도 없어요. 우리가 죽으면 누가 조상님께 제사를 지내겠어요? 이름난 산과 절에 가서 정성껏 빌어 봐요.\""
+   },
+   {
+    "kind": "p",
+    "text": "곽씨 부인이 대답했어요."
+   },
+   {
+    "kind": "p",
+    "text": "\"자식이 없는 것은 다 제 잘못이에요. 저도 밤낮으로 자식을 갖고 싶었지만, 집이 가난해서 말을 못 했어요. 당신이 먼저 말해 주니, 정성을 다해서 빌어 볼게요.\""
+   },
+   {
+    "kind": "p",
+    "text": "그날부터 곽씨 부인은 일해서 번 돈으로 이름난 산과 큰 절을 찾아다니며 빌었어요. 집에 있는 날에는 부엌을 지키는 신에게도 정성껏 빌었어요."
+   },
+   {
+    "kind": "p",
+    "text": "그러던 어느 해 사월 초파일 밤, 곽씨 부인은 이상한 꿈을 꾸었어요. 하늘에 밝은 빛이 가득하고 다섯 가지 색의 구름, 오색구름이 피어올랐어요. 그때 선녀 한 사람이 학을 타고 하늘에서 내려왔어요. 선녀는 고운 옷을 입고 머리에 꽃 장식을 하고 있었어요. 손에는 계수나무 꽃 한 가지를 들고 있었어요."
+   },
+   {
+    "kind": "p",
+    "text": "선녀는 곽씨 부인에게 절을 하고 말했어요."
+   },
+   {
+    "kind": "p",
+    "text": "\"저는 하늘나라 서왕모의 딸이에요. 심부름을 가다가 길에서 친구를 만나서 이야기를 했어요. 그래서 늦었어요. 그 일로 하늘의 임금님인 옥황상제께 벌을 받고 사람 세상으로 쫓겨났어요. 어디로 가야 할지 몰랐는데, 부처님과 여러 신들이 이 집을 알려 주셨어요. 저를 예쁘게 봐 주세요.\""
+   },
+   {
+    "kind": "p",
+    "text": "선녀가 품에 안기는 순간, 곽씨 부인은 깜짝 놀라 잠에서 깼어요. 남편을 깨워서 꿈 이야기를 하니, 심 봉사도 똑같은 꿈을 꾸었어요. 그달부터 곽씨 부인은 아기를 가졌어요."
+   }
+  ],
+  "words": 325
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/ko/ko-a2-n122.epub",
+  "bytes": 440797,
+  "sha256": "41a6a2966fe3fe0fdd4115beb7da3fd2ba11710dfd86f3f5dfb2f744a9ef4ab0"
+ },
+ "audio": {
+  "voice": "Elara",
+  "narration": "AI narration (ElevenLabs)",
+  "duration": 3786.0,
+  "chapters": [
+   {
+    "n": 1,
+    "title": "도화동의 심 봉사",
+    "duration": 187.25,
+    "mp3": "https://library.biblyx.com/audio/ko/ko-a2-n122/ch001.mp3",
+    "timing": "https://library.biblyx.com/audio/ko/ko-a2-n122/ch001.json"
+   },
+   {
+    "n": 2,
+    "title": "어머니의 마지막 말",
+    "duration": 240.67,
+    "mp3": "https://library.biblyx.com/audio/ko/ko-a2-n122/ch002.mp3",
+    "timing": "https://library.biblyx.com/audio/ko/ko-a2-n122/ch002.json"
+   },
+   {
+    "n": 3,
+    "title": "젖을 얻으러 다니는 아버지",
+    "duration": 247.07,
+    "mp3": "https://library.biblyx.com/audio/ko/ko-a2-n122/ch003.mp3",
+    "timing": "https://library.biblyx.com/audio/ko/ko-a2-n122/ch003.json"
+   },
+   {
+    "n": 4,
+    "title": "장 승상 부인",
+    "duration": 155.64,
+    "mp3": "https://library.biblyx.com/audio/ko/ko-a2-n122/ch004.mp3",
+    "timing": "https://library.biblyx.com/audio/ko/ko-a2-n122/ch004.json"
+   },
+   {
+    "n": 5,
+    "title": "공양미 삼백 섬",
+    "duration": 395.15,
+    "mp3": "https://library.biblyx.com/audio/ko/ko-a2-n122/ch005.mp3",
+    "timing": "https://library.biblyx.com/audio/ko/ko-a2-n122/ch005.json"
+   },
+   {
+    "n": 6,
+    "title": "마지막 밤",
+    "duration": 316.97,
+    "mp3": "https://library.biblyx.com/audio/ko/ko-a2-n122/ch006.mp3",
+    "timing": "https://library.biblyx.com/audio/ko/ko-a2-n122/ch006.json"
+   },
+   {
+    "n": 7,
+    "title": "눈물로 쓴 글",
+    "duration": 210.6,
+    "mp3": "https://library.biblyx.com/audio/ko/ko-a2-n122/ch007.mp3",
+    "timing": "https://library.biblyx.com/audio/ko/ko-a2-n122/ch007.json"
+   },
+   {
+    "n": 8,
+    "title": "인당수",
+    "duration": 191.32,
+    "mp3": "https://library.biblyx.com/audio/ko/ko-a2-n122/ch008.mp3",
+    "timing": "https://library.biblyx.com/audio/ko/ko-a2-n122/ch008.json"
+   },
+   {
+    "n": 9,
+    "title": "용궁에서 만난 어머니",
+    "duration": 313.68,
+    "mp3": "https://library.biblyx.com/audio/ko/ko-a2-n122/ch009.mp3",
+    "timing": "https://library.biblyx.com/audio/ko/ko-a2-n122/ch009.json"
+   },
+   {
+    "n": 10,
+    "title": "뺑덕어미",
+    "duration": 155.64,
+    "mp3": "https://library.biblyx.com/audio/ko/ko-a2-n122/ch010.mp3",
+    "timing": "https://library.biblyx.com/audio/ko/ko-a2-n122/ch010.json"
+   },
+   {
+    "n": 11,
+    "title": "연꽃 속의 아가씨",
+    "duration": 262.35,
+    "mp3": "https://library.biblyx.com/audio/ko/ko-a2-n122/ch011.mp3",
+    "timing": "https://library.biblyx.com/audio/ko/ko-a2-n122/ch011.json"
+   },
+   {
+    "n": 12,
+    "title": "기러기에게 쓴 편지",
+    "duration": 210.68,
+    "mp3": "https://library.biblyx.com/audio/ko/ko-a2-n122/ch012.mp3",
+    "timing": "https://library.biblyx.com/audio/ko/ko-a2-n122/ch012.json"
+   },
+   {
+    "n": 13,
+    "title": "황성 가는 길",
+    "duration": 378.07,
+    "mp3": "https://library.biblyx.com/audio/ko/ko-a2-n122/ch013.mp3",
+    "timing": "https://library.biblyx.com/audio/ko/ko-a2-n122/ch013.json"
+   },
+   {
+    "n": 14,
+    "title": "안씨 맹인",
+    "duration": 205.01,
+    "mp3": "https://library.biblyx.com/audio/ko/ko-a2-n122/ch014.mp3",
+    "timing": "https://library.biblyx.com/audio/ko/ko-a2-n122/ch014.json"
+   },
+   {
+    "n": 15,
+    "title": "아버지의 눈",
+    "duration": 315.92,
+    "mp3": "https://library.biblyx.com/audio/ko/ko-a2-n122/ch015.mp3",
+    "timing": "https://library.biblyx.com/audio/ko/ko-a2-n122/ch015.json"
+   }
+  ]
+ },
+ "cover": "/assets/library/covers/ko-a2-n122.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Title: 심청전 (작자 미상, 조선 후기)</p>\n<p>Author: anonymous (Joseon-era tale)</p>\n<p>Copyright status: Biblyx chose this work with a selection rule: every author and translator of the original text died before 1926, and the work was first published before 1930. On that basis we believe the original text is in the public domain in the United States and in countries where copyright lasts up to 100 years after the author's death. This is our assessment, not a legal guarantee: copyright rules differ between countries and can change, so if you plan to reuse the text, check the rules where you live.</p>\n<h3>This Biblyx edition</h3>\n<p>This book is an adaptation. The easy-language retelling is a new text written by Biblyx for language learners, based on the original work named above. It is not the author's original text and does not reproduce it.</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, namely the easy-language text and the cover design. It does not cover the original work, whose status is described above. Biblyx claims no copyright in the original work.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": false,
+ "description": null,
+ "url": "/library/korean/ko-a2-n122/"
+}

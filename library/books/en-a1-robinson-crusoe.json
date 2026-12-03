@@ -1,0 +1,297 @@
+{
+ "id": "en-a1-robinson-crusoe",
+ "lang": "en",
+ "lang_slug": "english",
+ "level": "A1",
+ "kind": "simplified",
+ "title": "Robinson Crusoe",
+ "author": "Daniel Defoe",
+ "original": "Robinson Crusoe, Daniel Defoe (1719)",
+ "creators": [
+  {
+   "role": "author",
+   "name": "Daniel Defoe",
+   "died": 1731
+  }
+ ],
+ "first_published": 1719,
+ "words": 6284,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "The Sea Calls Me",
+   "words": 456
+  },
+  {
+   "n": 2,
+   "title": "A Slave in Africa",
+   "words": 446
+  },
+  {
+   "n": 3,
+   "title": "Lions and a Kind Captain",
+   "words": 444
+  },
+  {
+   "n": 4,
+   "title": "Shipwreck",
+   "words": 285
+  },
+  {
+   "n": 5,
+   "title": "Back to the Ship",
+   "words": 327
+  },
+  {
+   "n": 6,
+   "title": "My Castle",
+   "words": 409
+  },
+  {
+   "n": 7,
+   "title": "A Miracle and a Fever",
+   "words": 408
+  },
+  {
+   "n": 8,
+   "title": "The Other Side of the Island",
+   "words": 307
+  },
+  {
+   "n": 9,
+   "title": "Poor Robin Crusoe",
+   "words": 518
+  },
+  {
+   "n": 10,
+   "title": "A Footprint in the Sand",
+   "words": 365
+  },
+  {
+   "n": 11,
+   "title": "Friday",
+   "words": 449
+  },
+  {
+   "n": 12,
+   "title": "Friday Learns",
+   "words": 617
+  },
+  {
+   "n": 13,
+   "title": "The Battle on the Beach",
+   "words": 378
+  },
+  {
+   "n": 14,
+   "title": "The English Ship",
+   "words": 554
+  },
+  {
+   "n": 15,
+   "title": "Home Again",
+   "words": 321
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "The Sea Calls Me",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "My name is Robinson Crusoe. I come from the city of York, in England. My father is an old man with a lot of money."
+   },
+   {
+    "kind": "p",
+    "text": "He comes from Bremen, in Germany, and his family name is Kreutznaer. But English people cannot say it well. They say “Crusoe,” and now we say it too."
+   },
+   {
+    "kind": "p",
+    "text": "I am the third son in my family. My oldest brother was a soldier, and he died in a war. Nobody knows where my second brother is."
+   },
+   {
+    "kind": "p",
+    "text": "I have only one dream. I want to go to sea and see the world."
+   },
+   {
+    "kind": "p",
+    "text": "My father is ill in bed. One morning he calls me to his room."
+   },
+   {
+    "kind": "p",
+    "text": "“Son,” he says, “why do you want to leave home? Here you can have a good, quiet life. You are not rich and not poor. That is the best life in the world.”"
+   },
+   {
+    "kind": "p",
+    "text": "Then he starts to cry. “Your brother went away, and he died. Please stay. If you go, God is not going to help you. And one day you are going to be alone, with nobody to help you.”"
+   },
+   {
+    "kind": "p",
+    "text": "His words make me sad, and for a few days I want to stay. But then my dream comes back."
+   },
+   {
+    "kind": "p",
+    "text": "Almost a year later, I am in the town of Hull, by the sea. A friend is going to sail to London on his father's ship."
+   },
+   {
+    "kind": "p",
+    "text": "“Come with us,” he says. “It costs you nothing.”"
+   },
+   {
+    "kind": "p",
+    "text": "I do not ask my father or my mother. I do not even send them a letter. On the first of September, 1651, I get on the ship."
+   },
+   {
+    "kind": "p",
+    "text": "Soon after we leave, the wind begins to blow. The waves are high, and I am sick and afraid. “Oh God, let me live!” I cry. “Then I am going to go home to my father. I am never going to get on a ship again!”"
+   },
+   {
+    "kind": "p",
+    "text": "But the next day the sea is calm, and the sun is shining. The sailors give me a drink and laugh at me. Soon I forget my promise."
+   },
+   {
+    "kind": "p",
+    "text": "A few days later a much worse storm comes. Now even the old sailors are afraid. Water comes into the ship, and it starts to go down."
+   },
+   {
+    "kind": "p",
+    "text": "A small boat from another ship comes and takes us. From the boat we watch our ship sink into the sea. Then we walk to the town of Yarmouth."
+   },
+   {
+    "kind": "p",
+    "text": "There my friend's father, the captain of the ship, speaks to me. His face is very serious."
+   },
+   {
+    "kind": "p",
+    "text": "“Young man,” he says, “never go to sea again. This storm is a sign for you. The sea is not for you.”"
+   },
+   {
+    "kind": "p",
+    "text": "But I do not go home. I am ashamed. I think, “People are going to laugh at me.” So I go on to London."
+   }
+  ],
+  "words": 456
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/en/en-a1-robinson-crusoe.epub",
+  "bytes": 389500,
+  "sha256": "fcf0470968039b07681e94967d4d420910773ceb01ee9c2bdcad9dd3f51e8cbf"
+ },
+ "audio": {
+  "voice": "Alexander",
+  "narration": "AI narration (ElevenLabs)",
+  "duration": 2246.8,
+  "chapters": [
+   {
+    "n": 1,
+    "title": "The Sea Calls Me",
+    "duration": 159.76,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-robinson-crusoe/ch001.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-robinson-crusoe/ch001.json"
+   },
+   {
+    "n": 2,
+    "title": "A Slave in Africa",
+    "duration": 153.55,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-robinson-crusoe/ch002.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-robinson-crusoe/ch002.json"
+   },
+   {
+    "n": 3,
+    "title": "Lions and a Kind Captain",
+    "duration": 153.73,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-robinson-crusoe/ch003.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-robinson-crusoe/ch003.json"
+   },
+   {
+    "n": 4,
+    "title": "Shipwreck",
+    "duration": 105.9,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-robinson-crusoe/ch004.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-robinson-crusoe/ch004.json"
+   },
+   {
+    "n": 5,
+    "title": "Back to the Ship",
+    "duration": 118.6,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-robinson-crusoe/ch005.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-robinson-crusoe/ch005.json"
+   },
+   {
+    "n": 6,
+    "title": "My Castle",
+    "duration": 143.6,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-robinson-crusoe/ch006.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-robinson-crusoe/ch006.json"
+   },
+   {
+    "n": 7,
+    "title": "A Miracle and a Fever",
+    "duration": 150.88,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-robinson-crusoe/ch007.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-robinson-crusoe/ch007.json"
+   },
+   {
+    "n": 8,
+    "title": "The Other Side of the Island",
+    "duration": 107.68,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-robinson-crusoe/ch008.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-robinson-crusoe/ch008.json"
+   },
+   {
+    "n": 9,
+    "title": "Poor Robin Crusoe",
+    "duration": 182.26,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-robinson-crusoe/ch009.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-robinson-crusoe/ch009.json"
+   },
+   {
+    "n": 10,
+    "title": "A Footprint in the Sand",
+    "duration": 139.15,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-robinson-crusoe/ch010.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-robinson-crusoe/ch010.json"
+   },
+   {
+    "n": 11,
+    "title": "Friday",
+    "duration": 152.92,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-robinson-crusoe/ch011.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-robinson-crusoe/ch011.json"
+   },
+   {
+    "n": 12,
+    "title": "Friday Learns",
+    "duration": 222.93,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-robinson-crusoe/ch012.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-robinson-crusoe/ch012.json"
+   },
+   {
+    "n": 13,
+    "title": "The Battle on the Beach",
+    "duration": 139.76,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-robinson-crusoe/ch013.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-robinson-crusoe/ch013.json"
+   },
+   {
+    "n": 14,
+    "title": "The English Ship",
+    "duration": 196.08,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-robinson-crusoe/ch014.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-robinson-crusoe/ch014.json"
+   },
+   {
+    "n": 15,
+    "title": "Home Again",
+    "duration": 120.03,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-robinson-crusoe/ch015.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-robinson-crusoe/ch015.json"
+   }
+  ]
+ },
+ "cover": "/assets/library/covers/en-a1-robinson-crusoe.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Title: Robinson Crusoe, Daniel Defoe (1719)</p>\n<p>Author: Daniel Defoe (died 1731)</p>\n<p>First published: 1719</p>\n<p>Copyright status: Biblyx chose this work with a selection rule: every author and translator of the original text died before 1926, and the work was first published before 1930. On that basis we believe the original text is in the public domain in the United States and in countries where copyright lasts up to 100 years after the author's death. This is our assessment, not a legal guarantee: copyright rules differ between countries and can change, so if you plan to reuse the text, check the rules where you live.</p>\n<h3>This Biblyx edition</h3>\n<p>This book is an adaptation. The easy-language retelling is a new text written by Biblyx for language learners, based on the original work named above. It is not the author's original text and does not reproduce it.</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, namely the easy-language text and the cover design. It does not cover the original work, whose status is described above. Biblyx claims no copyright in the original work.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": false,
+ "description": null,
+ "url": "/library/english/en-a1-robinson-crusoe/"
+}

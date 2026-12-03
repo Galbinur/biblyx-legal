@@ -1,0 +1,223 @@
+{
+ "id": "en-b1-pollyanna",
+ "lang": "en",
+ "lang_slug": "english",
+ "level": "B1",
+ "kind": "original",
+ "title": "Pollyanna",
+ "author": "Eleanor H. Porter",
+ "original": null,
+ "creators": [
+  {
+   "role": "author",
+   "name": "Eleanor H. Porter",
+   "died": 1920
+  }
+ ],
+ "first_published": 1913,
+ "words": 55352,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "I: Miss Polly",
+   "words": 1365
+  },
+  {
+   "n": 2,
+   "title": "II: Old Tom and Nancy",
+   "words": 926
+  },
+  {
+   "n": 3,
+   "title": "III: The Coming of Pollyanna",
+   "words": 2253
+  },
+  {
+   "n": 4,
+   "title": "IV: The Little Attic Room",
+   "words": 2365
+  },
+  {
+   "n": 5,
+   "title": "V: The Game",
+   "words": 1463
+  },
+  {
+   "n": 6,
+   "title": "VI: A Question of Duty",
+   "words": 2563
+  },
+  {
+   "n": 7,
+   "title": "VII: Pollyanna and Punishments",
+   "words": 1690
+  },
+  {
+   "n": 8,
+   "title": "VIII: Pollyanna Pays a Visit",
+   "words": 2578
+  },
+  {
+   "n": 9,
+   "title": "IX: Which Tells of the Man",
+   "words": 1186
+  },
+  {
+   "n": 10,
+   "title": "X: A Surprise for Mrs. Snow",
+   "words": 2459
+  },
+  {
+   "n": 11,
+   "title": "XI: Introducing Jimmy",
+   "words": 2741
+  },
+  {
+   "n": 12,
+   "title": "XII: Before the Ladies’ Aid",
+   "words": 1117
+  },
+  {
+   "n": 13,
+   "title": "XIII: In Pendleton Woods",
+   "words": 1905
+  },
+  {
+   "n": 14,
+   "title": "XIV: Just a Matter of Jelly",
+   "words": 1520
+  },
+  {
+   "n": 15,
+   "title": "XV: Dr. Chilton",
+   "words": 2678
+  },
+  {
+   "n": 16,
+   "title": "XVI: A Red Rose and a Lace Shawl",
+   "words": 2059
+  },
+  {
+   "n": 17,
+   "title": "XVII: “Just Like a Book”",
+   "words": 1799
+  },
+  {
+   "n": 18,
+   "title": "XVIII: Prisms",
+   "words": 1587
+  },
+  {
+   "n": 19,
+   "title": "XIX: Which Is Somewhat Surprising",
+   "words": 887
+  },
+  {
+   "n": 20,
+   "title": "XX: Which Is More Surprising",
+   "words": 1655
+  },
+  {
+   "n": 21,
+   "title": "XXI: A Question Answered",
+   "words": 1721
+  },
+  {
+   "n": 22,
+   "title": "XXII: Sermons and Woodboxes",
+   "words": 2295
+  },
+  {
+   "n": 23,
+   "title": "XXIII: An Accident",
+   "words": 1561
+  },
+  {
+   "n": 24,
+   "title": "XXIV: John Pendleton",
+   "words": 1867
+  },
+  {
+   "n": 25,
+   "title": "XXV: A Waiting Game",
+   "words": 1627
+  },
+  {
+   "n": 26,
+   "title": "XXVI: A Door Ajar",
+   "words": 913
+  },
+  {
+   "n": 27,
+   "title": "XXVII: Two Visits",
+   "words": 1988
+  },
+  {
+   "n": 28,
+   "title": "XXVIII: The Game and Its Players",
+   "words": 3755
+  },
+  {
+   "n": 29,
+   "title": "XXIX: Through an Open Window",
+   "words": 1336
+  },
+  {
+   "n": 30,
+   "title": "XXX: Jimmy Takes the Helm",
+   "words": 760
+  },
+  {
+   "n": 31,
+   "title": "XXXI: A New Uncle",
+   "words": 453
+  },
+  {
+   "n": 32,
+   "title": "XXXII: Which Is a Letter from Pollyanna",
+   "words": 280
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "I: Miss Polly",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "Miss Polly Harrington entered her kitchen a little hurriedly this June morning. Miss Polly did not usually make hurried movements; she specially prided herself on her repose of manner. But today she was hurrying—actually hurrying."
+   },
+   {
+    "kind": "p",
+    "text": "Nancy, washing dishes at the sink, looked up in surprise. Nancy had been working in Miss Polly’s kitchen only two months, but already she knew that her mistress did not usually hurry."
+   },
+   {
+    "kind": "p",
+    "text": "“Nancy!”"
+   },
+   {
+    "kind": "p",
+    "text": "“Yes, ma’am.” Nancy answered cheerfully, but she still continued wiping the pitcher in her hand."
+   },
+   {
+    "kind": "p",
+    "text": "“Nancy,”—Miss Polly’s voice was very stern now—“when I’m talking to you, I wish you to stop your work and listen to what I have to say.”"
+   },
+   {
+    "kind": "p",
+    "text": "Nancy flushed miserably. She set the pitcher down at once, with the cloth still about it, thereby nearly tipping it over—which did not add to her composure."
+   }
+  ],
+  "words": 136
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/en/en-b1-pollyanna.epub",
+  "bytes": 568918,
+  "sha256": "825fc2ff6c8c3c5b423ca142ece7a0789c1ed0fb34d1c6a7c65cc25634dbaa40"
+ },
+ "audio": null,
+ "cover": "/assets/library/covers/en-b1-pollyanna.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Author: Eleanor H. Porter (died 1920)</p>\n<p>First published: 1913</p>\n<p>Copyright status: Biblyx chose this work with a selection rule: every author and translator of the original text died before 1926, and the work was first published before 1930. On that basis we believe the original text is in the public domain in the United States and in countries where copyright lasts up to 100 years after the author's death. This is our assessment, not a legal guarantee: copyright rules differ between countries and can change, so if you plan to reuse the text, check the rules where you live.</p>\n<h3>This Biblyx edition</h3>\n<p>Text: based on the Standard Ebooks edition (<a href=\"https://standardebooks.org/ebooks/eleanor-h-porter/pollyanna\">https://standardebooks.org/ebooks/eleanor-h-porter/pollyanna</a>), dedicated to the public domain (CC0).</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, such as the cover design. It does not cover the text of the work, whose status is described above. Biblyx claims no copyright in the public-domain text.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": false,
+ "description": null,
+ "url": "/library/english/en-b1-pollyanna/"
+}

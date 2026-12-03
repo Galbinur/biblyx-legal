@@ -1,0 +1,102 @@
+{
+ "id": "pt-a2-contos-de-africa",
+ "lang": "pt",
+ "lang_slug": "portuguese",
+ "level": "A2",
+ "kind": "original",
+ "title": "Contos de África",
+ "author": "African Storybook",
+ "original": null,
+ "creators": [
+  {
+   "role": "creators",
+   "name": "ASP authors; Portuguese: Translators without Borders",
+   "died": null
+  }
+ ],
+ "first_published": null,
+ "words": 6325,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "O Meu Primeiro Dia No Mercado",
+   "words": 668
+  },
+  {
+   "n": 2,
+   "title": "O Menino De Que Ninguém Gostava",
+   "words": 685
+  },
+  {
+   "n": 3,
+   "title": "Leão E Facoquero",
+   "words": 768
+  },
+  {
+   "n": 4,
+   "title": "Os Paus De Fogo Do Leão",
+   "words": 696
+  },
+  {
+   "n": 5,
+   "title": "O Pássaro Pam-Pam",
+   "words": 629
+  },
+  {
+   "n": 6,
+   "title": "Anansi E O Abutre",
+   "words": 514
+  },
+  {
+   "n": 7,
+   "title": "Anansi Preguiçoso",
+   "words": 434
+  },
+  {
+   "n": 8,
+   "title": "Velho Galo",
+   "words": 550
+  },
+  {
+   "n": 9,
+   "title": "Mod, a Sapa",
+   "words": 445
+  },
+  {
+   "n": 10,
+   "title": "Um Ovo Para Conseguir Uma Noiva",
+   "words": 448
+  },
+  {
+   "n": 11,
+   "title": "O Pequeno Palinyang’",
+   "words": 488
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "O Meu Primeiro Dia No Mercado",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "Eu moro em Kakuma, um sítio muito quente e seco, cheio de árvores espinhosas e com muitas mais cabras que pessoas. Até o mercado é um sítio calmo, com apenas umas poucas bancas. A maioria das pessoas usam bicicletas para transportes."
+   },
+   {
+    "kind": "p",
+    "text": "Um dia a minha mãe chamou-me e disse: \"Etabo, hoje fizeste seis anos. Nós temos um presente para ti.\" \"O que é? O que é?\" perguntei eu ansiosamente. \"Nós vamos amanhã com o autocarro até ao mercado em Eldoret\", respondeu ela, \"E vamos levar-te connosco!\" A minha primeira visita à cidade! Eu fiquei tão excitada que quase não consegui dormir nessa noite."
+   }
+  ],
+  "words": 103
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/pt/pt-a2-contos-de-africa.epub",
+  "bytes": 432387,
+  "sha256": "9a405b1f0261b3e4a7519442417062056cb9898460cd49e35683ad386a1811f0"
+ },
+ "audio": null,
+ "cover": "/assets/library/covers/pt-a2-contos-de-africa.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Copyright status: not in the public domain. The stories belong to their authors and translators and are used under the Creative Commons licences named for each story below.</p>\n<h3>This Biblyx edition</h3>\n<h3>Stories and credits</h3>\n<p class=\"small\"><b>O Meu Primeiro Dia No Mercado</b>. Author: Timothy Kabare, Ursula Nafula. Translation: Translators without Borders, Hauke Christian Hartje. © African Storybook Initiative, 2014. Source: <a href=\"https://www.africanstorybook.org/newviewer/index.php?id=18861\">https://www.africanstorybook.org/newviewer/index.php?id=18861</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>.</p>\n<p class=\"small\"><b>O Menino De Que Ninguém Gostava</b>. Author: Phumy Zikode. Translation: Translators without Borders, Nádia Morais. © African Storybook Initiative 2015. Source: <a href=\"https://www.africanstorybook.org/newviewer/index.php?id=15806\">https://www.africanstorybook.org/newviewer/index.php?id=15806</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>.</p>\n<p class=\"small\"><b>Leão E Facoquero</b>. Author: South African Folktale. Translation: Translators without Borders, Isabel Ferreira. © African Storybook Initiative 2014. Source: <a href=\"https://www.africanstorybook.org/newviewer/index.php?id=16659\">https://www.africanstorybook.org/newviewer/index.php?id=16659</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>.</p>\n<p class=\"small\"><b>Os Paus De Fogo Do Leão</b>. Author: Traditional San story. Translation: Translators without Borders, Hauke Hartje. © Manyeka Arts Trust 2014. Source: <a href=\"https://www.africanstorybook.org/newviewer/index.php?id=17092\">https://www.africanstorybook.org/newviewer/index.php?id=17092</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>.</p>\n<p class=\"small\"><b>O Pássaro Pam-Pam</b>. Author: Traditional San story. Translation: Translators without Borders, Nádia Morais. © Manyeka Arts Trust 2014. Source: <a href=\"https://www.africanstorybook.org/newviewer/index.php?id=18846\">https://www.africanstorybook.org/newviewer/index.php?id=18846</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>.</p>\n<p class=\"small\"><b>Anansi E O Abutre</b>. Author: Ghanaian folktale. Translation: Translators without Borders, Nádia Morais. © African Storybook Initiative 2014. Source: <a href=\"https://www.africanstorybook.org/newviewer/index.php?id=15804\">https://www.africanstorybook.org/newviewer/index.php?id=15804</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>.</p>\n<p class=\"small\"><b>Anansi Preguiçoso</b>. Author: Ghanaian folktale. Translation: Translators without Borders, Isabel Ferreira. © African Storybook Initiative 2014. Source: <a href=\"https://www.africanstorybook.org/newviewer/index.php?id=16657\">https://www.africanstorybook.org/newviewer/index.php?id=16657</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>.</p>\n<p class=\"small\"><b>Velho Galo</b>. Author: Cissy Kiwanuka Luyiga. Translation: Translators without Borders, Isabel Coelho. © African Storybook Initiative 2014. Source: <a href=\"https://www.africanstorybook.org/newviewer/index.php?id=18863\">https://www.africanstorybook.org/newviewer/index.php?id=18863</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>.</p>\n<p class=\"small\"><b>Mod, a Sapa</b>. Author: Alice Mulwa. Translation: Translators without Borders, Isabel Ferreira. © African Storybook Initiative 2015. Source: <a href=\"https://www.africanstorybook.org/newviewer/index.php?id=17037\">https://www.africanstorybook.org/newviewer/index.php?id=17037</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>.</p>\n<p class=\"small\"><b>Um Ovo Para Conseguir Uma Noiva</b>. Author: Nambi  Sseppuuya Community Resource Centre. Translation: Translators without Borders, Nádia Morais. © Text: Ugandan Community Libraries Association; Illustration: African Storybook Initiative 2014. Source: <a href=\"https://www.africanstorybook.org/newviewer/index.php?id=15802\">https://www.africanstorybook.org/newviewer/index.php?id=15802</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>.</p>\n<p class=\"small\"><b>O Pequeno Palinyang’</b>. Author: Gaspah Emukuru Juma. Translation: Translators without Borders, Inês Correia. © African Storybook Initiative 2014. Source: <a href=\"https://www.africanstorybook.org/newviewer/index.php?id=19266\">https://www.africanstorybook.org/newviewer/index.php?id=19266</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>.</p>\n<p class=\"small\">Changes by Biblyx: the stories were collected into one book and converted to EPUB; the pictures, page numbers and credit pages were left out (the credits are on this page). No illustrations from the source are used; the cover is Biblyx's own. The authors, translators and the African Storybook and Global Storybooks projects do not endorse this edition.</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, such as the cover design. It does not cover the stories, which are used under the licences named above. Biblyx claims no copyright in the CC BY stories; their licences apply to them as stated above.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": true,
+ "description": null,
+ "url": "/library/portuguese/pt-a2-contos-de-africa/"
+}

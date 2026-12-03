@@ -1,0 +1,330 @@
+{
+ "id": "en-a2-the-book-of-fables-and-folk-stories",
+ "lang": "en",
+ "lang_slug": "english",
+ "level": "A2",
+ "kind": "original",
+ "title": "The Book of Fables and Folk Stories",
+ "author": "Horace E. Scudder",
+ "original": null,
+ "creators": [
+  {
+   "role": "creators",
+   "name": "Horace E. Scudder",
+   "died": null
+  }
+ ],
+ "first_published": 1882,
+ "words": 29104,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "The Goose That Laid Golden Eggs",
+   "words": 76
+  },
+  {
+   "n": 2,
+   "title": "The Dog in the Manger",
+   "words": 27
+  },
+  {
+   "n": 3,
+   "title": "The Fox and the Grapes",
+   "words": 63
+  },
+  {
+   "n": 4,
+   "title": "Little One Eye, Little Two Eyes, and Little Three Eyes",
+   "words": 2228
+  },
+  {
+   "n": 5,
+   "title": "The Wind and the Sun",
+   "words": 125
+  },
+  {
+   "n": 6,
+   "title": "The Crow and the Pitcher",
+   "words": 79
+  },
+  {
+   "n": 7,
+   "title": "The Boys and the Frogs",
+   "words": 55
+  },
+  {
+   "n": 8,
+   "title": "A Country Fellow and the River",
+   "words": 136
+  },
+  {
+   "n": 9,
+   "title": "Puss in Boots",
+   "words": 1455
+  },
+  {
+   "n": 10,
+   "title": "The Farmer’s Sons",
+   "words": 110
+  },
+  {
+   "n": 11,
+   "title": "The Lion and the Bear",
+   "words": 93
+  },
+  {
+   "n": 12,
+   "title": "The Lion and the Mouse",
+   "words": 131
+  },
+  {
+   "n": 13,
+   "title": "The Elves and the Shoemaker",
+   "words": 664
+  },
+  {
+   "n": 14,
+   "title": "The Stag and the Lion",
+   "words": 168
+  },
+  {
+   "n": 15,
+   "title": "The Star-gazer",
+   "words": 91
+  },
+  {
+   "n": 16,
+   "title": "The Fox and the Lion",
+   "words": 87
+  },
+  {
+   "n": 17,
+   "title": "The Farmer and the Stork",
+   "words": 123
+  },
+  {
+   "n": 18,
+   "title": "The Dog and the Wolf",
+   "words": 151
+  },
+  {
+   "n": 19,
+   "title": "The Fox in the Well",
+   "words": 91
+  },
+  {
+   "n": 20,
+   "title": "The Two Packs",
+   "words": 54
+  },
+  {
+   "n": 21,
+   "title": "The Dog and his Image",
+   "words": 80
+  },
+  {
+   "n": 22,
+   "title": "The Fox and the Stork",
+   "words": 89
+  },
+  {
+   "n": 23,
+   "title": "The Spendthrift and the Swallow",
+   "words": 89
+  },
+  {
+   "n": 24,
+   "title": "Jack and the Bean-stalk",
+   "words": 2730
+  },
+  {
+   "n": 25,
+   "title": "The Frog and the Ox",
+   "words": 122
+  },
+  {
+   "n": 26,
+   "title": "The Miller, his Son, and Their Ass",
+   "words": 369
+  },
+  {
+   "n": 27,
+   "title": "Cinderella, or the Glass Slipper",
+   "words": 2104
+  },
+  {
+   "n": 28,
+   "title": "The Wolf in Sheep’s Clothing",
+   "words": 91
+  },
+  {
+   "n": 29,
+   "title": "The Arab and his Camel",
+   "words": 258
+  },
+  {
+   "n": 30,
+   "title": "Tom Thumb",
+   "words": 2155
+  },
+  {
+   "n": 31,
+   "title": "The Tortoise and the Hare",
+   "words": 148
+  },
+  {
+   "n": 32,
+   "title": "The Country Mouse and the Town Mouse",
+   "words": 263
+  },
+  {
+   "n": 33,
+   "title": "The Gnat and the Bull",
+   "words": 58
+  },
+  {
+   "n": 34,
+   "title": "The Sleeping Beauty in the Wood",
+   "words": 1581
+  },
+  {
+   "n": 35,
+   "title": "The Ant and the Grasshopper",
+   "words": 101
+  },
+  {
+   "n": 36,
+   "title": "The Lion and the Fox",
+   "words": 136
+  },
+  {
+   "n": 37,
+   "title": "Dick Whittington and his Cat",
+   "words": 2455
+  },
+  {
+   "n": 38,
+   "title": "The Cat, the Monkey, and the Chestnuts",
+   "words": 146
+  },
+  {
+   "n": 39,
+   "title": "The Lark and her Young Ones",
+   "words": 323
+  },
+  {
+   "n": 40,
+   "title": "The Flies and the Pot of Honey",
+   "words": 71
+  },
+  {
+   "n": 41,
+   "title": "Beauty and the Beast",
+   "words": 3100
+  },
+  {
+   "n": 42,
+   "title": "The Wolf and the Lamb",
+   "words": 142
+  },
+  {
+   "n": 43,
+   "title": "The Travelers and the Bear",
+   "words": 134
+  },
+  {
+   "n": 44,
+   "title": "The Tortoise and the Eagle",
+   "words": 113
+  },
+  {
+   "n": 45,
+   "title": "The White Cat",
+   "words": 3677
+  },
+  {
+   "n": 46,
+   "title": "The Lion, the Ass, and the Fox",
+   "words": 121
+  },
+  {
+   "n": 47,
+   "title": "The Jackdaw and the Doves",
+   "words": 142
+  },
+  {
+   "n": 48,
+   "title": "The Four Bulls and the Lion",
+   "words": 64
+  },
+  {
+   "n": 49,
+   "title": "The Country Maid and her Milk-pail",
+   "words": 152
+  },
+  {
+   "n": 50,
+   "title": "The Cat, the Weasel, and the Young Rabbit",
+   "words": 285
+  },
+  {
+   "n": 51,
+   "title": "The Traveling Musicians",
+   "words": 1319
+  },
+  {
+   "n": 52,
+   "title": "Belling the Cat",
+   "words": 104
+  },
+  {
+   "n": 53,
+   "title": "The Wolf and the Crane",
+   "words": 78
+  },
+  {
+   "n": 54,
+   "title": "The Wolf and the Shepherd",
+   "words": 115
+  },
+  {
+   "n": 55,
+   "title": "The Frogs Ask for a King",
+   "words": 182
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "The Goose That Laid Golden Eggs",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "There was a man who once had a Goose that always laid golden eggs, one every day in the year."
+   },
+   {
+    "kind": "p",
+    "text": "Now, he thought there must be gold inside of her. So he wrung her neck and laid her open."
+   },
+   {
+    "kind": "p",
+    "text": "He found that she was exactly like all other geese. He thought to find riches, and lost the little he had."
+   },
+   {
+    "kind": "p",
+    "text": "This fable teaches that one should be content with what one has, and not be greedy."
+   }
+  ],
+  "words": 76
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/en/en-a2-the-book-of-fables-and-folk-stories.epub",
+  "bytes": 491304,
+  "sha256": "19d26d8b9450cc4966fb0fb0f78308bbcce23a8013cb8fb723f08163d6137b0d"
+ },
+ "audio": null,
+ "cover": "/assets/library/covers/en-a2-the-book-of-fables-and-folk-stories.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>First published: 1882</p>\n<p>Copyright status: Biblyx chose this work with a selection rule: every author and translator of the original text died before 1926, and the work was first published before 1930. On that basis we believe the original text is in the public domain in the United States and in countries where copyright lasts up to 100 years after the author's death. This is our assessment, not a legal guarantee: copyright rules differ between countries and can change, so if you plan to reuse the text, check the rules where you live.</p>\n<h3>This Biblyx edition</h3>\n<p>Text: transcribed from the original printed edition; notes and page numbers removed.</p>\n<p class=\"small\">Little Red Riding Hood, Three Little Pigs, Goldilocks, Rapunzel, Ugly Duckling, Pinocchio and any other app starter story are left out.</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, such as the cover design. It does not cover the text of the work, whose status is described above. Biblyx claims no copyright in the public-domain text.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": false,
+ "description": null,
+ "url": "/library/english/en-a2-the-book-of-fables-and-folk-stories/"
+}

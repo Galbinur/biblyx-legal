@@ -1,0 +1,78 @@
+{
+ "id": "en-c1-edgar-allan-poe-selected-tales",
+ "lang": "en",
+ "lang_slug": "english",
+ "level": "C1",
+ "kind": "original",
+ "title": "Edgar Allan Poe",
+ "author": "Edgar Allan Poe",
+ "original": null,
+ "creators": [
+  {
+   "role": "author",
+   "name": "Edgar Allan Poe",
+   "died": 1849
+  }
+ ],
+ "first_published": 1839,
+ "words": 29898,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "The Fall of the House of Usher",
+   "words": 7048
+  },
+  {
+   "n": 2,
+   "title": "The Oval Portrait",
+   "words": 1281
+  },
+  {
+   "n": 3,
+   "title": "The Masque of the Red Death",
+   "words": 2393
+  },
+  {
+   "n": 4,
+   "title": "The Pit and the Pendulum",
+   "words": 6050
+  },
+  {
+   "n": 5,
+   "title": "The Black Cat",
+   "words": 3846
+  },
+  {
+   "n": 6,
+   "title": "The Purloined Letter",
+   "words": 6975
+  },
+  {
+   "n": 7,
+   "title": "The Cask of Amontillado",
+   "words": 2305
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "The Fall of the House of Usher",
+  "paragraphs": [
+   {
+    "kind": "verse",
+    "text": "Son cœur est un luth suspendu;\nSitôt qu’on le touche il résonne.\nDe Béranger"
+   }
+  ],
+  "words": 14
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/en/en-c1-edgar-allan-poe-selected-tales.epub",
+  "bytes": 503430,
+  "sha256": "3b03488a2b1658ed7ed0a74ca37e41e920e770e436116dc532c002fd42a01d7b"
+ },
+ "audio": null,
+ "cover": "/assets/library/covers/en-c1-edgar-allan-poe-selected-tales.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Author: Edgar Allan Poe (died 1849)</p>\n<p>First published: 1839</p>\n<p>Copyright status: Biblyx chose this work with a selection rule: every author and translator of the original text died before 1926, and the work was first published before 1930. On that basis we believe the original text is in the public domain in the United States and in countries where copyright lasts up to 100 years after the author's death. This is our assessment, not a legal guarantee: copyright rules differ between countries and can change, so if you plan to reuse the text, check the rules where you live.</p>\n<h3>This Biblyx edition</h3>\n<p>Text: based on the Standard Ebooks edition (<a href=\"https://standardebooks.org/ebooks/edgar-allan-poe/short-fiction\">https://standardebooks.org/ebooks/edgar-allan-poe/short-fiction</a>), dedicated to the public domain (CC0).</p>\n<p class=\"small\">The Tell-Tale Heart is left out (app starter story).</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, such as the cover design. It does not cover the text of the work, whose status is described above. Biblyx claims no copyright in the public-domain text.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": false,
+ "description": null,
+ "url": "/library/english/en-c1-edgar-allan-poe-selected-tales/"
+}

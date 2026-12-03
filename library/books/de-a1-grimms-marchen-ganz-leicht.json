@@ -1,0 +1,298 @@
+{
+ "id": "de-a1-grimms-marchen-ganz-leicht",
+ "lang": "de",
+ "lang_slug": "german",
+ "level": "A1",
+ "kind": "simplified",
+ "title": "Grimms Märchen – ganz leicht",
+ "author": "Brüder Grimm",
+ "original": "Kinder- und Hausmärchen, Jacob und Wilhelm Grimm (1812, Ausgabe letzter Hand 1857)",
+ "creators": [
+  {
+   "role": "author",
+   "name": "Jacob Grimm",
+   "died": 1863
+  },
+  {
+   "role": "author",
+   "name": "Wilhelm Grimm",
+   "died": 1859
+  }
+ ],
+ "first_published": 1812,
+ "words": 4085,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Der Froschkönig",
+   "words": 468
+  },
+  {
+   "n": 2,
+   "title": "Plitsch, platsch",
+   "words": 356
+  },
+  {
+   "n": 3,
+   "title": "Der Frosch an der Wand",
+   "words": 201
+  },
+  {
+   "n": 4,
+   "title": "Der eiserne Heinrich",
+   "words": 202
+  },
+  {
+   "n": 5,
+   "title": "Frau Holle",
+   "words": 222
+  },
+  {
+   "n": 6,
+   "title": "Brot und Äpfel",
+   "words": 198
+  },
+  {
+   "n": 7,
+   "title": "Das goldene Tor",
+   "words": 287
+  },
+  {
+   "n": 8,
+   "title": "Die faule Tochter",
+   "words": 355
+  },
+  {
+   "n": 9,
+   "title": "Rumpelstilzchen",
+   "words": 289
+  },
+  {
+   "n": 10,
+   "title": "Die dritte Nacht",
+   "words": 278
+  },
+  {
+   "n": 11,
+   "title": "Drei Tage",
+   "words": 215
+  },
+  {
+   "n": 12,
+   "title": "Das Feuer am Berg",
+   "words": 208
+  },
+  {
+   "n": 13,
+   "title": "Der süße Brei",
+   "words": 250
+  },
+  {
+   "n": 14,
+   "title": "Die Wichtelmänner",
+   "words": 236
+  },
+  {
+   "n": 15,
+   "title": "Kleider für die kleinen Männer",
+   "words": 320
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "Der Froschkönig",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "Das ist eine Geschichte aus alten Zeiten. Damals hat das Wünschen noch geholfen. Da lebt ein König. Er hat schöne Töchter, aber die jüngste Tochter ist die schönste von allen. Sogar die Sonne sieht sie gern an, und die Sonne sieht jeden Tag die ganze Welt."
+   },
+   {
+    "kind": "p",
+    "text": "Nahe beim Schloss liegt ein großer, dunkler Wald. Im Wald steht ein alter Baum, und unter dem Baum ist ein Brunnen. Ein Brunnen ist ein tiefes Loch in der Erde, voll mit Wasser."
+   },
+   {
+    "kind": "p",
+    "text": "An heißen Tagen geht die Königstochter in den Wald. Sie setzt sich an den kühlen Brunnen und spielt mit ihrer goldenen Kugel. Sie wirft die Kugel hoch in die Luft und fängt sie wieder. Das ist ihr liebstes Spiel."
+   },
+   {
+    "kind": "p",
+    "text": "Eines Tages fängt sie die Kugel nicht. Die Kugel fällt auf die Erde und rollt direkt ins Wasser. Die Königstochter sieht ihr nach, aber die Kugel ist weg. Der Brunnen ist sehr tief. Man sieht keinen Boden."
+   },
+   {
+    "kind": "p",
+    "text": "Da fängt sie an zu weinen. Sie weint immer lauter und kann nicht mehr aufhören."
+   },
+   {
+    "kind": "p",
+    "text": "„Was ist los, Königstochter?“, ruft da eine Stimme. „Du weinst so laut, sogar ein Stein möchte mit dir weinen.“"
+   },
+   {
+    "kind": "p",
+    "text": "Sie sieht sich um. Wer spricht da? Es ist ein Frosch. Er steckt seinen dicken, hässlichen Kopf aus dem Wasser."
+   },
+   {
+    "kind": "p",
+    "text": "„Ach, du bist es, alter Frosch“, sagt sie. „Meine goldene Kugel ist in den Brunnen gefallen. Darum weine ich.“"
+   },
+   {
+    "kind": "p",
+    "text": "„Sei still und weine nicht“, antwortet der Frosch. „Ich kann dir helfen. Aber was gibst du mir, wenn ich deine Kugel hole?“"
+   },
+   {
+    "kind": "p",
+    "text": "„Was du willst, lieber Frosch“, sagt sie. „Meine Kleider, meine Perlen und meine Edelsteine. Auch meine goldene Krone.“"
+   },
+   {
+    "kind": "p",
+    "text": "„Deine Kleider, deine Perlen und Edelsteine und deine goldene Krone möchte ich nicht“, sagt der Frosch. „Aber hab mich lieb und lass mich dein Freund sein. Ich möchte an deinem Tisch neben dir sitzen, von deinem goldenen Teller essen und aus deinem Becher trinken. Und ich möchte in deinem Bett schlafen. Wenn du mir das versprichst, hole ich dir die Kugel.“"
+   },
+   {
+    "kind": "p",
+    "text": "„Ach ja“, sagt sie, „ich verspreche dir alles. Bring mir nur meine Kugel wieder!“"
+   },
+   {
+    "kind": "p",
+    "text": "Aber sie denkt: „Was sagt der dumme Frosch da? Er sitzt im Wasser bei den anderen Fröschen und macht quak. Er kann doch nicht der Freund von einem Menschen sein!“"
+   },
+   {
+    "kind": "p",
+    "text": "Der Frosch steckt den Kopf unter Wasser und schwimmt nach unten. Nach einer kleinen Weile kommt er wieder hoch. Er hat die Kugel im Mund und wirft sie ins Gras."
+   },
+   {
+    "kind": "p",
+    "text": "Die Königstochter ist sehr froh. Sie nimmt ihre schöne Kugel und läuft weg."
+   },
+   {
+    "kind": "p",
+    "text": "„Warte, warte!“, ruft der Frosch. „Nimm mich mit! Ich kann nicht so schnell laufen wie du!“"
+   },
+   {
+    "kind": "p",
+    "text": "Quak, quak! Der Frosch ruft, so laut er kann. Aber es hilft nichts, die Königstochter hört ihn nicht. Sie läuft nach Hause, und bald vergisst sie den armen Frosch. Er muss wieder in seinen Brunnen zurück."
+   }
+  ],
+  "words": 468
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/de/de-a1-grimms-marchen-ganz-leicht.epub",
+  "bytes": 422349,
+  "sha256": "46138d796b7b25906a66c7def719aa5a1df5bc8a6ff7c2aef31f16ecccf4f3cc"
+ },
+ "audio": {
+  "voice": "Irene",
+  "narration": "AI narration (ElevenLabs)",
+  "duration": 1590.9,
+  "chapters": [
+   {
+    "n": 1,
+    "title": "Der Froschkönig",
+    "duration": 179.36,
+    "mp3": "https://library.biblyx.com/audio/de/de-a1-grimms-marchen-ganz-leicht/ch001.mp3",
+    "timing": "https://library.biblyx.com/audio/de/de-a1-grimms-marchen-ganz-leicht/ch001.json"
+   },
+   {
+    "n": 2,
+    "title": "Plitsch, platsch",
+    "duration": 144.12,
+    "mp3": "https://library.biblyx.com/audio/de/de-a1-grimms-marchen-ganz-leicht/ch002.mp3",
+    "timing": "https://library.biblyx.com/audio/de/de-a1-grimms-marchen-ganz-leicht/ch002.json"
+   },
+   {
+    "n": 3,
+    "title": "Der Frosch an der Wand",
+    "duration": 78.6,
+    "mp3": "https://library.biblyx.com/audio/de/de-a1-grimms-marchen-ganz-leicht/ch003.mp3",
+    "timing": "https://library.biblyx.com/audio/de/de-a1-grimms-marchen-ganz-leicht/ch003.json"
+   },
+   {
+    "n": 4,
+    "title": "Der eiserne Heinrich",
+    "duration": 80.59,
+    "mp3": "https://library.biblyx.com/audio/de/de-a1-grimms-marchen-ganz-leicht/ch004.mp3",
+    "timing": "https://library.biblyx.com/audio/de/de-a1-grimms-marchen-ganz-leicht/ch004.json"
+   },
+   {
+    "n": 5,
+    "title": "Frau Holle",
+    "duration": 88.61,
+    "mp3": "https://library.biblyx.com/audio/de/de-a1-grimms-marchen-ganz-leicht/ch005.mp3",
+    "timing": "https://library.biblyx.com/audio/de/de-a1-grimms-marchen-ganz-leicht/ch005.json"
+   },
+   {
+    "n": 6,
+    "title": "Brot und Äpfel",
+    "duration": 76.75,
+    "mp3": "https://library.biblyx.com/audio/de/de-a1-grimms-marchen-ganz-leicht/ch006.mp3",
+    "timing": "https://library.biblyx.com/audio/de/de-a1-grimms-marchen-ganz-leicht/ch006.json"
+   },
+   {
+    "n": 7,
+    "title": "Das goldene Tor",
+    "duration": 108.75,
+    "mp3": "https://library.biblyx.com/audio/de/de-a1-grimms-marchen-ganz-leicht/ch007.mp3",
+    "timing": "https://library.biblyx.com/audio/de/de-a1-grimms-marchen-ganz-leicht/ch007.json"
+   },
+   {
+    "n": 8,
+    "title": "Die faule Tochter",
+    "duration": 135.89,
+    "mp3": "https://library.biblyx.com/audio/de/de-a1-grimms-marchen-ganz-leicht/ch008.mp3",
+    "timing": "https://library.biblyx.com/audio/de/de-a1-grimms-marchen-ganz-leicht/ch008.json"
+   },
+   {
+    "n": 9,
+    "title": "Rumpelstilzchen",
+    "duration": 117.55,
+    "mp3": "https://library.biblyx.com/audio/de/de-a1-grimms-marchen-ganz-leicht/ch009.mp3",
+    "timing": "https://library.biblyx.com/audio/de/de-a1-grimms-marchen-ganz-leicht/ch009.json"
+   },
+   {
+    "n": 10,
+    "title": "Die dritte Nacht",
+    "duration": 102.35,
+    "mp3": "https://library.biblyx.com/audio/de/de-a1-grimms-marchen-ganz-leicht/ch010.mp3",
+    "timing": "https://library.biblyx.com/audio/de/de-a1-grimms-marchen-ganz-leicht/ch010.json"
+   },
+   {
+    "n": 11,
+    "title": "Drei Tage",
+    "duration": 83.41,
+    "mp3": "https://library.biblyx.com/audio/de/de-a1-grimms-marchen-ganz-leicht/ch011.mp3",
+    "timing": "https://library.biblyx.com/audio/de/de-a1-grimms-marchen-ganz-leicht/ch011.json"
+   },
+   {
+    "n": 12,
+    "title": "Das Feuer am Berg",
+    "duration": 86.91,
+    "mp3": "https://library.biblyx.com/audio/de/de-a1-grimms-marchen-ganz-leicht/ch012.mp3",
+    "timing": "https://library.biblyx.com/audio/de/de-a1-grimms-marchen-ganz-leicht/ch012.json"
+   },
+   {
+    "n": 13,
+    "title": "Der süße Brei",
+    "duration": 97.49,
+    "mp3": "https://library.biblyx.com/audio/de/de-a1-grimms-marchen-ganz-leicht/ch013.mp3",
+    "timing": "https://library.biblyx.com/audio/de/de-a1-grimms-marchen-ganz-leicht/ch013.json"
+   },
+   {
+    "n": 14,
+    "title": "Die Wichtelmänner",
+    "duration": 86.75,
+    "mp3": "https://library.biblyx.com/audio/de/de-a1-grimms-marchen-ganz-leicht/ch014.mp3",
+    "timing": "https://library.biblyx.com/audio/de/de-a1-grimms-marchen-ganz-leicht/ch014.json"
+   },
+   {
+    "n": 15,
+    "title": "Kleider für die kleinen Männer",
+    "duration": 123.79,
+    "mp3": "https://library.biblyx.com/audio/de/de-a1-grimms-marchen-ganz-leicht/ch015.mp3",
+    "timing": "https://library.biblyx.com/audio/de/de-a1-grimms-marchen-ganz-leicht/ch015.json"
+   }
+  ]
+ },
+ "cover": "/assets/library/covers/de-a1-grimms-marchen-ganz-leicht.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Title: Kinder- und Hausmärchen, Jacob und Wilhelm Grimm (1812, Ausgabe letzter Hand 1857)</p>\n<p>Author: Jacob Grimm (died 1863)</p>\n<p>Author: Wilhelm Grimm (died 1859)</p>\n<p>First published: 1812</p>\n<p>Copyright status: Biblyx chose this work with a selection rule: every author and translator of the original text died before 1926, and the work was first published before 1930. On that basis we believe the original text is in the public domain in the United States and in countries where copyright lasts up to 100 years after the author's death. This is our assessment, not a legal guarantee: copyright rules differ between countries and can change, so if you plan to reuse the text, check the rules where you live.</p>\n<h3>This Biblyx edition</h3>\n<p>This book is an adaptation. The easy-language retelling is a new text written by Biblyx for language learners, based on the original work named above. It is not the author's original text and does not reproduce it.</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, namely the easy-language text and the cover design. It does not cover the original work, whose status is described above. Biblyx claims no copyright in the original work.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": false,
+ "description": null,
+ "url": "/library/german/de-a1-grimms-marchen-ganz-leicht/"
+}

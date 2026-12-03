@@ -1,0 +1,88 @@
+{
+ "id": "ru-b1-n102",
+ "lang": "ru",
+ "lang_slug": "russian",
+ "level": "B1",
+ "kind": "original",
+ "title": "Рассказы Чехова",
+ "author": "Антон Павлович Чехов",
+ "original": null,
+ "creators": [
+  {
+   "role": "author",
+   "name": "Антон Павлович Чехов",
+   "died": 1904
+  },
+  {
+   "role": "author",
+   "name": "Антон Павлович Чехов",
+   "died": 1904
+  },
+  {
+   "role": "author",
+   "name": "Антон Павлович Чехов",
+   "died": 1904
+  }
+ ],
+ "first_published": null,
+ "words": 6729,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Толстый и тонкий",
+   "words": 54
+  },
+  {
+   "n": 2,
+   "title": "Смерть чиновника",
+   "words": 713
+  },
+  {
+   "n": 3,
+   "title": "Каштанка",
+   "words": 5962
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "Толстый и тонкий",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "1883 — Юмористический журнал «Осколки», 1883, № 40, 1 октября (ценз. разр. 30 сентября), стр. 5. Подпись: А. Чехонте."
+   },
+   {
+    "kind": "p",
+    "text": "1886 — Сборник «Пёстрые рассказы», с. 323 (скан в РГБ)"
+   },
+   {
+    "kind": "p",
+    "text": "ПСС, 1903 — Полное собрание сочинений, 1903"
+   },
+   {
+    "kind": "p",
+    "text": "ПСС, 1903, в дореформенной орфографии"
+   },
+   {
+    "kind": "p",
+    "text": "ПСС, 1975 — Полное собрание сочинений и писем, 1975"
+   },
+   {
+    "kind": "p",
+    "text": "ПСС, 1975, с ударениями"
+   }
+  ],
+  "words": 54
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/ru/ru-b1-n102.epub",
+  "bytes": 424777,
+  "sha256": "ac33a5cbe28a6dc21abeba2d27ae294e45e437c20667bdaa428da793abc2a002"
+ },
+ "audio": null,
+ "cover": "/assets/library/covers/ru-b1-n102.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Author: Антон Павлович Чехов (died 1904)</p>\n<p>Author: Антон Павлович Чехов (died 1904)</p>\n<p>Author: Антон Павлович Чехов (died 1904)</p>\n<p>Copyright status: Biblyx chose this work with a selection rule: every author and translator of the original text died before 1926, and the work was first published before 1930. On that basis we believe the original text is in the public domain in the United States and in countries where copyright lasts up to 100 years after the author's death. This is our assessment, not a legal guarantee: copyright rules differ between countries and can change, so if you plan to reuse the text, check the rules where you live.</p>\n<h3>This Biblyx edition</h3>\n<p>Text: <a href=\"https://ru.wikisource.org/wiki/%D0%A2%D0%BE%D0%BB%D1%81%D1%82%D1%8B%D0%B9_%D0%B8_%D1%82%D0%BE%D0%BD%D0%BA%D0%B8%D0%B9_%28%D0%A7%D0%B5%D1%85%D0%BE%D0%B2%29\">https://ru.wikisource.org/wiki/Толстый_и_тонкий_(Чехов)</a>; <a href=\"https://ru.wikisource.org/wiki/%D0%A1%D0%BC%D0%B5%D1%80%D1%82%D1%8C_%D1%87%D0%B8%D0%BD%D0%BE%D0%B2%D0%BD%D0%B8%D0%BA%D0%B0_%28%D0%A7%D0%B5%D1%85%D0%BE%D0%B2%29\">https://ru.wikisource.org/wiki/Смерть_чиновника_(Чехов)</a>; <a href=\"https://ru.wikisource.org/wiki/%D0%9A%D0%B0%D1%88%D1%82%D0%B0%D0%BD%D0%BA%D0%B0_%28%D0%A7%D0%B5%D1%85%D0%BE%D0%B2%29\">https://ru.wikisource.org/wiki/Каштанка_(Чехов)</a>. Editors' notes, page numbers and headers removed.</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, such as the cover design. It does not cover the text of the work, whose status is described above. Biblyx claims no copyright in the public-domain text.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": false,
+ "description": null,
+ "url": "/library/russian/ru-b1-n102/"
+}

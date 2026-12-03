@@ -1,0 +1,298 @@
+{
+ "id": "en-a1-aladdin",
+ "lang": "en",
+ "lang_slug": "english",
+ "level": "A1",
+ "kind": "simplified",
+ "title": "Aladdin and the Wonderful Lamp",
+ "author": "One Thousand and One Nights",
+ "original": "Aladdin, or the Wonderful Lamp, in The Arabian Nights Entertainments, edited by Andrew Lang (1898)",
+ "creators": [
+  {
+   "role": "author",
+   "name": "One Thousand and One Nights (anonymous)",
+   "died": null
+  },
+  {
+   "role": "editor",
+   "name": "Andrew Lang",
+   "died": 1912
+  }
+ ],
+ "first_published": null,
+ "words": 5572,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "The Uncle from Africa",
+   "words": 371
+  },
+  {
+   "n": 2,
+   "title": "The Stone with a Ring",
+   "words": 272
+  },
+  {
+   "n": 3,
+   "title": "The Cave",
+   "words": 337
+  },
+  {
+   "n": 4,
+   "title": "The Servant of the Ring",
+   "words": 202
+  },
+  {
+   "n": 5,
+   "title": "The Servant of the Lamp",
+   "words": 210
+  },
+  {
+   "n": 6,
+   "title": "The Sultan's Daughter",
+   "words": 446
+  },
+  {
+   "n": 7,
+   "title": "Three Months",
+   "words": 157
+  },
+  {
+   "n": 8,
+   "title": "Two Strange Nights",
+   "words": 320
+  },
+  {
+   "n": 9,
+   "title": "Forty Bowls of Gold",
+   "words": 491
+  },
+  {
+   "n": 10,
+   "title": "A Palace in One Night",
+   "words": 289
+  },
+  {
+   "n": 11,
+   "title": "The Last Window",
+   "words": 283
+  },
+  {
+   "n": 12,
+   "title": "New Lamps for Old",
+   "words": 440
+  },
+  {
+   "n": 13,
+   "title": "Forty Days",
+   "words": 427
+  },
+  {
+   "n": 14,
+   "title": "The Wine of Africa",
+   "words": 710
+  },
+  {
+   "n": 15,
+   "title": "The Holy Woman",
+   "words": 617
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "The Uncle from Africa",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "In a great city in China there lives a poor tailor. A tailor is a man who makes clothes. The tailor has a son, and his name is Aladdin."
+   },
+   {
+    "kind": "p",
+    "text": "Aladdin is a lazy boy. He does not want to work, and he does not want to learn. All day long he plays in the streets with other lazy boys. His father is very unhappy about this. He gets ill, and he dies."
+   },
+   {
+    "kind": "p",
+    "text": "Aladdin's mother cries and asks him again and again to change. But Aladdin does not change."
+   },
+   {
+    "kind": "p",
+    "text": "One day Aladdin is playing in the street as usual. A stranger stops and looks at him for a long time."
+   },
+   {
+    "kind": "p",
+    "text": "“How old are you, boy?” he asks. “Are you the son of Mustapha the tailor?”"
+   },
+   {
+    "kind": "p",
+    "text": "“Yes, sir,” says Aladdin. “But my father died a long time ago.”"
+   },
+   {
+    "kind": "p",
+    "text": "The stranger puts his arms around Aladdin's neck and kisses him. “I am your uncle!” he says."
+   },
+   {
+    "kind": "p",
+    "text": "“You look just like my brother,” he goes on. “I know you at once. Go to your mother and tell her I am coming.”"
+   },
+   {
+    "kind": "p",
+    "text": "But this man is not an uncle at all. He is a famous magician from Africa."
+   },
+   {
+    "kind": "p",
+    "text": "Aladdin runs home. “Mother! I have an uncle!”"
+   },
+   {
+    "kind": "p",
+    "text": "“Your father had a brother, it is true,” says his mother. “But I thought he was dead.”"
+   },
+   {
+    "kind": "p",
+    "text": "But she cooks supper and sends Aladdin to bring his uncle. The man comes with wine and fruit. He kneels down and kisses the floor where Mustapha always sat."
+   },
+   {
+    "kind": "p",
+    "text": "“Do not be surprised,” he says to Aladdin's mother. “You don't know me, because I was away from this country for forty years.”"
+   },
+   {
+    "kind": "p",
+    "text": "Then he turns to Aladdin. “And what is your work, my boy?”"
+   },
+   {
+    "kind": "p",
+    "text": "Aladdin looks down at the floor. His mother starts to cry. “He has no work,” she says. “He learns nothing. He only plays in the street.”"
+   },
+   {
+    "kind": "p",
+    "text": "“Then I am going to buy a shop for him,” says the man, “and fill it with good things to sell.”"
+   },
+   {
+    "kind": "p",
+    "text": "The next day he buys Aladdin a beautiful suit of clothes. He takes him all over the city and shows him the city. In the evening he brings him home. Aladdin's mother is so happy to see her son in fine clothes."
+   }
+  ],
+  "words": 371
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/en/en-a1-aladdin.epub",
+  "bytes": 408694,
+  "sha256": "ad8ccf313232705f7641e297652a31be019eb31aa0fa6e099d2958b748f72893"
+ },
+ "audio": {
+  "voice": "Jon",
+  "narration": "AI narration (ElevenLabs)",
+  "duration": 2134.2,
+  "chapters": [
+   {
+    "n": 1,
+    "title": "The Uncle from Africa",
+    "duration": 144.4,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-aladdin/ch001.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-aladdin/ch001.json"
+   },
+   {
+    "n": 2,
+    "title": "The Stone with a Ring",
+    "duration": 105.48,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-aladdin/ch002.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-aladdin/ch002.json"
+   },
+   {
+    "n": 3,
+    "title": "The Cave",
+    "duration": 127.53,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-aladdin/ch003.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-aladdin/ch003.json"
+   },
+   {
+    "n": 4,
+    "title": "The Servant of the Ring",
+    "duration": 80.35,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-aladdin/ch004.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-aladdin/ch004.json"
+   },
+   {
+    "n": 5,
+    "title": "The Servant of the Lamp",
+    "duration": 81.55,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-aladdin/ch005.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-aladdin/ch005.json"
+   },
+   {
+    "n": 6,
+    "title": "The Sultan's Daughter",
+    "duration": 170.29,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-aladdin/ch006.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-aladdin/ch006.json"
+   },
+   {
+    "n": 7,
+    "title": "Three Months",
+    "duration": 60.6,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-aladdin/ch007.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-aladdin/ch007.json"
+   },
+   {
+    "n": 8,
+    "title": "Two Strange Nights",
+    "duration": 124.53,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-aladdin/ch008.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-aladdin/ch008.json"
+   },
+   {
+    "n": 9,
+    "title": "Forty Bowls of Gold",
+    "duration": 188.16,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-aladdin/ch009.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-aladdin/ch009.json"
+   },
+   {
+    "n": 10,
+    "title": "A Palace in One Night",
+    "duration": 112.54,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-aladdin/ch010.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-aladdin/ch010.json"
+   },
+   {
+    "n": 11,
+    "title": "The Last Window",
+    "duration": 109.48,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-aladdin/ch011.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-aladdin/ch011.json"
+   },
+   {
+    "n": 12,
+    "title": "New Lamps for Old",
+    "duration": 168.02,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-aladdin/ch012.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-aladdin/ch012.json"
+   },
+   {
+    "n": 13,
+    "title": "Forty Days",
+    "duration": 163.16,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-aladdin/ch013.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-aladdin/ch013.json"
+   },
+   {
+    "n": 14,
+    "title": "The Wine of Africa",
+    "duration": 269.27,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-aladdin/ch014.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-aladdin/ch014.json"
+   },
+   {
+    "n": 15,
+    "title": "The Holy Woman",
+    "duration": 228.81,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-aladdin/ch015.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-aladdin/ch015.json"
+   }
+  ]
+ },
+ "cover": "/assets/library/covers/en-a1-aladdin.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Title: Aladdin, or the Wonderful Lamp, in The Arabian Nights Entertainments, edited by Andrew Lang (1898)</p>\n<p>Author: One Thousand and One Nights (anonymous)</p>\n<p>Editor: Andrew Lang (died 1912)</p>\n<p>Copyright status: Biblyx chose this work with a selection rule: every author and translator of the original text died before 1926, and the work was first published before 1930. On that basis we believe the original text is in the public domain in the United States and in countries where copyright lasts up to 100 years after the author's death. This is our assessment, not a legal guarantee: copyright rules differ between countries and can change, so if you plan to reuse the text, check the rules where you live.</p>\n<h3>This Biblyx edition</h3>\n<p>This book is an adaptation. The easy-language retelling is a new text written by Biblyx for language learners, based on the original work named above. It is not the author's original text and does not reproduce it.</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, namely the easy-language text and the cover design. It does not cover the original work, whose status is described above. Biblyx claims no copyright in the original work.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": false,
+ "description": null,
+ "url": "/library/english/en-a1-aladdin/"
+}

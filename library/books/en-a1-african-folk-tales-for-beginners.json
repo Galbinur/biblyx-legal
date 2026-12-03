@@ -1,0 +1,301 @@
+{
+ "id": "en-a1-african-folk-tales-for-beginners",
+ "lang": "en",
+ "lang_slug": "english",
+ "level": "A1",
+ "kind": "original",
+ "title": "African Folk Tales for Beginners",
+ "author": "African Storybook",
+ "original": null,
+ "creators": [
+  {
+   "role": "creators",
+   "name": "African Storybook authors (originals in English)",
+   "died": null
+  }
+ ],
+ "first_published": null,
+ "words": 2392,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Tom the banana seller",
+   "words": 140
+  },
+  {
+   "n": 2,
+   "title": "The Boy Who Played",
+   "words": 159
+  },
+  {
+   "n": 3,
+   "title": "Punishment",
+   "words": 128
+  },
+  {
+   "n": 4,
+   "title": "Wind",
+   "words": 128
+  },
+  {
+   "n": 5,
+   "title": "Soccer Game Chiefs and Aces",
+   "words": 171
+  },
+  {
+   "n": 6,
+   "title": "Rain for Nomvula",
+   "words": 191
+  },
+  {
+   "n": 7,
+   "title": "River Temu",
+   "words": 129
+  },
+  {
+   "n": 8,
+   "title": "Children of wax",
+   "words": 136
+  },
+  {
+   "n": 9,
+   "title": "Why Hippos have no hair",
+   "words": 206
+  },
+  {
+   "n": 10,
+   "title": "The Cat and the Rats",
+   "words": 127
+  },
+  {
+   "n": 11,
+   "title": "Clever cat",
+   "words": 112
+  },
+  {
+   "n": 12,
+   "title": "Hen tricks Eagle",
+   "words": 150
+  },
+  {
+   "n": 13,
+   "title": "Man and Lion",
+   "words": 170
+  },
+  {
+   "n": 14,
+   "title": "Rabbit goes to a party",
+   "words": 146
+  },
+  {
+   "n": 15,
+   "title": "Nanu's taxi",
+   "words": 299
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "Tom the banana seller",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "Tom carries a tray of ripe bananas."
+   },
+   {
+    "kind": "p",
+    "text": "Tom goes to the market to sell bananas."
+   },
+   {
+    "kind": "p",
+    "text": "People at the market are buying fruit."
+   },
+   {
+    "kind": "p",
+    "text": "But no one is buying Tom's bananas."
+   },
+   {
+    "kind": "p",
+    "text": "They prefer to buy fruit from women."
+   },
+   {
+    "kind": "p",
+    "text": "\"In our community, only women sell fruit,\" people say."
+   },
+   {
+    "kind": "p",
+    "text": "\"What kind of a man is this?\" people ask."
+   },
+   {
+    "kind": "p",
+    "text": "But Tom does not give up."
+   },
+   {
+    "kind": "p",
+    "text": "He calls, \"Buy my bananas! Buy my sweet ripe bananas!\""
+   },
+   {
+    "kind": "p",
+    "text": "One woman picks up a bunch of bananas from the tray."
+   },
+   {
+    "kind": "p",
+    "text": "She looks at the bananas carefully."
+   },
+   {
+    "kind": "p",
+    "text": "The woman buys the bananas."
+   },
+   {
+    "kind": "p",
+    "text": "More people come to the stall."
+   },
+   {
+    "kind": "p",
+    "text": "They buy Tom's bananas and eat them."
+   },
+   {
+    "kind": "p",
+    "text": "Soon, the tray is empty."
+   },
+   {
+    "kind": "p",
+    "text": "Tom counts the money he earned."
+   },
+   {
+    "kind": "p",
+    "text": "Then Tom buys soap, sugar, and bread."
+   },
+   {
+    "kind": "p",
+    "text": "He puts the things in his tray."
+   },
+   {
+    "kind": "p",
+    "text": "Tom balances the tray on his head and goes home."
+   }
+  ],
+  "words": 140
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/en/en-a1-african-folk-tales-for-beginners.epub",
+  "bytes": 421129,
+  "sha256": "7aa298476ad071f7f3e0ae70eb5e121d1b5314f5a123de9f80be05fba16f56f8"
+ },
+ "audio": {
+  "voice": "Jon",
+  "narration": "AI narration (ElevenLabs)",
+  "duration": 949.6,
+  "chapters": [
+   {
+    "n": 1,
+    "title": "Tom the banana seller",
+    "duration": 58.91,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-african-folk-tales-for-beginners/ch001.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-african-folk-tales-for-beginners/ch001.json"
+   },
+   {
+    "n": 2,
+    "title": "The Boy Who Played",
+    "duration": 61.15,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-african-folk-tales-for-beginners/ch002.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-african-folk-tales-for-beginners/ch002.json"
+   },
+   {
+    "n": 3,
+    "title": "Punishment",
+    "duration": 53.79,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-african-folk-tales-for-beginners/ch003.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-african-folk-tales-for-beginners/ch003.json"
+   },
+   {
+    "n": 4,
+    "title": "Wind",
+    "duration": 47.57,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-african-folk-tales-for-beginners/ch004.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-african-folk-tales-for-beginners/ch004.json"
+   },
+   {
+    "n": 5,
+    "title": "Soccer Game Chiefs and Aces",
+    "duration": 67.4,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-african-folk-tales-for-beginners/ch005.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-african-folk-tales-for-beginners/ch005.json"
+   },
+   {
+    "n": 6,
+    "title": "Rain for Nomvula",
+    "duration": 80.04,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-african-folk-tales-for-beginners/ch006.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-african-folk-tales-for-beginners/ch006.json"
+   },
+   {
+    "n": 7,
+    "title": "River Temu",
+    "duration": 54.13,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-african-folk-tales-for-beginners/ch007.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-african-folk-tales-for-beginners/ch007.json"
+   },
+   {
+    "n": 8,
+    "title": "Children of wax",
+    "duration": 52.17,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-african-folk-tales-for-beginners/ch008.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-african-folk-tales-for-beginners/ch008.json"
+   },
+   {
+    "n": 9,
+    "title": "Why Hippos have no hair",
+    "duration": 83.96,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-african-folk-tales-for-beginners/ch009.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-african-folk-tales-for-beginners/ch009.json"
+   },
+   {
+    "n": 10,
+    "title": "The Cat and the Rats",
+    "duration": 50.29,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-african-folk-tales-for-beginners/ch010.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-african-folk-tales-for-beginners/ch010.json"
+   },
+   {
+    "n": 11,
+    "title": "Clever cat",
+    "duration": 46.45,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-african-folk-tales-for-beginners/ch011.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-african-folk-tales-for-beginners/ch011.json"
+   },
+   {
+    "n": 12,
+    "title": "Hen tricks Eagle",
+    "duration": 56.35,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-african-folk-tales-for-beginners/ch012.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-african-folk-tales-for-beginners/ch012.json"
+   },
+   {
+    "n": 13,
+    "title": "Man and Lion",
+    "duration": 66.69,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-african-folk-tales-for-beginners/ch013.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-african-folk-tales-for-beginners/ch013.json"
+   },
+   {
+    "n": 14,
+    "title": "Rabbit goes to a party",
+    "duration": 55.85,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-african-folk-tales-for-beginners/ch014.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-african-folk-tales-for-beginners/ch014.json"
+   },
+   {
+    "n": 15,
+    "title": "Nanu's taxi",
+    "duration": 114.89,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-african-folk-tales-for-beginners/ch015.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-african-folk-tales-for-beginners/ch015.json"
+   }
+  ]
+ },
+ "cover": "/assets/library/covers/en-a1-african-folk-tales-for-beginners.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Copyright status: not in the public domain. The stories belong to their authors and translators and are used under the Creative Commons licences named for each story below.</p>\n<h3>This Biblyx edition</h3>\n<h3>Stories and credits</h3>\n<p class=\"small\"><b>Tom the banana seller</b>. Author: Humphreys Odunga. © African Storybook Project 2015. Source: <a href=\"https://www.africanstorybook.org/newviewer/index.php?id=13627\">https://www.africanstorybook.org/newviewer/index.php?id=13627</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>.</p>\n<p class=\"small\"><b>The Boy Who Played</b>. Author: Annet Ssebaggala. © Annet Ssebaggala 2014. Source: <a href=\"https://www.africanstorybook.org/newviewer/index.php?id=7339\">https://www.africanstorybook.org/newviewer/index.php?id=7339</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>.</p>\n<p class=\"small\"><b>Punishment</b>. Author: Adelheid Marie Bwire. © African Storybook Initiative and Molteno Institute 2014. Source: <a href=\"https://www.africanstorybook.org/newviewer/index.php?id=11989\">https://www.africanstorybook.org/newviewer/index.php?id=11989</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>.</p>\n<p class=\"small\"><b>Wind</b>. Author: Ursula Nafula. © African Storybook Initiative 2015. Source: <a href=\"https://www.africanstorybook.org/newviewer/index.php?id=15055\">https://www.africanstorybook.org/newviewer/index.php?id=15055</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>.</p>\n<p class=\"small\"><b>Soccer Game Chiefs and Aces</b>. Author: Letta Machoga. Translation: Nolitha Bikitsha, Thandabantu Magengelele. © African Storybook Initiative and Molteno Institute 2014. Source: <a href=\"https://www.africanstorybook.org/newviewer/index.php?id=9827\">https://www.africanstorybook.org/newviewer/index.php?id=9827</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>.</p>\n<p class=\"small\"><b>Rain for Nomvula</b>. Author: Letta Machoga. Translation: Nolitha Bikitsha. © African Storybook Initiative and Molteno Institute 2014. Source: <a href=\"https://www.africanstorybook.org/newviewer/index.php?id=9830\">https://www.africanstorybook.org/newviewer/index.php?id=9830</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>.</p>\n<p class=\"small\"><b>River Temu</b>. Author: Rebecca Njuguna. © African Storybook Initiative 2014. Source: <a href=\"https://www.africanstorybook.org/newviewer/index.php?id=10561\">https://www.africanstorybook.org/newviewer/index.php?id=10561</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>.</p>\n<p class=\"small\"><b>Children of wax</b>. Author: Southern African Folktale. © African Storybook Initiative 2014. Source: <a href=\"https://www.africanstorybook.org/newviewer/index.php?id=2181\">https://www.africanstorybook.org/newviewer/index.php?id=2181</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>.</p>\n<p class=\"small\"><b>Why Hippos have no hair</b>. Author: Basilio Gimo, David Ker. © Little Zebra Books 2014. Source: <a href=\"https://www.africanstorybook.org/newviewer/index.php?id=6160\">https://www.africanstorybook.org/newviewer/index.php?id=6160</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>.</p>\n<p class=\"small\"><b>The Cat and the Rats</b>. Author: Bwambale Peter. © Bwambale Peter 2015. Source: <a href=\"https://www.africanstorybook.org/newviewer/index.php?id=11837\">https://www.africanstorybook.org/newviewer/index.php?id=11837</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>.</p>\n<p class=\"small\"><b>Clever cat</b>. Author: Ursula Nafula. Translation: Ursula Nafula. © African Storybook Initiative 2014. Source: <a href=\"https://www.africanstorybook.org/newviewer/index.php?id=8878\">https://www.africanstorybook.org/newviewer/index.php?id=8878</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>.</p>\n<p class=\"small\"><b>Hen tricks Eagle</b>. Author: Nathan Higenyi. Translation: Nathan Higenyi. © African Storybook Initiative 2015. Source: <a href=\"https://www.africanstorybook.org/newviewer/index.php?id=10544\">https://www.africanstorybook.org/newviewer/index.php?id=10544</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>.</p>\n<p class=\"small\"><b>Man and Lion</b>. Author: Mozambican folktale. © Mozambican Folktale 2014. Source: <a href=\"https://www.africanstorybook.org/newviewer/index.php?id=8205\">https://www.africanstorybook.org/newviewer/index.php?id=8205</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>.</p>\n<p class=\"small\"><b>Rabbit goes to a party</b>. Author: Mozambican folktale. © Mozambican Writers 2014. Source: <a href=\"https://www.africanstorybook.org/newviewer/index.php?id=10110\">https://www.africanstorybook.org/newviewer/index.php?id=10110</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>.</p>\n<p class=\"small\"><b>Nanu&#x27;s taxi</b>. Author: Marion Drew. © Marion Drew 2014. Source: <a href=\"https://www.africanstorybook.org/newviewer/index.php?id=7590\">https://www.africanstorybook.org/newviewer/index.php?id=7590</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>.</p>\n<p class=\"small\">Changes by Biblyx: the stories were collected into one book and converted to EPUB; the pictures, page numbers and credit pages were left out (the credits are on this page). No illustrations from the source are used; the cover is Biblyx's own. The authors, translators and the African Storybook and Global Storybooks projects do not endorse this edition.</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, such as the cover design. It does not cover the stories, which are used under the licences named above. Biblyx claims no copyright in the CC BY stories; their licences apply to them as stated above.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": true,
+ "description": null,
+ "url": "/library/english/en-a1-african-folk-tales-for-beginners/"
+}

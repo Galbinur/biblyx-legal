@@ -1,0 +1,118 @@
+{
+ "id": "en-b1-five-children-and-it",
+ "lang": "en",
+ "lang_slug": "english",
+ "level": "B1",
+ "kind": "original",
+ "title": "Five Children and It",
+ "author": "E. Nesbit",
+ "original": null,
+ "creators": [
+  {
+   "role": "author",
+   "name": "E. Nesbit",
+   "died": 1924
+  }
+ ],
+ "first_published": 1902,
+ "words": 52415,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "I: Beautiful as the Day",
+   "words": 6107
+  },
+  {
+   "n": 2,
+   "title": "II: Golden Guineas",
+   "words": 5780
+  },
+  {
+   "n": 3,
+   "title": "III: Being Wanted",
+   "words": 6560
+  },
+  {
+   "n": 4,
+   "title": "IV: Wings",
+   "words": 5780
+  },
+  {
+   "n": 5,
+   "title": "V: No Wings",
+   "words": 2915
+  },
+  {
+   "n": 6,
+   "title": "VI: A Castle and No Dinner",
+   "words": 4022
+  },
+  {
+   "n": 7,
+   "title": "VII: A Siege and Bed",
+   "words": 3230
+  },
+  {
+   "n": 8,
+   "title": "VIII: Bigger Than the Baker’s Boy",
+   "words": 5683
+  },
+  {
+   "n": 9,
+   "title": "IX: Grown Up",
+   "words": 4046
+  },
+  {
+   "n": 10,
+   "title": "X: Scalps",
+   "words": 4312
+  },
+  {
+   "n": 11,
+   "title": "XI: The Last Wish",
+   "words": 3980
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "I: Beautiful as the Day",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "The house was three miles from the station, but, before the dusty hired fly had rattled along for five minutes the children began to put their heads out of the carriage window and to say, “Aren’t we nearly there?” And every time they passed a house, which was not very often, they all said, “Oh, is this it?” But it never was, till they reached the very top of the hill, just past the chalk-quarry and before you come to the gravel-pit. And then there was a white house with a green garden and an orchard beyond, and mother said, “Here we are!”"
+   },
+   {
+    "kind": "p",
+    "text": "“How white the house is,” said Robert."
+   },
+   {
+    "kind": "p",
+    "text": "“And look at the roses,” said Anthea."
+   },
+   {
+    "kind": "p",
+    "text": "“And the plums,” said Jane."
+   },
+   {
+    "kind": "p",
+    "text": "“It is rather decent,” Cyril admitted."
+   },
+   {
+    "kind": "p",
+    "text": "The Baby said, “Wanty go walky;” and the fly stopped with a last rattle and jolt."
+   }
+  ],
+  "words": 144
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/en/en-b1-five-children-and-it.epub",
+  "bytes": 525623,
+  "sha256": "03ac238ae8b88283a1d610fd7cc1b49ce3e4238d1155d989fbdedcba887b4e2e"
+ },
+ "audio": null,
+ "cover": "/assets/library/covers/en-b1-five-children-and-it.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Author: E. Nesbit (died 1924)</p>\n<p>First published: 1902</p>\n<p>Copyright status: Biblyx chose this work with a selection rule: every author and translator of the original text died before 1926, and the work was first published before 1930. On that basis we believe the original text is in the public domain in the United States and in countries where copyright lasts up to 100 years after the author's death. This is our assessment, not a legal guarantee: copyright rules differ between countries and can change, so if you plan to reuse the text, check the rules where you live.</p>\n<h3>This Biblyx edition</h3>\n<p>Text: based on the Standard Ebooks edition (<a href=\"https://standardebooks.org/ebooks/e-nesbit/five-children-and-it\">https://standardebooks.org/ebooks/e-nesbit/five-children-and-it</a>), dedicated to the public domain (CC0).</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, such as the cover design. It does not cover the text of the work, whose status is described above. Biblyx claims no copyright in the public-domain text.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": false,
+ "description": null,
+ "url": "/library/english/en-b1-five-children-and-it/"
+}

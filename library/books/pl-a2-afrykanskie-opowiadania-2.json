@@ -1,0 +1,106 @@
+{
+ "id": "pl-a2-afrykanskie-opowiadania-2",
+ "lang": "pl",
+ "lang_slug": "polish",
+ "level": "A2",
+ "kind": "original",
+ "title": "Afrykańskie opowiadania 2",
+ "author": "African Storybook",
+ "original": null,
+ "creators": [
+  {
+   "role": "creators",
+   "name": "ASP authors; Polish: Aleksandra Migorska",
+   "died": null
+  }
+ ],
+ "first_published": null,
+ "words": 4974,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Simbegwire",
+   "words": 713
+  },
+  {
+   "n": 2,
+   "title": "Magozwe",
+   "words": 685
+  },
+  {
+   "n": 3,
+   "title": "Zemsta Ptaka Miodowoda",
+   "words": 544
+  },
+  {
+   "n": 4,
+   "title": "Wakacje u babci",
+   "words": 466
+  },
+  {
+   "n": 5,
+   "title": "Słowa siostry Vusi",
+   "words": 405
+  },
+  {
+   "n": 6,
+   "title": "Babcine banany",
+   "words": 399
+  },
+  {
+   "n": 7,
+   "title": "Ośle Dziecko",
+   "words": 372
+  },
+  {
+   "n": 8,
+   "title": "Piosenka Sakimy",
+   "words": 370
+  },
+  {
+   "n": 9,
+   "title": "Ziarenko: Opowieść Wangari Maathai",
+   "words": 366
+  },
+  {
+   "n": 10,
+   "title": "Dzień, w którym opuściłem dom i wyjechałem do miasta",
+   "words": 337
+  },
+  {
+   "n": 11,
+   "title": "Nozibele i jej trzy włosy",
+   "words": 317
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "Simbegwire",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "Simbegwire była bardzo smutna, kiedy zmarła jej matka. Ojciec Simbegwire starał się jak najlepiej zajmować swoją córką. Powoli nauczyli się żyć na nowo sami i byli szczęśliwi. Każdego ranka siadali razem i planowali nowy dzień. Każdego wieczoru, przygotowywali wspólnie obiad i zmywali razem naczynia, a potem ojciec Simbegwire pomagał jej odrabiać lekcje."
+   },
+   {
+    "kind": "p",
+    "text": "Pewnego dnia, ojciec Simbegwire wrócił do domu później niż zwykle. „Gdzie jesteś dziecko?” – zawołał. Simbegwire podbiegła do taty, ale zatrzymała się gdy zobaczyła, że ojciec trzyma za rękę obcą kobietę. „Moje dziecko, chciałbym abyś poznała kogoś wyjątkowego. To jest Anita” – powiedział, uśmiechając się."
+   },
+   {
+    "kind": "p",
+    "text": "„Witaj Simbegwire, Twój tato wiele mi o Tobie opowiadał” – powiedziała Anita. Jednak Anita nie uśmiechnęła się, ani nie podała dziewczynce ręki. Ojciec Simbegwire był bardzo szczęśliwy i podekscytowany. Opowiadał, jak cudownie będzie gdy zamieszkają razem we trójkę. „Moje dziecko, mam nadzieję, że zaakceptujesz Anitę jako swoją matkę” – powiedział."
+   }
+  ],
+  "words": 147
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/pl/pl-a2-afrykanskie-opowiadania-2.epub",
+  "bytes": 440918,
+  "sha256": "d78cc19ada66528a90e750001b9e37ddb6155da671b1ea7ff60e8e1fba0daa8e"
+ },
+ "audio": null,
+ "cover": "/assets/library/covers/pl-a2-afrykanskie-opowiadania-2.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Copyright status: not in the public domain. The stories belong to their authors and translators and are used under the Creative Commons licences named for each story below.</p>\n<h3>This Biblyx edition</h3>\n<h3>Stories and credits</h3>\n<p class=\"small\"><b>Simbegwire</b>. Author: Rukia Nantale. Translation: Aleksandra Migorska. Source: <a href=\"https://global-asp.github.io/stories/pl/0052_simbegwire.html\">https://global-asp.github.io/stories/pl/0052_simbegwire.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/simbegwire\">http://africanstorybook.org/stories/simbegwire</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>Magozwe</b>. Author: Lesley Koyi. Translation: Aleksandra Migorska. Source: <a href=\"https://global-asp.github.io/stories/pl/0262_magozwe.html\">https://global-asp.github.io/stories/pl/0262_magozwe.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/magozwe-0\">http://africanstorybook.org/stories/magozwe-0</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>Zemsta Ptaka Miodowoda</b>. Author: Zulu folktale. Translation: Aleksandra Migorska. Source: <a href=\"https://global-asp.github.io/stories/pl/0072_zemsta-ptaka-miodowoda.html\">https://global-asp.github.io/stories/pl/0072_zemsta-ptaka-miodowoda.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/honeyguide%E2%80%99s-revenge\">http://africanstorybook.org/stories/honeyguide%E2%80%99s-revenge</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>Wakacje u babci</b>. Author: Violet Otieno. Translation: Aleksandra Migorska. Source: <a href=\"https://global-asp.github.io/stories/pl/0243_wakacje-u-babci.html\">https://global-asp.github.io/stories/pl/0243_wakacje-u-babci.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/holidays-grandmother\">http://africanstorybook.org/stories/holidays-grandmother</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>Słowa siostry Vusi</b>. Author: Nina Orange. Translation: Aleksandra Migorska. Source: <a href=\"https://global-asp.github.io/stories/pl/0291_słowa-siostry-vusi.html\">https://global-asp.github.io/stories/pl/0291_słowa-siostry-vusi.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/what-vusis-sister-said\">http://africanstorybook.org/stories/what-vusis-sister-said</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>Babcine banany</b>. Author: Ursula Nafula. Translation: Aleksandra Migorska. Source: <a href=\"https://global-asp.github.io/stories/pl/0294_babcine-banany.html\">https://global-asp.github.io/stories/pl/0294_babcine-banany.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/grandma%E2%80%99s-bananas\">http://africanstorybook.org/stories/grandma%E2%80%99s-bananas</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>Ośle Dziecko</b>. Author: Lindiwe Matshikiza. Translation: Aleksandra Migorska. Source: <a href=\"https://global-asp.github.io/stories/pl/0201_ośle-dziecko.html\">https://global-asp.github.io/stories/pl/0201_ośle-dziecko.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/donkey-child\">http://africanstorybook.org/stories/donkey-child</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>Piosenka Sakimy</b>. Author: Ursula Nafula. Translation: Aleksandra Migorska. Source: <a href=\"https://global-asp.github.io/stories/pl/0315_piosenka-sakimy.html\">https://global-asp.github.io/stories/pl/0315_piosenka-sakimy.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/sakima%E2%80%99s-song\">http://africanstorybook.org/stories/sakima%E2%80%99s-song</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>Ziarenko: Opowieść Wangari Maathai</b>. Author: Nicola Rijsdijk. Translation: Aleksandra Migorska. Source: <a href=\"https://global-asp.github.io/stories/pl/0110_ziarenko-opowieść-wangari-maathai.html\">https://global-asp.github.io/stories/pl/0110_ziarenko-opowieść-wangari-maathai.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/tiny-seed-story-wangari-maathai\">http://africanstorybook.org/stories/tiny-seed-story-wangari-maathai</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>Dzień, w którym opuściłem dom i wyjechałem do miasta</b>. Author: Lesley Koyi, Ursula Nafula. Translation: Aleksandra Migorska. Source: <a href=\"https://global-asp.github.io/stories/pl/0324_dzień-w-którym-opuściłem-dom-i-wyjechałem-do-miasta.html\">https://global-asp.github.io/stories/pl/0324_dzień-w-którym-opuściłem-dom-i-wyjechałem-do-miasta.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/day-i-left-home-city\">http://africanstorybook.org/stories/day-i-left-home-city</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>Nozibele i jej trzy włosy</b>. Author: Tessa Welch. Translation: Aleksandra Migorska. Source: <a href=\"https://global-asp.github.io/stories/pl/0066_nozibele-i-jej-trzy-włosy.html\">https://global-asp.github.io/stories/pl/0066_nozibele-i-jej-trzy-włosy.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/nozibele-and-three-hairs\">http://africanstorybook.org/stories/nozibele-and-three-hairs</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\">Changes by Biblyx: the stories were collected into one book and converted to EPUB; the pictures, page numbers and credit pages were left out (the credits are on this page). No illustrations from the source are used; the cover is Biblyx's own. The authors, translators and the African Storybook and Global Storybooks projects do not endorse this edition.</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, such as the cover design. It does not cover the stories, which are used under the licences named above. Biblyx claims no copyright in the CC BY stories; their licences apply to them as stated above.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": true,
+ "description": null,
+ "url": "/library/polish/pl-a2-afrykanskie-opowiadania-2/"
+}

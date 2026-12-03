@@ -1,0 +1,60 @@
+{
+ "id": "fr-b2-crainquebille",
+ "lang": "fr",
+ "lang_slug": "french",
+ "level": "B2",
+ "kind": "original",
+ "title": "Crainquebille",
+ "author": "Anatole France",
+ "original": null,
+ "creators": [
+  {
+   "role": "author",
+   "name": "Anatole France",
+   "died": 1924
+  }
+ ],
+ "first_published": null,
+ "words": 7934,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Crainquebille",
+   "words": 7934
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "Crainquebille",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "À Alexandre Steinlen"
+   },
+   {
+    "kind": "p",
+    "text": "et à Lucien Guitry,"
+   },
+   {
+    "kind": "p",
+    "text": "qui ont su donner, l’un en une suite d’admirables dessins, l’autre par une belle création de son génie dramatique, un caractère de grandeur tragique à l’humble figure de mon pauvre marchand des quatre-saisons."
+   },
+   {
+    "kind": "p",
+    "text": "A. F."
+   }
+  ],
+  "words": 42
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/fr/fr-b2-crainquebille.epub",
+  "bytes": 436533,
+  "sha256": "de22a2f01298e19c6731cba8266512020488b931c155b955e8f44ce185c008b5"
+ },
+ "audio": null,
+ "cover": "/assets/library/covers/fr-b2-crainquebille.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Author: Anatole France (died 1924)</p>\n<p>Copyright status: Biblyx chose this work with a selection rule: every author and translator of the original text died before 1926, and the work was first published before 1930. On that basis we believe the original text is in the public domain in the United States and in countries where copyright lasts up to 100 years after the author's death. This is our assessment, not a legal guarantee: copyright rules differ between countries and can change, so if you plan to reuse the text, check the rules where you live.</p>\n<h3>This Biblyx edition</h3>\n<p>Text: <a href=\"https://fr.wikisource.org/wiki/Crainquebille%2C_Putois%2C_Riquet_et_plusieurs_autres_r%C3%A9cits_profitables/Crainquebille\">https://fr.wikisource.org/wiki/Crainquebille,_Putois,_Riquet_et_plusieurs_autres_récits_profitables/Crainquebille</a>. Editors' notes, page numbers and headers removed.</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, such as the cover design. It does not cover the text of the work, whose status is described above. Biblyx claims no copyright in the public-domain text.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": false,
+ "description": null,
+ "url": "/library/french/fr-b2-crainquebille/"
+}

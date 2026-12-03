@@ -1,0 +1,245 @@
+{
+ "id": "es-a1-don-quijote-muy-facil",
+ "lang": "es",
+ "lang_slug": "spanish",
+ "level": "A1",
+ "kind": "simplified",
+ "title": "Don Quijote de la Mancha",
+ "author": "Miguel de Cervantes",
+ "original": "El ingenioso hidalgo don Quijote de la Mancha, Miguel de Cervantes (1605, 1615)",
+ "creators": [
+  {
+   "role": "author",
+   "name": "Miguel de Cervantes",
+   "died": 1616
+  }
+ ],
+ "first_published": 1605,
+ "words": 5654,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Un hidalgo y sus libros",
+   "words": 348
+  },
+  {
+   "n": 2,
+   "title": "Una armadura, un caballo y una dama",
+   "words": 330
+  },
+  {
+   "n": 3,
+   "title": "El castillo",
+   "words": 634
+  },
+  {
+   "n": 4,
+   "title": "El mago y el escudero",
+   "words": 448
+  },
+  {
+   "n": 5,
+   "title": "Los gigantes del campo",
+   "words": 416
+  },
+  {
+   "n": 6,
+   "title": "Dos grandes ejércitos",
+   "words": 415
+  },
+  {
+   "n": 7,
+   "title": "El yelmo de Mambrino",
+   "words": 399
+  },
+  {
+   "n": 8,
+   "title": "A casa en una jaula",
+   "words": 281
+  },
+  {
+   "n": 9,
+   "title": "Dulcinea y los magos",
+   "words": 535
+  },
+  {
+   "n": 10,
+   "title": "El Caballero de los Espejos",
+   "words": 464
+  },
+  {
+   "n": 11,
+   "title": "Sancho, gobernador",
+   "words": 600
+  },
+  {
+   "n": 12,
+   "title": "El Caballero de la Blanca Luna",
+   "words": 318
+  },
+  {
+   "n": 13,
+   "title": "Alonso Quijano el Bueno",
+   "words": 466
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "Un hidalgo y sus libros",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "En un pueblo de la Mancha, en el centro de España, vive un hidalgo. ¿El nombre del pueblo? No quiero recordarlo. Un hidalgo es un señor, pero un señor sin mucho dinero. Este hidalgo se llama Alonso Quijano. Tiene casi cincuenta años. Es alto y muy delgado, y tiene la cara muy delgada."
+   },
+   {
+    "kind": "p",
+    "text": "En su casa viven también dos mujeres. Una es el ama, la mujer que cuida la casa. Tiene más de cuarenta años. La otra es su sobrina, una chica de menos de veinte años. En la cuadra hay un caballo viejo y flaco. En el patio duerme un perro de caza."
+   },
+   {
+    "kind": "p",
+    "text": "La vida de Alonso es tranquila. Come poco y siempre lo mismo. Los viernes, lentejas. Los sábados, huevos con un poco de carne. Se levanta temprano y a veces sale a cazar."
+   },
+   {
+    "kind": "p",
+    "text": "Pero Alonso tiene una pasión. Lee libros de caballerías. Son libros viejos con historias de caballeros. En ellos hay gigantes, princesas, castillos y magos malos. Los caballeros luchan, ganan batallas y salvan a las damas."
+   },
+   {
+    "kind": "p",
+    "text": "Alonso lee de día y lee de noche. Ya no sale a cazar. Ya no cuida su casa. Vende muchos de sus campos para comprar más libros. Su habitación está llena de ellos."
+   },
+   {
+    "kind": "p",
+    "text": "—Señor, es muy tarde —dice el ama una noche—. ¿No va usted a dormir?"
+   },
+   {
+    "kind": "p",
+    "text": "—Un momento más —responde Alonso—. Este caballero está en un gran peligro."
+   },
+   {
+    "kind": "p",
+    "text": "Así pasan los meses. Alonso duerme poco y lee mucho. Poco a poco, su cabeza cambia. Para él, todo en los libros es verdad. Los gigantes existen. Los magos existen. Las batallas existen."
+   },
+   {
+    "kind": "p",
+    "text": "Un día tiene una idea muy rara."
+   },
+   {
+    "kind": "p",
+    "text": "—Voy a ser caballero andante —dice en voz alta, solo en su habitación—. Voy a salir por los caminos con mi caballo y mis armas. Voy a ayudar a los débiles y a luchar contra los malos. Y todo el mundo va a hablar de mí."
+   },
+   {
+    "kind": "p",
+    "text": "Un caballero andante es un caballero que viaja por el mundo y busca aventuras. En España, en esta época, ya no hay caballeros andantes. Pero eso a Alonso no le importa nada."
+   }
+  ],
+  "words": 348
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/es/es-a1-don-quijote-muy-facil.epub",
+  "bytes": 392933,
+  "sha256": "b416ed602864fea0407e0fdee649978d9e63871cbd4fb33703b91a83a37ebc60"
+ },
+ "audio": {
+  "voice": "Arconte",
+  "narration": "AI narration (ElevenLabs)",
+  "duration": 2550.1,
+  "chapters": [
+   {
+    "n": 1,
+    "title": "Un hidalgo y sus libros",
+    "duration": 159.71,
+    "mp3": "https://library.biblyx.com/audio/es/es-a1-don-quijote-muy-facil/ch001.mp3",
+    "timing": "https://library.biblyx.com/audio/es/es-a1-don-quijote-muy-facil/ch001.json"
+   },
+   {
+    "n": 2,
+    "title": "Una armadura, un caballo y una dama",
+    "duration": 164.52,
+    "mp3": "https://library.biblyx.com/audio/es/es-a1-don-quijote-muy-facil/ch002.mp3",
+    "timing": "https://library.biblyx.com/audio/es/es-a1-don-quijote-muy-facil/ch002.json"
+   },
+   {
+    "n": 3,
+    "title": "El castillo",
+    "duration": 285.13,
+    "mp3": "https://library.biblyx.com/audio/es/es-a1-don-quijote-muy-facil/ch003.mp3",
+    "timing": "https://library.biblyx.com/audio/es/es-a1-don-quijote-muy-facil/ch003.json"
+   },
+   {
+    "n": 4,
+    "title": "El mago y el escudero",
+    "duration": 194.77,
+    "mp3": "https://library.biblyx.com/audio/es/es-a1-don-quijote-muy-facil/ch004.mp3",
+    "timing": "https://library.biblyx.com/audio/es/es-a1-don-quijote-muy-facil/ch004.json"
+   },
+   {
+    "n": 5,
+    "title": "Los gigantes del campo",
+    "duration": 182.13,
+    "mp3": "https://library.biblyx.com/audio/es/es-a1-don-quijote-muy-facil/ch005.mp3",
+    "timing": "https://library.biblyx.com/audio/es/es-a1-don-quijote-muy-facil/ch005.json"
+   },
+   {
+    "n": 6,
+    "title": "Dos grandes ejércitos",
+    "duration": 185.47,
+    "mp3": "https://library.biblyx.com/audio/es/es-a1-don-quijote-muy-facil/ch006.mp3",
+    "timing": "https://library.biblyx.com/audio/es/es-a1-don-quijote-muy-facil/ch006.json"
+   },
+   {
+    "n": 7,
+    "title": "El yelmo de Mambrino",
+    "duration": 168.44,
+    "mp3": "https://library.biblyx.com/audio/es/es-a1-don-quijote-muy-facil/ch007.mp3",
+    "timing": "https://library.biblyx.com/audio/es/es-a1-don-quijote-muy-facil/ch007.json"
+   },
+   {
+    "n": 8,
+    "title": "A casa en una jaula",
+    "duration": 123.64,
+    "mp3": "https://library.biblyx.com/audio/es/es-a1-don-quijote-muy-facil/ch008.mp3",
+    "timing": "https://library.biblyx.com/audio/es/es-a1-don-quijote-muy-facil/ch008.json"
+   },
+   {
+    "n": 9,
+    "title": "Dulcinea y los magos",
+    "duration": 250.8,
+    "mp3": "https://library.biblyx.com/audio/es/es-a1-don-quijote-muy-facil/ch009.mp3",
+    "timing": "https://library.biblyx.com/audio/es/es-a1-don-quijote-muy-facil/ch009.json"
+   },
+   {
+    "n": 10,
+    "title": "El Caballero de los Espejos",
+    "duration": 206.97,
+    "mp3": "https://library.biblyx.com/audio/es/es-a1-don-quijote-muy-facil/ch010.mp3",
+    "timing": "https://library.biblyx.com/audio/es/es-a1-don-quijote-muy-facil/ch010.json"
+   },
+   {
+    "n": 11,
+    "title": "Sancho, gobernador",
+    "duration": 283.85,
+    "mp3": "https://library.biblyx.com/audio/es/es-a1-don-quijote-muy-facil/ch011.mp3",
+    "timing": "https://library.biblyx.com/audio/es/es-a1-don-quijote-muy-facil/ch011.json"
+   },
+   {
+    "n": 12,
+    "title": "El Caballero de la Blanca Luna",
+    "duration": 137.56,
+    "mp3": "https://library.biblyx.com/audio/es/es-a1-don-quijote-muy-facil/ch012.mp3",
+    "timing": "https://library.biblyx.com/audio/es/es-a1-don-quijote-muy-facil/ch012.json"
+   },
+   {
+    "n": 13,
+    "title": "Alonso Quijano el Bueno",
+    "duration": 207.12,
+    "mp3": "https://library.biblyx.com/audio/es/es-a1-don-quijote-muy-facil/ch013.mp3",
+    "timing": "https://library.biblyx.com/audio/es/es-a1-don-quijote-muy-facil/ch013.json"
+   }
+  ]
+ },
+ "cover": "/assets/library/covers/es-a1-don-quijote-muy-facil.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Title: El ingenioso hidalgo don Quijote de la Mancha, Miguel de Cervantes (1605, 1615)</p>\n<p>Author: Miguel de Cervantes (died 1616)</p>\n<p>First published: 1605 (part II 1615)</p>\n<p>Copyright status: Biblyx chose this work with a selection rule: every author and translator of the original text died before 1926, and the work was first published before 1930. On that basis we believe the original text is in the public domain in the United States and in countries where copyright lasts up to 100 years after the author's death. This is our assessment, not a legal guarantee: copyright rules differ between countries and can change, so if you plan to reuse the text, check the rules where you live.</p>\n<h3>This Biblyx edition</h3>\n<p>This book is an adaptation. The easy-language retelling is a new text written by Biblyx for language learners, based on the original work named above. It is not the author's original text and does not reproduce it.</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, namely the easy-language text and the cover design. It does not cover the original work, whose status is described above. Biblyx claims no copyright in the original work.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": false,
+ "description": null,
+ "url": "/library/spanish/es-a1-don-quijote-muy-facil/"
+}

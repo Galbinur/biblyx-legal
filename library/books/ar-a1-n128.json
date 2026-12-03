@@ -1,0 +1,233 @@
+{
+ "id": "ar-a1-n128",
+ "lang": "ar",
+ "lang_slug": "arabic",
+ "level": "A1",
+ "kind": "original",
+ "title": "قصص أفريقية سهلة 1",
+ "author": "African Storybook",
+ "original": null,
+ "creators": [
+  {
+   "role": "creators",
+   "name": "per story: see stories[].credits",
+   "died": null
+  }
+ ],
+ "first_published": null,
+ "words": 695,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "الرجل ذو القامة الطويلة",
+   "words": 64
+  },
+  {
+   "n": 2,
+   "title": "ماذا تفعل؟",
+   "words": 17
+  },
+  {
+   "n": 3,
+   "title": "!أحب أن أقرأ",
+   "words": 21
+  },
+  {
+   "n": 4,
+   "title": "!زاما المميز",
+   "words": 104
+  },
+  {
+   "n": 5,
+   "title": "التمساح الجائع",
+   "words": 32
+  },
+  {
+   "n": 6,
+   "title": "تينغي و البقر",
+   "words": 59
+  },
+  {
+   "n": 7,
+   "title": "قصتي المصورة",
+   "words": 4
+  },
+  {
+   "n": 8,
+   "title": "توم، بائع الموز",
+   "words": 103
+  },
+  {
+   "n": 9,
+   "title": "النار",
+   "words": 23
+  },
+  {
+   "n": 10,
+   "title": "لنعد الحيوانات",
+   "words": 58
+  },
+  {
+   "n": 11,
+   "title": "أطفال الشمع",
+   "words": 112
+  },
+  {
+   "n": 12,
+   "title": "العقاب",
+   "words": 98
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "الرجل ذو القامة الطويلة",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "كان معوله قصيرا جدا"
+   },
+   {
+    "kind": "p",
+    "text": "ومدخل منزله منخفض جدا"
+   },
+   {
+    "kind": "p",
+    "text": "كان فراشه قصيرا جدا"
+   },
+   {
+    "kind": "p",
+    "text": "وكذلك دراجته الهوائية"
+   },
+   {
+    "kind": "p",
+    "text": "إنه لرجل طويل جدا"
+   },
+   {
+    "kind": "p",
+    "text": "ولذلك فقد قام بصناعة مسكة طويلة لمجرفته"
+   },
+   {
+    "kind": "p",
+    "text": "ووسّع باب منزله"
+   },
+   {
+    "kind": "p",
+    "text": "كما قام بصناعة فراش طويل جدا"
+   },
+   {
+    "kind": "p",
+    "text": "واشترى دراجة هوائية عالية"
+   },
+   {
+    "kind": "p",
+    "text": "لقد جلس على كرسي مرتفع وتناول طعامه بشوكة طويلة"
+   },
+   {
+    "kind": "p",
+    "text": "الرجل الطويل ترك منزله وذهب للعيش في غابة كبيرة حيث أمضى سنينا عديدة من عمره هناك"
+   }
+  ],
+  "words": 64
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/ar/ar-a1-n128.epub",
+  "bytes": 386693,
+  "sha256": "189e8a3e06a5bc0e3840223e3ad395398596dfe42d3e67aad781600ab444bee8"
+ },
+ "audio": {
+  "voice": "Sara",
+  "narration": "AI narration (ElevenLabs)",
+  "duration": 469.2,
+  "chapters": [
+   {
+    "n": 1,
+    "title": "الرجل ذو القامة الطويلة",
+    "duration": 54.13,
+    "mp3": "https://library.biblyx.com/audio/ar/ar-a1-n128/ch001.mp3",
+    "timing": "https://library.biblyx.com/audio/ar/ar-a1-n128/ch001.json"
+   },
+   {
+    "n": 2,
+    "title": "ماذا تفعل؟",
+    "duration": 13.09,
+    "mp3": "https://library.biblyx.com/audio/ar/ar-a1-n128/ch002.mp3",
+    "timing": "https://library.biblyx.com/audio/ar/ar-a1-n128/ch002.json"
+   },
+   {
+    "n": 3,
+    "title": "!أحب أن أقرأ",
+    "duration": 16.2,
+    "mp3": "https://library.biblyx.com/audio/ar/ar-a1-n128/ch003.mp3",
+    "timing": "https://library.biblyx.com/audio/ar/ar-a1-n128/ch003.json"
+   },
+   {
+    "n": 4,
+    "title": "!زاما المميز",
+    "duration": 63.71,
+    "mp3": "https://library.biblyx.com/audio/ar/ar-a1-n128/ch004.mp3",
+    "timing": "https://library.biblyx.com/audio/ar/ar-a1-n128/ch004.json"
+   },
+   {
+    "n": 5,
+    "title": "التمساح الجائع",
+    "duration": 21.63,
+    "mp3": "https://library.biblyx.com/audio/ar/ar-a1-n128/ch005.mp3",
+    "timing": "https://library.biblyx.com/audio/ar/ar-a1-n128/ch005.json"
+   },
+   {
+    "n": 6,
+    "title": "تينغي و البقر",
+    "duration": 38.69,
+    "mp3": "https://library.biblyx.com/audio/ar/ar-a1-n128/ch006.mp3",
+    "timing": "https://library.biblyx.com/audio/ar/ar-a1-n128/ch006.json"
+   },
+   {
+    "n": 7,
+    "title": "قصتي المصورة",
+    "duration": 4.99,
+    "mp3": "https://library.biblyx.com/audio/ar/ar-a1-n128/ch007.mp3",
+    "timing": "https://library.biblyx.com/audio/ar/ar-a1-n128/ch007.json"
+   },
+   {
+    "n": 8,
+    "title": "توم، بائع الموز",
+    "duration": 65.49,
+    "mp3": "https://library.biblyx.com/audio/ar/ar-a1-n128/ch008.mp3",
+    "timing": "https://library.biblyx.com/audio/ar/ar-a1-n128/ch008.json"
+   },
+   {
+    "n": 9,
+    "title": "النار",
+    "duration": 17.48,
+    "mp3": "https://library.biblyx.com/audio/ar/ar-a1-n128/ch009.mp3",
+    "timing": "https://library.biblyx.com/audio/ar/ar-a1-n128/ch009.json"
+   },
+   {
+    "n": 10,
+    "title": "لنعد الحيوانات",
+    "duration": 40.83,
+    "mp3": "https://library.biblyx.com/audio/ar/ar-a1-n128/ch010.mp3",
+    "timing": "https://library.biblyx.com/audio/ar/ar-a1-n128/ch010.json"
+   },
+   {
+    "n": 11,
+    "title": "أطفال الشمع",
+    "duration": 69.33,
+    "mp3": "https://library.biblyx.com/audio/ar/ar-a1-n128/ch011.mp3",
+    "timing": "https://library.biblyx.com/audio/ar/ar-a1-n128/ch011.json"
+   },
+   {
+    "n": 12,
+    "title": "العقاب",
+    "duration": 63.63,
+    "mp3": "https://library.biblyx.com/audio/ar/ar-a1-n128/ch012.mp3",
+    "timing": "https://library.biblyx.com/audio/ar/ar-a1-n128/ch012.json"
+   }
+  ]
+ },
+ "cover": "/assets/library/covers/ar-a1-n128.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Copyright status: not in the public domain. The stories belong to their authors and translators and are used under the Creative Commons licences named for each story below.</p>\n<h3>This Biblyx edition</h3>\n<h3>Stories and credits</h3>\n<p class=\"small\"><b>الرجل ذو القامة الطويلة</b>. Author: Cornelius Gulere. Translation: Hanadi Traifeh. Source: <a href=\"https://global-asp.github.io/stories/ar/0001_الرجل-ذو-القامة-الطويلة.html\">https://global-asp.github.io/stories/ar/0001_الرجل-ذو-القامة-الطويلة.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/very-tall-man\">http://africanstorybook.org/stories/very-tall-man</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>ماذا تفعل؟</b>. Author: Nina Orange. Translation: Heba Tesheh. Source: <a href=\"https://global-asp.github.io/stories/ar/0008_ماذا-تفعل؟.html\">https://global-asp.github.io/stories/ar/0008_ماذا-تفعل؟.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/what-are-you-doing\">http://africanstorybook.org/stories/what-are-you-doing</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>!أحب أن أقرأ</b>. Author: Letta Machoga. Translation: Hanadi Traifeh. Source: <a href=\"https://global-asp.github.io/stories/ar/0087_-أحب-أن-أقرأ.html\">https://global-asp.github.io/stories/ar/0087_-أحب-أن-أقرأ.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/i-read\">http://africanstorybook.org/stories/i-read</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>!زاما المميز</b>. Author: Michael Oguttu. Translation: Heba Tesheh. Source: <a href=\"https://global-asp.github.io/stories/ar/0095_زاما-المميز.html\">https://global-asp.github.io/stories/ar/0095_زاما-المميز.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/zama-great\">http://africanstorybook.org/stories/zama-great</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>التمساح الجائع</b>. Author: Christian G. Translation: Hanadi Traifeh. Source: <a href=\"https://global-asp.github.io/stories/ar/0156_التمساح-الجائع.html\">https://global-asp.github.io/stories/ar/0156_التمساح-الجائع.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/hungry-crocodile\">http://africanstorybook.org/stories/hungry-crocodile</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>تينغي و البقر</b>. Author: Ingrid Schechter. Translation: Heba Tesheh. Source: <a href=\"https://global-asp.github.io/stories/ar/0210_تينغي-و-البقر.html\">https://global-asp.github.io/stories/ar/0210_تينغي-و-البقر.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/tingi-and-cows\">http://africanstorybook.org/stories/tingi-and-cows</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>قصتي المصورة</b>. Author: Oku Modesto. Translation: Hanadi Traifeh. Source: <a href=\"https://global-asp.github.io/stories/ar/0253_قصتي-المصورة.html\">https://global-asp.github.io/stories/ar/0253_قصتي-المصورة.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/my-picture-book-0\">http://africanstorybook.org/stories/my-picture-book-0</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>توم، بائع الموز</b>. Author: Humphreys Odunga. Translation: Maaouia Haj Mabrouk. Source: <a href=\"https://global-asp.github.io/stories/ar/0296_توم،-بائع-الموز.html\">https://global-asp.github.io/stories/ar/0296_توم،-بائع-الموز.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/tom-banana-seller\">http://africanstorybook.org/stories/tom-banana-seller</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>النار</b>. Author: Deborah Namugosa, Beatrice Nabune, Alison Tukei, Rose Sabano. Translation: Hanadi Traifeh. Source: <a href=\"https://global-asp.github.io/stories/ar/0302_النار.html\">https://global-asp.github.io/stories/ar/0302_النار.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/fire\">http://africanstorybook.org/stories/fire</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>لنعد الحيوانات</b>. Author: Zanele Buthelezi, Thembani Dladla, Clare Verbeek. Translation: Maaouia Haj Mabrouk. Source: <a href=\"https://global-asp.github.io/stories/ar/0327_لنعد-الحيوانات.html\">https://global-asp.github.io/stories/ar/0327_لنعد-الحيوانات.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/counting-animals\">http://africanstorybook.org/stories/counting-animals</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>أطفال الشمع</b>. Author: Southern African Folktale. Translation: Abrar Wafa. Source: <a href=\"https://global-asp.github.io/stories/ar/0337_أطفال-الشمع.html\">https://global-asp.github.io/stories/ar/0337_أطفال-الشمع.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/children-wax\">http://africanstorybook.org/stories/children-wax</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>العقاب</b>. Author: Adelheid Marie Bwire. Translation: Heba Tesheh. Source: <a href=\"https://global-asp.github.io/stories/ar/0342_العقاب.html\">https://global-asp.github.io/stories/ar/0342_العقاب.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/punishment\">http://africanstorybook.org/stories/punishment</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\">Changes by Biblyx: the stories were collected into one book and converted to EPUB; the pictures, page numbers and credit pages were left out (the credits are on this page). No illustrations from the source are used; the cover is Biblyx's own. The authors, translators and the African Storybook and Global Storybooks projects do not endorse this edition.</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, such as the cover design. It does not cover the stories, which are used under the licences named above. Biblyx claims no copyright in the CC BY stories; their licences apply to them as stated above.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": true,
+ "description": null,
+ "url": "/library/arabic/ar-a1-n128/"
+}

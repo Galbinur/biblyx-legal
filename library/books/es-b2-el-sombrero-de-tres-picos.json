@@ -1,0 +1,232 @@
+{
+ "id": "es-b2-el-sombrero-de-tres-picos",
+ "lang": "es",
+ "lang_slug": "spanish",
+ "level": "B2",
+ "kind": "original",
+ "title": "El sombrero de tres picos",
+ "author": "Pedro Antonio de Alarcón",
+ "original": null,
+ "creators": [
+  {
+   "role": "author",
+   "name": "Pedro Antonio de Alarcón",
+   "died": 1891
+  }
+ ],
+ "first_published": null,
+ "words": 25446,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Prefacio",
+   "words": 1448
+  },
+  {
+   "n": 2,
+   "title": "De cuándo sucedió la cosa",
+   "words": 545
+  },
+  {
+   "n": 3,
+   "title": "De cómo vivia entonces la gente",
+   "words": 312
+  },
+  {
+   "n": 4,
+   "title": "Do ut des",
+   "words": 611
+  },
+  {
+   "n": 5,
+   "title": "Capítulo IV: Una mujer vista por fuera",
+   "words": 891
+  },
+  {
+   "n": 6,
+   "title": "Capítulo V: Un hombre visto por fuera y por dentro",
+   "words": 415
+  },
+  {
+   "n": 7,
+   "title": "Capítulo VI: Habilidades de los dos cónyuges",
+   "words": 556
+  },
+  {
+   "n": 8,
+   "title": "Capítulo VII: El fondo de la felicidad",
+   "words": 329
+  },
+  {
+   "n": 9,
+   "title": "Capítulo VIII: El hombre del sombrero de tres picos",
+   "words": 868
+  },
+  {
+   "n": 10,
+   "title": "Capítulo IX: ¡Arre, burra!",
+   "words": 316
+  },
+  {
+   "n": 11,
+   "title": "Capítulo X: Desde la parra",
+   "words": 771
+  },
+  {
+   "n": 12,
+   "title": "Capítulo XI: El bombardeo de Pamplona",
+   "words": 1558
+  },
+  {
+   "n": 13,
+   "title": "Capítulo XII: Diezmos y primicias",
+   "words": 868
+  },
+  {
+   "n": 14,
+   "title": "Capítulo XIII: Le dijo el grajo al cuervo",
+   "words": 633
+  },
+  {
+   "n": 15,
+   "title": "Capítulo XIV: Los consejos de Garduña",
+   "words": 1206
+  },
+  {
+   "n": 16,
+   "title": "Capítulo XV: Despedida en prosa",
+   "words": 579
+  },
+  {
+   "n": 17,
+   "title": "Capítulo XVI: Un ave de mal agüero",
+   "words": 316
+  },
+  {
+   "n": 18,
+   "title": "Capítulo XVII: Un alcalde de monterilla",
+   "words": 624
+  },
+  {
+   "n": 19,
+   "title": "Capítulo XVIII: Donde se verá que el tío Lucas tenía el sueño muy ligero",
+   "words": 164
+  },
+  {
+   "n": 20,
+   "title": "Capítulo XIX: Voces clamantes in deserto",
+   "words": 545
+  },
+  {
+   "n": 21,
+   "title": "Capítulo XX: La duda y la realidad",
+   "words": 1706
+  },
+  {
+   "n": 22,
+   "title": "Capítulo XXI: ¡En guardia, caballero!",
+   "words": 1366
+  },
+  {
+   "n": 23,
+   "title": "Capítulo XXII: Garduña se multiplica",
+   "words": 622
+  },
+  {
+   "n": 24,
+   "title": "Capítulo XXIII: Otra vez el desierto y las consabidas voces",
+   "words": 188
+  },
+  {
+   "n": 25,
+   "title": "Capítulo XXIV: Un Rey de entonces",
+   "words": 730
+  },
+  {
+   "n": 26,
+   "title": "Capítulo XXV: La estrella de Garduña",
+   "words": 432
+  },
+  {
+   "n": 27,
+   "title": "Capítulo XXVI: Reacción",
+   "words": 170
+  },
+  {
+   "n": 28,
+   "title": "Capítulo XXVII: ¡Favor al Rey!",
+   "words": 628
+  },
+  {
+   "n": 29,
+   "title": "Capítulo XXVIII: ¡Ave María Purísima! ¡Las doce y media y sereno!",
+   "words": 531
+  },
+  {
+   "n": 30,
+   "title": "Capítulo XXIX: Post nubila... Diana",
+   "words": 182
+  },
+  {
+   "n": 31,
+   "title": "Capítulo XXX: Una señora de clase",
+   "words": 332
+  },
+  {
+   "n": 32,
+   "title": "Capítulo XXXI: La pena del talión",
+   "words": 1332
+  },
+  {
+   "n": 33,
+   "title": "Capítulo XXXII: La fe mueve las montañas",
+   "words": 551
+  },
+  {
+   "n": 34,
+   "title": "Capítulo XXXIII: Pues ¿y tú?",
+   "words": 958
+  },
+  {
+   "n": 35,
+   "title": "Capítulo XXXIV: También la Corregidora es guapa",
+   "words": 852
+  },
+  {
+   "n": 36,
+   "title": "Capítulo XXXV: Decreto imperial",
+   "words": 567
+  },
+  {
+   "n": 37,
+   "title": "Capítulo XXXVI: Conclusión, moraleja y epílogo",
+   "words": 744
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "Prefacio",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "i: i"
+   },
+   {
+    "kind": "p",
+    "text": "Pocos españoles, áun contando á los ménos sabidos y leidos, desconocerán la historieta vulgar que sirve de fundamento á la presente obrilla."
+   }
+  ],
+  "words": 24
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/es/es-b2-el-sombrero-de-tres-picos.epub",
+  "bytes": 509907,
+  "sha256": "dd6ce315f3e5e64a70556146b152ebd660f520374ee9b8f98a6976817dcac25c"
+ },
+ "audio": null,
+ "cover": "/assets/library/covers/es-b2-el-sombrero-de-tres-picos.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Author: Pedro Antonio de Alarcón (died 1891)</p>\n<p>Copyright status: Biblyx chose this work with a selection rule: every author and translator of the original text died before 1926, and the work was first published before 1930. On that basis we believe the original text is in the public domain in the United States and in countries where copyright lasts up to 100 years after the author's death. This is our assessment, not a legal guarantee: copyright rules differ between countries and can change, so if you plan to reuse the text, check the rules where you live.</p>\n<h3>This Biblyx edition</h3>\n<p>Text: <a href=\"https://es.wikisource.org/wiki/El_sombrero_de_tres_picos_%281874%29\">https://es.wikisource.org/wiki/El_sombrero_de_tres_picos_(1874)</a>; <a href=\"https://es.wikisource.org/wiki/El_sombrero_de_tres_picos_%281874%29/Prefacio\">https://es.wikisource.org/wiki/El_sombrero_de_tres_picos_(1874)/Prefacio</a>; <a href=\"https://es.wikisource.org/wiki/El_sombrero_de_tres_picos_%281874%29/Cap%C3%ADtulo_I\">https://es.wikisource.org/wiki/El_sombrero_de_tres_picos_(1874)/Capítulo_I</a>; <a href=\"https://es.wikisource.org/wiki/El_sombrero_de_tres_picos_%281874%29/Cap%C3%ADtulo_II\">https://es.wikisource.org/wiki/El_sombrero_de_tres_picos_(1874)/Capítulo_II</a>; <a href=\"https://es.wikisource.org/wiki/El_sombrero_de_tres_picos_%281874%29/Cap%C3%ADtulo_III\">https://es.wikisource.org/wiki/El_sombrero_de_tres_picos_(1874)/Capítulo_III</a>; <a href=\"https://es.wikisource.org/wiki/El_sombrero_de_tres_picos_%281874%29/Cap%C3%ADtulo_IV\">https://es.wikisource.org/wiki/El_sombrero_de_tres_picos_(1874)/Capítulo_IV</a>; <a href=\"https://es.wikisource.org/wiki/El_sombrero_de_tres_picos_%281874%29/Cap%C3%ADtulo_V\">https://es.wikisource.org/wiki/El_sombrero_de_tres_picos_(1874)/Capítulo_V</a>; <a href=\"https://es.wikisource.org/wiki/El_sombrero_de_tres_picos_%281874%29/Cap%C3%ADtulo_VI\">https://es.wikisource.org/wiki/El_sombrero_de_tres_picos_(1874)/Capítulo_VI</a>. Editors' notes, page numbers and headers removed.</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, such as the cover design. It does not cover the text of the work, whose status is described above. Biblyx claims no copyright in the public-domain text.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": false,
+ "description": null,
+ "url": "/library/spanish/es-b2-el-sombrero-de-tres-picos/"
+}

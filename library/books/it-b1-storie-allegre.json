@@ -1,0 +1,266 @@
+{
+ "id": "it-b1-storie-allegre",
+ "lang": "it",
+ "lang_slug": "italian",
+ "level": "B1",
+ "kind": "original",
+ "title": "Storie allegre",
+ "author": "Carlo Collodi",
+ "original": null,
+ "creators": [
+  {
+   "role": "author",
+   "name": "Carlo Collodi",
+   "died": 1890
+  },
+  {
+   "role": "creators",
+   "name": "Carlo Collodi",
+   "died": null
+  }
+ ],
+ "first_published": null,
+ "words": 37679,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "L'omino anticipato",
+   "words": 14
+  },
+  {
+   "n": 2,
+   "title": "I",
+   "words": 386
+  },
+  {
+   "n": 3,
+   "title": "II",
+   "words": 736
+  },
+  {
+   "n": 4,
+   "title": "III",
+   "words": 1272
+  },
+  {
+   "n": 5,
+   "title": "IV",
+   "words": 753
+  },
+  {
+   "n": 6,
+   "title": "V",
+   "words": 1226
+  },
+  {
+   "n": 7,
+   "title": "VI",
+   "words": 681
+  },
+  {
+   "n": 8,
+   "title": "VII",
+   "words": 871
+  },
+  {
+   "n": 9,
+   "title": "Pipì o lo scimmiottino color di rosa",
+   "words": 6
+  },
+  {
+   "n": 10,
+   "title": "I",
+   "words": 726
+  },
+  {
+   "n": 11,
+   "title": "II",
+   "words": 958
+  },
+  {
+   "n": 12,
+   "title": "III",
+   "words": 1000
+  },
+  {
+   "n": 13,
+   "title": "IV",
+   "words": 1280
+  },
+  {
+   "n": 14,
+   "title": "V",
+   "words": 1692
+  },
+  {
+   "n": 15,
+   "title": "VI",
+   "words": 695
+  },
+  {
+   "n": 16,
+   "title": "VII",
+   "words": 835
+  },
+  {
+   "n": 17,
+   "title": "VIII",
+   "words": 599
+  },
+  {
+   "n": 18,
+   "title": "IX",
+   "words": 1338
+  },
+  {
+   "n": 19,
+   "title": "X",
+   "words": 1143
+  },
+  {
+   "n": 20,
+   "title": "XI",
+   "words": 733
+  },
+  {
+   "n": 21,
+   "title": "XII",
+   "words": 1235
+  },
+  {
+   "n": 22,
+   "title": "XIII",
+   "words": 1237
+  },
+  {
+   "n": 23,
+   "title": "XIV",
+   "words": 1024
+  },
+  {
+   "n": 24,
+   "title": "La festa di Natale",
+   "words": 2575
+  },
+  {
+   "n": 25,
+   "title": "Dopo il teatro",
+   "words": 1952
+  },
+  {
+   "n": 26,
+   "title": "I",
+   "words": 458
+  },
+  {
+   "n": 27,
+   "title": "II",
+   "words": 533
+  },
+  {
+   "n": 28,
+   "title": "III",
+   "words": 469
+  },
+  {
+   "n": 29,
+   "title": "IV",
+   "words": 481
+  },
+  {
+   "n": 30,
+   "title": "V",
+   "words": 447
+  },
+  {
+   "n": 31,
+   "title": "VI",
+   "words": 529
+  },
+  {
+   "n": 32,
+   "title": "VII",
+   "words": 396
+  },
+  {
+   "n": 33,
+   "title": "VIII",
+   "words": 397
+  },
+  {
+   "n": 34,
+   "title": "IX",
+   "words": 362
+  },
+  {
+   "n": 35,
+   "title": "X",
+   "words": 396
+  },
+  {
+   "n": 36,
+   "title": "XI",
+   "words": 553
+  },
+  {
+   "n": 37,
+   "title": "L'avvocatino",
+   "words": 2029
+  },
+  {
+   "n": 38,
+   "title": "Quand'ero ragazzo!",
+   "words": 1649
+  },
+  {
+   "n": 39,
+   "title": "Una mascherata di carnevale",
+   "words": 3
+  },
+  {
+   "n": 40,
+   "title": "I",
+   "words": 1078
+  },
+  {
+   "n": 41,
+   "title": "II",
+   "words": 931
+  },
+  {
+   "n": 42,
+   "title": "III",
+   "words": 2001
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "L'omino anticipato",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "ossia"
+   },
+   {
+    "kind": "p",
+    "text": "LA STORIA DI TUTTI QUEI RAGAZZI"
+   },
+   {
+    "kind": "p",
+    "text": "CHE VOGLIONO PARERE UOMINI PRIMA DEL TEMPO"
+   }
+  ],
+  "words": 14
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/it/it-b1-storie-allegre.epub",
+  "bytes": 520944,
+  "sha256": "b9a80d6161caf5c0672169ac7c81f7939d8249c027965d32295cdd6611146b15"
+ },
+ "audio": null,
+ "cover": "/assets/library/covers/it-b1-storie-allegre.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Author: Carlo Collodi (died 1890)</p>\n<p>Copyright status: Biblyx chose this work with a selection rule: every author and translator of the original text died before 1926, and the work was first published before 1930. On that basis we believe the original text is in the public domain in the United States and in countries where copyright lasts up to 100 years after the author's death. This is our assessment, not a legal guarantee: copyright rules differ between countries and can change, so if you plan to reuse the text, check the rules where you live.</p>\n<h3>This Biblyx edition</h3>\n<p>Text: <a href=\"https://it.wikisource.org/wiki/Storie_allegre\">https://it.wikisource.org/wiki/Storie_allegre</a>; <a href=\"https://it.wikisource.org/wiki/Storie_allegre/L%27omino_anticipato\">https://it.wikisource.org/wiki/Storie_allegre/L&#x27;omino_anticipato</a>; <a href=\"https://it.wikisource.org/wiki/Storie_allegre/L%27omino_anticipato/I\">https://it.wikisource.org/wiki/Storie_allegre/L&#x27;omino_anticipato/I</a>; <a href=\"https://it.wikisource.org/wiki/Storie_allegre/L%27omino_anticipato/II\">https://it.wikisource.org/wiki/Storie_allegre/L&#x27;omino_anticipato/II</a>; <a href=\"https://it.wikisource.org/wiki/Storie_allegre/L%27omino_anticipato/III\">https://it.wikisource.org/wiki/Storie_allegre/L&#x27;omino_anticipato/III</a>; <a href=\"https://it.wikisource.org/wiki/Storie_allegre/L%27omino_anticipato/IV\">https://it.wikisource.org/wiki/Storie_allegre/L&#x27;omino_anticipato/IV</a>; <a href=\"https://it.wikisource.org/wiki/Storie_allegre/L%27omino_anticipato/V\">https://it.wikisource.org/wiki/Storie_allegre/L&#x27;omino_anticipato/V</a>; <a href=\"https://it.wikisource.org/wiki/Storie_allegre/L%27omino_anticipato/VI\">https://it.wikisource.org/wiki/Storie_allegre/L&#x27;omino_anticipato/VI</a>. Editors' notes, page numbers and headers removed.</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, such as the cover design. It does not cover the text of the work, whose status is described above. Biblyx claims no copyright in the public-domain text.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": false,
+ "description": null,
+ "url": "/library/italian/it-b1-storie-allegre/"
+}

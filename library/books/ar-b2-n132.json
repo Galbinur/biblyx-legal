@@ -1,0 +1,53 @@
+{
+ "id": "ar-b2-n132",
+ "lang": "ar",
+ "lang_slug": "arabic",
+ "level": "B2",
+ "kind": "original",
+ "title": "قصص المنفلوطي",
+ "author": "مصطفى لطفي المنفلوطي",
+ "original": null,
+ "creators": [
+  {
+   "role": "author",
+   "name": "مصطفى لطفي المنفلوطي",
+   "died": 1924
+  }
+ ],
+ "first_published": 1910,
+ "words": 4651,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "الصياد",
+   "words": 1306
+  },
+  {
+   "n": 2,
+   "title": "الحجاب",
+   "words": 3345
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "الصياد",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "حدَّث أحد الأصدقاء قال: بينا أنا في منزلي صبيحةَ يومٍ إذ دخل عليَّ رجلٌ صيادٌ يحمل في شبكةٍ فوق عاتقه سمكةً كبيرة، فعرضها عليَّ، فلم أساومْه فيها، بل نقدته الثمن الذي أراده، فأخذه شاكرًا متهللًا وقال: «هذه هي المرة الأولى التي أخذت فيها الثمن الذي اقترحْتُهُ، أحسن الله إليك كما أحسنت إليَّ، وجعلك سعيدًا في نفسك كما جعلك سعيدًا في مالك.» فسررت بهذه الدعوة كثيرًا، وطَمِعْتُ أن تُفْتَحَ لها أبواب السماء، وعجبت أن يهتدي شيخ عامِّي إلى معرفة حقيقة لا يعرفها إلا القليل من الخاصة، وهي أنَّ للسعادة النفسية شأنًا غير شأن السعادة المالية، فقلت له: «يا شيخ، وهل توجد سعادة غير سعادة المال؟» فابتسم ابتسامةً هادئة مؤثرة وقال: «لو كانت السعادة سعادة المال لكنت أنا أشقى الناس؛ لأنني أفقر الناس!»"
+   }
+  ],
+  "words": 121
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/ar/ar-b2-n132.epub",
+  "bytes": 427844,
+  "sha256": "159292e2b495e51f681185019a03bdabfe17c480d45b258a0edfc1a57618feee"
+ },
+ "audio": null,
+ "cover": "/assets/library/covers/ar-b2-n132.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Author: مصطفى لطفي المنفلوطي (died 1924)</p>\n<p>First published: 1910</p>\n<p>Copyright status: Biblyx chose this work with a selection rule: every author and translator of the original text died before 1926, and the work was first published before 1930. On that basis we believe the original text is in the public domain in the United States and in countries where copyright lasts up to 100 years after the author's death. This is our assessment, not a legal guarantee: copyright rules differ between countries and can change, so if you plan to reuse the text, check the rules where you live.</p>\n<h3>This Biblyx edition</h3>\n<p>Text: <a href=\"https://ar.wikisource.org/wiki/%D8%A7%D9%84%D9%86%D8%B8%D8%B1%D8%A7%D8%AA/%D8%A7%D9%84%D8%B5%D9%8A%D8%A7%D8%AF\">https://ar.wikisource.org/wiki/النظرات/الصياد</a>; <a href=\"https://ar.wikisource.org/wiki/%D8%A7%D9%84%D8%AD%D8%AC%D8%A7%D8%A8\">https://ar.wikisource.org/wiki/الحجاب</a>. Editors' notes, page numbers and headers removed.</p>\n<p class=\"small\">Both stories were checked against early printings made in the author&#x27;s lifetime: الصياد in النظرات, vol. 1 (4th edition, Cairo 1923), and الحجاب in العبرات (Cairo 1920), where it is marked as the author&#x27;s own story.</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, such as the cover design. It does not cover the text of the work, whose status is described above. Biblyx claims no copyright in the public-domain text.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": false,
+ "description": null,
+ "url": "/library/arabic/ar-b2-n132/"
+}

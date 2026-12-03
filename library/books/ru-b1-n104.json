@@ -1,0 +1,60 @@
+{
+ "id": "ru-b1-n104",
+ "lang": "ru",
+ "lang_slug": "russian",
+ "level": "B1",
+ "kind": "original",
+ "title": "Лягушка-путешественница",
+ "author": "Всеволод Михайлович Гаршин",
+ "original": null,
+ "creators": [
+  {
+   "role": "author",
+   "name": "Всеволод Михайлович Гаршин",
+   "died": 1888
+  }
+ ],
+ "first_published": null,
+ "words": 1348,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Лягушка-путешественница",
+   "words": 1348
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "Лягушка-путешественница",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "Жила-была на свете лягушка-квакушка. Сидела она в болоте, ловила комаров да мошку, весною громко квакала вместе со своими подругами. И весь век она прожила бы благополучно — конечно, в том случае, если бы не съел её аист. Но случилось одно происшествие."
+   },
+   {
+    "kind": "p",
+    "text": "Однажды она сидела на сучке высунувшейся из воды коряги и наслаждалась тёплым мелким дождиком."
+   },
+   {
+    "kind": "p",
+    "text": "«Ах, какая сегодня прекрасная мокрая погода! — думала она. — Какое это наслаждение — жить на свете!»"
+   },
+   {
+    "kind": "p",
+    "text": "Дождик моросил по её пёстренькой лакированной спинке; капли его подтекали ей под брюшко и за лапки, и это было восхитительно приятно, так приятно, что она чуть-чуть не заквакала, но, к счастью, вспомнила, что была уже осень и что осенью лягушки не квакают, — на это есть весна, — и что, заквакав, она может уронить своё лягушечье достоинство. Поэтому она промолчала и продолжала нежиться."
+   }
+  ],
+  "words": 135
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/ru/ru-b1-n104.epub",
+  "bytes": 391479,
+  "sha256": "7b129e16cfcb8af451a4efaf40b5f3d1aec9e4aaa5810d48cd65b956b273c526"
+ },
+ "audio": null,
+ "cover": "/assets/library/covers/ru-b1-n104.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Author: Всеволод Михайлович Гаршин (died 1888)</p>\n<p>Copyright status: Biblyx chose this work with a selection rule: every author and translator of the original text died before 1926, and the work was first published before 1930. On that basis we believe the original text is in the public domain in the United States and in countries where copyright lasts up to 100 years after the author's death. This is our assessment, not a legal guarantee: copyright rules differ between countries and can change, so if you plan to reuse the text, check the rules where you live.</p>\n<h3>This Biblyx edition</h3>\n<p>Text: <a href=\"https://ru.wikisource.org/wiki/%D0%9B%D1%8F%D0%B3%D1%83%D1%88%D0%BA%D0%B0-%D0%BF%D1%83%D1%82%D0%B5%D1%88%D0%B5%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D0%B8%D1%86%D0%B0_%28%D0%93%D0%B0%D1%80%D1%88%D0%B8%D0%BD%29\">https://ru.wikisource.org/wiki/Лягушка-путешественница_(Гаршин)</a>. Editors' notes, page numbers and headers removed.</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, such as the cover design. It does not cover the text of the work, whose status is described above. Biblyx claims no copyright in the public-domain text.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": false,
+ "description": null,
+ "url": "/library/russian/ru-b1-n104/"
+}

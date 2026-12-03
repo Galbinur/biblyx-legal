@@ -1124,6 +1124,7 @@ def main():
     ap.add_argument("--out", help="write into this directory instead of the repo")
     ap.add_argument("--check", action="store_true", help="build in memory and report checks only")
     ap.add_argument("--drafts", action="store_true", help="include guides/_*/ folders")
+    ap.add_argument("--library", action="store_true", help="also build the e-library (/library/...) and sitemap-library.xml")
     args = ap.parse_args()
     out_root = Path(args.out).resolve() if args.out else ROOT
     guides = load_guides(args.drafts)
@@ -1174,6 +1175,13 @@ def main():
         if w in urls:
             warnings.append(f"{w}: written twice (two pages share a path) don't balance")
         urls.add(w)
+    if args.library:
+        import library_build
+        lib = library_build.run(sys.modules[__name__], emit, warnings)
+        if not args.check:
+            (out_root / "sitemap-library.xml").write_text(library_build.sitemap_xml(lib["sitemap"], dt.date.today().isoformat()), encoding="utf-8")
+            written.append("sitemap-library.xml")
+        print(f"library: {lib['pages']} pages ({lib['books']} books, {lib['indexable_books']} indexable); sitemap-library URLs: {len(lib['sitemap'])}")
     sitemap = build_sitemap(guides)
     if not args.check:
         (out_root / "sitemap.xml").write_text(sitemap, encoding="utf-8")

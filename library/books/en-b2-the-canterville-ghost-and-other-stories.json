@@ -1,0 +1,68 @@
+{
+ "id": "en-b2-the-canterville-ghost-and-other-stories",
+ "lang": "en",
+ "lang_slug": "english",
+ "level": "B2",
+ "kind": "original",
+ "title": "The Canterville Ghost and Other Stories",
+ "author": "Oscar Wilde",
+ "original": null,
+ "creators": [
+  {
+   "role": "author",
+   "name": "Oscar Wilde",
+   "died": 1900
+  }
+ ],
+ "first_published": 1887,
+ "words": 39222,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Lord Arthur Savile’s Crime: A Study of Duty",
+   "words": 12478
+  },
+  {
+   "n": 2,
+   "title": "The Canterville Ghost: A Hylo-Idealistic Romance",
+   "words": 11288
+  },
+  {
+   "n": 3,
+   "title": "The Sphinx Without a Secret: An Etching",
+   "words": 2087
+  },
+  {
+   "n": 4,
+   "title": "The Model Millionaire: A Note of Admiration",
+   "words": 1990
+  },
+  {
+   "n": 5,
+   "title": "The Portrait of Mr. W. H.",
+   "words": 11379
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "Lord Arthur Savile’s Crime: A Study of Duty",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "It was Lady Windermere’s last reception before Easter, and Bentinck House was even more crowded than usual. Six Cabinet Ministers had come on from the Speaker’s Levée in their stars and ribands, all the pretty women wore their smartest dresses, and at the end of the picture-gallery stood the Princess Sophia of Karlsruhe, a heavy Tartar-looking lady, with tiny black eyes and wonderful emeralds, talking bad French at the top of her voice, and laughing immoderately at everything that was said to her. It was certainly a wonderful medley of people. Gorgeous peeresses chatted affably to violent Radicals, popular preachers brushed coattails with eminent sceptics, a perfect bevy of bishops kept following a stout prima donna from room to room, on the staircase stood several Royal Academicians, disguised as artists, and it was said that at one time the supper-room was absolutely crammed with geniuses. In fact, it was one of Lady Windermere’s best nights, and the Princess stayed till nearly half-past eleven."
+   }
+  ],
+  "words": 163
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/en/en-b2-the-canterville-ghost-and-other-stories.epub",
+  "bytes": 544140,
+  "sha256": "c56ef9371454f9c07f7c2fd111afd4de72007dde4a3b2a3d9db999ff875514ee"
+ },
+ "audio": null,
+ "cover": "/assets/library/covers/en-b2-the-canterville-ghost-and-other-stories.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Author: Oscar Wilde (died 1900)</p>\n<p>First published: 1887</p>\n<p>Copyright status: Biblyx chose this work with a selection rule: every author and translator of the original text died before 1926, and the work was first published before 1930. On that basis we believe the original text is in the public domain in the United States and in countries where copyright lasts up to 100 years after the author's death. This is our assessment, not a legal guarantee: copyright rules differ between countries and can change, so if you plan to reuse the text, check the rules where you live.</p>\n<h3>This Biblyx edition</h3>\n<p>Text: based on the Standard Ebooks edition (<a href=\"https://standardebooks.org/ebooks/oscar-wilde/lord-arthur-saviles-crime-and-other-stories\">https://standardebooks.org/ebooks/oscar-wilde/lord-arthur-saviles-crime-and-other-stories</a>), dedicated to the public domain (CC0).</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, such as the cover design. It does not cover the text of the work, whose status is described above. Biblyx claims no copyright in the public-domain text.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": false,
+ "description": null,
+ "url": "/library/english/en-b2-the-canterville-ghost-and-other-stories/"
+}

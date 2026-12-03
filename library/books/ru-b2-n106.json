@@ -1,0 +1,66 @@
+{
+ "id": "ru-b2-n106",
+ "lang": "ru",
+ "lang_slug": "russian",
+ "level": "B2",
+ "kind": "original",
+ "title": "Повести Пушкина",
+ "author": "Александр Сергеевич Пушкин",
+ "original": null,
+ "creators": [
+  {
+   "role": "author",
+   "name": "Александр Сергеевич Пушкин",
+   "died": 1837
+  },
+  {
+   "role": "author",
+   "name": "Александр Сергеевич Пушкин",
+   "died": 1837
+  }
+ ],
+ "first_published": null,
+ "words": 10668,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Метель",
+   "words": 3432
+  },
+  {
+   "n": 2,
+   "title": "Пиковая дама",
+   "words": 7236
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "Метель",
+  "paragraphs": [
+   {
+    "kind": "verse",
+    "text": "Кони мчатся по буграм,\nТопчут снег глубокой…\nВот, в сторонке божий храм\nВиден одинокой.\n...............\nВдруг метелица кругом;\nСнег валит клоками;\nЧерный вран, свистя крылом,\nВьется над санями;\nВещий стон гласит печаль!\nКони торопливы\nЧутко смотрят в темну даль,\nВоздымая гривы…"
+   },
+   {
+    "kind": "p",
+    "text": "Жуковский."
+   },
+   {
+    "kind": "p",
+    "text": "В конце 1811 года, в эпоху нам достопамятную, жил в своем поместье Ненарадове добрый Гаврила Гаврилович Р**. Он славился во всей округе гостеприимством и радушием; соседи поминутно ездили к нему поесть, попить, поиграть по пяти копеек в бостон с его женою, а некоторые для того, чтоб поглядеть на дочку их, Марью Гавриловну, стройную, бледную и семнадцатилетнюю девицу. Она считалась богатой невестою, и многие прочили ее за себя или за сыновей."
+   }
+  ],
+  "words": 112
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/ru/ru-b2-n106.epub",
+  "bytes": 438790,
+  "sha256": "5a3cb0ce9c807eee8f9818f1c1b1e7c64fa28ce467ba37a275b27688c6406e3b"
+ },
+ "audio": null,
+ "cover": "/assets/library/covers/ru-b2-n106.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Author: Александр Сергеевич Пушкин (died 1837)</p>\n<p>Author: Александр Сергеевич Пушкин (died 1837)</p>\n<p>Copyright status: Biblyx chose this work with a selection rule: every author and translator of the original text died before 1926, and the work was first published before 1930. On that basis we believe the original text is in the public domain in the United States and in countries where copyright lasts up to 100 years after the author's death. This is our assessment, not a legal guarantee: copyright rules differ between countries and can change, so if you plan to reuse the text, check the rules where you live.</p>\n<h3>This Biblyx edition</h3>\n<p>Text: <a href=\"https://ru.wikisource.org/wiki/%D0%9F%D0%BE%D0%B2%D0%B5%D1%81%D1%82%D0%B8_%D0%BF%D0%BE%D0%BA%D0%BE%D0%B9%D0%BD%D0%BE%D0%B3%D0%BE_%D0%98%D0%B2%D0%B0%D0%BD%D0%B0_%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D0%B8%D1%87%D0%B0_%D0%91%D0%B5%D0%BB%D0%BA%D0%B8%D0%BD%D0%B0_%28%D0%9F%D1%83%D1%88%D0%BA%D0%B8%D0%BD%29/%D0%9C%D0%B5%D1%82%D0%B5%D0%BB%D1%8C\">https://ru.wikisource.org/wiki/Повести_покойного_Ивана_Петровича_Белкина_(Пушкин)/Метель</a>; <a href=\"https://ru.wikisource.org/wiki/%D0%9F%D0%B8%D0%BA%D0%BE%D0%B2%D0%B0%D1%8F_%D0%B4%D0%B0%D0%BC%D0%B0_%28%D0%9F%D1%83%D1%88%D0%BA%D0%B8%D0%BD%29\">https://ru.wikisource.org/wiki/Пиковая_дама_(Пушкин)</a>. Editors' notes, page numbers and headers removed.</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, such as the cover design. It does not cover the text of the work, whose status is described above. Biblyx claims no copyright in the public-domain text.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": false,
+ "description": null,
+ "url": "/library/russian/ru-b2-n106/"
+}

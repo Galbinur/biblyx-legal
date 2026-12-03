@@ -1,0 +1,401 @@
+{
+ "id": "en-a2-the-adventures-of-tom-sawyer",
+ "lang": "en",
+ "lang_slug": "english",
+ "level": "A2",
+ "kind": "simplified",
+ "title": "The Adventures of Tom Sawyer",
+ "author": "Mark Twain",
+ "original": "The Adventures of Tom Sawyer, Mark Twain (1876)",
+ "creators": [
+  {
+   "role": "author",
+   "name": "Mark Twain",
+   "died": 1910
+  }
+ ],
+ "first_published": 1876,
+ "words": 17737,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Tom!",
+   "words": 1162
+  },
+  {
+   "n": 2,
+   "title": "The Fence",
+   "words": 1435
+  },
+  {
+   "n": 3,
+   "title": "Huckleberry Finn",
+   "words": 1148
+  },
+  {
+   "n": 4,
+   "title": "Engaged",
+   "words": 682
+  },
+  {
+   "n": 5,
+   "title": "Midnight in the Graveyard",
+   "words": 1513
+  },
+  {
+   "n": 6,
+   "title": "The Oath",
+   "words": 848
+  },
+  {
+   "n": 7,
+   "title": "The Pirates",
+   "words": 1273
+  },
+  {
+   "n": 8,
+   "title": "A Secret Visit Home",
+   "words": 980
+  },
+  {
+   "n": 9,
+   "title": "At Their Own Funeral",
+   "words": 1105
+  },
+  {
+   "n": 10,
+   "title": "The Torn Page",
+   "words": 763
+  },
+  {
+   "n": 11,
+   "title": "The Trial",
+   "words": 926
+  },
+  {
+   "n": 12,
+   "title": "The Haunted House",
+   "words": 1213
+  },
+  {
+   "n": 13,
+   "title": "Room Number Two",
+   "words": 1210
+  },
+  {
+   "n": 14,
+   "title": "Lost in the Cave",
+   "words": 1459
+  },
+  {
+   "n": 15,
+   "title": "Under the Cross",
+   "words": 2020
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "Tom!",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "“Tom!”"
+   },
+   {
+    "kind": "p",
+    "text": "No answer."
+   },
+   {
+    "kind": "p",
+    "text": "“Tom!”"
+   },
+   {
+    "kind": "p",
+    "text": "No answer."
+   },
+   {
+    "kind": "p",
+    "text": "“Where is that boy, I wonder? You, Tom!”"
+   },
+   {
+    "kind": "p",
+    "text": "The old lady pulled her glasses down her nose and looked over them round the room. Then she pushed them up and looked under them. She almost never looked through them for something as small as a boy. They were her best glasses, the pride of her heart, and they were for style, not for seeing."
+   },
+   {
+    "kind": "p",
+    "text": "“Well, when I catch you, I'll...” she began."
+   },
+   {
+    "kind": "p",
+    "text": "She did not finish, because she was bending down now and pushing the broom under the bed. She needed all her breath for it. She found nothing there except the cat."
+   },
+   {
+    "kind": "p",
+    "text": "She went to the open door and looked out at the garden, at the tomato plants and the tall weeds. No Tom. So she lifted her voice and shouted towards the far end of the garden, “You, Tom!”"
+   },
+   {
+    "kind": "p",
+    "text": "There was a small noise behind her. She turned just in time to catch a small boy by the back of his jacket."
+   },
+   {
+    "kind": "p",
+    "text": "“There! I didn't think of that cupboard. What were you doing in there?”"
+   },
+   {
+    "kind": "p",
+    "text": "“Nothing.”"
+   },
+   {
+    "kind": "p",
+    "text": "“Nothing! Look at your hands. And look at your mouth. What is that?”"
+   },
+   {
+    "kind": "p",
+    "text": "“I don't know, aunt.”"
+   },
+   {
+    "kind": "p",
+    "text": "“Well, I know. It's jam, that's what it is. I've told you forty times to leave that jam alone. Give me that stick.”"
+   },
+   {
+    "kind": "p",
+    "text": "The stick was high in the air. The danger was terrible."
+   },
+   {
+    "kind": "p",
+    "text": "“Oh! Look behind you, aunt!”"
+   },
+   {
+    "kind": "p",
+    "text": "The old lady turned round quickly and pulled her skirts away from the danger. At once the boy ran. He climbed up the high wooden fence and disappeared over it."
+   },
+   {
+    "kind": "p",
+    "text": "His Aunt Polly stood there in surprise for a moment. Then she began to laugh softly."
+   },
+   {
+    "kind": "p",
+    "text": "“That boy!” she said. “Can't I ever learn? He plays tricks like that on me again and again, and I never see them coming. Old fools are the biggest fools of all. But he never plays the same trick two days in a row, so how can I know what's coming?”"
+   },
+   {
+    "kind": "p",
+    "text": "“He knows just how long he can annoy me before I get angry,” she went on. “And if he can make me laugh, it's all over, and I can't hit him at all. I'm not doing my job as his aunt, and that's the truth. But he's my own dead sister's son, poor thing, and I haven't got the heart to beat him.”"
+   },
+   {
+    "kind": "p",
+    "text": "“He'll skip school this afternoon, I know it,” she said. “So tomorrow I must make him work. It's hard to make him work on a Saturday, when all the other boys are free. He hates work more than anything in the world. But I must do my duty, or I'll ruin the child.”"
+   },
+   {
+    "kind": "p",
+    "text": "Tom did skip school that afternoon, and he had a very good time. He came home just in time for supper. His younger half-brother, Sid, was already there. Sid was a quiet boy who never got into trouble."
+   },
+   {
+    "kind": "p",
+    "text": "At supper Aunt Polly asked Tom some very clever questions. She wanted to catch him."
+   },
+   {
+    "kind": "p",
+    "text": "“Tom, it was very hot in school today, wasn't it?”"
+   },
+   {
+    "kind": "p",
+    "text": "“Yes, aunt.”"
+   },
+   {
+    "kind": "p",
+    "text": "“Didn't you want to go swimming, Tom?”"
+   },
+   {
+    "kind": "p",
+    "text": "Tom felt a little afraid. He looked at her face, but it told him nothing."
+   },
+   {
+    "kind": "p",
+    "text": "“No, aunt. Well, not very much.”"
+   },
+   {
+    "kind": "p",
+    "text": "The old lady put out her hand and felt Tom's shirt."
+   },
+   {
+    "kind": "p",
+    "text": "“But you're not too hot now,” she said. She was pleased with herself. The shirt was dry, and nobody knew what she was thinking. But Tom knew."
+   },
+   {
+    "kind": "p",
+    "text": "“Some of us put our heads under the water pump,” he said. “My hair is still wet. Look!”"
+   },
+   {
+    "kind": "p",
+    "text": "Aunt Polly was annoyed. She forgot about his hair. Then she had a new idea."
+   },
+   {
+    "kind": "p",
+    "text": "“Tom, this morning I sewed your shirt collar closed, to keep you out of the river. You didn't have to open it to put your head under the pump, did you? Open your jacket!”"
+   },
+   {
+    "kind": "p",
+    "text": "Tom smiled and opened his jacket. His collar was still sewn closed."
+   },
+   {
+    "kind": "p",
+    "text": "“Well, go on, then,” said Aunt Polly. “I was sure that you skipped school and went swimming. But I forgive you, Tom. This time.”"
+   },
+   {
+    "kind": "p",
+    "text": "Then Sid spoke. “I think you sewed his collar with white thread this morning. But now it's black.”"
+   },
+   {
+    "kind": "p",
+    "text": "“Oh, I did sew it with white! Tom!”"
+   },
+   {
+    "kind": "p",
+    "text": "But Tom did not wait. At the door he said, “Siddy, you'll be sorry for that.”"
+   },
+   {
+    "kind": "p",
+    "text": "In a safe place, Tom looked at two needles that were stuck inside his jacket. One needle had white thread on it, and the other had black."
+   },
+   {
+    "kind": "p",
+    "text": "“She never noticed it until Sid told her,” he said to himself. “Sometimes she sews it with white, and sometimes with black. Why can't she choose one? I can't remember which! But I'll pay Sid back for this.”"
+   },
+   {
+    "kind": "p",
+    "text": "Tom was not the model boy of the village. He knew the model boy very well, and he hated him."
+   },
+   {
+    "kind": "p",
+    "text": "Two minutes later, he forgot all his troubles. He had something new and exciting to think about: a new way of whistling, like a bird. He walked down the street with his mouth full of music and his heart full of joy."
+   },
+   {
+    "kind": "p",
+    "text": "Suddenly he stopped whistling. A stranger was standing in front of him, a boy a little bigger than himself."
+   }
+  ],
+  "words": 875
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/en/en-a2-the-adventures-of-tom-sawyer.epub",
+  "bytes": 446271,
+  "sha256": "4a41cc9505ae2149e51b6781e083d7c65734ba1f5525d53a34f0f4c45260cbed"
+ },
+ "audio": {
+  "voice": "Jon",
+  "narration": "AI narration (ElevenLabs)",
+  "duration": 6840.2,
+  "chapters": [
+   {
+    "n": 1,
+    "title": "Tom!",
+    "duration": 451.16,
+    "mp3": "https://library.biblyx.com/audio/en/en-a2-the-adventures-of-tom-sawyer/ch001.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a2-the-adventures-of-tom-sawyer/ch001.json"
+   },
+   {
+    "n": 2,
+    "title": "The Fence",
+    "duration": 548.15,
+    "mp3": "https://library.biblyx.com/audio/en/en-a2-the-adventures-of-tom-sawyer/ch002.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a2-the-adventures-of-tom-sawyer/ch002.json"
+   },
+   {
+    "n": 3,
+    "title": "Huckleberry Finn",
+    "duration": 443.27,
+    "mp3": "https://library.biblyx.com/audio/en/en-a2-the-adventures-of-tom-sawyer/ch003.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a2-the-adventures-of-tom-sawyer/ch003.json"
+   },
+   {
+    "n": 4,
+    "title": "Engaged",
+    "duration": 266.66,
+    "mp3": "https://library.biblyx.com/audio/en/en-a2-the-adventures-of-tom-sawyer/ch004.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a2-the-adventures-of-tom-sawyer/ch004.json"
+   },
+   {
+    "n": 5,
+    "title": "Midnight in the Graveyard",
+    "duration": 586.53,
+    "mp3": "https://library.biblyx.com/audio/en/en-a2-the-adventures-of-tom-sawyer/ch005.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a2-the-adventures-of-tom-sawyer/ch005.json"
+   },
+   {
+    "n": 6,
+    "title": "The Oath",
+    "duration": 325.12,
+    "mp3": "https://library.biblyx.com/audio/en/en-a2-the-adventures-of-tom-sawyer/ch006.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a2-the-adventures-of-tom-sawyer/ch006.json"
+   },
+   {
+    "n": 7,
+    "title": "The Pirates",
+    "duration": 487.89,
+    "mp3": "https://library.biblyx.com/audio/en/en-a2-the-adventures-of-tom-sawyer/ch007.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a2-the-adventures-of-tom-sawyer/ch007.json"
+   },
+   {
+    "n": 8,
+    "title": "A Secret Visit Home",
+    "duration": 376.56,
+    "mp3": "https://library.biblyx.com/audio/en/en-a2-the-adventures-of-tom-sawyer/ch008.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a2-the-adventures-of-tom-sawyer/ch008.json"
+   },
+   {
+    "n": 9,
+    "title": "At Their Own Funeral",
+    "duration": 423.78,
+    "mp3": "https://library.biblyx.com/audio/en/en-a2-the-adventures-of-tom-sawyer/ch009.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a2-the-adventures-of-tom-sawyer/ch009.json"
+   },
+   {
+    "n": 10,
+    "title": "The Torn Page",
+    "duration": 291.37,
+    "mp3": "https://library.biblyx.com/audio/en/en-a2-the-adventures-of-tom-sawyer/ch010.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a2-the-adventures-of-tom-sawyer/ch010.json"
+   },
+   {
+    "n": 11,
+    "title": "The Trial",
+    "duration": 358.14,
+    "mp3": "https://library.biblyx.com/audio/en/en-a2-the-adventures-of-tom-sawyer/ch011.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a2-the-adventures-of-tom-sawyer/ch011.json"
+   },
+   {
+    "n": 12,
+    "title": "The Haunted House",
+    "duration": 466.16,
+    "mp3": "https://library.biblyx.com/audio/en/en-a2-the-adventures-of-tom-sawyer/ch012.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a2-the-adventures-of-tom-sawyer/ch012.json"
+   },
+   {
+    "n": 13,
+    "title": "Room Number Two",
+    "duration": 463.49,
+    "mp3": "https://library.biblyx.com/audio/en/en-a2-the-adventures-of-tom-sawyer/ch013.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a2-the-adventures-of-tom-sawyer/ch013.json"
+   },
+   {
+    "n": 14,
+    "title": "Lost in the Cave",
+    "duration": 565.52,
+    "mp3": "https://library.biblyx.com/audio/en/en-a2-the-adventures-of-tom-sawyer/ch014.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a2-the-adventures-of-tom-sawyer/ch014.json"
+   },
+   {
+    "n": 15,
+    "title": "Under the Cross",
+    "duration": 786.36,
+    "mp3": "https://library.biblyx.com/audio/en/en-a2-the-adventures-of-tom-sawyer/ch015.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a2-the-adventures-of-tom-sawyer/ch015.json"
+   }
+  ]
+ },
+ "cover": "/assets/library/covers/en-a2-the-adventures-of-tom-sawyer.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Title: The Adventures of Tom Sawyer, Mark Twain (1876)</p>\n<p>Author: Mark Twain (died 1910)</p>\n<p>First published: 1876</p>\n<p>Copyright status: Biblyx chose this work with a selection rule: every author and translator of the original text died before 1926, and the work was first published before 1930. On that basis we believe the original text is in the public domain in the United States and in countries where copyright lasts up to 100 years after the author's death. This is our assessment, not a legal guarantee: copyright rules differ between countries and can change, so if you plan to reuse the text, check the rules where you live.</p>\n<h3>This Biblyx edition</h3>\n<p>This book is an adaptation. The easy-language retelling is a new text written by Biblyx for language learners, based on the original work named above. It is not the author's original text and does not reproduce it.</p>\n<p class=\"small\">In this retelling, wording in the original that is now offensive, including a racial slur in one character&#x27;s name, has been replaced with neutral wording.</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, namely the easy-language text and the cover design. It does not cover the original work, whose status is described above. Biblyx claims no copyright in the original work.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": false,
+ "description": null,
+ "url": "/library/english/en-a2-the-adventures-of-tom-sawyer/"
+}

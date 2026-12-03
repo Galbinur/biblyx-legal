@@ -1,0 +1,249 @@
+{
+ "id": "en-a1-gulliver-in-lilliput",
+ "lang": "en",
+ "lang_slug": "english",
+ "level": "A1",
+ "kind": "simplified",
+ "title": "Gulliver in Lilliput",
+ "author": "Jonathan Swift",
+ "original": "Gulliver's Travels, Jonathan Swift (1726)",
+ "creators": [
+  {
+   "role": "author",
+   "name": "Jonathan Swift",
+   "died": 1745
+  }
+ ],
+ "first_published": 1726,
+ "words": 7275,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "The Storm",
+   "words": 333
+  },
+  {
+   "n": 2,
+   "title": "Tied to the Ground",
+   "words": 831
+  },
+  {
+   "n": 3,
+   "title": "The Journey to the City",
+   "words": 398
+  },
+  {
+   "n": 4,
+   "title": "The Emperor",
+   "words": 626
+  },
+  {
+   "n": 5,
+   "title": "What Is in My Pockets?",
+   "words": 500
+  },
+  {
+   "n": 6,
+   "title": "Games at Court",
+   "words": 565
+  },
+  {
+   "n": 7,
+   "title": "The Promise",
+   "words": 329
+  },
+  {
+   "n": 8,
+   "title": "High Heels and Small Ends",
+   "words": 699
+  },
+  {
+   "n": 9,
+   "title": "The Ships of Blefuscu",
+   "words": 608
+  },
+  {
+   "n": 10,
+   "title": "Fire in the Palace",
+   "words": 487
+  },
+  {
+   "n": 11,
+   "title": "A Visitor at Night",
+   "words": 597
+  },
+  {
+   "n": 12,
+   "title": "Escape to Blefuscu",
+   "words": 208
+  },
+  {
+   "n": 13,
+   "title": "A Boat in the Sea",
+   "words": 477
+  },
+  {
+   "n": 14,
+   "title": "Home Again",
+   "words": 617
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "The Storm",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "My name is Lemuel Gulliver, and I am English. My father has a little land in Nottinghamshire, and I am the third of his five sons. I study for many years, and I become a doctor. Then I work as a doctor on ships, and I see many countries."
+   },
+   {
+    "kind": "p",
+    "text": "I marry Mary Burton, and we live in London. But I do not make much money there. So after some years I go back to the sea."
+   },
+   {
+    "kind": "p",
+    "text": "On the fourth of May, 1699, I sail from Bristol on a ship. Its name is the Antelope. At first the journey goes well. Then a terrible storm comes. It pushes us far away, to the seas north-west of Van Diemen's Land."
+   },
+   {
+    "kind": "p",
+    "text": "Life on the ship is hard. Twelve of our men die from hard work and bad food, and the others are weak."
+   },
+   {
+    "kind": "p",
+    "text": "On the fifth of November there is a thick fog. Suddenly the sailors see a rock, very near. The wind is too strong, and we cannot turn. The ship hits the rock and breaks."
+   },
+   {
+    "kind": "p",
+    "text": "Six of us get into the small boat. We row until our arms cannot do any more. Then a strong wind from the north turns the boat over. I never see my friends again. I think they are all dead."
+   },
+   {
+    "kind": "p",
+    "text": "I swim and swim, and the wind and the waves push me on. Many times I put my feet down, but I feel no ground. At last, when I am almost dead, my feet touch the bottom. The storm is weaker now. The water is not deep here, and I walk a long way to the beach."
+   },
+   {
+    "kind": "p",
+    "text": "It is about eight o'clock in the evening. I look around, but I see no houses and no people. I am very, very tired, and the evening is hot."
+   },
+   {
+    "kind": "p",
+    "text": "Before I left the ship, I drank some brandy, a strong drink. Now I lie down on the grass. It is short and soft. I sleep better than ever before in my life."
+   }
+  ],
+  "words": 333
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/en/en-a1-gulliver-in-lilliput.epub",
+  "bytes": 430611,
+  "sha256": "82c4e445f7c167d6ba2734e7d33d5e2510f1a652ee46a537593be1374a379fda"
+ },
+ "audio": {
+  "voice": "Jon",
+  "narration": "AI narration (ElevenLabs)",
+  "duration": 2761.7,
+  "chapters": [
+   {
+    "n": 1,
+    "title": "The Storm",
+    "duration": 127.92,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-gulliver-in-lilliput/ch001.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-gulliver-in-lilliput/ch001.json"
+   },
+   {
+    "n": 2,
+    "title": "Tied to the Ground",
+    "duration": 314.64,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-gulliver-in-lilliput/ch002.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-gulliver-in-lilliput/ch002.json"
+   },
+   {
+    "n": 3,
+    "title": "The Journey to the City",
+    "duration": 153.42,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-gulliver-in-lilliput/ch003.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-gulliver-in-lilliput/ch003.json"
+   },
+   {
+    "n": 4,
+    "title": "The Emperor",
+    "duration": 235.52,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-gulliver-in-lilliput/ch004.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-gulliver-in-lilliput/ch004.json"
+   },
+   {
+    "n": 5,
+    "title": "What Is in My Pockets?",
+    "duration": 192.03,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-gulliver-in-lilliput/ch005.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-gulliver-in-lilliput/ch005.json"
+   },
+   {
+    "n": 6,
+    "title": "Games at Court",
+    "duration": 216.42,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-gulliver-in-lilliput/ch006.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-gulliver-in-lilliput/ch006.json"
+   },
+   {
+    "n": 7,
+    "title": "The Promise",
+    "duration": 127.53,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-gulliver-in-lilliput/ch007.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-gulliver-in-lilliput/ch007.json"
+   },
+   {
+    "n": 8,
+    "title": "High Heels and Small Ends",
+    "duration": 267.02,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-gulliver-in-lilliput/ch008.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-gulliver-in-lilliput/ch008.json"
+   },
+   {
+    "n": 9,
+    "title": "The Ships of Blefuscu",
+    "duration": 232.18,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-gulliver-in-lilliput/ch009.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-gulliver-in-lilliput/ch009.json"
+   },
+   {
+    "n": 10,
+    "title": "Fire in the Palace",
+    "duration": 186.41,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-gulliver-in-lilliput/ch010.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-gulliver-in-lilliput/ch010.json"
+   },
+   {
+    "n": 11,
+    "title": "A Visitor at Night",
+    "duration": 224.97,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-gulliver-in-lilliput/ch011.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-gulliver-in-lilliput/ch011.json"
+   },
+   {
+    "n": 12,
+    "title": "Escape to Blefuscu",
+    "duration": 76.12,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-gulliver-in-lilliput/ch012.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-gulliver-in-lilliput/ch012.json"
+   },
+   {
+    "n": 13,
+    "title": "A Boat in the Sea",
+    "duration": 181.0,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-gulliver-in-lilliput/ch013.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-gulliver-in-lilliput/ch013.json"
+   },
+   {
+    "n": 14,
+    "title": "Home Again",
+    "duration": 226.48,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-gulliver-in-lilliput/ch014.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-gulliver-in-lilliput/ch014.json"
+   }
+  ]
+ },
+ "cover": "/assets/library/covers/en-a1-gulliver-in-lilliput.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Title: Gulliver&#x27;s Travels, Jonathan Swift (1726)</p>\n<p>Author: Jonathan Swift (died 1745)</p>\n<p>First published: 1726</p>\n<p>Copyright status: Biblyx chose this work with a selection rule: every author and translator of the original text died before 1926, and the work was first published before 1930. On that basis we believe the original text is in the public domain in the United States and in countries where copyright lasts up to 100 years after the author's death. This is our assessment, not a legal guarantee: copyright rules differ between countries and can change, so if you plan to reuse the text, check the rules where you live.</p>\n<h3>This Biblyx edition</h3>\n<p>This book is an adaptation. The easy-language retelling is a new text written by Biblyx for language learners, based on the original work named above. It is not the author's original text and does not reproduce it.</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, namely the easy-language text and the cover design. It does not cover the original work, whose status is described above. Biblyx claims no copyright in the original work.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": false,
+ "description": null,
+ "url": "/library/english/en-a1-gulliver-in-lilliput/"
+}

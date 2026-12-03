@@ -1,0 +1,81 @@
+{
+ "id": "es-b1-la-edad-de-oro-menique-la-muneca-negra-bebe-y-el",
+ "lang": "es",
+ "lang_slug": "spanish",
+ "level": "B1",
+ "kind": "original",
+ "title": "La Edad de Oro",
+ "author": "José Martí",
+ "original": null,
+ "creators": [
+  {
+   "role": "creators",
+   "name": "José Martí; Meñique and El camarón are his adaptations of Laboulaye, Los dos príncipes of Helen Hunt Jackson",
+   "died": null
+  }
+ ],
+ "first_published": 1889,
+ "words": 18569,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Meñique",
+   "words": 5500
+  },
+  {
+   "n": 2,
+   "title": "Bebé y el señor don Pomposo",
+   "words": 1459
+  },
+  {
+   "n": 3,
+   "title": "Nené traviesa",
+   "words": 1835
+  },
+  {
+   "n": 4,
+   "title": "El camarón encantado",
+   "words": 3106
+  },
+  {
+   "n": 5,
+   "title": "La muñeca negra",
+   "words": 2983
+  },
+  {
+   "n": 6,
+   "title": "Los dos ruiseñores",
+   "words": 3686
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "Meñique",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "(Del francés, de Laboulaye)"
+   },
+   {
+    "kind": "p",
+    "text": "Cuento de magia, donde se relata la historia del sabichoso Meñique, y se ve que el saber vale más que la fuerza."
+   },
+   {
+    "kind": "p",
+    "text": "En un país muy extraño vivió hace mucho tiempo un campesino que tenía tres hijos: Pedro, Pablo y Juancito. Pedro era gordo y grande, de cara colorada, y de pocas entendederas; Pablo era canijo y paliducho, lleno de envidias y de celos; Juancito era lindo como una mujer, y más ligero que un resorte, pero tan chiquitín que se podía esconder en una bota de su padre. Nadie le decía Juan, sino Meñique."
+   }
+  ],
+  "words": 99
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/es/es-b1-la-edad-de-oro-menique-la-muneca-negra-bebe-y-el.epub",
+  "bytes": 465369,
+  "sha256": "ca6783381f41fd6748084c55cfa1cdeb7f32039b35cd0737921da0f706b05d4f"
+ },
+ "audio": null,
+ "cover": "/assets/library/covers/es-b1-la-edad-de-oro-menique-la-muneca-negra-bebe-y-el.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>First published: 1889</p>\n<p>Copyright status: Biblyx chose this work with a selection rule: every author and translator of the original text died before 1926, and the work was first published before 1930. On that basis we believe the original text is in the public domain in the United States and in countries where copyright lasts up to 100 years after the author's death. This is our assessment, not a legal guarantee: copyright rules differ between countries and can change, so if you plan to reuse the text, check the rules where you live.</p>\n<h3>This Biblyx edition</h3>\n<p>Text: transcribed from the original printed edition; notes and page numbers removed.</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, such as the cover design. It does not cover the text of the work, whose status is described above. Biblyx claims no copyright in the public-domain text.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": false,
+ "description": null,
+ "url": "/library/spanish/es-b1-la-edad-de-oro-menique-la-muneca-negra-bebe-y-el/"
+}

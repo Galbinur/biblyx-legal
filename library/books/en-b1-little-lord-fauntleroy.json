@@ -1,0 +1,118 @@
+{
+ "id": "en-b1-little-lord-fauntleroy",
+ "lang": "en",
+ "lang_slug": "english",
+ "level": "B1",
+ "kind": "original",
+ "title": "Little Lord Fauntleroy",
+ "author": "Frances Hodgson Burnett",
+ "original": null,
+ "creators": [
+  {
+   "role": "author",
+   "name": "Frances Hodgson Burnett",
+   "died": 1924
+  }
+ ],
+ "first_published": 1886,
+ "words": 58261,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "I",
+   "words": 3574
+  },
+  {
+   "n": 2,
+   "title": "II",
+   "words": 8357
+  },
+  {
+   "n": 3,
+   "title": "III",
+   "words": 1948
+  },
+  {
+   "n": 4,
+   "title": "IV",
+   "words": 3865
+  },
+  {
+   "n": 5,
+   "title": "V",
+   "words": 6550
+  },
+  {
+   "n": 6,
+   "title": "VI",
+   "words": 7253
+  },
+  {
+   "n": 7,
+   "title": "VII",
+   "words": 2455
+  },
+  {
+   "n": 8,
+   "title": "VIII",
+   "words": 3173
+  },
+  {
+   "n": 9,
+   "title": "IX",
+   "words": 2167
+  },
+  {
+   "n": 10,
+   "title": "X",
+   "words": 6301
+  },
+  {
+   "n": 11,
+   "title": "XI",
+   "words": 3815
+  },
+  {
+   "n": 12,
+   "title": "XII",
+   "words": 2980
+  },
+  {
+   "n": 13,
+   "title": "XIII",
+   "words": 1883
+  },
+  {
+   "n": 14,
+   "title": "XIV",
+   "words": 1515
+  },
+  {
+   "n": 15,
+   "title": "XV",
+   "words": 2425
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "I",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "Cedric himself knew nothing whatever about it. It had never been even mentioned to him. He knew that his papa had been an Englishman, because his mamma had told him so; but then his papa had died when he was so little a boy that he could not remember very much about him, except that he was big, and had blue eyes and a long mustache, and that it was a splendid thing to be carried around the room on his shoulder. Since his papa’s death, Cedric had found out that it was best not to talk to his mamma about him. When his father was ill, Cedric had been sent away, and when he had returned, everything was over; and his mother, who had been very ill, too, was only just beginning to sit in her chair by the window. She was pale and thin, and all the dimples had gone from her pretty face, and her eyes looked large and mournful, and she was dressed in black."
+   }
+  ],
+  "words": 169
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/en/en-b1-little-lord-fauntleroy.epub",
+  "bytes": 535262,
+  "sha256": "a6e32334583e29a7d1fb743db7a5c64dc2b8a7487a511d5f7d1d5bff736d1ad7"
+ },
+ "audio": null,
+ "cover": "/assets/library/covers/en-b1-little-lord-fauntleroy.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Author: Frances Hodgson Burnett (died 1924)</p>\n<p>First published: 1886</p>\n<p>Copyright status: Biblyx chose this work with a selection rule: every author and translator of the original text died before 1926, and the work was first published before 1930. On that basis we believe the original text is in the public domain in the United States and in countries where copyright lasts up to 100 years after the author's death. This is our assessment, not a legal guarantee: copyright rules differ between countries and can change, so if you plan to reuse the text, check the rules where you live.</p>\n<h3>This Biblyx edition</h3>\n<p>Text: based on the Standard Ebooks edition (<a href=\"https://standardebooks.org/ebooks/frances-hodgson-burnett/little-lord-fauntleroy\">https://standardebooks.org/ebooks/frances-hodgson-burnett/little-lord-fauntleroy</a>), dedicated to the public domain (CC0).</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, such as the cover design. It does not cover the text of the work, whose status is described above. Biblyx claims no copyright in the public-domain text.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": false,
+ "description": null,
+ "url": "/library/english/en-b1-little-lord-fauntleroy/"
+}

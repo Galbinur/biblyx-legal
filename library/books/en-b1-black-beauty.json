@@ -1,0 +1,288 @@
+{
+ "id": "en-b1-black-beauty",
+ "lang": "en",
+ "lang_slug": "english",
+ "level": "B1",
+ "kind": "original",
+ "title": "Black Beauty",
+ "author": "Anna Sewell",
+ "original": null,
+ "creators": [
+  {
+   "role": "author",
+   "name": "Anna Sewell",
+   "died": 1878
+  }
+ ],
+ "first_published": 1877,
+ "words": 59456,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "I: My Early Home",
+   "words": 777
+  },
+  {
+   "n": 2,
+   "title": "II: The Hunt",
+   "words": 1018
+  },
+  {
+   "n": 3,
+   "title": "III: My Breaking In",
+   "words": 1446
+  },
+  {
+   "n": 4,
+   "title": "IV: Birtwick Park",
+   "words": 979
+  },
+  {
+   "n": 5,
+   "title": "V: A Fair Start",
+   "words": 1238
+  },
+  {
+   "n": 6,
+   "title": "VI: Liberty",
+   "words": 559
+  },
+  {
+   "n": 7,
+   "title": "VII: Ginger",
+   "words": 1577
+  },
+  {
+   "n": 8,
+   "title": "VIII: Ginger’s Story Continued",
+   "words": 1298
+  },
+  {
+   "n": 9,
+   "title": "IX: Merrylegs",
+   "words": 988
+  },
+  {
+   "n": 10,
+   "title": "X: A Talk in the Orchard",
+   "words": 1937
+  },
+  {
+   "n": 11,
+   "title": "XI: Plain Speaking",
+   "words": 1052
+  },
+  {
+   "n": 12,
+   "title": "XII: A Stormy Day",
+   "words": 1151
+  },
+  {
+   "n": 13,
+   "title": "XIII: The Devil’s Trade Mark",
+   "words": 999
+  },
+  {
+   "n": 14,
+   "title": "XIV: James Howard",
+   "words": 958
+  },
+  {
+   "n": 15,
+   "title": "XV: The Old Hostler",
+   "words": 992
+  },
+  {
+   "n": 16,
+   "title": "XVI: The Fire",
+   "words": 1332
+  },
+  {
+   "n": 17,
+   "title": "XVII: John Manly’s Talk",
+   "words": 1277
+  },
+  {
+   "n": 18,
+   "title": "XVIII: Going for the Doctor",
+   "words": 1313
+  },
+  {
+   "n": 19,
+   "title": "XIX: Only Ignorance",
+   "words": 755
+  },
+  {
+   "n": 20,
+   "title": "XX: Joe Green",
+   "words": 909
+  },
+  {
+   "n": 21,
+   "title": "XXI: The Parting",
+   "words": 915
+  },
+  {
+   "n": 22,
+   "title": "XXII: Earlshall",
+   "words": 1342
+  },
+  {
+   "n": 23,
+   "title": "XXIII: A Strike for Liberty",
+   "words": 1101
+  },
+  {
+   "n": 24,
+   "title": "XXIV: The Lady Anne, or a Runaway Horse",
+   "words": 2028
+  },
+  {
+   "n": 25,
+   "title": "XXV: Reuben Smith",
+   "words": 1211
+  },
+  {
+   "n": 26,
+   "title": "XXVI: How It Ended",
+   "words": 925
+  },
+  {
+   "n": 27,
+   "title": "XXVII: Ruined and Going Downhill",
+   "words": 921
+  },
+  {
+   "n": 28,
+   "title": "XXVIII: A Job Horse and His Drivers",
+   "words": 1205
+  },
+  {
+   "n": 29,
+   "title": "XXIX: Cockneys",
+   "words": 2182
+  },
+  {
+   "n": 30,
+   "title": "XXX: A Thief",
+   "words": 840
+  },
+  {
+   "n": 31,
+   "title": "XXXI: A Humbug",
+   "words": 949
+  },
+  {
+   "n": 32,
+   "title": "XXXII: A Horse Fair",
+   "words": 1158
+  },
+  {
+   "n": 33,
+   "title": "XXXIII: A London Cab Horse",
+   "words": 1338
+  },
+  {
+   "n": 34,
+   "title": "XXXIV: An Old War Horse",
+   "words": 1671
+  },
+  {
+   "n": 35,
+   "title": "XXXV: Jerry Barker",
+   "words": 1865
+  },
+  {
+   "n": 36,
+   "title": "XXXVI: The Sunday Cab",
+   "words": 1562
+  },
+  {
+   "n": 37,
+   "title": "XXXVII: The Golden Rule",
+   "words": 1147
+  },
+  {
+   "n": 38,
+   "title": "XXXVIII: Dolly and a Real Gentleman",
+   "words": 1322
+  },
+  {
+   "n": 39,
+   "title": "XXXIX: Seedy Sam",
+   "words": 1213
+  },
+  {
+   "n": 40,
+   "title": "XL: Poor Ginger",
+   "words": 717
+  },
+  {
+   "n": 41,
+   "title": "XLI: The Butcher",
+   "words": 1006
+  },
+  {
+   "n": 42,
+   "title": "XLII: The Election",
+   "words": 548
+  },
+  {
+   "n": 43,
+   "title": "XLIII: A Friend in Need",
+   "words": 1379
+  },
+  {
+   "n": 44,
+   "title": "XLIV: Old Captain and His Successor",
+   "words": 1472
+  },
+  {
+   "n": 45,
+   "title": "XLV: Jerry’s New Year",
+   "words": 1942
+  },
+  {
+   "n": 46,
+   "title": "XLVI: Jakes and the Lady",
+   "words": 1208
+  },
+  {
+   "n": 47,
+   "title": "XLVII: Hard Times",
+   "words": 1451
+  },
+  {
+   "n": 48,
+   "title": "XLVIII: Farmer Thoroughgood and His Grandson Willie",
+   "words": 1231
+  },
+  {
+   "n": 49,
+   "title": "XLIX: My Last Home",
+   "words": 1052
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "I: My Early Home",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "The first place that I can well remember was a large pleasant meadow with a pond of clear water in it. Some shady trees leaned over it, and rushes and water-lilies grew at the deep end. Over the hedge on one side we looked into a plowed field, and on the other we looked over a gate at our master’s house, which stood by the roadside; at the top of the meadow was a grove of fir trees, and at the bottom a running brook overhung by a steep bank."
+   }
+  ],
+  "words": 90
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/en/en-b1-black-beauty.epub",
+  "bytes": 557906,
+  "sha256": "a1176ebc4549c61fc0c0766e2da874e78f696853fa8eb55afe1b0bc9d684359f"
+ },
+ "audio": null,
+ "cover": "/assets/library/covers/en-b1-black-beauty.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Author: Anna Sewell (died 1878)</p>\n<p>First published: 1877</p>\n<p>Copyright status: Biblyx chose this work with a selection rule: every author and translator of the original text died before 1926, and the work was first published before 1930. On that basis we believe the original text is in the public domain in the United States and in countries where copyright lasts up to 100 years after the author's death. This is our assessment, not a legal guarantee: copyright rules differ between countries and can change, so if you plan to reuse the text, check the rules where you live.</p>\n<h3>This Biblyx edition</h3>\n<p>Text: based on the Standard Ebooks edition (<a href=\"https://standardebooks.org/ebooks/anna-sewell/black-beauty\">https://standardebooks.org/ebooks/anna-sewell/black-beauty</a>), dedicated to the public domain (CC0).</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, such as the cover design. It does not cover the text of the work, whose status is described above. Biblyx claims no copyright in the public-domain text.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": false,
+ "description": null,
+ "url": "/library/english/en-b1-black-beauty/"
+}

@@ -1,0 +1,161 @@
+{
+ "id": "ar-a2-n129",
+ "lang": "ar",
+ "lang_slug": "arabic",
+ "level": "A2",
+ "kind": "original",
+ "title": "قصص أفريقية 2",
+ "author": "African Storybook",
+ "original": null,
+ "creators": [
+  {
+   "role": "creators",
+   "name": "per story: see stories[].credits",
+   "died": null
+  }
+ ],
+ "first_published": null,
+ "words": 6424,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "الماعز و الكلب و البقرة",
+   "words": 120
+  },
+  {
+   "n": 2,
+   "title": "أنانسي و الحكمة",
+   "words": 223
+  },
+  {
+   "n": 3,
+   "title": "القرار",
+   "words": 140
+  },
+  {
+   "n": 4,
+   "title": "سمبقواير",
+   "words": 703
+  },
+  {
+   "n": 5,
+   "title": "نوزيبال والشعرات الثلاث",
+   "words": 321
+  },
+  {
+   "n": 6,
+   "title": "انتقام طائر دليل المناحل",
+   "words": 609
+  },
+  {
+   "n": 7,
+   "title": "خلاي تتحدث إلى النباتات",
+   "words": 130
+  },
+  {
+   "n": 8,
+   "title": "البذرة الصغيرة – حكاية ونقاري ماتهاي",
+   "words": 335
+  },
+  {
+   "n": 9,
+   "title": "لماذا لاتملك أفراس النهرشعرا",
+   "words": 169
+  },
+  {
+   "n": 10,
+   "title": "الدجاجة والدودة",
+   "words": 243
+  },
+  {
+   "n": 11,
+   "title": "الدجاجة والنسر",
+   "words": 316
+  },
+  {
+   "n": 12,
+   "title": "صغير الحمار",
+   "words": 405
+  },
+  {
+   "n": 13,
+   "title": "في عطلة مع الجدة",
+   "words": 480
+  },
+  {
+   "n": 14,
+   "title": "ماقزوي",
+   "words": 701
+  },
+  {
+   "n": 15,
+   "title": "ما قالته أخت فوسي",
+   "words": 395
+  },
+  {
+   "n": 16,
+   "title": "موز جدتي",
+   "words": 451
+  },
+  {
+   "n": 17,
+   "title": "أغنية سكيما",
+   "words": 376
+  },
+  {
+   "n": 18,
+   "title": "يوم تركت المنزل ذاهباً إلى المدينة",
+   "words": 307
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "الماعز و الكلب و البقرة",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "الماعز و الكلب و البقرة كانوا أصدقاء جدا. في أحد الأيام ذهبوا رحلة بسيارة أجرة."
+   },
+   {
+    "kind": "p",
+    "text": "عندما وصلوا إلى نهاية الرحلة ،طلب منهم السائق أجرة رحلتهما. دفعت البقرة ماعليها."
+   },
+   {
+    "kind": "p",
+    "text": "دفع الكلب زيادة ،لأنه لم يكن يعرف المبلغ المطلوب."
+   },
+   {
+    "kind": "p",
+    "text": "بينما كان السائق يعطي الكلب باقي النقود ،هربت الماعز بعيدا."
+   },
+   {
+    "kind": "p",
+    "text": "غضب السائق جدا فتركهم ورحل بسيارته دون أن يعطي الكلب باقي نقوده."
+   },
+   {
+    "kind": "p",
+    "text": "لهذا السبب يركض الكلب،حتى اليوم أمام كل سيارة ،وينظر إليها نظرة سريعة للبحث عن السائق الذي أخذ باقي النقود."
+   },
+   {
+    "kind": "p",
+    "text": "أما الماعز فقد كانت تهرب عندما تسمع صوت أي سيارة فهي تخاف أن يقبض عليها لأنها لم تدفع ما عليها من النقود."
+   },
+   {
+    "kind": "p",
+    "text": "أما البقرة فهي لاتهتم عندما تأتي أي سيارة. وتأخذ كثل وقتها بعبور الشارع لأنها تعرف أنها دفعت كل ماعليها كاملا."
+   }
+  ],
+  "words": 120
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/ar/ar-a2-n129.epub",
+  "bytes": 442220,
+  "sha256": "2e0d40dae445e98c9289ff8e6209e1461df57656ab11df4b4a538c4df81d3a76"
+ },
+ "audio": null,
+ "cover": "/assets/library/covers/ar-a2-n129.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Copyright status: not in the public domain. The stories belong to their authors and translators and are used under the Creative Commons licences named for each story below.</p>\n<h3>This Biblyx edition</h3>\n<h3>Stories and credits</h3>\n<p class=\"small\"><b>الماعز و الكلب و البقرة</b>. Author: Fabian Wakholi. Translation: Heba Tesheh. Source: <a href=\"https://global-asp.github.io/stories/ar/0004_الماعز-و-الكلب-و-البقرة.html\">https://global-asp.github.io/stories/ar/0004_الماعز-و-الكلب-و-البقرة.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/goat-dog-and-cow\">http://africanstorybook.org/stories/goat-dog-and-cow</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>أنانسي و الحكمة</b>. Author: Ghanaian folktale. Translation: Abrar Wafa. Source: <a href=\"https://global-asp.github.io/stories/ar/0006_أنانسي-و-الحكمة.html\">https://global-asp.github.io/stories/ar/0006_أنانسي-و-الحكمة.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/anansi-and-wisdom\">http://africanstorybook.org/stories/anansi-and-wisdom</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>القرار</b>. Author: Ursula Nafula. Translation: Heba Tesheh. Source: <a href=\"https://global-asp.github.io/stories/ar/0027_القرار.html\">https://global-asp.github.io/stories/ar/0027_القرار.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/decision\">http://africanstorybook.org/stories/decision</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>سمبقواير</b>. Author: Rukia Nantale. Translation: Maaouia Haj Mabrouk. Source: <a href=\"https://global-asp.github.io/stories/ar/0052_سمبقواير.html\">https://global-asp.github.io/stories/ar/0052_سمبقواير.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/simbegwire\">http://africanstorybook.org/stories/simbegwire</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>نوزيبال والشعرات الثلاث</b>. Author: Tessa Welch. Translation: Maaouia Haj Mabrouk. Source: <a href=\"https://global-asp.github.io/stories/ar/0066_نوزيبال-والشعرات-الثلاث.html\">https://global-asp.github.io/stories/ar/0066_نوزيبال-والشعرات-الثلاث.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/nozibele-and-three-hairs\">http://africanstorybook.org/stories/nozibele-and-three-hairs</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>انتقام طائر دليل المناحل</b>. Author: Zulu folktale. Translation: Maaouia Haj Mabrouk. Source: <a href=\"https://global-asp.github.io/stories/ar/0072_انتقام-طائر-دليل-المناحل.html\">https://global-asp.github.io/stories/ar/0072_انتقام-طائر-دليل-المناحل.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/honeyguide%E2%80%99s-revenge\">http://africanstorybook.org/stories/honeyguide%E2%80%99s-revenge</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>خلاي تتحدث إلى النباتات</b>. Author: Ursula Nafula. Translation: Heba Tesheh. Source: <a href=\"https://global-asp.github.io/stories/ar/0089_خلاي-تتحدث-إلى-النباتات.html\">https://global-asp.github.io/stories/ar/0089_خلاي-تتحدث-إلى-النباتات.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/khalai-talks-plants\">http://africanstorybook.org/stories/khalai-talks-plants</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>البذرة الصغيرة – حكاية ونقاري ماتهاي</b>. Author: Nicola Rijsdijk. Translation: Maaouia Haj Mabrouk. Source: <a href=\"https://global-asp.github.io/stories/ar/0110_البذرة-الصغيرة-حكاية-ونقاري-ماتهاي.html\">https://global-asp.github.io/stories/ar/0110_البذرة-الصغيرة-حكاية-ونقاري-ماتهاي.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/tiny-seed-story-wangari-maathai\">http://africanstorybook.org/stories/tiny-seed-story-wangari-maathai</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>لماذا لاتملك أفراس النهرشعرا</b>. Author: Basilio Gimo, David Ker. Translation: Heba Tesheh. Source: <a href=\"https://global-asp.github.io/stories/ar/0111_لماذا-لاتملك-أفراس-النهرشعرا.html\">https://global-asp.github.io/stories/ar/0111_لماذا-لاتملك-أفراس-النهرشعرا.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/why-hippos-have-no-hair\">http://africanstorybook.org/stories/why-hippos-have-no-hair</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>الدجاجة والدودة</b>. Author: Winny Asara. Translation: Abrar Wafa. Source: <a href=\"https://global-asp.github.io/stories/ar/0141_-الدجاجة-والدودة-.html\">https://global-asp.github.io/stories/ar/0141_-الدجاجة-والدودة-.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/chicken-and-millipede\">http://africanstorybook.org/stories/chicken-and-millipede</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>الدجاجة والنسر</b>. Author: Ann Nduku. Translation: Abrar Wafa. Source: <a href=\"https://global-asp.github.io/stories/ar/0158_الدجاجة-والنسر.html\">https://global-asp.github.io/stories/ar/0158_الدجاجة-والنسر.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/hen-and-eagle\">http://africanstorybook.org/stories/hen-and-eagle</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>صغير الحمار</b>. Author: Lindiwe Matshikiza. Translation: Maaouia Haj Mabrouk. Source: <a href=\"https://global-asp.github.io/stories/ar/0201_صغير-الحمار.html\">https://global-asp.github.io/stories/ar/0201_صغير-الحمار.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/donkey-child\">http://africanstorybook.org/stories/donkey-child</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>في عطلة مع الجدة</b>. Author: Violet Otieno. Translation: Maaouia Haj Mabrouk. Source: <a href=\"https://global-asp.github.io/stories/ar/0243_في-عطلة-مع-الجدة.html\">https://global-asp.github.io/stories/ar/0243_في-عطلة-مع-الجدة.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/holidays-grandmother\">http://africanstorybook.org/stories/holidays-grandmother</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>ماقزوي</b>. Author: Lesley Koyi. Translation: Maaouia Haj Mabrouk. Source: <a href=\"https://global-asp.github.io/stories/ar/0262_ماقزوي.html\">https://global-asp.github.io/stories/ar/0262_ماقزوي.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/magozwe-0\">http://africanstorybook.org/stories/magozwe-0</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>ما قالته أخت فوسي</b>. Author: Nina Orange. Translation: Maaouia Haj Mabrouk. Source: <a href=\"https://global-asp.github.io/stories/ar/0291_ما-قالته-أخت-فوسي.html\">https://global-asp.github.io/stories/ar/0291_ما-قالته-أخت-فوسي.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/what-vusis-sister-said\">http://africanstorybook.org/stories/what-vusis-sister-said</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>موز جدتي</b>. Author: Ursula Nafula. Translation: Maaouia Haj Mabrouk. Source: <a href=\"https://global-asp.github.io/stories/ar/0294_موز-جدتي.html\">https://global-asp.github.io/stories/ar/0294_موز-جدتي.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/grandma%E2%80%99s-bananas\">http://africanstorybook.org/stories/grandma%E2%80%99s-bananas</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>أغنية سكيما</b>. Author: Ursula Nafula. Translation: Maaouia Haj Mabrouk. Source: <a href=\"https://global-asp.github.io/stories/ar/0315_أغنية-سكيما.html\">https://global-asp.github.io/stories/ar/0315_أغنية-سكيما.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/sakima%E2%80%99s-song\">http://africanstorybook.org/stories/sakima%E2%80%99s-song</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>يوم تركت المنزل ذاهباً إلى المدينة</b>. Author: Lesley Koyi, Ursula Nafula. Translation: Maged Hassan. Source: <a href=\"https://global-asp.github.io/stories/ar/0324_يوم-تركت-المنزل-ذاهبا-إلي-المدينة.html\">https://global-asp.github.io/stories/ar/0324_يوم-تركت-المنزل-ذاهبا-إلي-المدينة.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/day-i-left-home-city\">http://africanstorybook.org/stories/day-i-left-home-city</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\">Changes by Biblyx: the stories were collected into one book and converted to EPUB; the pictures, page numbers and credit pages were left out (the credits are on this page). No illustrations from the source are used; the cover is Biblyx's own. The authors, translators and the African Storybook and Global Storybooks projects do not endorse this edition.</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, such as the cover design. It does not cover the stories, which are used under the licences named above. Biblyx claims no copyright in the CC BY stories; their licences apply to them as stated above.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": true,
+ "description": null,
+ "url": "/library/arabic/ar-a2-n129/"
+}

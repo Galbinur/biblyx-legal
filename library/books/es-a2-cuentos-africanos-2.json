@@ -1,0 +1,107 @@
+{
+ "id": "es-a2-cuentos-africanos-2",
+ "lang": "es",
+ "lang_slug": "spanish",
+ "level": "A2",
+ "kind": "original",
+ "title": "Cuentos africanos 2",
+ "author": "African Storybook",
+ "original": null,
+ "creators": [
+  {
+   "role": "creators",
+   "name": "Lesley Koyi, Rukia Nantale, Nicola Rijsdijk, Ursula Nafula, Violet Otieno, Lindiwe Matshikiza et al.; Spanish: Karina Vásquez",
+   "died": null
+  }
+ ],
+ "first_published": null,
+ "words": 6772,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Magozwe",
+   "words": 863
+  },
+  {
+   "n": 2,
+   "title": "Simbegwire",
+   "words": 896
+  },
+  {
+   "n": 3,
+   "title": "La venganza del Pájaro Miel",
+   "words": 691
+  },
+  {
+   "n": 4,
+   "title": "Una pequeña semilla: la historia de Wangari Maathai",
+   "words": 437
+  },
+  {
+   "n": 5,
+   "title": "El día que dejé mi casa para irme a la ciudad",
+   "words": 445
+  },
+  {
+   "n": 6,
+   "title": "De vacaciones con la abuela",
+   "words": 600
+  },
+  {
+   "n": 7,
+   "title": "Lo que la hermana de Vusi dijo",
+   "words": 545
+  },
+  {
+   "n": 8,
+   "title": "Los plátanos de mi abuela",
+   "words": 538
+  },
+  {
+   "n": 9,
+   "title": "La canción de Sakima",
+   "words": 475
+  },
+  {
+   "n": 10,
+   "title": "El Niño Burro",
+   "words": 487
+  },
+  {
+   "n": 11,
+   "title": "La Gallina y el Águila",
+   "words": 399
+  },
+  {
+   "n": 12,
+   "title": "Nozibele y sus tres cabellos",
+   "words": 396
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "Magozwe",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "En la ajetreada ciudad de Nairobi, lejos de la apacible vida hogareña, vivía un grupo de jóvenes mendigos. Vivían el día a día como si no hubiera futuro. Una mañana, los chicos estaban empacando sus mantas después de dormir en la fría calle. Prendieron una fogata con basura para espantar el frío. Uno de los jóvenes del grupo era Magozwe. Era el más joven."
+   },
+   {
+    "kind": "p",
+    "text": "Cuando los padres de Magozwe murieron, él sólo tenía cinco años de edad. Se fue a vivir con su tío. Pero Magozwe no le importaba a ese hombre. No le daba suficiente comida. Y lo hacía trabajar muy duro."
+   }
+  ],
+  "words": 103
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/es/es-a2-cuentos-africanos-2.epub",
+  "bytes": 434666,
+  "sha256": "9aafa180f48cf764d71c57f06142422b33a0f5976e2087d103c2b142113972e6"
+ },
+ "audio": null,
+ "cover": "/assets/library/covers/es-a2-cuentos-africanos-2.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Copyright status: not in the public domain. The stories belong to their authors and translators and are used under the Creative Commons licences named for each story below.</p>\n<h3>This Biblyx edition</h3>\n<h3>Stories and credits</h3>\n<p class=\"small\"><b>Magozwe</b>. Author: Lesley Koyi. Translation: Karina Vásquez. Source: <a href=\"https://global-asp.github.io/stories/es/0262_magozwe.html\">https://global-asp.github.io/stories/es/0262_magozwe.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/magozwe-0\">http://africanstorybook.org/stories/magozwe-0</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>Simbegwire</b>. Author: Rukia Nantale. Translation: Karina Vásquez. Source: <a href=\"https://global-asp.github.io/stories/es/0052_simbegwire.html\">https://global-asp.github.io/stories/es/0052_simbegwire.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/simbegwire\">http://africanstorybook.org/stories/simbegwire</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>La venganza del Pájaro Miel</b>. Author: Zulu folktale. Translation: Karina Vásquez. Source: <a href=\"https://global-asp.github.io/stories/es/0072_la-venganza-del-pájaro-miel.html\">https://global-asp.github.io/stories/es/0072_la-venganza-del-pájaro-miel.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/honeyguide%E2%80%99s-revenge\">http://africanstorybook.org/stories/honeyguide%E2%80%99s-revenge</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>Una pequeña semilla: la historia de Wangari Maathai</b>. Author: Nicola Rijsdijk. Translation: Karina Vásquez. Source: <a href=\"https://global-asp.github.io/stories/es/0110_una-pequeña-semilla-la-historia-de-wangari-maathai.html\">https://global-asp.github.io/stories/es/0110_una-pequeña-semilla-la-historia-de-wangari-maathai.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/tiny-seed-story-wangari-maathai\">http://africanstorybook.org/stories/tiny-seed-story-wangari-maathai</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>El día que dejé mi casa para irme a la ciudad</b>. Author: Lesley Koyi, Ursula Nafula. Translation: Karina Vásquez. Source: <a href=\"https://global-asp.github.io/stories/es/0324_el-día-que-dejé-mi-casa-para-irme-a-la-ciudad.html\">https://global-asp.github.io/stories/es/0324_el-día-que-dejé-mi-casa-para-irme-a-la-ciudad.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/day-i-left-home-city\">http://africanstorybook.org/stories/day-i-left-home-city</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>De vacaciones con la abuela</b>. Author: Violet Otieno. Translation: Karina Vásquez. Source: <a href=\"https://global-asp.github.io/stories/es/0243_de-vacaciones-con-la-abuela.html\">https://global-asp.github.io/stories/es/0243_de-vacaciones-con-la-abuela.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/holidays-grandmother\">http://africanstorybook.org/stories/holidays-grandmother</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>Lo que la hermana de Vusi dijo</b>. Author: Nina Orange. Translation: Karina Vásquez. Source: <a href=\"https://global-asp.github.io/stories/es/0291_lo-que-la-hermana-de-vusi-dijo.html\">https://global-asp.github.io/stories/es/0291_lo-que-la-hermana-de-vusi-dijo.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/what-vusis-sister-said\">http://africanstorybook.org/stories/what-vusis-sister-said</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>Los plátanos de mi abuela</b>. Author: Ursula Nafula. Translation: Karina Vásquez. Source: <a href=\"https://global-asp.github.io/stories/es/0294_los-platanos-de-mi-abuela.html\">https://global-asp.github.io/stories/es/0294_los-platanos-de-mi-abuela.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/grandma%E2%80%99s-bananas\">http://africanstorybook.org/stories/grandma%E2%80%99s-bananas</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>La canción de Sakima</b>. Author: Ursula Nafula. Translation: Karina Vásquez. Source: <a href=\"https://global-asp.github.io/stories/es/0315_la-canción-de-sakima.html\">https://global-asp.github.io/stories/es/0315_la-canción-de-sakima.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/sakima%E2%80%99s-song\">http://africanstorybook.org/stories/sakima%E2%80%99s-song</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>El Niño Burro</b>. Author: Lindiwe Matshikiza. Translation: Karina Vásquez. Source: <a href=\"https://global-asp.github.io/stories/es/0201_el-niño-burro.html\">https://global-asp.github.io/stories/es/0201_el-niño-burro.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/donkey-child\">http://africanstorybook.org/stories/donkey-child</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>La Gallina y el Águila</b>. Author: Ann Nduku. Translation: Karina Vásquez. Source: <a href=\"https://global-asp.github.io/stories/es/0158_la-gallina-y-el-águila.html\">https://global-asp.github.io/stories/es/0158_la-gallina-y-el-águila.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/hen-and-eagle\">http://africanstorybook.org/stories/hen-and-eagle</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>Nozibele y sus tres cabellos</b>. Author: Tessa Welch. Translation: Karina Vásquez. Source: <a href=\"https://global-asp.github.io/stories/es/0066_nozibele-y-sus-tres-cabellos.html\">https://global-asp.github.io/stories/es/0066_nozibele-y-sus-tres-cabellos.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/nozibele-and-three-hairs\">http://africanstorybook.org/stories/nozibele-and-three-hairs</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\">Changes by Biblyx: the stories were collected into one book and converted to EPUB; the pictures, page numbers and credit pages were left out (the credits are on this page). No illustrations from the source are used; the cover is Biblyx's own. The authors, translators and the African Storybook and Global Storybooks projects do not endorse this edition.</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, such as the cover design. It does not cover the stories, which are used under the licences named above. Biblyx claims no copyright in the CC BY stories; their licences apply to them as stated above.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": true,
+ "description": null,
+ "url": "/library/spanish/es-a2-cuentos-africanos-2/"
+}

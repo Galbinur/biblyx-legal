@@ -1,0 +1,194 @@
+{
+ "id": "fr-b1-les-malheurs-de-sophie",
+ "lang": "fr",
+ "lang_slug": "french",
+ "level": "B1",
+ "kind": "original",
+ "title": "Les Malheurs de Sophie",
+ "author": "Comtesse de Ségur",
+ "original": null,
+ "creators": [
+  {
+   "role": "author",
+   "name": "Comtesse de Ségur",
+   "died": 1874
+  },
+  {
+   "role": "creators",
+   "name": "Comtesse de Ségur; original illustrations Bertall",
+   "died": null
+  }
+ ],
+ "first_published": null,
+ "words": 35357,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "I: LA POUPÉE DE CIRE",
+   "words": 1432
+  },
+  {
+   "n": 2,
+   "title": "II: L’ENTERREMENT",
+   "words": 385
+  },
+  {
+   "n": 3,
+   "title": "III: LA CHAUX",
+   "words": 817
+  },
+  {
+   "n": 4,
+   "title": "IV: LES PETITS POISSONS",
+   "words": 1662
+  },
+  {
+   "n": 5,
+   "title": "V: LE POULET NOIR",
+   "words": 1142
+  },
+  {
+   "n": 6,
+   "title": "VI: L’ABEILLE",
+   "words": 1126
+  },
+  {
+   "n": 7,
+   "title": "VII: LES CHEVEUX MOUILLÉS",
+   "words": 907
+  },
+  {
+   "n": 8,
+   "title": "VIII: LES SOURCILS COUPÉS",
+   "words": 533
+  },
+  {
+   "n": 9,
+   "title": "IX: LE PAIN DES CHEVAUX",
+   "words": 1257
+  },
+  {
+   "n": 10,
+   "title": "X: LA CRÈME ET LE PAIN CHAUD",
+   "words": 1113
+  },
+  {
+   "n": 11,
+   "title": "XI: L’ÉCUREUIL",
+   "words": 2069
+  },
+  {
+   "n": 12,
+   "title": "XII: LE THÉ",
+   "words": 2208
+  },
+  {
+   "n": 13,
+   "title": "XIII: LES LOUPS",
+   "words": 1480
+  },
+  {
+   "n": 14,
+   "title": "XIV: LA JOUE ÉCORCHÉE",
+   "words": 1566
+  },
+  {
+   "n": 15,
+   "title": "XV: ÉLISABETH",
+   "words": 801
+  },
+  {
+   "n": 16,
+   "title": "XVI: LES FRUITS CONFITS",
+   "words": 3080
+  },
+  {
+   "n": 17,
+   "title": "XVII: LE CHAT ET LE BOUVREUIL",
+   "words": 2207
+  },
+  {
+   "n": 18,
+   "title": "XVIII: LA BOÎTE À OUVRAGE",
+   "words": 1760
+  },
+  {
+   "n": 19,
+   "title": "XIX: L’ÂNE",
+   "words": 4237
+  },
+  {
+   "n": 20,
+   "title": "XX: LA PETITE VOITURE",
+   "words": 2100
+  },
+  {
+   "n": 21,
+   "title": "XXI: LA TORTUE",
+   "words": 1756
+  },
+  {
+   "n": 22,
+   "title": "XXII: LE DÉPART",
+   "words": 1719
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "I: LA POUPÉE DE CIRE",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "« Ma bonne, ma bonne, dit un jour Sophie en accourant dans sa chambre, venez vite ouvrir une caisse que papa m’a envoyée de Paris ; je crois que c’est une poupée de cire, car il m’en a promis une."
+   },
+   {
+    "kind": "p",
+    "text": "la bonne."
+   },
+   {
+    "kind": "p",
+    "text": "Où est la caisse ?"
+   },
+   {
+    "kind": "p",
+    "text": "sophie."
+   },
+   {
+    "kind": "p",
+    "text": "Dans l’antichambre : venez vite, ma bonne, je vous en supplie. »"
+   },
+   {
+    "kind": "p",
+    "text": "La bonne posa son ouvrage et suivit Sophie à l’antichambre. Une caisse de bois blanc était posée sur une chaise ; la bonne l’ouvrit. Sophie aperçut la tête blonde et frisée d’une jolie poupée de cire ; elle poussa un cri de joie et voulut saisir la poupée, qui était encore couverte d’un papier d’emballage."
+   },
+   {
+    "kind": "p",
+    "text": "la bonne."
+   },
+   {
+    "kind": "p",
+    "text": "Prenez garde ! ne tirez pas encore ; vous allez tout casser. La poupée tient par des cordons."
+   },
+   {
+    "kind": "p",
+    "text": "sophie."
+   },
+   {
+    "kind": "p",
+    "text": "Cassez-les, arrachez-les ; vite, ma bonne, que j’aie ma poupée."
+   }
+  ],
+  "words": 146
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/fr/fr-b1-les-malheurs-de-sophie.epub",
+  "bytes": 521889,
+  "sha256": "0ff397f98d63d58c3ef38e351b9c50a965e61a0e991c99ed1023d0d8a9bd9719"
+ },
+ "audio": null,
+ "cover": "/assets/library/covers/fr-b1-les-malheurs-de-sophie.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Author: Comtesse de Ségur (died 1874)</p>\n<p>Copyright status: Biblyx chose this work with a selection rule: every author and translator of the original text died before 1926, and the work was first published before 1930. On that basis we believe the original text is in the public domain in the United States and in countries where copyright lasts up to 100 years after the author's death. This is our assessment, not a legal guarantee: copyright rules differ between countries and can change, so if you plan to reuse the text, check the rules where you live.</p>\n<h3>This Biblyx edition</h3>\n<p>Text: <a href=\"https://fr.wikisource.org/wiki/Les_Malheurs_de_Sophie\">https://fr.wikisource.org/wiki/Les_Malheurs_de_Sophie</a>; <a href=\"https://fr.wikisource.org/wiki/Les_Malheurs_de_Sophie/1\">https://fr.wikisource.org/wiki/Les_Malheurs_de_Sophie/1</a>; <a href=\"https://fr.wikisource.org/wiki/Les_Malheurs_de_Sophie/2\">https://fr.wikisource.org/wiki/Les_Malheurs_de_Sophie/2</a>; <a href=\"https://fr.wikisource.org/wiki/Les_Malheurs_de_Sophie/3\">https://fr.wikisource.org/wiki/Les_Malheurs_de_Sophie/3</a>; <a href=\"https://fr.wikisource.org/wiki/Les_Malheurs_de_Sophie/4\">https://fr.wikisource.org/wiki/Les_Malheurs_de_Sophie/4</a>; <a href=\"https://fr.wikisource.org/wiki/Les_Malheurs_de_Sophie/5\">https://fr.wikisource.org/wiki/Les_Malheurs_de_Sophie/5</a>; <a href=\"https://fr.wikisource.org/wiki/Les_Malheurs_de_Sophie/6\">https://fr.wikisource.org/wiki/Les_Malheurs_de_Sophie/6</a>; <a href=\"https://fr.wikisource.org/wiki/Les_Malheurs_de_Sophie/7\">https://fr.wikisource.org/wiki/Les_Malheurs_de_Sophie/7</a>. Editors' notes, page numbers and headers removed.</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, such as the cover design. It does not cover the text of the work, whose status is described above. Biblyx claims no copyright in the public-domain text.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": false,
+ "description": null,
+ "url": "/library/french/fr-b1-les-malheurs-de-sophie/"
+}

@@ -1,0 +1,161 @@
+{
+ "id": "es-b2-marianela",
+ "lang": "es",
+ "lang_slug": "spanish",
+ "level": "B2",
+ "kind": "original",
+ "title": "Marianela",
+ "author": "Benito Pérez Galdós",
+ "original": null,
+ "creators": [
+  {
+   "role": "author",
+   "name": "Benito Pérez Galdós",
+   "died": 1920
+  }
+ ],
+ "first_published": null,
+ "words": 50881,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Perdido",
+   "words": 1775
+  },
+  {
+   "n": 2,
+   "title": "II: Guiado.",
+   "words": 2615
+  },
+  {
+   "n": 3,
+   "title": "Un diálogo que servirá de exposicion",
+   "words": 2042
+  },
+  {
+   "n": 4,
+   "title": "La familia de piedra",
+   "words": 3260
+  },
+  {
+   "n": 5,
+   "title": "Trabajo.—Paisaje.—Figuras",
+   "words": 2172
+  },
+  {
+   "n": 6,
+   "title": "Tonterías",
+   "words": 2031
+  },
+  {
+   "n": 7,
+   "title": "Más tonterías",
+   "words": 2206
+  },
+  {
+   "n": 8,
+   "title": "Prosiguen las tonterías",
+   "words": 2614
+  },
+  {
+   "n": 9,
+   "title": "Los Golfines",
+   "words": 3665
+  },
+  {
+   "n": 10,
+   "title": "Historia de dos hijos del pueblo",
+   "words": 1298
+  },
+  {
+   "n": 11,
+   "title": "El patriarca de Aldeacorba",
+   "words": 2489
+  },
+  {
+   "n": 12,
+   "title": "El doctor Celipin",
+   "words": 1434
+  },
+  {
+   "n": 13,
+   "title": "Entre dos cestas",
+   "words": 1383
+  },
+  {
+   "n": 14,
+   "title": "De cómo la Virgen Maria se apareció á la Nela",
+   "words": 2685
+  },
+  {
+   "n": 15,
+   "title": "Los tres",
+   "words": 1729
+  },
+  {
+   "n": 16,
+   "title": "La promesa",
+   "words": 1392
+  },
+  {
+   "n": 17,
+   "title": "Fugitiva y meditabunda",
+   "words": 2472
+  },
+  {
+   "n": 18,
+   "title": "La Nela se decide á partir",
+   "words": 1638
+  },
+  {
+   "n": 19,
+   "title": "Domesticacion",
+   "words": 3746
+  },
+  {
+   "n": 20,
+   "title": "El Nuevo Mundo",
+   "words": 2557
+  },
+  {
+   "n": 21,
+   "title": "Los ojos matan",
+   "words": 4824
+  },
+  {
+   "n": 22,
+   "title": "Adios",
+   "words": 854
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "Perdido",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "i: i"
+   },
+   {
+    "kind": "p",
+    "text": "MARIANELA"
+   },
+   {
+    "kind": "p",
+    "text": "Se puso el sol. Tras el breve crepúsculo vino tranquila y oscura la noche, en cuyo negro seno murieron poco á poco los últimos rumores de la tierra soñolienta, y el viajero siguió adelante en su camino, apresurando su paso á medida que avanzaba el de la noche. Iba por angosta vereda, de esas qué sobre el césped traza el constante pisar de hombres y brutos, y subia sin cansancio por un cerro en cuyas vertientes se alzaban pintorescos grupos de guinderos, hayas y robles. (Ya se ve que estamos en el Norte de España.)"
+   }
+  ],
+  "words": 98
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/es/es-b2-marianela.epub",
+  "bytes": 556633,
+  "sha256": "308b1ef2e7d9b4696955a0e435113c99b3767a39698562a927e83bf84790f330"
+ },
+ "audio": null,
+ "cover": "/assets/library/covers/es-b2-marianela.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Author: Benito Pérez Galdós (died 1920)</p>\n<p>Copyright status: Biblyx chose this work with a selection rule: every author and translator of the original text died before 1926, and the work was first published before 1930. On that basis we believe the original text is in the public domain in the United States and in countries where copyright lasts up to 100 years after the author's death. This is our assessment, not a legal guarantee: copyright rules differ between countries and can change, so if you plan to reuse the text, check the rules where you live.</p>\n<h3>This Biblyx edition</h3>\n<p>Text: <a href=\"https://es.wikisource.org/wiki/Marianela\">https://es.wikisource.org/wiki/Marianela</a>; <a href=\"https://es.wikisource.org/wiki/Marianela/I\">https://es.wikisource.org/wiki/Marianela/I</a>; <a href=\"https://es.wikisource.org/wiki/Marianela/II\">https://es.wikisource.org/wiki/Marianela/II</a>; <a href=\"https://es.wikisource.org/wiki/Marianela/III\">https://es.wikisource.org/wiki/Marianela/III</a>; <a href=\"https://es.wikisource.org/wiki/Marianela/IV\">https://es.wikisource.org/wiki/Marianela/IV</a>; <a href=\"https://es.wikisource.org/wiki/Marianela/V\">https://es.wikisource.org/wiki/Marianela/V</a>; <a href=\"https://es.wikisource.org/wiki/Marianela/VI\">https://es.wikisource.org/wiki/Marianela/VI</a>; <a href=\"https://es.wikisource.org/wiki/Marianela/VII\">https://es.wikisource.org/wiki/Marianela/VII</a>. Editors' notes, page numbers and headers removed.</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, such as the cover design. It does not cover the text of the work, whose status is described above. Biblyx claims no copyright in the public-domain text.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": false,
+ "description": null,
+ "url": "/library/spanish/es-b2-marianela/"
+}

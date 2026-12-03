@@ -1,0 +1,233 @@
+{
+ "id": "it-a1-racconti-africani-facili-1",
+ "lang": "it",
+ "lang_slug": "italian",
+ "level": "A1",
+ "kind": "original",
+ "title": "Racconti africani 1",
+ "author": "African Storybook",
+ "original": null,
+ "creators": [
+  {
+   "role": "creators",
+   "name": "ASP authors; Italian: Laura Pighini (Global Storybooks)",
+   "died": null
+  }
+ ],
+ "first_published": null,
+ "words": 1904,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Un uomo molto alto",
+   "words": 72
+  },
+  {
+   "n": 2,
+   "title": "Capra, Cane e Mucca",
+   "words": 147
+  },
+  {
+   "n": 3,
+   "title": "Anansi e la saggezza",
+   "words": 260
+  },
+  {
+   "n": 4,
+   "title": "Decisioni",
+   "words": 200
+  },
+  {
+   "n": 5,
+   "title": "Khalai parla alle piante",
+   "words": 154
+  },
+  {
+   "n": 6,
+   "title": "Zama è grande!",
+   "words": 135
+  },
+  {
+   "n": 7,
+   "title": "Perché gli ippopotami non hanno il pelo",
+   "words": 209
+  },
+  {
+   "n": 8,
+   "title": "Pollo e Millepiedi",
+   "words": 259
+  },
+  {
+   "n": 9,
+   "title": "Tingi e le mucche",
+   "words": 76
+  },
+  {
+   "n": 10,
+   "title": "Tom il venditore di banane",
+   "words": 135
+  },
+  {
+   "n": 11,
+   "title": "Bambini di cera",
+   "words": 131
+  },
+  {
+   "n": 12,
+   "title": "Punizione",
+   "words": 126
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "Un uomo molto alto",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "La sua zappa era troppo corta."
+   },
+   {
+    "kind": "p",
+    "text": "La sua porta era troppo bassa."
+   },
+   {
+    "kind": "p",
+    "text": "Il suo letto era troppo piccolo."
+   },
+   {
+    "kind": "p",
+    "text": "La sua bicicletta era troppo bassa."
+   },
+   {
+    "kind": "p",
+    "text": "Quest’uomo era troppo alto!"
+   },
+   {
+    "kind": "p",
+    "text": "Fece un manico lunghissimo per la zappa."
+   },
+   {
+    "kind": "p",
+    "text": "Costruì delle porte altissime."
+   },
+   {
+    "kind": "p",
+    "text": "Costruì un letto lunghissimo."
+   },
+   {
+    "kind": "p",
+    "text": "Comprò una bicicletta altissima."
+   },
+   {
+    "kind": "p",
+    "text": "Si sedette su una sedia altissima. Mangiò con una forchetta lunghissima."
+   },
+   {
+    "kind": "p",
+    "text": "Lasciò la sua casa e visse in una grande foresta. Visse per tanti anni."
+   }
+  ],
+  "words": 72
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/it/it-a1-racconti-africani-facili-1.epub",
+  "bytes": 387061,
+  "sha256": "fd22f4fba3892c8cac3bd6de3b54789b80142c4193658ac5a2fa12ae0b3c9c2f"
+ },
+ "audio": {
+  "voice": "Marco",
+  "narration": "AI narration (ElevenLabs)",
+  "duration": 796.3,
+  "chapters": [
+   {
+    "n": 1,
+    "title": "Un uomo molto alto",
+    "duration": 37.72,
+    "mp3": "https://library.biblyx.com/audio/it/it-a1-racconti-africani-facili-1/ch001.mp3",
+    "timing": "https://library.biblyx.com/audio/it/it-a1-racconti-africani-facili-1/ch001.json"
+   },
+   {
+    "n": 2,
+    "title": "Capra, Cane e Mucca",
+    "duration": 56.66,
+    "mp3": "https://library.biblyx.com/audio/it/it-a1-racconti-africani-facili-1/ch002.mp3",
+    "timing": "https://library.biblyx.com/audio/it/it-a1-racconti-africani-facili-1/ch002.json"
+   },
+   {
+    "n": 3,
+    "title": "Anansi e la saggezza",
+    "duration": 101.96,
+    "mp3": "https://library.biblyx.com/audio/it/it-a1-racconti-africani-facili-1/ch003.mp3",
+    "timing": "https://library.biblyx.com/audio/it/it-a1-racconti-africani-facili-1/ch003.json"
+   },
+   {
+    "n": 4,
+    "title": "Decisioni",
+    "duration": 80.27,
+    "mp3": "https://library.biblyx.com/audio/it/it-a1-racconti-africani-facili-1/ch004.mp3",
+    "timing": "https://library.biblyx.com/audio/it/it-a1-racconti-africani-facili-1/ch004.json"
+   },
+   {
+    "n": 5,
+    "title": "Khalai parla alle piante",
+    "duration": 67.71,
+    "mp3": "https://library.biblyx.com/audio/it/it-a1-racconti-africani-facili-1/ch005.mp3",
+    "timing": "https://library.biblyx.com/audio/it/it-a1-racconti-africani-facili-1/ch005.json"
+   },
+   {
+    "n": 6,
+    "title": "Zama è grande!",
+    "duration": 51.72,
+    "mp3": "https://library.biblyx.com/audio/it/it-a1-racconti-africani-facili-1/ch006.mp3",
+    "timing": "https://library.biblyx.com/audio/it/it-a1-racconti-africani-facili-1/ch006.json"
+   },
+   {
+    "n": 7,
+    "title": "Perché gli ippopotami non hanno il pelo",
+    "duration": 88.35,
+    "mp3": "https://library.biblyx.com/audio/it/it-a1-racconti-africani-facili-1/ch007.mp3",
+    "timing": "https://library.biblyx.com/audio/it/it-a1-racconti-africani-facili-1/ch007.json"
+   },
+   {
+    "n": 8,
+    "title": "Pollo e Millepiedi",
+    "duration": 114.91,
+    "mp3": "https://library.biblyx.com/audio/it/it-a1-racconti-africani-facili-1/ch008.mp3",
+    "timing": "https://library.biblyx.com/audio/it/it-a1-racconti-africani-facili-1/ch008.json"
+   },
+   {
+    "n": 9,
+    "title": "Tingi e le mucche",
+    "duration": 30.85,
+    "mp3": "https://library.biblyx.com/audio/it/it-a1-racconti-africani-facili-1/ch009.mp3",
+    "timing": "https://library.biblyx.com/audio/it/it-a1-racconti-africani-facili-1/ch009.json"
+   },
+   {
+    "n": 10,
+    "title": "Tom il venditore di banane",
+    "duration": 57.39,
+    "mp3": "https://library.biblyx.com/audio/it/it-a1-racconti-africani-facili-1/ch010.mp3",
+    "timing": "https://library.biblyx.com/audio/it/it-a1-racconti-africani-facili-1/ch010.json"
+   },
+   {
+    "n": 11,
+    "title": "Bambini di cera",
+    "duration": 52.04,
+    "mp3": "https://library.biblyx.com/audio/it/it-a1-racconti-africani-facili-1/ch011.mp3",
+    "timing": "https://library.biblyx.com/audio/it/it-a1-racconti-africani-facili-1/ch011.json"
+   },
+   {
+    "n": 12,
+    "title": "Punizione",
+    "duration": 56.69,
+    "mp3": "https://library.biblyx.com/audio/it/it-a1-racconti-africani-facili-1/ch012.mp3",
+    "timing": "https://library.biblyx.com/audio/it/it-a1-racconti-africani-facili-1/ch012.json"
+   }
+  ]
+ },
+ "cover": "/assets/library/covers/it-a1-racconti-africani-facili-1.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Copyright status: not in the public domain. The stories belong to their authors and translators and are used under the Creative Commons licences named for each story below.</p>\n<h3>This Biblyx edition</h3>\n<h3>Stories and credits</h3>\n<p class=\"small\"><b>Un uomo molto alto</b>. Author: Cornelius Gulere. Translation: Laura Pighini. Source: <a href=\"https://global-asp.github.io/stories/it/0001_un-uomo-molto-alto.html\">https://global-asp.github.io/stories/it/0001_un-uomo-molto-alto.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/very-tall-man\">http://africanstorybook.org/stories/very-tall-man</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>Capra, Cane e Mucca</b>. Author: Fabian Wakholi. Translation: Laura Pighini. Source: <a href=\"https://global-asp.github.io/stories/it/0004_capra-cane-e-mucca.html\">https://global-asp.github.io/stories/it/0004_capra-cane-e-mucca.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/goat-dog-and-cow\">http://africanstorybook.org/stories/goat-dog-and-cow</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>Anansi e la saggezza</b>. Author: Ghanaian folktale. Translation: Laura Pighini. Source: <a href=\"https://global-asp.github.io/stories/it/0006_anansi-e-la-saggezza.html\">https://global-asp.github.io/stories/it/0006_anansi-e-la-saggezza.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/anansi-and-wisdom\">http://africanstorybook.org/stories/anansi-and-wisdom</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>Decisioni</b>. Author: Ursula Nafula. Translation: Laura Pighini. Source: <a href=\"https://global-asp.github.io/stories/it/0027_decisioni.html\">https://global-asp.github.io/stories/it/0027_decisioni.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/decision\">http://africanstorybook.org/stories/decision</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>Khalai parla alle piante</b>. Author: Ursula Nafula. Translation: Laura Pighini. Source: <a href=\"https://global-asp.github.io/stories/it/0089_khalai-parla-alle-piante.html\">https://global-asp.github.io/stories/it/0089_khalai-parla-alle-piante.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/khalai-talks-plants\">http://africanstorybook.org/stories/khalai-talks-plants</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>Zama è grande!</b>. Author: Michael Oguttu. Translation: Laura Pighini. Source: <a href=\"https://global-asp.github.io/stories/it/0095_zama-è-grande.html\">https://global-asp.github.io/stories/it/0095_zama-è-grande.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/zama-great\">http://africanstorybook.org/stories/zama-great</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>Perché gli ippopotami non hanno il pelo</b>. Author: Basilio Gimo, David Ker. Translation: Laura Pighini. Source: <a href=\"https://global-asp.github.io/stories/it/0111_perché-gli-ippopotami-non-hanno-il-pelo.html\">https://global-asp.github.io/stories/it/0111_perché-gli-ippopotami-non-hanno-il-pelo.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/why-hippos-have-no-hair\">http://africanstorybook.org/stories/why-hippos-have-no-hair</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>Pollo e Millepiedi</b>. Author: Winny Asara. Translation: Laura Pighini. Source: <a href=\"https://global-asp.github.io/stories/it/0141_pollo-e-millepiedi.html\">https://global-asp.github.io/stories/it/0141_pollo-e-millepiedi.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/chicken-and-millipede\">http://africanstorybook.org/stories/chicken-and-millipede</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>Tingi e le mucche</b>. Author: Ingrid Schechter. Translation: Laura Pighini. Source: <a href=\"https://global-asp.github.io/stories/it/0210_tingi-e-le-mucche.html\">https://global-asp.github.io/stories/it/0210_tingi-e-le-mucche.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/tingi-and-cows\">http://africanstorybook.org/stories/tingi-and-cows</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>Tom il venditore di banane</b>. Author: Humphreys Odunga. Translation: Laura Pighini. Source: <a href=\"https://global-asp.github.io/stories/it/0296_tom-il-venditore-di-banane.html\">https://global-asp.github.io/stories/it/0296_tom-il-venditore-di-banane.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/tom-banana-seller\">http://africanstorybook.org/stories/tom-banana-seller</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>Bambini di cera</b>. Author: Southern African Folktale. Translation: Laura Pighini. Source: <a href=\"https://global-asp.github.io/stories/it/0337_bambini-di-cera.html\">https://global-asp.github.io/stories/it/0337_bambini-di-cera.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/children-wax\">http://africanstorybook.org/stories/children-wax</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>Punizione</b>. Author: Adelheid Marie Bwire. Translation: Laura Pighini. Source: <a href=\"https://global-asp.github.io/stories/it/0342_punizione.html\">https://global-asp.github.io/stories/it/0342_punizione.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/punishment\">http://africanstorybook.org/stories/punishment</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\">Changes by Biblyx: the stories were collected into one book and converted to EPUB; the pictures, page numbers and credit pages were left out (the credits are on this page). No illustrations from the source are used; the cover is Biblyx's own. The authors, translators and the African Storybook and Global Storybooks projects do not endorse this edition.</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, such as the cover design. It does not cover the stories, which are used under the licences named above. Biblyx claims no copyright in the CC BY stories; their licences apply to them as stated above.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": true,
+ "description": null,
+ "url": "/library/italian/it-a1-racconti-africani-facili-1/"
+}

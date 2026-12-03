@@ -1,0 +1,313 @@
+{
+ "id": "fr-a2-le-tour-du-monde-en-80-jours-facile",
+ "lang": "fr",
+ "lang_slug": "french",
+ "level": "A2",
+ "kind": "simplified",
+ "title": "Le Tour du monde en 80 jours – facile",
+ "author": "Jules Verne",
+ "original": "Le Tour du monde en quatre-vingts jours, Jules Verne (1872)",
+ "creators": [
+  {
+   "role": "author",
+   "name": "Jules Verne",
+   "died": 1905
+  }
+ ],
+ "first_published": 1873,
+ "words": 11111,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Un homme réglé comme une horloge",
+   "words": 630
+  },
+  {
+   "n": 2,
+   "title": "Le pari",
+   "words": 1245
+  },
+  {
+   "n": 3,
+   "title": "Un détective à Suez",
+   "words": 770
+  },
+  {
+   "n": 4,
+   "title": "Pieds nus à Bombay",
+   "words": 758
+  },
+  {
+   "n": 5,
+   "title": "Kiouni",
+   "words": 917
+  },
+  {
+   "n": 6,
+   "title": "Le mort qui se lève",
+   "words": 652
+  },
+  {
+   "n": 7,
+   "title": "Le juge de Calcutta",
+   "words": 806
+  },
+  {
+   "n": 8,
+   "title": "La fumée de Hong Kong",
+   "words": 733
+  },
+  {
+   "n": 9,
+   "title": "La Tankadère",
+   "words": 381
+  },
+  {
+   "n": 10,
+   "title": "Les Longs-Nez",
+   "words": 543
+  },
+  {
+   "n": 11,
+   "title": "Sur l'océan Pacifique",
+   "words": 387
+  },
+  {
+   "n": 12,
+   "title": "À travers l'Amérique",
+   "words": 752
+  },
+  {
+   "n": 13,
+   "title": "L'Henrietta",
+   "words": 666
+  },
+  {
+   "n": 14,
+   "title": "Cinq minutes trop tard",
+   "words": 902
+  },
+  {
+   "n": 15,
+   "title": "« Me voici, messieurs »",
+   "words": 969
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "Un homme réglé comme une horloge",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "En 1872, un gentleman très étrange habitait au numéro sept de Saville Row, une rue élégante de Londres. Il s'appelait Phileas Fogg. Il était riche, c'était certain, mais personne ne savait d'où venait son argent. Et lui, il ne le disait à personne."
+   },
+   {
+    "kind": "p",
+    "text": "Phileas Fogg avait environ quarante ans. Il était grand et beau, avec des cheveux blonds et un visage toujours calme. Il parlait le moins possible. Il n'avait pas de femme, pas d'enfants, pas de famille et pas d'amis. Il était membre du Reform Club, un grand club de Londres pour les gentlemen, et c'était tout."
+   },
+   {
+    "kind": "p",
+    "text": "Sa vie était toujours exactement la même. Chaque matin, à onze heures et demie, il quittait sa maison et il marchait jusqu'au club. Là, il mangeait à la même table, à la même heure. Il lisait les journaux et il jouait au whist, un jeu de cartes où on parle très peu. À minuit précis, il rentrait chez lui pour dormir."
+   },
+   {
+    "kind": "p",
+    "text": "Il ne voyageait jamais. Pourtant, personne au club ne connaissait la carte du monde mieux que lui."
+   },
+   {
+    "kind": "p",
+    "text": "Fogg avait un seul domestique, c'est-à-dire un serviteur qui s'occupait de la maison. Il voulait un domestique parfaitement exact. Le matin du deux octobre, son domestique lui a apporté de l'eau pour se raser un peu trop froide, de deux degrés seulement. Alors Fogg l'a renvoyé."
+   },
+   {
+    "kind": "p",
+    "text": "Maintenant, il attendait le nouveau domestique. Il était assis dans son fauteuil, le dos droit, les pieds l'un contre l'autre comme un soldat. Il regardait sa grande horloge, qui montrait les heures, les minutes, les secondes, les jours et même l'année."
+   },
+   {
+    "kind": "p",
+    "text": "On a frappé à la porte. Un homme d'environ trente ans est entré, et il a salué."
+   },
+   {
+    "kind": "p",
+    "text": "« Vous êtes Français et vous vous appelez John ? » a demandé Phileas Fogg."
+   },
+   {
+    "kind": "p",
+    "text": "« Jean, si monsieur le permet, a répondu l'homme. Jean Passepartout. C'est un surnom. On me l'a donné parce que je sais toujours sortir des difficultés. »"
+   },
+   {
+    "kind": "p",
+    "text": "Un passe-partout, c'est une clé qui ouvre toutes les portes."
+   },
+   {
+    "kind": "p",
+    "text": "« J'ai fait beaucoup de métiers, monsieur, a continué Passepartout. J'ai chanté dans les rues, j'ai travaillé dans un cirque, et j'ai dansé sur une corde. Ensuite, j'ai été professeur de gymnastique, puis pompier à Paris. »"
+   },
+   {
+    "kind": "p",
+    "text": "« Il y a cinq ans, j'ai quitté la France, a-t-il ajouté. Maintenant, je cherche une vie tranquille. On m'a dit que monsieur Fogg est l'homme le plus régulier d'Angleterre, alors je suis venu. »"
+   },
+   {
+    "kind": "p",
+    "text": "« Passepartout me convient, a dit Fogg. On m'a dit du bien de vous. Quelle heure avez-vous ? »"
+   },
+   {
+    "kind": "p",
+    "text": "Passepartout a sorti de sa poche une énorme montre en argent."
+   },
+   {
+    "kind": "p",
+    "text": "« Onze heures vingt-deux, monsieur. »"
+   },
+   {
+    "kind": "p",
+    "text": "« Votre montre retarde. »"
+   },
+   {
+    "kind": "p",
+    "text": "« Pardon, monsieur, mais c'est impossible. »"
+   },
+   {
+    "kind": "p",
+    "text": "« Votre montre retarde de quatre minutes, a dit Fogg. Ce n'est pas grave. Il suffit de le savoir. Donc, à partir de maintenant, onze heures vingt-neuf du matin, ce mercredi deux octobre 1872, vous êtes à mon service. »"
+   },
+   {
+    "kind": "p",
+    "text": "Puis Phileas Fogg s'est levé. Il a pris son chapeau de la main gauche, il l'a mis sur sa tête comme une machine, et il est sorti sans un mot de plus."
+   },
+   {
+    "kind": "p",
+    "text": "Passepartout est resté seul dans la maison. Il l'a visitée de la cave au grenier. Tout était propre, calme et bien rangé. Dans sa chambre, au-dessus de la cheminée, il a trouvé une feuille avec le programme de chaque jour. Le thé à huit heures vingt-trois, l'eau pour la barbe à neuf heures trente-sept : tout était écrit, minute par minute."
+   },
+   {
+    "kind": "p",
+    "text": "Passepartout s'est frotté les mains, et son large visage s'est éclairé."
+   },
+   {
+    "kind": "p",
+    "text": "« Ça me va ! a-t-il dit joyeusement. Un homme qui ne sort jamais, qui ne voyage jamais ! Une vraie machine ! Eh bien, je suis content de servir une machine ! »"
+   }
+  ],
+  "words": 630
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/fr/fr-a2-le-tour-du-monde-en-80-jours-facile.epub",
+  "bytes": 443881,
+  "sha256": "e25548b8345f1d6df4abab4521d13daf8f2c31bfee001dd963fd0c62288b7f44"
+ },
+ "audio": {
+  "voice": "Peter",
+  "narration": "AI narration (ElevenLabs)",
+  "duration": 3644.0,
+  "chapters": [
+   {
+    "n": 1,
+    "title": "Un homme réglé comme une horloge",
+    "duration": 221.15,
+    "mp3": "https://library.biblyx.com/audio/fr/fr-a2-le-tour-du-monde-en-80-jours-facile/ch001.mp3",
+    "timing": "https://library.biblyx.com/audio/fr/fr-a2-le-tour-du-monde-en-80-jours-facile/ch001.json"
+   },
+   {
+    "n": 2,
+    "title": "Le pari",
+    "duration": 399.23,
+    "mp3": "https://library.biblyx.com/audio/fr/fr-a2-le-tour-du-monde-en-80-jours-facile/ch002.mp3",
+    "timing": "https://library.biblyx.com/audio/fr/fr-a2-le-tour-du-monde-en-80-jours-facile/ch002.json"
+   },
+   {
+    "n": 3,
+    "title": "Un détective à Suez",
+    "duration": 249.57,
+    "mp3": "https://library.biblyx.com/audio/fr/fr-a2-le-tour-du-monde-en-80-jours-facile/ch003.mp3",
+    "timing": "https://library.biblyx.com/audio/fr/fr-a2-le-tour-du-monde-en-80-jours-facile/ch003.json"
+   },
+   {
+    "n": 4,
+    "title": "Pieds nus à Bombay",
+    "duration": 242.21,
+    "mp3": "https://library.biblyx.com/audio/fr/fr-a2-le-tour-du-monde-en-80-jours-facile/ch004.mp3",
+    "timing": "https://library.biblyx.com/audio/fr/fr-a2-le-tour-du-monde-en-80-jours-facile/ch004.json"
+   },
+   {
+    "n": 5,
+    "title": "Kiouni",
+    "duration": 301.37,
+    "mp3": "https://library.biblyx.com/audio/fr/fr-a2-le-tour-du-monde-en-80-jours-facile/ch005.mp3",
+    "timing": "https://library.biblyx.com/audio/fr/fr-a2-le-tour-du-monde-en-80-jours-facile/ch005.json"
+   },
+   {
+    "n": 6,
+    "title": "Le mort qui se lève",
+    "duration": 211.1,
+    "mp3": "https://library.biblyx.com/audio/fr/fr-a2-le-tour-du-monde-en-80-jours-facile/ch006.mp3",
+    "timing": "https://library.biblyx.com/audio/fr/fr-a2-le-tour-du-monde-en-80-jours-facile/ch006.json"
+   },
+   {
+    "n": 7,
+    "title": "Le juge de Calcutta",
+    "duration": 274.73,
+    "mp3": "https://library.biblyx.com/audio/fr/fr-a2-le-tour-du-monde-en-80-jours-facile/ch007.mp3",
+    "timing": "https://library.biblyx.com/audio/fr/fr-a2-le-tour-du-monde-en-80-jours-facile/ch007.json"
+   },
+   {
+    "n": 8,
+    "title": "La fumée de Hong Kong",
+    "duration": 237.84,
+    "mp3": "https://library.biblyx.com/audio/fr/fr-a2-le-tour-du-monde-en-80-jours-facile/ch008.mp3",
+    "timing": "https://library.biblyx.com/audio/fr/fr-a2-le-tour-du-monde-en-80-jours-facile/ch008.json"
+   },
+   {
+    "n": 9,
+    "title": "La Tankadère",
+    "duration": 125.73,
+    "mp3": "https://library.biblyx.com/audio/fr/fr-a2-le-tour-du-monde-en-80-jours-facile/ch009.mp3",
+    "timing": "https://library.biblyx.com/audio/fr/fr-a2-le-tour-du-monde-en-80-jours-facile/ch009.json"
+   },
+   {
+    "n": 10,
+    "title": "Les Longs-Nez",
+    "duration": 177.84,
+    "mp3": "https://library.biblyx.com/audio/fr/fr-a2-le-tour-du-monde-en-80-jours-facile/ch010.mp3",
+    "timing": "https://library.biblyx.com/audio/fr/fr-a2-le-tour-du-monde-en-80-jours-facile/ch010.json"
+   },
+   {
+    "n": 11,
+    "title": "Sur l'océan Pacifique",
+    "duration": 132.02,
+    "mp3": "https://library.biblyx.com/audio/fr/fr-a2-le-tour-du-monde-en-80-jours-facile/ch011.mp3",
+    "timing": "https://library.biblyx.com/audio/fr/fr-a2-le-tour-du-monde-en-80-jours-facile/ch011.json"
+   },
+   {
+    "n": 12,
+    "title": "À travers l'Amérique",
+    "duration": 247.28,
+    "mp3": "https://library.biblyx.com/audio/fr/fr-a2-le-tour-du-monde-en-80-jours-facile/ch012.mp3",
+    "timing": "https://library.biblyx.com/audio/fr/fr-a2-le-tour-du-monde-en-80-jours-facile/ch012.json"
+   },
+   {
+    "n": 13,
+    "title": "L'Henrietta",
+    "duration": 217.76,
+    "mp3": "https://library.biblyx.com/audio/fr/fr-a2-le-tour-du-monde-en-80-jours-facile/ch013.mp3",
+    "timing": "https://library.biblyx.com/audio/fr/fr-a2-le-tour-du-monde-en-80-jours-facile/ch013.json"
+   },
+   {
+    "n": 14,
+    "title": "Cinq minutes trop tard",
+    "duration": 291.37,
+    "mp3": "https://library.biblyx.com/audio/fr/fr-a2-le-tour-du-monde-en-80-jours-facile/ch014.mp3",
+    "timing": "https://library.biblyx.com/audio/fr/fr-a2-le-tour-du-monde-en-80-jours-facile/ch014.json"
+   },
+   {
+    "n": 15,
+    "title": "« Me voici, messieurs »",
+    "duration": 314.8,
+    "mp3": "https://library.biblyx.com/audio/fr/fr-a2-le-tour-du-monde-en-80-jours-facile/ch015.mp3",
+    "timing": "https://library.biblyx.com/audio/fr/fr-a2-le-tour-du-monde-en-80-jours-facile/ch015.json"
+   }
+  ]
+ },
+ "cover": "/assets/library/covers/fr-a2-le-tour-du-monde-en-80-jours-facile.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Title: Le Tour du monde en quatre-vingts jours, Jules Verne (1872)</p>\n<p>Author: Jules Verne (died 1905)</p>\n<p>First published: 1873</p>\n<p>Copyright status: Biblyx chose this work with a selection rule: every author and translator of the original text died before 1926, and the work was first published before 1930. On that basis we believe the original text is in the public domain in the United States and in countries where copyright lasts up to 100 years after the author's death. This is our assessment, not a legal guarantee: copyright rules differ between countries and can change, so if you plan to reuse the text, check the rules where you live.</p>\n<h3>This Biblyx edition</h3>\n<p>This book is an adaptation. The easy-language retelling is a new text written by Biblyx for language learners, based on the original work named above. It is not the author's original text and does not reproduce it.</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, namely the easy-language text and the cover design. It does not cover the original work, whose status is described above. Biblyx claims no copyright in the original work.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": false,
+ "description": null,
+ "url": "/library/french/fr-a2-le-tour-du-monde-en-80-jours-facile/"
+}

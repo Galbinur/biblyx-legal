@@ -1,0 +1,48 @@
+{
+ "id": "de-b2-der-zwerg-nase",
+ "lang": "de",
+ "lang_slug": "german",
+ "level": "B2",
+ "kind": "original",
+ "title": "Der Zwerg Nase",
+ "author": "Wilhelm Hauff",
+ "original": null,
+ "creators": [
+  {
+   "role": "author",
+   "name": "Wilhelm Hauff",
+   "died": 1827
+  }
+ ],
+ "first_published": null,
+ "words": 10426,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Der Zwerg Nase",
+   "words": 10426
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "Der Zwerg Nase",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "Herr! Diejenigen tun sehr unrecht, welche glauben, es habe nur zuzeiten Haruns Al-Raschid, des Beherrschers von Bagdad, Feen und Zauberer gegeben, oder die gar behaupten, jene Berichte von dem Treiben der Genien und ihrer Fürsten, welche man von den Erzählern auf den Märkten der Stadt hört, seien unwahr. Noch heute gibt es Feen, und es ist nicht so lange her, daß ich selbst Zeuge einer Begebenheit war, wo offenbar die Genien im Spiel waren, wie ich Euch berichten werde."
+   }
+  ],
+  "words": 79
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/de/de-b2-der-zwerg-nase.epub",
+  "bytes": 398383,
+  "sha256": "60b5bc0f0c1695c1255283d5f5d10e593a463c5e18da8c2c8af57286cd3cd61f"
+ },
+ "audio": null,
+ "cover": "/assets/library/covers/de-b2-der-zwerg-nase.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Author: Wilhelm Hauff (died 1827)</p>\n<p>Copyright status: Biblyx chose this work with a selection rule: every author and translator of the original text died before 1926, and the work was first published before 1930. On that basis we believe the original text is in the public domain in the United States and in countries where copyright lasts up to 100 years after the author's death. This is our assessment, not a legal guarantee: copyright rules differ between countries and can change, so if you plan to reuse the text, check the rules where you live.</p>\n<h3>This Biblyx edition</h3>\n<p>Text: <a href=\"https://de.wikisource.org/wiki/Der_Zwerg_Nase\">https://de.wikisource.org/wiki/Der_Zwerg_Nase</a>. Editors' notes, page numbers and headers removed.</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, such as the cover design. It does not cover the text of the work, whose status is described above. Biblyx claims no copyright in the public-domain text.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": false,
+ "description": null,
+ "url": "/library/german/de-b2-der-zwerg-nase/"
+}

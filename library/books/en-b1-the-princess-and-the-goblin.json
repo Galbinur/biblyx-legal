@@ -1,0 +1,203 @@
+{
+ "id": "en-b1-the-princess-and-the-goblin",
+ "lang": "en",
+ "lang_slug": "english",
+ "level": "B1",
+ "kind": "original",
+ "title": "The Princess and the Goblin",
+ "author": "George MacDonald",
+ "original": null,
+ "creators": [
+  {
+   "role": "author",
+   "name": "George MacDonald",
+   "died": 1905
+  }
+ ],
+ "first_published": 1872,
+ "words": 50620,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "I: Why the Princess Has a Story About Her",
+   "words": 842
+  },
+  {
+   "n": 2,
+   "title": "II: The Princess Loses Herself",
+   "words": 853
+  },
+  {
+   "n": 3,
+   "title": "III: The Princess and—We Shall See Who",
+   "words": 1807
+  },
+  {
+   "n": 4,
+   "title": "IV: What the Nurse Thought of It",
+   "words": 1134
+  },
+  {
+   "n": 5,
+   "title": "V: The Princess Lets Well Alone",
+   "words": 841
+  },
+  {
+   "n": 6,
+   "title": "VI: The Little Miner",
+   "words": 3178
+  },
+  {
+   "n": 7,
+   "title": "VII: The Mines",
+   "words": 1218
+  },
+  {
+   "n": 8,
+   "title": "VIII: The Goblins",
+   "words": 2297
+  },
+  {
+   "n": 9,
+   "title": "IX: The Hall of the Goblin Palace",
+   "words": 2603
+  },
+  {
+   "n": 10,
+   "title": "X: The Princess’s King-Papa",
+   "words": 1457
+  },
+  {
+   "n": 11,
+   "title": "XI: The Old Lady’s Bedroom",
+   "words": 2607
+  },
+  {
+   "n": 12,
+   "title": "XII: A Short Chapter About Curdie",
+   "words": 741
+  },
+  {
+   "n": 13,
+   "title": "XIII: The Cobs’ Creatures",
+   "words": 1296
+  },
+  {
+   "n": 14,
+   "title": "XIV: That Night Week",
+   "words": 1384
+  },
+  {
+   "n": 15,
+   "title": "XV: Woven and Then Spun",
+   "words": 2951
+  },
+  {
+   "n": 16,
+   "title": "XVI: The Ring",
+   "words": 638
+  },
+  {
+   "n": 17,
+   "title": "XVII: Springtime",
+   "words": 863
+  },
+  {
+   "n": 18,
+   "title": "XVIII: Curdie’s Clue",
+   "words": 2650
+  },
+  {
+   "n": 19,
+   "title": "XIX: Goblin Counsels",
+   "words": 1550
+  },
+  {
+   "n": 20,
+   "title": "XX: Irene’s Clue",
+   "words": 1624
+  },
+  {
+   "n": 21,
+   "title": "XXI: The Escape",
+   "words": 3386
+  },
+  {
+   "n": 22,
+   "title": "XXII: The Old Lady and Curdie",
+   "words": 2005
+  },
+  {
+   "n": 23,
+   "title": "XXIII: Curdie and His Mother",
+   "words": 2894
+  },
+  {
+   "n": 24,
+   "title": "XXIV: Irene Behaves Like a Princess",
+   "words": 728
+  },
+  {
+   "n": 25,
+   "title": "XXV: Curdie Comes to Grief",
+   "words": 1541
+  },
+  {
+   "n": 26,
+   "title": "XXVI: The Goblin-Miners",
+   "words": 771
+  },
+  {
+   "n": 27,
+   "title": "XXVII: The Goblins in the King’s House",
+   "words": 2007
+  },
+  {
+   "n": 28,
+   "title": "XXVIII: Curdie’s Guide",
+   "words": 1178
+  },
+  {
+   "n": 29,
+   "title": "XXIX: Masonwork",
+   "words": 780
+  },
+  {
+   "n": 30,
+   "title": "XXX: The King and the Kiss",
+   "words": 930
+  },
+  {
+   "n": 31,
+   "title": "XXXI: The Subterranean Waters",
+   "words": 1530
+  },
+  {
+   "n": 32,
+   "title": "XXXII: The Last Chapter",
+   "words": 336
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "I: Why the Princess Has a Story About Her",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "There was once a little princess whose father was king over a great country full of mountains and valleys. His palace was built upon one of the mountains, and was very grand and beautiful. The princess, whose name was Irene, was born there, but she was sent soon after her birth, because her mother was not very strong, to be brought up by country people in a large house, half castle, half farmhouse, on the side of another mountain, about halfway between its base and its peak."
+   }
+  ],
+  "words": 87
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/en/en-b1-the-princess-and-the-goblin.epub",
+  "bytes": 547677,
+  "sha256": "a3653246a6a45c77b3263ff9e6958f94c4d03a69f16d47bfa384215151712480"
+ },
+ "audio": null,
+ "cover": "/assets/library/covers/en-b1-the-princess-and-the-goblin.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Author: George MacDonald (died 1905)</p>\n<p>First published: 1872</p>\n<p>Copyright status: Biblyx chose this work with a selection rule: every author and translator of the original text died before 1926, and the work was first published before 1930. On that basis we believe the original text is in the public domain in the United States and in countries where copyright lasts up to 100 years after the author's death. This is our assessment, not a legal guarantee: copyright rules differ between countries and can change, so if you plan to reuse the text, check the rules where you live.</p>\n<h3>This Biblyx edition</h3>\n<p>Text: based on the Standard Ebooks edition (<a href=\"https://standardebooks.org/ebooks/george-macdonald/the-princess-and-the-goblin\">https://standardebooks.org/ebooks/george-macdonald/the-princess-and-the-goblin</a>), dedicated to the public domain (CC0).</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, such as the cover design. It does not cover the text of the work, whose status is described above. Biblyx claims no copyright in the public-domain text.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": false,
+ "description": null,
+ "url": "/library/english/en-b1-the-princess-and-the-goblin/"
+}

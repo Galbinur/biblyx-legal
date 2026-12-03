@@ -1,0 +1,101 @@
+{
+ "id": "ru-a1-n098",
+ "lang": "ru",
+ "lang_slug": "russian",
+ "level": "A1",
+ "kind": "original",
+ "title": "Рассказы Ушинского",
+ "author": "К. Д. Ушинский",
+ "original": null,
+ "creators": [
+  {
+   "role": "author",
+   "name": "К. Д. Ушинский",
+   "died": 1870
+  }
+ ],
+ "first_published": 1864,
+ "words": 735,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Бишка",
+   "words": 50
+  },
+  {
+   "n": 2,
+   "title": "Как рубашка в поле выросла",
+   "words": 369
+  },
+  {
+   "n": 3,
+   "title": "Утренние лучи",
+   "words": 137
+  },
+  {
+   "n": 4,
+   "title": "Четыре желания",
+   "words": 179
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "Бишка",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "«А ну-ка, Бишка, прочти, что в книжке написано!»"
+   },
+   {
+    "kind": "p",
+    "text": "Понюхала собачка книжку, да и прочь пошла. «Не моё, — говорит, — дело книги читать; я дом стерегу, по ночам не сплю, лаю, воров да волков пугаю, на охоту хожу, зайку слежу, уточек ищу, поноску тащу — будет с меня и этого»."
+   }
+  ],
+  "words": 50
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/ru/ru-a1-n098.epub",
+  "bytes": 443733,
+  "sha256": "465dfb442bcaa1a30d4a395f9e4ea9df2e53e87282a175973e326be0b25b8855"
+ },
+ "audio": {
+  "voice": "Marina",
+  "narration": "AI narration (ElevenLabs)",
+  "duration": 365.2,
+  "chapters": [
+   {
+    "n": 1,
+    "title": "Бишка",
+    "duration": 24.11,
+    "mp3": "https://library.biblyx.com/audio/ru/ru-a1-n098/ch001.mp3",
+    "timing": "https://library.biblyx.com/audio/ru/ru-a1-n098/ch001.json"
+   },
+   {
+    "n": 2,
+    "title": "Как рубашка в поле выросла",
+    "duration": 180.77,
+    "mp3": "https://library.biblyx.com/audio/ru/ru-a1-n098/ch002.mp3",
+    "timing": "https://library.biblyx.com/audio/ru/ru-a1-n098/ch002.json"
+   },
+   {
+    "n": 3,
+    "title": "Утренние лучи",
+    "duration": 74.45,
+    "mp3": "https://library.biblyx.com/audio/ru/ru-a1-n098/ch003.mp3",
+    "timing": "https://library.biblyx.com/audio/ru/ru-a1-n098/ch003.json"
+   },
+   {
+    "n": 4,
+    "title": "Четыре желания",
+    "duration": 85.89,
+    "mp3": "https://library.biblyx.com/audio/ru/ru-a1-n098/ch004.mp3",
+    "timing": "https://library.biblyx.com/audio/ru/ru-a1-n098/ch004.json"
+   }
+  ]
+ },
+ "cover": "/assets/library/covers/ru-a1-n098.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Author: К. Д. Ушинский (died 1870)</p>\n<p>First published: 1864</p>\n<p>Copyright status: Biblyx chose this work with a selection rule: every author and translator of the original text died before 1926, and the work was first published before 1930. On that basis we believe the original text is in the public domain in the United States and in countries where copyright lasts up to 100 years after the author's death. This is our assessment, not a legal guarantee: copyright rules differ between countries and can change, so if you plan to reuse the text, check the rules where you live.</p>\n<h3>This Biblyx edition</h3>\n<p>Text: <a href=\"https://ru.wikisource.org/wiki/%D0%91%D0%B8%D1%88%D0%BA%D0%B0_%28%D0%A3%D1%88%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%29\">https://ru.wikisource.org/wiki/Бишка_(Ушинский)</a>; <a href=\"https://ru.wikisource.org/wiki/%D0%9A%D0%B0%D0%BA_%D1%80%D1%83%D0%B1%D0%B0%D1%88%D0%BA%D0%B0_%D0%B2_%D0%BF%D0%BE%D0%BB%D0%B5_%D0%B2%D1%8B%D1%80%D0%BE%D1%81%D0%BB%D0%B0_%28%D0%A3%D1%88%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%29\">https://ru.wikisource.org/wiki/Как_рубашка_в_поле_выросла_(Ушинский)</a>; <a href=\"https://ru.wikisource.org/wiki/%D0%A3%D1%82%D1%80%D0%B5%D0%BD%D0%BD%D0%B8%D0%B5_%D0%BB%D1%83%D1%87%D0%B8_%28%D0%A3%D1%88%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%29\">https://ru.wikisource.org/wiki/Утренние_лучи_(Ушинский)</a>; <a href=\"https://ru.wikisource.org/wiki/%D0%A7%D0%B5%D1%82%D1%8B%D1%80%D0%B5_%D0%B6%D0%B5%D0%BB%D0%B0%D0%BD%D0%B8%D1%8F_%28%D0%A3%D1%88%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%29\">https://ru.wikisource.org/wiki/Четыре_желания_(Ушинский)</a>. Editors' notes, page numbers and headers removed.</p>\n<p class=\"small\">One story, &#x27;Утренние лучи&#x27; (Morning rays), is Ushinsky&#x27;s Russian version of an anonymous German children&#x27;s text; the German original has no known author.</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, such as the cover design. It does not cover the text of the work, whose status is described above. Biblyx claims no copyright in the public-domain text.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": false,
+ "description": null,
+ "url": "/library/russian/ru-a1-n098/"
+}

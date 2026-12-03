@@ -1,0 +1,112 @@
+{
+ "id": "de-a2-afrikanische-geschichten-2",
+ "lang": "de",
+ "lang_slug": "german",
+ "level": "A2",
+ "kind": "original",
+ "title": "Afrikanische Geschichten 2",
+ "author": "African Storybook",
+ "original": null,
+ "creators": [
+  {
+   "role": "creators",
+   "name": "ASP authors; German: Anna Westpfahl, chabauer",
+   "died": null
+  }
+ ],
+ "first_published": null,
+ "words": 6719,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Simbegwire",
+   "words": 857
+  },
+  {
+   "n": 2,
+   "title": "Magozwe",
+   "words": 801
+  },
+  {
+   "n": 3,
+   "title": "Die Rache des Honiganzeigers",
+   "words": 686
+  },
+  {
+   "n": 4,
+   "title": "Ferien mit Großmutter",
+   "words": 542
+  },
+  {
+   "n": 5,
+   "title": "Omas Bananen",
+   "words": 517
+  },
+  {
+   "n": 6,
+   "title": "Was Vusis Schwester sagte",
+   "words": 506
+  },
+  {
+   "n": 7,
+   "title": "Eselskind",
+   "words": 454
+  },
+  {
+   "n": 8,
+   "title": "Sakimas Lied",
+   "words": 434
+  },
+  {
+   "n": 9,
+   "title": "Als ich mein Zuhause verließ und in die Stadt zog",
+   "words": 422
+  },
+  {
+   "n": 10,
+   "title": "Ein winziges Saatkorn: Die Geschichte von Wangari Maathai",
+   "words": 421
+  },
+  {
+   "n": 11,
+   "title": "Nozibele und die drei Haare",
+   "words": 384
+  },
+  {
+   "n": 12,
+   "title": "Henne und Adler",
+   "words": 347
+  },
+  {
+   "n": 13,
+   "title": "Unglaubliche Daisy",
+   "words": 348
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "Simbegwire",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "Als ihre Mutter starb, war Simbegwire sehr traurig. Simbewires Vater kümmerte sich so gut er konnte um seine Tochter. Langsam lernten sie, ohne Simbegwires Mutter wieder glücklich zu sein. Jeden Morgen saßen sie zusammen und sprachen über den anstehenden Tag. Jeden Abend bereiteten sie zusammen das Abendessen zu. Nach dem Abwasch half Simbegwires Vater ihr mit den Hausaufgaben."
+   },
+   {
+    "kind": "p",
+    "text": "Eines Tages kam Simbegwires Vater später als üblich nach Hause. „Wo bist du, mein Kind?“, rief er. Simbegwire lief zu ihm. Sie blieb stehen, als sie sah, dass er die Hand einer Frau hielt. „Ich möchte dir jemand besonderen vorstellen, mein Kind. Das ist Anita“, sagte er lächelnd."
+   }
+  ],
+  "words": 106
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/de/de-a2-afrikanische-geschichten-2.epub",
+  "bytes": 444654,
+  "sha256": "08f69fdc6eb9c9960cab0997f360559d6f8e6bbf7d8de75b7c29caa56e13d382"
+ },
+ "audio": null,
+ "cover": "/assets/library/covers/de-a2-afrikanische-geschichten-2.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Copyright status: not in the public domain. The stories belong to their authors and translators and are used under the Creative Commons licences named for each story below.</p>\n<h3>This Biblyx edition</h3>\n<h3>Stories and credits</h3>\n<p class=\"small\"><b>Simbegwire</b>. Author: Rukia Nantale. Translation: Anna Westpfahl. Source: <a href=\"https://global-asp.github.io/stories/de/0052_simbegwire.html\">https://global-asp.github.io/stories/de/0052_simbegwire.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/simbegwire\">http://africanstorybook.org/stories/simbegwire</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>Magozwe</b>. Author: Lesley Koyi. Translation: Anna Westpfahl. Source: <a href=\"https://global-asp.github.io/stories/de/0262_magozwe.html\">https://global-asp.github.io/stories/de/0262_magozwe.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/magozwe-0\">http://africanstorybook.org/stories/magozwe-0</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>Die Rache des Honiganzeigers</b>. Author: Zulu folktale. Translation: Anna Westpfahl. Source: <a href=\"https://global-asp.github.io/stories/de/0072_die-rache-des-honiganzeigers.html\">https://global-asp.github.io/stories/de/0072_die-rache-des-honiganzeigers.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/honeyguide%E2%80%99s-revenge\">http://africanstorybook.org/stories/honeyguide%E2%80%99s-revenge</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>Ferien mit Großmutter</b>. Author: Violet Otieno. Translation: Anna Westpfahl. Source: <a href=\"https://global-asp.github.io/stories/de/0243_ferien-mit-großmutter.html\">https://global-asp.github.io/stories/de/0243_ferien-mit-großmutter.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/holidays-grandmother\">http://africanstorybook.org/stories/holidays-grandmother</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>Omas Bananen</b>. Author: Ursula Nafula. Translation: Anna Westpfahl. Source: <a href=\"https://global-asp.github.io/stories/de/0294_omas-bananen.html\">https://global-asp.github.io/stories/de/0294_omas-bananen.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/grandma%E2%80%99s-bananas\">http://africanstorybook.org/stories/grandma%E2%80%99s-bananas</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>Was Vusis Schwester sagte</b>. Author: Nina Orange. Translation: Anna Westpfahl. Source: <a href=\"https://global-asp.github.io/stories/de/0291_was-vusis-schwester-sagte.html\">https://global-asp.github.io/stories/de/0291_was-vusis-schwester-sagte.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/what-vusis-sister-said\">http://africanstorybook.org/stories/what-vusis-sister-said</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>Eselskind</b>. Author: Lindiwe Matshikiza. Translation: Anna Westpfahl. Source: <a href=\"https://global-asp.github.io/stories/de/0201_eselskind.html\">https://global-asp.github.io/stories/de/0201_eselskind.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/donkey-child\">http://africanstorybook.org/stories/donkey-child</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>Sakimas Lied</b>. Author: Ursula Nafula. Translation: Anna Westpfahl. Source: <a href=\"https://global-asp.github.io/stories/de/0315_sakimas-lied.html\">https://global-asp.github.io/stories/de/0315_sakimas-lied.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/sakima%E2%80%99s-song\">http://africanstorybook.org/stories/sakima%E2%80%99s-song</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>Als ich mein Zuhause verließ und in die Stadt zog</b>. Author: Lesley Koyi, Ursula Nafula. Translation: Anna Westpfahl. Source: <a href=\"https://global-asp.github.io/stories/de/0324_als-ich-mein-zuhause-verließ-und-in-die-stadt-zog.html\">https://global-asp.github.io/stories/de/0324_als-ich-mein-zuhause-verließ-und-in-die-stadt-zog.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/day-i-left-home-city\">http://africanstorybook.org/stories/day-i-left-home-city</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>Ein winziges Saatkorn: Die Geschichte von Wangari Maathai</b>. Author: Nicola Rijsdijk. Translation: Anna Westpfahl. Source: <a href=\"https://global-asp.github.io/stories/de/0110_ein-winziges-saatkorn-die-geschichte-von-wangari-maathai.html\">https://global-asp.github.io/stories/de/0110_ein-winziges-saatkorn-die-geschichte-von-wangari-maathai.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/tiny-seed-story-wangari-maathai\">http://africanstorybook.org/stories/tiny-seed-story-wangari-maathai</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>Nozibele und die drei Haare</b>. Author: Tessa Welch. Translation: Anna Westpfahl. Source: <a href=\"https://global-asp.github.io/stories/de/0066_nozibele-und-die-drei-haare.html\">https://global-asp.github.io/stories/de/0066_nozibele-und-die-drei-haare.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/nozibele-and-three-hairs\">http://africanstorybook.org/stories/nozibele-and-three-hairs</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>Henne und Adler</b>. Author: Ann Nduku. Translation: Anna Westpfahl. Source: <a href=\"https://global-asp.github.io/stories/de/0158_henne-und-adler.html\">https://global-asp.github.io/stories/de/0158_henne-und-adler.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/hen-and-eagle\">http://africanstorybook.org/stories/hen-and-eagle</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>Unglaubliche Daisy</b>. Author: Nozizwe Herero. Translation: chabauer. Source: <a href=\"https://global-asp.github.io/stories/de/0200_unglaubliche-daisy.html\">https://global-asp.github.io/stories/de/0200_unglaubliche-daisy.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/amazing-daisy\">http://africanstorybook.org/stories/amazing-daisy</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\">Changes by Biblyx: the stories were collected into one book and converted to EPUB; the pictures, page numbers and credit pages were left out (the credits are on this page). No illustrations from the source are used; the cover is Biblyx's own. The authors, translators and the African Storybook and Global Storybooks projects do not endorse this edition.</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, such as the cover design. It does not cover the stories, which are used under the licences named above. Biblyx claims no copyright in the CC BY stories; their licences apply to them as stated above.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": true,
+ "description": null,
+ "url": "/library/german/de-a2-afrikanische-geschichten-2/"
+}

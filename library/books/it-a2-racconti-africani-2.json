@@ -1,0 +1,107 @@
+{
+ "id": "it-a2-racconti-africani-2",
+ "lang": "it",
+ "lang_slug": "italian",
+ "level": "A2",
+ "kind": "original",
+ "title": "Racconti africani 2",
+ "author": "African Storybook",
+ "original": null,
+ "creators": [
+  {
+   "role": "creators",
+   "name": "ASP authors; Italian: Laura Pighini",
+   "died": null
+  }
+ ],
+ "first_published": null,
+ "words": 6240,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Simbegwire",
+   "words": 843
+  },
+  {
+   "n": 2,
+   "title": "Magozwe",
+   "words": 781
+  },
+  {
+   "n": 3,
+   "title": "La vendetta dell’uccello del miele",
+   "words": 650
+  },
+  {
+   "n": 4,
+   "title": "Vacanze con la nonna",
+   "words": 554
+  },
+  {
+   "n": 5,
+   "title": "Le banane della nonna",
+   "words": 517
+  },
+  {
+   "n": 6,
+   "title": "Cosa disse la sorella di Vusi",
+   "words": 507
+  },
+  {
+   "n": 7,
+   "title": "Bimbo asino",
+   "words": 442
+  },
+  {
+   "n": 8,
+   "title": "La canzone di Sakima",
+   "words": 435
+  },
+  {
+   "n": 9,
+   "title": "Il giorno che lasciai casa per la città",
+   "words": 403
+  },
+  {
+   "n": 10,
+   "title": "Un piccolo seme: la storia di Wangari Maathai",
+   "words": 394
+  },
+  {
+   "n": 11,
+   "title": "Nozibele e i tre capelli",
+   "words": 361
+  },
+  {
+   "n": 12,
+   "title": "Gallina e Aquila",
+   "words": 353
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "Simbegwire",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "Quando la madre di Simbegwire morì, lei era molto triste. Il padre di Simbegwire fece del suo meglio per prendersi cura di sua figlia. Lentamente, impararono ad essere felici di nuovo, senza la madre Simbegwire. Tutte le mattine si sedevano e parlavano della giornata a venire. Tutte le sere cucinavano la cena insieme. Dopo aver lavato i piatti, il papà di Simbegwire la aiutava con i compiti."
+   },
+   {
+    "kind": "p",
+    "text": "Un giorno, il papà di Simbegwire tornò a casa più tardi del solito. “Dove sei bambina mia?” La chiamò. Simbegwire corse dal padre. Si fermò immobile quando vide che teneva per mano una donna. “Voglio presentarti qualcuno di speciale, bambina mia. Questa è Anita,” disse sorridendo."
+   }
+  ],
+  "words": 113
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/it/it-a2-racconti-africani-2.epub",
+  "bytes": 431919,
+  "sha256": "6f0b9eca2223300f81732474998d329c9144c97b4fde4362191e2cc542dbdb92"
+ },
+ "audio": null,
+ "cover": "/assets/library/covers/it-a2-racconti-africani-2.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Copyright status: not in the public domain. The stories belong to their authors and translators and are used under the Creative Commons licences named for each story below.</p>\n<h3>This Biblyx edition</h3>\n<h3>Stories and credits</h3>\n<p class=\"small\"><b>Simbegwire</b>. Author: Rukia Nantale. Translation: Laura Pighini. Source: <a href=\"https://global-asp.github.io/stories/it/0052_simbegwire.html\">https://global-asp.github.io/stories/it/0052_simbegwire.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/simbegwire\">http://africanstorybook.org/stories/simbegwire</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>Magozwe</b>. Author: Lesley Koyi. Translation: Laura Pighini. Source: <a href=\"https://global-asp.github.io/stories/it/0262_magozwe.html\">https://global-asp.github.io/stories/it/0262_magozwe.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/magozwe-0\">http://africanstorybook.org/stories/magozwe-0</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>La vendetta dell&#x27;uccello del miele</b>. Author: Zulu folktale. Translation: Laura Pighini. Source: <a href=\"https://global-asp.github.io/stories/it/0072_la-vendetta-delluccello-del-miele.html\">https://global-asp.github.io/stories/it/0072_la-vendetta-delluccello-del-miele.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/honeyguide%E2%80%99s-revenge\">http://africanstorybook.org/stories/honeyguide%E2%80%99s-revenge</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>Vacanze con la nonna</b>. Author: Violet Otieno. Translation: Laura Pighini. Source: <a href=\"https://global-asp.github.io/stories/it/0243_vacanze-con-la-nonna.html\">https://global-asp.github.io/stories/it/0243_vacanze-con-la-nonna.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/holidays-grandmother\">http://africanstorybook.org/stories/holidays-grandmother</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>Le banane della nonna</b>. Author: Ursula Nafula. Translation: Laura Pighini. Source: <a href=\"https://global-asp.github.io/stories/it/0294_le-banane-della-nonna.html\">https://global-asp.github.io/stories/it/0294_le-banane-della-nonna.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/grandma%E2%80%99s-bananas\">http://africanstorybook.org/stories/grandma%E2%80%99s-bananas</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>Cosa disse la sorella di Vusi</b>. Author: Nina Orange. Translation: Laura Pighini. Source: <a href=\"https://global-asp.github.io/stories/it/0291_cosa-disse-la-sorella-di-vusi.html\">https://global-asp.github.io/stories/it/0291_cosa-disse-la-sorella-di-vusi.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/what-vusis-sister-said\">http://africanstorybook.org/stories/what-vusis-sister-said</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>Bimbo asino</b>. Author: Lindiwe Matshikiza. Translation: Laura Pighini. Source: <a href=\"https://global-asp.github.io/stories/it/0201_bimbo-asino.html\">https://global-asp.github.io/stories/it/0201_bimbo-asino.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/donkey-child\">http://africanstorybook.org/stories/donkey-child</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>La canzone di Sakima</b>. Author: Ursula Nafula. Translation: Laura Pighini. Source: <a href=\"https://global-asp.github.io/stories/it/0315_la-canzone-di-sakima.html\">https://global-asp.github.io/stories/it/0315_la-canzone-di-sakima.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/sakima%E2%80%99s-song\">http://africanstorybook.org/stories/sakima%E2%80%99s-song</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>Il giorno che lasciai casa per la città</b>. Author: Lesley Koyi, Ursula Nafula. Translation: Laura Pighini. Source: <a href=\"https://global-asp.github.io/stories/it/0324_il-giorno-che-lasciai-casa-per-la-città.html\">https://global-asp.github.io/stories/it/0324_il-giorno-che-lasciai-casa-per-la-città.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/day-i-left-home-city\">http://africanstorybook.org/stories/day-i-left-home-city</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>Un piccolo seme: la storia di Wangari Maathai</b>. Author: Nicola Rijsdijk. Translation: Laura Pighini. Source: <a href=\"https://global-asp.github.io/stories/it/0110_un-piccolo-seme-la-storia-di-wangari-maathai.html\">https://global-asp.github.io/stories/it/0110_un-piccolo-seme-la-storia-di-wangari-maathai.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/tiny-seed-story-wangari-maathai\">http://africanstorybook.org/stories/tiny-seed-story-wangari-maathai</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>Nozibele e i tre capelli</b>. Author: Tessa Welch. Translation: Laura Pighini. Source: <a href=\"https://global-asp.github.io/stories/it/0066_nozibele-e-i-tre-capelli.html\">https://global-asp.github.io/stories/it/0066_nozibele-e-i-tre-capelli.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/nozibele-and-three-hairs\">http://africanstorybook.org/stories/nozibele-and-three-hairs</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>Gallina e Aquila</b>. Author: Ann Nduku. Translation: Laura Pighini. Source: <a href=\"https://global-asp.github.io/stories/it/0158_gallina-e-aquila.html\">https://global-asp.github.io/stories/it/0158_gallina-e-aquila.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/hen-and-eagle\">http://africanstorybook.org/stories/hen-and-eagle</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\">Changes by Biblyx: the stories were collected into one book and converted to EPUB; the pictures, page numbers and credit pages were left out (the credits are on this page). No illustrations from the source are used; the cover is Biblyx's own. The authors, translators and the African Storybook and Global Storybooks projects do not endorse this edition.</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, such as the cover design. It does not cover the stories, which are used under the licences named above. Biblyx claims no copyright in the CC BY stories; their licences apply to them as stated above.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": true,
+ "description": null,
+ "url": "/library/italian/it-a2-racconti-africani-2/"
+}

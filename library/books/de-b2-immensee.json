@@ -1,0 +1,48 @@
+{
+ "id": "de-b2-immensee",
+ "lang": "de",
+ "lang_slug": "german",
+ "level": "B2",
+ "kind": "original",
+ "title": "Immensee",
+ "author": "Theodor Storm",
+ "original": null,
+ "creators": [
+  {
+   "role": "author",
+   "name": "Theodor Storm",
+   "died": 1888
+  }
+ ],
+ "first_published": null,
+ "words": 9617,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Immensee",
+   "words": 9617
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "Immensee",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "Der Alte."
+   }
+  ],
+  "words": 2
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/de/de-b2-immensee.epub",
+  "bytes": 444173,
+  "sha256": "ec5f3b4460c1b05c6abd034c7142357c3653840410adf3f7eb6d0f4a75c9ff16"
+ },
+ "audio": null,
+ "cover": "/assets/library/covers/de-b2-immensee.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Author: Theodor Storm (died 1888)</p>\n<p>Copyright status: Biblyx chose this work with a selection rule: every author and translator of the original text died before 1926, and the work was first published before 1930. On that basis we believe the original text is in the public domain in the United States and in countries where copyright lasts up to 100 years after the author's death. This is our assessment, not a legal guarantee: copyright rules differ between countries and can change, so if you plan to reuse the text, check the rules where you live.</p>\n<h3>This Biblyx edition</h3>\n<p>Text: <a href=\"https://de.wikisource.org/wiki/Immensee\">https://de.wikisource.org/wiki/Immensee</a>. Editors' notes, page numbers and headers removed.</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, such as the cover design. It does not cover the text of the work, whose status is described above. Biblyx claims no copyright in the public-domain text.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": false,
+ "description": null,
+ "url": "/library/german/de-b2-immensee/"
+}

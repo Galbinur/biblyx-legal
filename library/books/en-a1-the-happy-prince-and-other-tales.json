@@ -1,0 +1,297 @@
+{
+ "id": "en-a1-the-happy-prince-and-other-tales",
+ "lang": "en",
+ "lang_slug": "english",
+ "level": "A1",
+ "kind": "simplified",
+ "title": "The Happy Prince and Other Tales",
+ "author": "Oscar Wilde",
+ "original": "The Happy Prince and Other Tales, Oscar Wilde (1888)",
+ "creators": [
+  {
+   "role": "author",
+   "name": "Oscar Wilde",
+   "died": 1900
+  }
+ ],
+ "first_published": 1888,
+ "words": 9134,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "The Happy Prince",
+   "words": 520
+  },
+  {
+   "n": 2,
+   "title": "Swallow, Swallow, Little Swallow",
+   "words": 647
+  },
+  {
+   "n": 3,
+   "title": "The Prince's Eyes",
+   "words": 648
+  },
+  {
+   "n": 4,
+   "title": "Leaf by Leaf",
+   "words": 484
+  },
+  {
+   "n": 5,
+   "title": "The Two Best Things in the City",
+   "words": 283
+  },
+  {
+   "n": 6,
+   "title": "The Nightingale and the Rose",
+   "words": 338
+  },
+  {
+   "n": 7,
+   "title": "The Price of a Red Rose",
+   "words": 659
+  },
+  {
+   "n": 8,
+   "title": "A Song in the Moonlight",
+   "words": 385
+  },
+  {
+   "n": 9,
+   "title": "The Professor's Daughter",
+   "words": 298
+  },
+  {
+   "n": 10,
+   "title": "The Devoted Friend",
+   "words": 771
+  },
+  {
+   "n": 11,
+   "title": "The Wheelbarrow",
+   "words": 771
+  },
+  {
+   "n": 12,
+   "title": "A Night of Storm",
+   "words": 1024
+  },
+  {
+   "n": 13,
+   "title": "The Remarkable Rocket",
+   "words": 608
+  },
+  {
+   "n": 14,
+   "title": "Midnight",
+   "words": 586
+  },
+  {
+   "n": 15,
+   "title": "In the Ditch",
+   "words": 1112
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "The Happy Prince",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "High above the city, on a tall column, stands the statue of the Happy Prince. Thin leaves of gold cover him from head to foot. His eyes are two bright blue sapphires, and a big red ruby shines on his sword. Sapphires and rubies are very expensive stones."
+   },
+   {
+    "kind": "p",
+    "text": "The people of the city love him. “Why can't you be like the Happy Prince?” a mother asks her little boy. The boy is crying because he wants the moon. “The Happy Prince never cries for anything,” she says."
+   },
+   {
+    "kind": "p",
+    "text": "A weathercock is a metal bird on top of a roof. It shows where the wind comes from."
+   },
+   {
+    "kind": "p",
+    "text": "“He is as beautiful as a weathercock,” says one of the Town Councillors. “Only he is not so useful.”"
+   },
+   {
+    "kind": "p",
+    "text": "“He looks just like an angel,” say the poor children of the church school."
+   },
+   {
+    "kind": "p",
+    "text": "Far away, by a river, lives a little Swallow, a small bird with fast wings. In the spring he meets a beautiful Reed. A reed is a tall, thin plant. It grows in the water."
+   },
+   {
+    "kind": "p",
+    "text": "“Can I love you?” asks the Swallow. He always says what he wants at once. The Reed bends low to him. So all summer he flies round and round her. His wings touch the water and make little silver waves."
+   },
+   {
+    "kind": "p",
+    "text": "“How silly!” say the other swallows. “She has no money, and her family is far too big.” And it is true. The river is full of reeds."
+   },
+   {
+    "kind": "p",
+    "text": "Then autumn comes, and the other swallows fly away to Egypt for the winter. Now the Swallow is lonely, and he gets tired of the Reed."
+   },
+   {
+    "kind": "p",
+    "text": "“She never talks,” he says. “And she always dances with the wind.” Every time the wind blows, the Reed bends to it in a pretty way."
+   },
+   {
+    "kind": "p",
+    "text": "“Do you want to come away with me?” he asks her at last. But the Reed shakes her head. She loves her home too much."
+   },
+   {
+    "kind": "p",
+    "text": "“I am going to the Pyramids,” he cries. “Goodbye!” And he flies away."
+   },
+   {
+    "kind": "p",
+    "text": "All day long he flies, and at night he comes to the city. He sees the statue on the tall column. “I can stay there,” he says. “It is a fine place, with lots of fresh air.” So he lands between the feet of the Happy Prince."
+   },
+   {
+    "kind": "p",
+    "text": "“I have a golden bedroom,” he says softly to himself. He puts his head under his wing, ready to sleep. But just then a big drop of water falls on him."
+   },
+   {
+    "kind": "p",
+    "text": "“How strange!” he says. “There is not one cloud in the sky. The stars are clear and bright, but it is raining. The weather in the north of Europe is really terrible.”"
+   },
+   {
+    "kind": "p",
+    "text": "Then another drop falls. “A statue is no good if it cannot stop the rain,” he says. “I must find a good chimney.”"
+   },
+   {
+    "kind": "p",
+    "text": "But before he can open his wings, a third drop falls. He looks up, and he sees... Ah, what does he see?"
+   },
+   {
+    "kind": "p",
+    "text": "The eyes of the Happy Prince are full of tears, and tears are running down his golden face. His face is so beautiful in the moonlight that the little Swallow feels very sorry for him."
+   }
+  ],
+  "words": 520
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/en/en-a1-the-happy-prince-and-other-tales.epub",
+  "bytes": 402566,
+  "sha256": "7048131d622936a784db260a42674f3c74b0758dc72359152eddd056c89fffac"
+ },
+ "audio": {
+  "voice": "Katherine",
+  "narration": "AI narration (ElevenLabs)",
+  "duration": 3487.0,
+  "chapters": [
+   {
+    "n": 1,
+    "title": "The Happy Prince",
+    "duration": 198.77,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-the-happy-prince-and-other-tales/ch001.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-the-happy-prince-and-other-tales/ch001.json"
+   },
+   {
+    "n": 2,
+    "title": "Swallow, Swallow, Little Swallow",
+    "duration": 245.66,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-the-happy-prince-and-other-tales/ch002.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-the-happy-prince-and-other-tales/ch002.json"
+   },
+   {
+    "n": 3,
+    "title": "The Prince's Eyes",
+    "duration": 246.41,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-the-happy-prince-and-other-tales/ch003.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-the-happy-prince-and-other-tales/ch003.json"
+   },
+   {
+    "n": 4,
+    "title": "Leaf by Leaf",
+    "duration": 180.11,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-the-happy-prince-and-other-tales/ch004.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-the-happy-prince-and-other-tales/ch004.json"
+   },
+   {
+    "n": 5,
+    "title": "The Two Best Things in the City",
+    "duration": 108.77,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-the-happy-prince-and-other-tales/ch005.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-the-happy-prince-and-other-tales/ch005.json"
+   },
+   {
+    "n": 6,
+    "title": "The Nightingale and the Rose",
+    "duration": 126.75,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-the-happy-prince-and-other-tales/ch006.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-the-happy-prince-and-other-tales/ch006.json"
+   },
+   {
+    "n": 7,
+    "title": "The Price of a Red Rose",
+    "duration": 251.12,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-the-happy-prince-and-other-tales/ch007.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-the-happy-prince-and-other-tales/ch007.json"
+   },
+   {
+    "n": 8,
+    "title": "A Song in the Moonlight",
+    "duration": 145.48,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-the-happy-prince-and-other-tales/ch008.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-the-happy-prince-and-other-tales/ch008.json"
+   },
+   {
+    "n": 9,
+    "title": "The Professor's Daughter",
+    "duration": 114.78,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-the-happy-prince-and-other-tales/ch009.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-the-happy-prince-and-other-tales/ch009.json"
+   },
+   {
+    "n": 10,
+    "title": "The Devoted Friend",
+    "duration": 293.67,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-the-happy-prince-and-other-tales/ch010.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-the-happy-prince-and-other-tales/ch010.json"
+   },
+   {
+    "n": 11,
+    "title": "The Wheelbarrow",
+    "duration": 291.03,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-the-happy-prince-and-other-tales/ch011.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-the-happy-prince-and-other-tales/ch011.json"
+   },
+   {
+    "n": 12,
+    "title": "A Night of Storm",
+    "duration": 388.88,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-the-happy-prince-and-other-tales/ch012.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-the-happy-prince-and-other-tales/ch012.json"
+   },
+   {
+    "n": 13,
+    "title": "The Remarkable Rocket",
+    "duration": 241.27,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-the-happy-prince-and-other-tales/ch013.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-the-happy-prince-and-other-tales/ch013.json"
+   },
+   {
+    "n": 14,
+    "title": "Midnight",
+    "duration": 233.93,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-the-happy-prince-and-other-tales/ch014.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-the-happy-prince-and-other-tales/ch014.json"
+   },
+   {
+    "n": 15,
+    "title": "In the Ditch",
+    "duration": 420.41,
+    "mp3": "https://library.biblyx.com/audio/en/en-a1-the-happy-prince-and-other-tales/ch015.mp3",
+    "timing": "https://library.biblyx.com/audio/en/en-a1-the-happy-prince-and-other-tales/ch015.json"
+   }
+  ]
+ },
+ "cover": "/assets/library/covers/en-a1-the-happy-prince-and-other-tales.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Title: The Happy Prince and Other Tales, Oscar Wilde (1888)</p>\n<p>Author: Oscar Wilde (died 1900)</p>\n<p>First published: 1888</p>\n<p>Copyright status: Biblyx chose this work with a selection rule: every author and translator of the original text died before 1926, and the work was first published before 1930. On that basis we believe the original text is in the public domain in the United States and in countries where copyright lasts up to 100 years after the author's death. This is our assessment, not a legal guarantee: copyright rules differ between countries and can change, so if you plan to reuse the text, check the rules where you live.</p>\n<h3>This Biblyx edition</h3>\n<p>This book is an adaptation. The easy-language retelling is a new text written by Biblyx for language learners, based on the original work named above. It is not the author's original text and does not reproduce it.</p>\n<p class=\"small\">The Selfish Giant is left out (app starter story).</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, namely the easy-language text and the cover design. It does not cover the original work, whose status is described above. Biblyx claims no copyright in the original work.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": false,
+ "description": null,
+ "url": "/library/english/en-a1-the-happy-prince-and-other-tales/"
+}

@@ -1,0 +1,66 @@
+{
+ "id": "pt-b2-contos-de-machado-de-assis-a-cartomante-missa-do",
+ "lang": "pt",
+ "lang_slug": "portuguese",
+ "level": "B2",
+ "kind": "original",
+ "title": "Contos de Machado de Assis",
+ "author": "Machado de Assis",
+ "original": null,
+ "creators": [
+  {
+   "role": "author",
+   "name": "Machado de Assis",
+   "died": 1908
+  },
+  {
+   "role": "author",
+   "name": "Machado de Assis",
+   "died": 1908
+  }
+ ],
+ "first_published": null,
+ "words": 5605,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "A Cartomante",
+   "words": 3107
+  },
+  {
+   "n": 2,
+   "title": "Missa do galo",
+   "words": 2498
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "A Cartomante",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "HAMLET observa a Horácio que há mais cousas no céu e na terra do que sonha a nossa filosofia. Era a mesma explicação que dava a bela Rita ao moço Camilo, numa sexta-feira de novembro de 1869, quando este ria dela, por ter ido na véspera consultar uma cartomante; a diferença é que o fazia por outras palavras."
+   },
+   {
+    "kind": "p",
+    "text": "— Ria, ria. Os homens são assim; não acreditam em nada. Pois saiba que fui, e que ela adivinhou o motivo da consulta, antes mesmo que eu lhe dissesse o que era. Apenas começou a botar as cartas, disse-me: «A senhora gosta de uma pessoa...» Confessei que sim, e então ella continuou a botar as cartas, combinou-as, e no fim declarou-me que eu tinha medo de que você me esquecesse, mas que não era verdade..."
+   },
+   {
+    "kind": "p",
+    "text": "— Errou! interrompeu Camillo, rindo."
+   }
+  ],
+  "words": 138
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/pt/pt-b2-contos-de-machado-de-assis-a-cartomante-missa-do.epub",
+  "bytes": 435623,
+  "sha256": "4069ff94da2231d7a4eff0bb47c159cbf63a7f48743436b6d5ccaebafd2880e4"
+ },
+ "audio": null,
+ "cover": "/assets/library/covers/pt-b2-contos-de-machado-de-assis-a-cartomante-missa-do.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Author: Machado de Assis (died 1908)</p>\n<p>Author: Machado de Assis (died 1908)</p>\n<p>Copyright status: Biblyx chose this work with a selection rule: every author and translator of the original text died before 1926, and the work was first published before 1930. On that basis we believe the original text is in the public domain in the United States and in countries where copyright lasts up to 100 years after the author's death. This is our assessment, not a legal guarantee: copyright rules differ between countries and can change, so if you plan to reuse the text, check the rules where you live.</p>\n<h3>This Biblyx edition</h3>\n<p>Text: <a href=\"https://pt.wikisource.org/wiki/A_Cartomante\">https://pt.wikisource.org/wiki/A_Cartomante</a>; <a href=\"https://pt.wikisource.org/wiki/Missa_do_galo\">https://pt.wikisource.org/wiki/Missa_do_galo</a>. Editors' notes, page numbers and headers removed.</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, such as the cover design. It does not cover the text of the work, whose status is described above. Biblyx claims no copyright in the public-domain text.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": false,
+ "description": null,
+ "url": "/library/portuguese/pt-b2-contos-de-machado-de-assis-a-cartomante-missa-do/"
+}

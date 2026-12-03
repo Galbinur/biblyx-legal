@@ -1,0 +1,117 @@
+{
+ "id": "en-b1-the-railway-children",
+ "lang": "en",
+ "lang_slug": "english",
+ "level": "B1",
+ "kind": "original",
+ "title": "The Railway Children",
+ "author": "E. Nesbit",
+ "original": null,
+ "creators": [
+  {
+   "role": "author",
+   "name": "E. Nesbit",
+   "died": 1924
+  }
+ ],
+ "first_published": 1906,
+ "words": 59165,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "I: The Beginning of Things",
+   "words": 4081
+  },
+  {
+   "n": 2,
+   "title": "II: Peter’s Coal-Mine",
+   "words": 5131
+  },
+  {
+   "n": 3,
+   "title": "III: The Old Gentleman",
+   "words": 4592
+  },
+  {
+   "n": 4,
+   "title": "IV: The Engine-Burglar",
+   "words": 5042
+  },
+  {
+   "n": 5,
+   "title": "V: Prisoners and Captives",
+   "words": 3603
+  },
+  {
+   "n": 6,
+   "title": "VI: Saviours of the Train",
+   "words": 3838
+  },
+  {
+   "n": 7,
+   "title": "VII: For Valour",
+   "words": 4471
+  },
+  {
+   "n": 8,
+   "title": "VIII: The Amateur Firemen",
+   "words": 3938
+  },
+  {
+   "n": 9,
+   "title": "IX: The Pride of Perks",
+   "words": 4325
+  },
+  {
+   "n": 10,
+   "title": "X: The Terrible Secret",
+   "words": 3739
+  },
+  {
+   "n": 11,
+   "title": "XI: The Hound in the Red Jersey",
+   "words": 4851
+  },
+  {
+   "n": 12,
+   "title": "XII: What Bobbie Brought Home",
+   "words": 3683
+  },
+  {
+   "n": 13,
+   "title": "XIII: The Hound’s Grandfather",
+   "words": 4151
+  },
+  {
+   "n": 14,
+   "title": "XIV: The End",
+   "words": 3720
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "I: The Beginning of Things",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "They were not railway children to begin with. I don’t suppose they had ever thought about railways except as a means of getting to Maskelyne and Cook’s, the Pantomime, Zoological Gardens, and Madame Tussaud’s. They were just ordinary suburban children, and they lived with their father and mother in an ordinary redbrick-fronted villa, with coloured glass in the front door, a tiled passage that was called a hall, a bathroom with hot and cold water, electric bells, French windows, and a good deal of white paint, and “every modern convenience,” as the house-agents say."
+   },
+   {
+    "kind": "p",
+    "text": "There were three of them. Roberta was the eldest. Of course, mothers never have favourites, but if their mother had had a favourite, it might have been Roberta. Next came Peter, who wished to be an engineer when he grew up; and the youngest was Phyllis, who meant extremely well."
+   }
+  ],
+  "words": 144
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/en/en-b1-the-railway-children.epub",
+  "bytes": 575053,
+  "sha256": "2df6f864fbd3d287ec44ab1bc55ff63c21222e652d8e0ff6c91f6f0812cf46e2"
+ },
+ "audio": null,
+ "cover": "/assets/library/covers/en-b1-the-railway-children.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Author: E. Nesbit (died 1924)</p>\n<p>First published: 1906</p>\n<p>Copyright status: Biblyx chose this work with a selection rule: every author and translator of the original text died before 1926, and the work was first published before 1930. On that basis we believe the original text is in the public domain in the United States and in countries where copyright lasts up to 100 years after the author's death. This is our assessment, not a legal guarantee: copyright rules differ between countries and can change, so if you plan to reuse the text, check the rules where you live.</p>\n<h3>This Biblyx edition</h3>\n<p>Text: based on the Standard Ebooks edition (<a href=\"https://standardebooks.org/ebooks/e-nesbit/the-railway-children\">https://standardebooks.org/ebooks/e-nesbit/the-railway-children</a>), dedicated to the public domain (CC0).</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, such as the cover design. It does not cover the text of the work, whose status is described above. Biblyx claims no copyright in the public-domain text.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": false,
+ "description": null,
+ "url": "/library/english/en-b1-the-railway-children/"
+}

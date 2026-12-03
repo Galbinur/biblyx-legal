@@ -1,0 +1,104 @@
+{
+ "id": "en-a2-true-lives-five-african-stories",
+ "lang": "en",
+ "lang_slug": "english",
+ "level": "A2",
+ "kind": "original",
+ "title": "True Lives",
+ "author": "African Storybook",
+ "original": null,
+ "creators": [
+  {
+   "role": "creators",
+   "name": "Nicola Rijsdijk, Jade Mathieson, Jessica Taylor, Samantha Cutler, Liz Sparg; ill. Maya Marshak, Louwrisa Blaauw, Mia du Plessis, Thea Nicole de Klerk/Book Dash, Jesse Breytenbach",
+   "died": null
+  }
+ ],
+ "first_published": null,
+ "words": 2530,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "A tiny seed: The story of Wangari Maathai",
+   "words": 407
+  },
+  {
+   "n": 2,
+   "title": "Singing the truth: The story of Miriam Makeba",
+   "words": 469
+  },
+  {
+   "n": 3,
+   "title": "Queen of Soweto: The Story of Basetsana Kumalo",
+   "words": 689
+  },
+  {
+   "n": 4,
+   "title": "A Dancer's Tale: The Story of Phyllis Spira",
+   "words": 479
+  },
+  {
+   "n": 5,
+   "title": "Zanele Situ: my Story",
+   "words": 486
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "A tiny seed: The story of Wangari Maathai",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "In a village on the slopes of Mount Kenya in East Africa, a little girl worked in the fields with her mother."
+   },
+   {
+    "kind": "p",
+    "text": "The girl's name was Wangari."
+   },
+   {
+    "kind": "p",
+    "text": "Wangari loved being outside."
+   },
+   {
+    "kind": "p",
+    "text": "In her family's food garden she broke up the soil with her machete."
+   },
+   {
+    "kind": "p",
+    "text": "She pressed tiny seeds into the warm earth."
+   },
+   {
+    "kind": "p",
+    "text": "Her favourite time of day was just after sunset. When it got too dark to see the plants, Wangari knew it was time to go home."
+   },
+   {
+    "kind": "p",
+    "text": "She would follow the narrow paths through the fields, crossing rivers as she went."
+   },
+   {
+    "kind": "p",
+    "text": "Wangari was a clever child and couldn't wait to go to school. But her parents wanted her to help them at home."
+   },
+   {
+    "kind": "p",
+    "text": "When Wangari was seven years old, her big brother persuaded her parents to let her start school."
+   },
+   {
+    "kind": "p",
+    "text": "Wangari liked to learn. She learnt more and more with every book she read."
+   }
+  ],
+  "words": 145
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/en/en-a2-true-lives-five-african-stories.epub",
+  "bytes": 427097,
+  "sha256": "44c35f81249be518552286ed2ac9d37985532ef3a77dc4f5c6e6651ddda50211"
+ },
+ "audio": null,
+ "cover": "/assets/library/covers/en-a2-true-lives-five-african-stories.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Copyright status: not in the public domain. The stories belong to their authors and translators and are used under the Creative Commons licences named for each story below.</p>\n<h3>This Biblyx edition</h3>\n<h3>Stories and credits</h3>\n<p class=\"small\"><b>A tiny seed: The story of Wangari Maathai</b>. Author: Nicola Rijsdijk. © Nicola Rijsdijk, Maya Marshak, Tarryn-Anne Anderson, Bookdash.org and African Storybook Initiative 2015. Source: <a href=\"https://www.africanstorybook.org/newviewer/index.php?id=9809\">https://www.africanstorybook.org/newviewer/index.php?id=9809</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>.</p>\n<p class=\"small\"><b>Singing the truth: The story of Miriam Makeba</b>. Author: Jade Mathieson. © Louwrisa Blaauw, Jade Mathieson, Bianca De Jong, and Bookdash.org 2014. Source: <a href=\"https://www.africanstorybook.org/newviewer/index.php?id=8964\">https://www.africanstorybook.org/newviewer/index.php?id=8964</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>.</p>\n<p class=\"small\"><b>Queen of Soweto: The Story of Basetsana Kumalo</b>. Author: Jessica Taylor. © Jessica Taylor, Mia Du Plessis, Marli Fourie and Bookdash.org 2014. Source: <a href=\"https://www.africanstorybook.org/newviewer/index.php?id=8934\">https://www.africanstorybook.org/newviewer/index.php?id=8934</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>.</p>\n<p class=\"small\"><b>A Dancer&#x27;s Tale: The Story of Phyllis Spira</b>. Author: Samantha Cutler. © Thea Nicole De Klerk, Samantha Cutler, Roberto Pita, and Bookdash.org 2014. Source: <a href=\"https://www.africanstorybook.org/newviewer/index.php?id=8815\">https://www.africanstorybook.org/newviewer/index.php?id=8815</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>.</p>\n<p class=\"small\"><b>Zanele Situ: my Story</b>. Author: Liz Sparg. © Liz Sparg, Jesse Breytenbach, Andy Thesen, and Bookdash.org 2014. Source: <a href=\"https://www.africanstorybook.org/newviewer/index.php?id=9092\">https://www.africanstorybook.org/newviewer/index.php?id=9092</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>.</p>\n<p class=\"small\">Changes by Biblyx: the stories were collected into one book and converted to EPUB; the pictures, page numbers and credit pages were left out (the credits are on this page). No illustrations from the source are used; the cover is Biblyx's own. The authors, translators and the African Storybook and Global Storybooks projects do not endorse this edition.</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, such as the cover design. It does not cover the stories, which are used under the licences named above. Biblyx claims no copyright in the CC BY stories; their licences apply to them as stated above.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": true,
+ "description": null,
+ "url": "/library/english/en-a2-true-lives-five-african-stories/"
+}

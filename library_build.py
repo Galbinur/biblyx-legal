@@ -1,0 +1,256 @@
+"""The e-library pages of biblyx.com: /library/, one shelf per book language, one page per book.
+
+Called from build.py only with `--library` (work line X1, docs/seo/execution-plan-2026-12-03.md in dil-okuma-app), so a
+normal build leaves the 174 existing pages byte-for-byte unchanged. Data comes from library/ (written by the e-library's
+export_site.py, work line X2): books/<id>.json, index.json, descriptions/<id>.json, ui/<lang>.json.
+
+Rules kept here:
+- every interface string comes from library/ui/<lang>.json (English today; another file = another interface language);
+- a book page is indexable only when it is complete (description, excerpt, EPUB, credits); otherwise noindex,follow;
+- titles never carry "books for beginners" (the guides own that search line) and never the slogan;
+- no page here touches the existing pages; the menu item is added only with --library-nav (package B).
+"""
+import json
+import re
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent
+LIB = ROOT / "library"
+LANGUAGE = {"en": "English", "fr": "French", "es": "Spanish", "de": "German", "it": "Italian", "pt": "Portuguese",
+            "ru": "Russian", "pl": "Polish", "ja": "Japanese", "ko": "Korean", "zh": "Chinese", "ar": "Arabic"}
+LEVELS = ["A1", "A2", "B1", "B2", "C1"]
+CSS = "/assets/library.css"
+
+
+def load(ui_lang="en"):
+    ui = json.loads((LIB / "ui" / f"{ui_lang}.json").read_text(encoding="utf-8"))
+    idx = json.loads((LIB / "index.json").read_text(encoding="utf-8"))["books"]
+    books = {}
+    for b in idx:
+        rec = json.loads((LIB / "books" / f"{b['id']}.json").read_text(encoding="utf-8"))
+        d = LIB / "descriptions" / f"{b['id']}.json"
+        rec["description"] = json.loads(d.read_text(encoding="utf-8")) if d.exists() else None
+        books[b["id"]] = rec
+    return ui, books
+
+
+def fit(options, limit=60):
+    """The first candidate title that fits the limit."""
+    for t in options:
+        if len(t) <= limit:
+            return t
+    return options[-1][:limit].rstrip()
+
+
+def complete(b) -> bool:
+    d = (b.get("description") or {}).get("en", "")
+    return bool(len(d.split()) >= 80 and b["excerpt"]["paragraphs"] and b["epub"]["url"] and b["about_html"])
+
+
+def pick(options, lo=110, hi=165):
+    """The first candidate description whose length is in [lo, hi]; else the first one under hi; else the last."""
+    for d in options:
+        if lo <= len(d) <= hi:
+            return d
+    return next((d for d in options if len(d) <= hi), options[-1])
+
+
+def minutes(sec) -> int:
+    return max(1, round(sec / 60))
+
+
+def run(B, emit, warnings, ui_lang="en"):
+    """B is build.py's module (page_shell, esc, rel, store_badges, play_link, check_html, SITE)."""
+    ui, books = load(ui_lang)
+    esc, rel, SITE = B.esc, B.rel, B.SITE
+    by_lang = {}
+    for b in books.values():
+        by_lang.setdefault(b["lang"], []).append(b)
+    for l in by_lang:
+        by_lang[l].sort(key=lambda b: (LEVELS.index(b["level"]), b["title"]))
+    hub_url = f"{SITE}/library/"
+    pages, sitemap = [], []
+
+    def shell(title, description, url, main, ld, robots=None, scripts=""):
+        page = B.page_shell("en", title=title, description=description, url=url, alternates={"en": url}, og_type="website",
+                            image="/og-image.png", ld=ld, main=main, scripts=scripts)
+        page = page.replace('<link rel="stylesheet" href="/assets/guide.css">',
+                            f'<link rel="stylesheet" href="/assets/guide.css">\n<link rel="stylesheet" href="{CSS}">', 1)
+        if robots:
+            page = page.replace("<meta name=\"description\"", f'<meta name="robots" content="{robots}">\n<meta name="description"', 1)
+        return page
+
+    def crumbs(items):
+        parts = [f'<a href="/">Biblyx</a>']
+        for name, url in items:
+            parts.append(f'<a href="{rel(url)}">{esc(name)}</a>' if url else esc(name))
+        return '<p class="crumbs">' + " › ".join(parts) + "</p>"
+
+    def crumbs_ld(items):
+        el = [{"@type": "ListItem", "position": 1, "name": "Biblyx", "item": f"{SITE}/"}]
+        for i, (name, url) in enumerate(items, 2):
+            el.append({"@type": "ListItem", "position": i, "name": name, **({"item": url} if url else {})})
+        return {"@type": "BreadcrumbList", "itemListElement": el}
+
+    def card(b):
+        aud = f'<span class="chip audio">{esc(ui["audio_label"])}</span>' if b["audio"] else ""
+        return (f'<a class="book-card" href="{b["url"]}" data-lang="{b["lang"]}" data-level="{b["level"]}" data-audio="{int(bool(b["audio"]))}">'
+                f'<img src="{b["cover"]}" alt="" width="120" height="180" loading="lazy">'
+                f'<span class="bc-title" lang="{b["lang"]}">{esc(b["title"])}</span>'
+                f'<span class="bc-author">{esc(b["author"])}</span>'
+                f'<span class="chips"><span class="chip level">{b["level"]}</span>{aud}</span></a>')
+
+    # ---------------------------------------------------------------- book pages
+    for b in books.values():
+        L = LANGUAGE[b["lang"]]
+        url = f"{SITE}{b['url']}"
+        shelf = f"{SITE}/library/{b['lang_slug']}/"
+        short = re.sub(r"\s*\([^)]*\)\s*$", "", b["title"])  # "Contes de Perrault – très faciles (Cendrillon, …)" → without the list
+        cands = []
+        for name in dict.fromkeys([b["title"], short]):
+            t = dict(title=name, level=b["level"], Language=L)
+            cands += [ui["book_title_audio"].format(**t)] * bool(b["audio"]) + [ui["book_title"].format(**t), ui["book_title_short"].format(**t)]
+        title = fit(cands + [short])
+        size = ui["chars_label" if b["unit"] == "characters" else "words_label"].format(n=f"{b['words']:,}")
+        kind_line = ui["kind_" + b["kind"]].format(Language=L)
+        ap = ui["audio_part"] if b["audio"] else ""
+        by = ui["by"].format(author=b["author"]) if b["author"] else ""
+        description = pick([ui["book_description"].format(title=b["title"], by=by, kind_line=kind_line, level=b["level"], size=size, audio_part=ap),
+                            ui["book_description"].format(title=b["title"], by="", kind_line=kind_line, level=b["level"], size=size, audio_part=ap),
+                            ui["book_description_short"].format(title=b["title"], kind_line=kind_line, level=b["level"], audio_part=ap),
+                            ui["book_description_short"].format(title=short, kind_line=kind_line, level=b["level"], audio_part=ap)])
+        meta = [f'<span class="chip level">{esc(ui["level_label"])} {b["level"]}</span>', f'<span class="chip">{esc(size)}</span>',
+                f'<span class="chip">{esc(ui["chapters_label"].format(n=len(b["chapters"])))}</span>']
+        if b["audio"]:
+            meta.append(f'<span class="chip audio">{esc(ui["audio_badge"].format(min=minutes(b["audio"]["duration"])))}</span>')
+        sub = ""
+        if b["kind"] == "simplified":
+            sub = f'<p class="book-sub">{esc(ui["retold"])}{" · " + esc(ui["original_label"]) + f': <bdi lang="{b["lang"]}">' + esc(b["original"]) + "</bdi>" if b.get("original") else ""}</p>'
+        desc_html = "".join(f"<p>{esc(p)}</p>" for p in ((b.get("description") or {}).get("en", "")).split("\n\n") if p.strip())
+        ex = b["excerpt"]
+        ex_html = "".join(f'<p class="{"verse" if p["kind"] == "verse" else ""}">' + esc(p["text"]).replace("\n", "<br>") + "</p>" for p in ex["paragraphs"])
+        mb = f"{b['epub']['bytes'] / 1e6:.1f}"
+        listen = ""
+        if b["audio"]:
+            rows = "".join(f'<li><span class="ch-title" lang="{b["lang"]}">{c["n"]}. {esc(c["title"])}</span> <span class="ch-min">{minutes(c["duration"])} min</span>'
+                           f'<audio controls preload="none" src="{c["mp3"]}"></audio></li>' for c in b["audio"]["chapters"])
+            listen = (f'<section class="listen" id="listen"><h2>{esc(ui["listen_head"])}</h2><p class="small">{esc(ui["listen_note"])}</p>'
+                      f'<ol class="ch-audio">{rows}</ol></section>')
+        toc = "".join(f'<li lang="{b["lang"]}">{esc(c["title"])}</li>' for c in b["chapters"])
+        rel_books = [x for x in by_lang[b["lang"]] if x["id"] != b["id"]]
+        rel_books.sort(key=lambda x: (abs(LEVELS.index(x["level"]) - LEVELS.index(b["level"])), not x["audio"], x["title"]))
+        related = "".join(card(x) for x in rel_books[:6])
+        rtl = ' dir="rtl"' if b["lang"] == "ar" else ""
+        main = f"""<main class="wrap article library-book">
+  <article>
+    {crumbs([(ui["crumb_library"], hub_url), (L, shelf), (b["title"], None)])}
+    <div class="book-head">
+      <img class="book-cover" src="{b["cover"]}" alt="{esc(b["title"])}" width="200" height="300" fetchpriority="high">
+      <div>
+        <h1 lang="{b["lang"]}"{rtl}>{esc(b["title"])}</h1>
+        <p class="author">{esc(b["author"])}</p>
+        {sub}
+        <div class="chips">{"".join(meta)}</div>
+        <p><a class="btn-epub" href="{b["epub"]["url"]}" download data-book="{b["id"]}">{esc(ui["download_epub"])}</a>
+           <span class="small epub-size">{esc(ui["epub_size"].format(mb=mb))}</span></p>
+        <div class="how" data-placeholder="cta-design-pending">
+          <h2>{esc(ui["how_title"])}</h2>
+          <p class="small">{esc(ui["how_android"])}<br>{esc(ui["how_ios"])}<br>{esc(ui["how_desktop"])}</p>
+        </div>
+      </div>
+    </div>
+    {desc_html}
+    <section class="excerpt"><h2>{esc(ui["excerpt_head"])}</h2>
+      <h3 lang="{b["lang"]}"{rtl}>{esc(ex["chapter_title"])}</h3>
+      <div lang="{b["lang"]}"{rtl}>{ex_html}</div>
+      <p class="small">{esc(ui["excerpt_more"])}</p>
+    </section>
+    {listen}
+    <section><h2>{esc(ui["chapters_head"])}</h2><ol class="toc">{toc}</ol></section>
+    <section class="about-book">{b["about_html"].replace("<h2>About this book</h2>", f"<h2>{esc(ui['about_head'])}</h2>", 1)}</section>
+    <section><h2>{esc(ui["related_head"].format(Language=L))}</h2><div class="book-grid">{related}</div></section>
+  </article>
+</main>"""
+        book_ld = {"@type": "Book", "@id": url, "name": b["title"], "url": url, "inLanguage": b["lang"], "educationalLevel": b["level"],
+                   "bookFormat": "https://schema.org/EBook", "isAccessibleForFree": True, "image": f"{SITE}{b['cover']}",
+                   "author": [{"@type": "Person", "name": c["name"]} for c in b["creators"] if c["role"] == "author"] or None,
+                   "publisher": {"@type": "Organization", "name": "Biblyx", "url": f"{SITE}/"}}
+        if b["kind"] == "simplified" and b.get("original"):
+            book_ld["isBasedOn"] = {"@type": "Book", "name": b["original"]}
+        if b["audio"]:
+            book_ld["workExample"] = {"@type": "Audiobook", "name": b["title"], "inLanguage": b["lang"],
+                                      "duration": B.iso_duration(b["audio"]["duration"]), "url": url + "#listen"}
+        book_ld = {k: v for k, v in book_ld.items() if v is not None}
+        ld = [book_ld, crumbs_ld([(ui["crumb_library"], hub_url), (L, shelf), (b["title"], url)])]
+        ok = complete(b)
+        page = shell(title, description, url, main, ld, robots=None if ok else "noindex,follow")
+        B.check_html(f"library:{b['id']}", page, title, description, warnings)
+        if len(page.encode()) > 60_000:
+            warnings.append(f"library:{b['id']}: page is {len(page.encode()) // 1000} KB (aim ≤ 45)")
+        emit(url, page)
+        pages.append((url, ok))
+        if ok:
+            sitemap.append(url)
+
+    # ---------------------------------------------------------------- shelves
+    for lang, bl in sorted(by_lang.items(), key=lambda kv: list(LANGUAGE).index(kv[0])):
+        L = LANGUAGE[lang]
+        url = f"{SITE}/library/{bl[0]['lang_slug']}/"
+        na = sum(1 for b in bl if b["audio"])
+        levels = [lv for lv in LEVELS if any(b["level"] == lv for b in bl)]
+        lv_txt = f"{levels[0]}–{levels[-1]}" if len(levels) > 1 else levels[0]
+        title = fit([ui["shelf_title" if na else "shelf_title_noaudio"].format(Language=L), ui["shelf_title_noaudio"].format(Language=L)])
+        h1 = ui["shelf_h1" if na else "shelf_h1_noaudio"].format(Language=L)
+        d = ui["shelf_description"].format(n=len(bl), Language=L, levels=lv_txt, audio=ui["shelf_audio_part"].format(a=na) if na else "")
+        description = pick([d + " " + ui["shelf_description_more"], d])
+        sections = []
+        for lv in levels:
+            sections.append(f'<h2 id="{lv.lower()}">{esc(ui["level_head"].format(lv=lv))}</h2><div class="book-grid">'
+                            + "".join(card(b) for b in bl if b["level"] == lv) + "</div>")
+        if na:
+            sections.append(f'<h2 id="audiobooks">{esc(ui["audiobooks_head"])}</h2><p>{esc(ui["audiobooks_intro"])}</p><div class="book-grid">'
+                            + "".join(card(b) for b in bl if b["audio"]) + "</div>")
+        nav = "".join(f'<a class="chip level" href="#{lv.lower()}">{lv}</a>' for lv in levels) + (f'<a class="chip audio" href="#audiobooks">{esc(ui["audiobooks_head"])}</a>' if na else "")
+        main = f"""<main class="wrap article library-shelf">
+  <article>
+    {crumbs([(ui["crumb_library"], hub_url), (L, None)])}
+    <h1>{esc(h1)}</h1>
+    <p class="lede">{esc(ui["shelf_intro"].format(n=len(bl), Language=L))}</p>
+    <nav class="level-nav">{nav}</nav>
+    {"".join(sections)}
+  </article>
+</main>"""
+        ld = [{"@type": "CollectionPage", "@id": url, "name": title, "description": description, "inLanguage": "en",
+               "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": f"{SITE}{b['url']}"} for i, b in enumerate(bl)]}},
+              crumbs_ld([(ui["crumb_library"], hub_url), (L, url)])]
+        page = shell(title, description, url, main, ld)
+        B.check_html(f"library-shelf:{lang}", page, title, description, warnings)
+        emit(url, page)
+        sitemap.append(url)
+
+    # ---------------------------------------------------------------- hub
+    n, na = len(books), sum(1 for b in books.values() if b["audio"])
+    title = ui["hub_title"]
+    description = ui["hub_description"].format(n=n, k=len(by_lang), a=na)
+    shelves = "".join(f'<a class="shelf-card" href="/library/{bl[0]["lang_slug"]}/"><span class="sc-lang">{LANGUAGE[l]}</span>'
+                      f'<span class="small">{len(bl)} books · {sum(1 for b in bl if b["audio"])} audiobooks</span></a>'
+                      for l, bl in sorted(by_lang.items(), key=lambda kv: list(LANGUAGE).index(kv[0])))
+    main = f"""<main class="wrap article library-hub">
+  <article>
+    {crumbs([(ui["crumb_library"], None)])}
+    <h1>{esc(ui["hub_h1"])}</h1>
+    <p class="lede">{esc(ui["hub_intro"].format(a=na))}</p>
+    <div class="shelf-grid">{shelves}</div>
+  </article>
+</main>"""
+    ld = [{"@type": "CollectionPage", "@id": hub_url, "name": title, "description": description, "inLanguage": "en"}, crumbs_ld([(ui["crumb_library"], hub_url)])]
+    page = shell(title, description, hub_url, main, ld)
+    B.check_html("library-hub", page, title, description, warnings)
+    emit(hub_url, page)
+    sitemap.append(hub_url)
+    return {"pages": len(pages) + len(by_lang) + 1, "books": len(pages), "indexable_books": sum(ok for _, ok in pages), "sitemap": sitemap}
+
+
+def sitemap_xml(urls, lastmod):
+    body = "\n".join(f"  <url>\n    <loc>{u}</loc>\n    <lastmod>{lastmod}</lastmod>\n  </url>" for u in urls)
+    return ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + body + "\n</urlset>\n")

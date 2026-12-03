@@ -1,0 +1,245 @@
+{
+ "id": "ja-a1-n114",
+ "lang": "ja",
+ "lang_slug": "japanese",
+ "level": "A1",
+ "kind": "original",
+ "title": "やさしいアフリカのおはなし 1",
+ "author": "African Storybook",
+ "original": null,
+ "creators": [
+  {
+   "role": "creators",
+   "name": "per story: see stories[].credits",
+   "died": null
+  }
+ ],
+ "first_published": null,
+ "words": 2497,
+ "unit": "characters",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "とても背が高い男がいた",
+   "words": 185
+  },
+  {
+   "n": 2,
+   "title": "なにしてるの？",
+   "words": 57
+  },
+  {
+   "n": 3,
+   "title": "本を読むのが好き！",
+   "words": 101
+  },
+  {
+   "n": 4,
+   "title": "ザーマはすごいよ！",
+   "words": 309
+  },
+  {
+   "n": 5,
+   "title": "遊びの動作",
+   "words": 16
+  },
+  {
+   "n": 6,
+   "title": "はらぺこのワニ",
+   "words": 90
+  },
+  {
+   "n": 7,
+   "title": "ティンギと牛たち",
+   "words": 232
+  },
+  {
+   "n": 8,
+   "title": "私の絵本",
+   "words": 9
+  },
+  {
+   "n": 9,
+   "title": "バナナ売りのトム",
+   "words": 433
+  },
+  {
+   "n": 10,
+   "title": "火",
+   "words": 77
+  },
+  {
+   "n": 11,
+   "title": "動物を数える",
+   "words": 191
+  },
+  {
+   "n": 12,
+   "title": "ワックスの子供たち",
+   "words": 390
+  },
+  {
+   "n": 13,
+   "title": "お仕置き",
+   "words": 407
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "とても背が高い男がいた",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "かれのくわは短すぎた"
+   },
+   {
+    "kind": "p",
+    "text": "かれのドアは低すぎた"
+   },
+   {
+    "kind": "p",
+    "text": "かれのベッドは短すぎた"
+   },
+   {
+    "kind": "p",
+    "text": "かれの自転車は低すぎた"
+   },
+   {
+    "kind": "p",
+    "text": "かれはとにかく背が高すぎたのだ！"
+   },
+   {
+    "kind": "p",
+    "text": "だからかれはとっての長いくわを作った"
+   },
+   {
+    "kind": "p",
+    "text": "かれはとても高いドアのフレームを作った"
+   },
+   {
+    "kind": "p",
+    "text": "かれはとても長いベッドを作った"
+   },
+   {
+    "kind": "p",
+    "text": "かれはとても背の高い自転車を買った"
+   },
+   {
+    "kind": "p",
+    "text": "かれはとても高い椅子に座った。かれはとても長いフォークで食べた"
+   },
+   {
+    "kind": "p",
+    "text": "かれは自分の家を出て広い森に住んだ。そしてそこに何年も住んだ"
+   }
+  ],
+  "words": 185
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/ja/ja-a1-n114.epub",
+  "bytes": 392926,
+  "sha256": "43322f8459e69d836586dfe583ddb6cfdda959315e1de25fcf254dfbc237c758"
+ },
+ "audio": {
+  "voice": "Aaa",
+  "narration": "AI narration (ElevenLabs)",
+  "duration": 498.0,
+  "chapters": [
+   {
+    "n": 1,
+    "title": "とても背が高い男がいた",
+    "duration": 45.64,
+    "mp3": "https://library.biblyx.com/audio/ja/ja-a1-n114/ch001.mp3",
+    "timing": "https://library.biblyx.com/audio/ja/ja-a1-n114/ch001.json"
+   },
+   {
+    "n": 2,
+    "title": "なにしてるの？",
+    "duration": 14.37,
+    "mp3": "https://library.biblyx.com/audio/ja/ja-a1-n114/ch002.mp3",
+    "timing": "https://library.biblyx.com/audio/ja/ja-a1-n114/ch002.json"
+   },
+   {
+    "n": 3,
+    "title": "本を読むのが好き！",
+    "duration": 20.04,
+    "mp3": "https://library.biblyx.com/audio/ja/ja-a1-n114/ch003.mp3",
+    "timing": "https://library.biblyx.com/audio/ja/ja-a1-n114/ch003.json"
+   },
+   {
+    "n": 4,
+    "title": "ザーマはすごいよ！",
+    "duration": 57.89,
+    "mp3": "https://library.biblyx.com/audio/ja/ja-a1-n114/ch004.mp3",
+    "timing": "https://library.biblyx.com/audio/ja/ja-a1-n114/ch004.json"
+   },
+   {
+    "n": 5,
+    "title": "遊びの動作",
+    "duration": 5.88,
+    "mp3": "https://library.biblyx.com/audio/ja/ja-a1-n114/ch005.mp3",
+    "timing": "https://library.biblyx.com/audio/ja/ja-a1-n114/ch005.json"
+   },
+   {
+    "n": 6,
+    "title": "はらぺこのワニ",
+    "duration": 20.19,
+    "mp3": "https://library.biblyx.com/audio/ja/ja-a1-n114/ch006.mp3",
+    "timing": "https://library.biblyx.com/audio/ja/ja-a1-n114/ch006.json"
+   },
+   {
+    "n": 7,
+    "title": "ティンギと牛たち",
+    "duration": 40.59,
+    "mp3": "https://library.biblyx.com/audio/ja/ja-a1-n114/ch007.mp3",
+    "timing": "https://library.biblyx.com/audio/ja/ja-a1-n114/ch007.json"
+   },
+   {
+    "n": 8,
+    "title": "私の絵本",
+    "duration": 5.41,
+    "mp3": "https://library.biblyx.com/audio/ja/ja-a1-n114/ch008.mp3",
+    "timing": "https://library.biblyx.com/audio/ja/ja-a1-n114/ch008.json"
+   },
+   {
+    "n": 9,
+    "title": "バナナ売りのトム",
+    "duration": 82.05,
+    "mp3": "https://library.biblyx.com/audio/ja/ja-a1-n114/ch009.mp3",
+    "timing": "https://library.biblyx.com/audio/ja/ja-a1-n114/ch009.json"
+   },
+   {
+    "n": 10,
+    "title": "火",
+    "duration": 16.12,
+    "mp3": "https://library.biblyx.com/audio/ja/ja-a1-n114/ch010.mp3",
+    "timing": "https://library.biblyx.com/audio/ja/ja-a1-n114/ch010.json"
+   },
+   {
+    "n": 11,
+    "title": "動物を数える",
+    "duration": 38.03,
+    "mp3": "https://library.biblyx.com/audio/ja/ja-a1-n114/ch011.mp3",
+    "timing": "https://library.biblyx.com/audio/ja/ja-a1-n114/ch011.json"
+   },
+   {
+    "n": 12,
+    "title": "ワックスの子供たち",
+    "duration": 75.73,
+    "mp3": "https://library.biblyx.com/audio/ja/ja-a1-n114/ch012.mp3",
+    "timing": "https://library.biblyx.com/audio/ja/ja-a1-n114/ch012.json"
+   },
+   {
+    "n": 13,
+    "title": "お仕置き",
+    "duration": 76.04,
+    "mp3": "https://library.biblyx.com/audio/ja/ja-a1-n114/ch013.mp3",
+    "timing": "https://library.biblyx.com/audio/ja/ja-a1-n114/ch013.json"
+   }
+  ]
+ },
+ "cover": "/assets/library/covers/ja-a1-n114.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Copyright status: not in the public domain. The stories belong to their authors and translators and are used under the Creative Commons licences named for each story below.</p>\n<h3>This Biblyx edition</h3>\n<h3>Stories and credits</h3>\n<p class=\"small\"><b>とても背が高い男がいた</b>. Author: Cornelius Gulere. Translation: Tomoyo Okuda. Source: <a href=\"https://global-asp.github.io/stories/ja/0001_とても背が高い男がいた.html\">https://global-asp.github.io/stories/ja/0001_とても背が高い男がいた.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/very-tall-man\">http://africanstorybook.org/stories/very-tall-man</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>なにしてるの？</b>. Author: Nina Orange. Translation: dohliam. Source: <a href=\"https://global-asp.github.io/stories/ja/0008_なにしてるの.html\">https://global-asp.github.io/stories/ja/0008_なにしてるの.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/what-are-you-doing\">http://africanstorybook.org/stories/what-are-you-doing</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>本を読むのが好き！</b>. Author: Letta Machoga. Translation: Tetsuya Okabe. Source: <a href=\"https://global-asp.github.io/stories/ja/0087_本を読むのが好き.html\">https://global-asp.github.io/stories/ja/0087_本を読むのが好き.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/i-read\">http://africanstorybook.org/stories/i-read</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>ザーマはすごいよ！</b>. Author: Michael Oguttu. Translation: Yoko Katakura. Source: <a href=\"https://global-asp.github.io/stories/ja/0095_ザーマはすごいよ.html\">https://global-asp.github.io/stories/ja/0095_ザーマはすごいよ.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/zama-great\">http://africanstorybook.org/stories/zama-great</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>遊びの動作</b>. Author: Ajarubo Philiam. Translation: dohliam. Source: <a href=\"https://global-asp.github.io/stories/ja/0127_遊びの動作.html\">https://global-asp.github.io/stories/ja/0127_遊びの動作.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/different-plays\">http://africanstorybook.org/stories/different-plays</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>はらぺこのワニ</b>. Author: Christian G. Translation: Hiromi K. Shimizu. Source: <a href=\"https://global-asp.github.io/stories/ja/0156_はらぺこのワニ.html\">https://global-asp.github.io/stories/ja/0156_はらぺこのワニ.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/hungry-crocodile\">http://africanstorybook.org/stories/hungry-crocodile</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>ティンギと牛たち</b>. Author: Ingrid Schechter. Translation: Shoko Miyaguchi. Source: <a href=\"https://global-asp.github.io/stories/ja/0210_ティンギと牛たち.html\">https://global-asp.github.io/stories/ja/0210_ティンギと牛たち.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/tingi-and-cows\">http://africanstorybook.org/stories/tingi-and-cows</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>私の絵本</b>. Author: Oku Modesto. Translation: dohliam. Source: <a href=\"https://global-asp.github.io/stories/ja/0253_私の絵本.html\">https://global-asp.github.io/stories/ja/0253_私の絵本.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/my-picture-book-0\">http://africanstorybook.org/stories/my-picture-book-0</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>バナナ売りのトム</b>. Author: Humphreys Odunga. Translation: Yuko Ari. Source: <a href=\"https://global-asp.github.io/stories/ja/0296_バナナ売りのトム.html\">https://global-asp.github.io/stories/ja/0296_バナナ売りのトム.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/tom-banana-seller\">http://africanstorybook.org/stories/tom-banana-seller</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>火</b>. Author: Deborah Namugosa, Beatrice Nabune, Alison Tukei, Rose Sabano. Translation: Chihiro Kato. Source: <a href=\"https://global-asp.github.io/stories/ja/0302_火.html\">https://global-asp.github.io/stories/ja/0302_火.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/fire\">http://africanstorybook.org/stories/fire</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>動物を数える</b>. Author: Zanele Buthelezi, Thembani Dladla, Clare Verbeek. Translation: Mariko Tani. Source: <a href=\"https://global-asp.github.io/stories/ja/0327_動物を数える.html\">https://global-asp.github.io/stories/ja/0327_動物を数える.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/counting-animals\">http://africanstorybook.org/stories/counting-animals</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>ワックスの子供たち</b>. Author: Southern African Folktale. Translation: Shinji Kanda. Source: <a href=\"https://global-asp.github.io/stories/ja/0337_ワックスの子供たち.html\">https://global-asp.github.io/stories/ja/0337_ワックスの子供たち.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/children-wax\">http://africanstorybook.org/stories/children-wax</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>お仕置き</b>. Author: Adelheid Marie Bwire. Translation: Noriko Shibata. Source: <a href=\"https://global-asp.github.io/stories/ja/0342_お仕置き.html\">https://global-asp.github.io/stories/ja/0342_お仕置き.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/punishment\">http://africanstorybook.org/stories/punishment</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\">Changes by Biblyx: the stories were collected into one book and converted to EPUB; the pictures, page numbers and credit pages were left out (the credits are on this page). No illustrations from the source are used; the cover is Biblyx's own. The authors, translators and the African Storybook and Global Storybooks projects do not endorse this edition.</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, such as the cover design. It does not cover the stories, which are used under the licences named above. Biblyx claims no copyright in the CC BY stories; their licences apply to them as stated above.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": true,
+ "description": null,
+ "url": "/library/japanese/ja-a1-n114/"
+}

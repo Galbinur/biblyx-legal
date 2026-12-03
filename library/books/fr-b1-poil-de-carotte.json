@@ -1,0 +1,321 @@
+{
+ "id": "fr-b1-poil-de-carotte",
+ "lang": "fr",
+ "lang_slug": "french",
+ "level": "B1",
+ "kind": "original",
+ "title": "Poil de Carotte",
+ "author": "Jules Renard",
+ "original": null,
+ "creators": [
+  {
+   "role": "author",
+   "name": "Jules Renard",
+   "died": 1910
+  },
+  {
+   "role": "creators",
+   "name": "Jules Renard",
+   "died": null
+  }
+ ],
+ "first_published": null,
+ "words": 34011,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Les Poules",
+   "words": 521
+  },
+  {
+   "n": 2,
+   "title": "Les Perdrix",
+   "words": 378
+  },
+  {
+   "n": 3,
+   "title": "C’est le chien",
+   "words": 471
+  },
+  {
+   "n": 4,
+   "title": "Le Cauchemar",
+   "words": 241
+  },
+  {
+   "n": 5,
+   "title": "Sauf votre respect",
+   "words": 316
+  },
+  {
+   "n": 6,
+   "title": "Le Pot",
+   "words": 1073
+  },
+  {
+   "n": 7,
+   "title": "Les Lapins",
+   "words": 302
+  },
+  {
+   "n": 8,
+   "title": "La Pioche",
+   "words": 277
+  },
+  {
+   "n": 9,
+   "title": "La Carabine",
+   "words": 809
+  },
+  {
+   "n": 10,
+   "title": "La Taupe",
+   "words": 201
+  },
+  {
+   "n": 11,
+   "title": "La Luzerne",
+   "words": 880
+  },
+  {
+   "n": 12,
+   "title": "La Timbale",
+   "words": 492
+  },
+  {
+   "n": 13,
+   "title": "La Mie de pain",
+   "words": 389
+  },
+  {
+   "n": 14,
+   "title": "La Trompette",
+   "words": 365
+  },
+  {
+   "n": 15,
+   "title": "La Mèche",
+   "words": 478
+  },
+  {
+   "n": 16,
+   "title": "Le Bain",
+   "words": 975
+  },
+  {
+   "n": 17,
+   "title": "Honorine",
+   "words": 960
+  },
+  {
+   "n": 18,
+   "title": "La Marmite",
+   "words": 801
+  },
+  {
+   "n": 19,
+   "title": "Réticence",
+   "words": 227
+  },
+  {
+   "n": 20,
+   "title": "Agathe",
+   "words": 621
+  },
+  {
+   "n": 21,
+   "title": "Le Programme",
+   "words": 686
+  },
+  {
+   "n": 22,
+   "title": "L’Aveugle",
+   "words": 632
+  },
+  {
+   "n": 23,
+   "title": "Le Jour de l’An",
+   "words": 722
+  },
+  {
+   "n": 24,
+   "title": "Aller et retour",
+   "words": 328
+  },
+  {
+   "n": 25,
+   "title": "Le Porte-plume",
+   "words": 796
+  },
+  {
+   "n": 26,
+   "title": "Les Joues rouges",
+   "words": 2535
+  },
+  {
+   "n": 27,
+   "title": "Les Poux",
+   "words": 1063
+  },
+  {
+   "n": 28,
+   "title": "Comme Brutus",
+   "words": 782
+  },
+  {
+   "n": 29,
+   "title": "de Poil de Carotte à M. Lepic",
+   "words": 1085
+  },
+  {
+   "n": 30,
+   "title": "Le Toiton",
+   "words": 428
+  },
+  {
+   "n": 31,
+   "title": "Le Chat",
+   "words": 767
+  },
+  {
+   "n": 32,
+   "title": "Les Moutons",
+   "words": 768
+  },
+  {
+   "n": 33,
+   "title": "Parrain",
+   "words": 589
+  },
+  {
+   "n": 34,
+   "title": "La Fontaine",
+   "words": 545
+  },
+  {
+   "n": 35,
+   "title": "Les Prunes",
+   "words": 510
+  },
+  {
+   "n": 36,
+   "title": "Mathilde",
+   "words": 839
+  },
+  {
+   "n": 37,
+   "title": "Le Coffre-fort",
+   "words": 802
+  },
+  {
+   "n": 38,
+   "title": "Les Têtards",
+   "words": 559
+  },
+  {
+   "n": 39,
+   "title": "SCÈNE PREMIÈRE",
+   "words": 284
+  },
+  {
+   "n": 40,
+   "title": "En chasse",
+   "words": 658
+  },
+  {
+   "n": 41,
+   "title": "La Mouche",
+   "words": 325
+  },
+  {
+   "n": 42,
+   "title": "La Première Bécasse",
+   "words": 429
+  },
+  {
+   "n": 43,
+   "title": "L’Hameçon",
+   "words": 908
+  },
+  {
+   "n": 44,
+   "title": "La Pièce d’argent",
+   "words": 1325
+  },
+  {
+   "n": 45,
+   "title": "Les Idées personnelles",
+   "words": 742
+  },
+  {
+   "n": 46,
+   "title": "La Tempête de feuilles",
+   "words": 584
+  },
+  {
+   "n": 47,
+   "title": "La Révolte",
+   "words": 669
+  },
+  {
+   "n": 48,
+   "title": "Le Mot de la fin",
+   "words": 1145
+  },
+  {
+   "n": 49,
+   "title": "L’Album de Poil de Carotte",
+   "words": 1729
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "Les Poules",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "— Je parie, dit madame Lepic, qu’Honorine a encore oublié de fermer les poules."
+   },
+   {
+    "kind": "p",
+    "text": "C’est vrai. On peut s’en assurer par la fenêtre. Là-bas, tout au fond de la grande cour, le petit toit aux poules découpe, dans la nuit, le carré noir de sa porte ouverte."
+   },
+   {
+    "kind": "p",
+    "text": "— Félix, si tu allais les fermer ? dit madame Lepic à l’aîné de ses trois enfants."
+   },
+   {
+    "kind": "p",
+    "text": "— Je ne suis pas ici pour m’occuper des poules, dit Félix, garçon pâle, indolent et poltron."
+   },
+   {
+    "kind": "p",
+    "text": "— Et toi, Ernestine ?"
+   },
+   {
+    "kind": "p",
+    "text": "— Oh ! moi, maman, j’aurais trop peur !"
+   },
+   {
+    "kind": "p",
+    "text": "Grand frère Félix et sœur Ernestine lèvent à peine la tête pour répondre. Ils lisent, très intéressés, les coudes sur la table, presque front contre front."
+   },
+   {
+    "kind": "p",
+    "text": "— Dieu, que je suis bête ! dit madame Lepic. Je n’y pensais plus. Poil de Carotte, va fermer les poules !"
+   }
+  ],
+  "words": 143
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/fr/fr-b1-poil-de-carotte.epub",
+  "bytes": 494192,
+  "sha256": "fc24f58af06d110bed3bfd8c7c17facbd810313ebde353ff303cd2fa40fcd9fa"
+ },
+ "audio": null,
+ "cover": "/assets/library/covers/fr-b1-poil-de-carotte.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Author: Jules Renard (died 1910)</p>\n<p>Copyright status: Biblyx chose this work with a selection rule: every author and translator of the original text died before 1926, and the work was first published before 1930. On that basis we believe the original text is in the public domain in the United States and in countries where copyright lasts up to 100 years after the author's death. This is our assessment, not a legal guarantee: copyright rules differ between countries and can change, so if you plan to reuse the text, check the rules where you live.</p>\n<h3>This Biblyx edition</h3>\n<p>Text: <a href=\"https://fr.wikisource.org/wiki/Poil_de_Carotte\">https://fr.wikisource.org/wiki/Poil_de_Carotte</a>; <a href=\"https://fr.wikisource.org/wiki/Poil_de_Carotte/01\">https://fr.wikisource.org/wiki/Poil_de_Carotte/01</a>; <a href=\"https://fr.wikisource.org/wiki/Poil_de_Carotte/02\">https://fr.wikisource.org/wiki/Poil_de_Carotte/02</a>; <a href=\"https://fr.wikisource.org/wiki/Poil_de_Carotte/03\">https://fr.wikisource.org/wiki/Poil_de_Carotte/03</a>; <a href=\"https://fr.wikisource.org/wiki/Poil_de_Carotte/04\">https://fr.wikisource.org/wiki/Poil_de_Carotte/04</a>; <a href=\"https://fr.wikisource.org/wiki/Poil_de_Carotte/05\">https://fr.wikisource.org/wiki/Poil_de_Carotte/05</a>; <a href=\"https://fr.wikisource.org/wiki/Poil_de_Carotte/06\">https://fr.wikisource.org/wiki/Poil_de_Carotte/06</a>; <a href=\"https://fr.wikisource.org/wiki/Poil_de_Carotte/07\">https://fr.wikisource.org/wiki/Poil_de_Carotte/07</a>. Editors' notes, page numbers and headers removed.</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, such as the cover design. It does not cover the text of the work, whose status is described above. Biblyx claims no copyright in the public-domain text.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": false,
+ "description": null,
+ "url": "/library/french/fr-b1-poil-de-carotte/"
+}

@@ -1,0 +1,153 @@
+{
+ "id": "pl-a2-afrykanskie-opowiadania-1",
+ "lang": "pl",
+ "lang_slug": "polish",
+ "level": "A2",
+ "kind": "original",
+ "title": "Afrykańskie opowiadania 1",
+ "author": "African Storybook",
+ "original": null,
+ "creators": [
+  {
+   "role": "creators",
+   "name": "ASP authors; Polish: Aleksandra Migorska (Global Storybooks / Storybooks Poland)",
+   "died": null
+  }
+ ],
+ "first_published": null,
+ "words": 2029,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Bardzo wysoki człowiek",
+   "words": 70
+  },
+  {
+   "n": 2,
+   "title": "Koza, Pies i Krowa",
+   "words": 120
+  },
+  {
+   "n": 3,
+   "title": "Anansi i Wiedza",
+   "words": 233
+  },
+  {
+   "n": 4,
+   "title": "Decyzja",
+   "words": 174
+  },
+  {
+   "n": 5,
+   "title": "Khalai rozmawia z roślinami",
+   "words": 134
+  },
+  {
+   "n": 6,
+   "title": "Zama jest świetna!",
+   "words": 120
+  },
+  {
+   "n": 7,
+   "title": "Dlaczego hipopotamy nie mają włosów",
+   "words": 154
+  },
+  {
+   "n": 8,
+   "title": "Kurczak i Stonoga",
+   "words": 239
+  },
+  {
+   "n": 9,
+   "title": "Kura i Orlica",
+   "words": 297
+  },
+  {
+   "n": 10,
+   "title": "Tingi i krowy",
+   "words": 74
+  },
+  {
+   "n": 11,
+   "title": "Tom – sprzedawca bananów",
+   "words": 126
+  },
+  {
+   "n": 12,
+   "title": "Liczymy zwierzęta",
+   "words": 60
+  },
+  {
+   "n": 13,
+   "title": "Dzieci z wosku",
+   "words": 109
+  },
+  {
+   "n": 14,
+   "title": "Kara",
+   "words": 119
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "Bardzo wysoki człowiek",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "Jego motyka była za krótka."
+   },
+   {
+    "kind": "p",
+    "text": "Jego wejście do domu było za niskie."
+   },
+   {
+    "kind": "p",
+    "text": "Jego łóżko było za krótkie."
+   },
+   {
+    "kind": "p",
+    "text": "Jego rower był za niski."
+   },
+   {
+    "kind": "p",
+    "text": "Ten człowiek był po prostu za wysoki!"
+   },
+   {
+    "kind": "p",
+    "text": "Zrobił więc bardzo długą motykę."
+   },
+   {
+    "kind": "p",
+    "text": "Zbudował bardzo wysokie wejście do domu."
+   },
+   {
+    "kind": "p",
+    "text": "Zbudował bardzo długie łóżko."
+   },
+   {
+    "kind": "p",
+    "text": "Kupił bardzo wysoki rower."
+   },
+   {
+    "kind": "p",
+    "text": "Siedział na bardzo wysokim krześle. Jadł bardzo długim widelcem."
+   },
+   {
+    "kind": "p",
+    "text": "Pewnego dnia opuścił swój dom i zamieszkał w ogromnym lesie. Żył bardzo długo."
+   }
+  ],
+  "words": 70
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/pl/pl-a2-afrykanskie-opowiadania-1.epub",
+  "bytes": 399093,
+  "sha256": "045c6d4e664683c6ec52a1f55efc430c7b352549dbff07695048628ce202f56c"
+ },
+ "audio": null,
+ "cover": "/assets/library/covers/pl-a2-afrykanskie-opowiadania-1.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>Copyright status: not in the public domain. The stories belong to their authors and translators and are used under the Creative Commons licences named for each story below.</p>\n<h3>This Biblyx edition</h3>\n<h3>Stories and credits</h3>\n<p class=\"small\"><b>Bardzo wysoki człowiek</b>. Author: Cornelius Gulere. Translation: Aleksandra Migorska. Source: <a href=\"https://global-asp.github.io/stories/pl/0001_bardzo-wysoki-człowiek.html\">https://global-asp.github.io/stories/pl/0001_bardzo-wysoki-człowiek.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/very-tall-man\">http://africanstorybook.org/stories/very-tall-man</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>Koza, Pies i Krowa</b>. Author: Fabian Wakholi. Translation: Aleksandra Migorska. Source: <a href=\"https://global-asp.github.io/stories/pl/0004_koza-pies-i-krowa.html\">https://global-asp.github.io/stories/pl/0004_koza-pies-i-krowa.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/goat-dog-and-cow\">http://africanstorybook.org/stories/goat-dog-and-cow</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>Anansi i Wiedza</b>. Author: Ghanaian folktale. Translation: Aleksandra Migorska. Source: <a href=\"https://global-asp.github.io/stories/pl/0006_anansi-i-wiedza.html\">https://global-asp.github.io/stories/pl/0006_anansi-i-wiedza.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/anansi-and-wisdom\">http://africanstorybook.org/stories/anansi-and-wisdom</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>Decyzja</b>. Author: Ursula Nafula. Translation: Aleksandra Migorska. Source: <a href=\"https://global-asp.github.io/stories/pl/0027_decyzja.html\">https://global-asp.github.io/stories/pl/0027_decyzja.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/decision\">http://africanstorybook.org/stories/decision</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>Khalai rozmawia z roślinami</b>. Author: Ursula Nafula. Translation: Aleksandra Migorska. Source: <a href=\"https://global-asp.github.io/stories/pl/0089_khalai-rozmawia-z-roślinami.html\">https://global-asp.github.io/stories/pl/0089_khalai-rozmawia-z-roślinami.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/khalai-talks-plants\">http://africanstorybook.org/stories/khalai-talks-plants</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>Zama jest świetna!</b>. Author: Michael Oguttu. Translation: Aleksandra Migorska. Source: <a href=\"https://global-asp.github.io/stories/pl/0095_zama-jest-świetna.html\">https://global-asp.github.io/stories/pl/0095_zama-jest-świetna.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/zama-great\">http://africanstorybook.org/stories/zama-great</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>Dlaczego hipopotamy nie mają włosów</b>. Author: Basilio Gimo, David Ker. Translation: Aleksandra Migorska. Source: <a href=\"https://global-asp.github.io/stories/pl/0111_dlaczego-hipopotamy-nie-mają-włosów.html\">https://global-asp.github.io/stories/pl/0111_dlaczego-hipopotamy-nie-mają-włosów.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/why-hippos-have-no-hair\">http://africanstorybook.org/stories/why-hippos-have-no-hair</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>Kurczak i Stonoga</b>. Author: Winny Asara. Translation: Aleksandra Migorska. Source: <a href=\"https://global-asp.github.io/stories/pl/0141_kurczak-i-stonoga.html\">https://global-asp.github.io/stories/pl/0141_kurczak-i-stonoga.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/chicken-and-millipede\">http://africanstorybook.org/stories/chicken-and-millipede</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>Kura i Orlica</b>. Author: Ann Nduku. Translation: Aleksandra Migorska. Source: <a href=\"https://global-asp.github.io/stories/pl/0158_kura-i-orlica.html\">https://global-asp.github.io/stories/pl/0158_kura-i-orlica.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/hen-and-eagle\">http://africanstorybook.org/stories/hen-and-eagle</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>Tingi i krowy</b>. Author: Ingrid Schechter. Translation: Aleksandra Migorska. Source: <a href=\"https://global-asp.github.io/stories/pl/0210_tingi-i-krowy.html\">https://global-asp.github.io/stories/pl/0210_tingi-i-krowy.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/tingi-and-cows\">http://africanstorybook.org/stories/tingi-and-cows</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>Tom – sprzedawca bananów</b>. Author: Humphreys Odunga. Translation: Aleksandra Migorska. Source: <a href=\"https://global-asp.github.io/stories/pl/0296_tom-sprzedawca-bananów.html\">https://global-asp.github.io/stories/pl/0296_tom-sprzedawca-bananów.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/tom-banana-seller\">http://africanstorybook.org/stories/tom-banana-seller</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>Liczymy zwierzęta</b>. Author: Zanele Buthelezi, Thembani Dladla, Clare Verbeek. Translation: Aleksandra Migorska. Source: <a href=\"https://global-asp.github.io/stories/pl/0327_liczymy-zwierzęta.html\">https://global-asp.github.io/stories/pl/0327_liczymy-zwierzęta.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/counting-animals\">http://africanstorybook.org/stories/counting-animals</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>Dzieci z wosku</b>. Author: Southern African Folktale. Translation: Aleksandra Migorska. Source: <a href=\"https://global-asp.github.io/stories/pl/0337_dzieci-z-wosku.html\">https://global-asp.github.io/stories/pl/0337_dzieci-z-wosku.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/children-wax\">http://africanstorybook.org/stories/children-wax</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\"><b>Kara</b>. Author: Adelheid Marie Bwire. Translation: Aleksandra Migorska. Source: <a href=\"https://global-asp.github.io/stories/pl/0342_kara.html\">https://global-asp.github.io/stories/pl/0342_kara.html</a>. Original story: <a href=\"http://africanstorybook.org/stories/punishment\">http://africanstorybook.org/stories/punishment</a>. Licence: <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n<p class=\"small\">Changes by Biblyx: the stories were collected into one book and converted to EPUB; the pictures, page numbers and credit pages were left out (the credits are on this page). No illustrations from the source are used; the cover is Biblyx's own. The authors, translators and the African Storybook and Global Storybooks projects do not endorse this edition.</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, such as the cover design. It does not cover the stories, which are used under the licences named above. Biblyx claims no copyright in the CC BY stories; their licences apply to them as stated above.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": true,
+ "description": null,
+ "url": "/library/polish/pl-a2-afrykanskie-opowiadania-1/"
+}

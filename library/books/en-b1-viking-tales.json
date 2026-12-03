@@ -1,0 +1,130 @@
+{
+ "id": "en-b1-viking-tales",
+ "lang": "en",
+ "lang_slug": "english",
+ "level": "B1",
+ "kind": "original",
+ "title": "Viking Tales",
+ "author": "Jennie Hall",
+ "original": null,
+ "creators": [
+  {
+   "role": "creators",
+   "name": "Jennie Hall",
+   "died": null
+  }
+ ],
+ "first_published": 1902,
+ "words": 26994,
+ "unit": "words",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "The Baby",
+   "words": 350
+  },
+  {
+   "n": 2,
+   "title": "The Tooth Thrall",
+   "words": 1151
+  },
+  {
+   "n": 3,
+   "title": "Olaf's Farm",
+   "words": 2028
+  },
+  {
+   "n": 4,
+   "title": "Olaf's Fight With Havard",
+   "words": 886
+  },
+  {
+   "n": 5,
+   "title": "Foes'-fear",
+   "words": 916
+  },
+  {
+   "n": 6,
+   "title": "Harald is King",
+   "words": 1445
+  },
+  {
+   "n": 7,
+   "title": "Harald's Battle",
+   "words": 1378
+  },
+  {
+   "n": 8,
+   "title": "Gyda's Saucy Message",
+   "words": 1416
+  },
+  {
+   "n": 9,
+   "title": "The Sea Fight",
+   "words": 1080
+  },
+  {
+   "n": 10,
+   "title": "King Harald's Wedding",
+   "words": 715
+  },
+  {
+   "n": 11,
+   "title": "King Harald Goes West-Over-Seas",
+   "words": 879
+  },
+  {
+   "n": 12,
+   "title": "Homes in Iceland",
+   "words": 6899
+  },
+  {
+   "n": 13,
+   "title": "Eric the Red",
+   "words": 2637
+  },
+  {
+   "n": 14,
+   "title": "Leif and His New Land",
+   "words": 2081
+  },
+  {
+   "n": 15,
+   "title": "Wineland the Good",
+   "words": 3133
+  }
+ ],
+ "excerpt": {
+  "chapter_title": "The Baby",
+  "paragraphs": [
+   {
+    "kind": "p",
+    "text": "King Halfdan lived in Norway long ago. One morning his queen said to him:"
+   },
+   {
+    "kind": "p",
+    "text": "\"I had a strange dream last night. I thought that I stood in the grass before my bower. I pulled a thorn from my dress. As I held it in my fingers, it grew into a tall tree. The trunk was thick and red as blood, but the lower limbs were fair and green, and the highest ones were white. I thought that the branches of this great tree spread so far that they covered all Norway and even more.\""
+   },
+   {
+    "kind": "p",
+    "text": "\"A strange dream,\" said King Halfdan. \"Dreams are the messengers of the gods. I wonder what they would tell us,\" and he stroked his beard in thought."
+   },
+   {
+    "kind": "p",
+    "text": "Some time after that a serving-woman came into the feast hall where King Halfdan was. She carried a little white bundle in her arms."
+   }
+  ],
+  "words": 145
+ },
+ "epub": {
+  "url": "https://library.biblyx.com/epub/en/en-b1-viking-tales.epub",
+  "bytes": 485526,
+  "sha256": "01b98ed5a505a68bb4137bf7fa75c72bb665762bad3999a06e266b7db4198fba"
+ },
+ "audio": null,
+ "cover": "/assets/library/covers/en-b1-viking-tales.jpg",
+ "about_html": "<h2>About this book</h2>\n<h3>The original work</h3>\n<p>First published: 1902</p>\n<p>Copyright status: Biblyx chose this work with a selection rule: every author and translator of the original text died before 1926, and the work was first published before 1930. On that basis we believe the original text is in the public domain in the United States and in countries where copyright lasts up to 100 years after the author's death. This is our assessment, not a legal guarantee: copyright rules differ between countries and can change, so if you plan to reuse the text, check the rules where you live.</p>\n<h3>This Biblyx edition</h3>\n<p>Text: transcribed from the original printed edition; notes and page numbers removed.</p>\n<p class=\"small\">© 2026 Biblyx. All rights reserved. This notice covers only Biblyx's own creative contributions that are protected by law, such as the cover design. It does not cover the text of the work, whose status is described above. Biblyx claims no copyright in the public-domain text.</p>\n<p class=\"small\">Biblyx offers this book free of charge to read and download. Published by Biblyx, https://biblyx.com</p>",
+ "cc_by": false,
+ "description": null,
+ "url": "/library/english/en-b1-viking-tales/"
+}
