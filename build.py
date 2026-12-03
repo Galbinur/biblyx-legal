@@ -442,17 +442,18 @@ MENU = {"en": ("Stories", "Books", "Audiobooks"), "tr": ("Hikayeler", "Kitaplar"
         "ja": ("物語", "本", "オーディオブック"), "ko": ("이야기", "책", "오디오북"), "ar": ("قصص", "كتب", "كتب صوتية")}
 MTABS_MARK = ("<!-- build:mtabs -->", "<!-- /build:mtabs -->")
 NAVBOOKS_MARK = ("<!-- build:nav-books -->", "<!-- /build:nav-books -->")
-MTABS_CSS = (".mtabs{display:none}@media (max-width:720px){.mtabs{display:flex;gap:18px;overflow-x:auto;padding:10px 16px 11px;"
+MTABS_CSS = (".mtabs{display:none}@media (max-width:720px){.mtabs{display:flex;gap:15px;overflow-x:auto;padding:10px 16px 11px;"
              "border-bottom:1px solid var(--rule);font-size:14.5px;white-space:nowrap;scrollbar-width:none}"
              ".mtabs a{color:var(--dim);text-decoration:none;padding-bottom:3px}"
              ".mtabs a[aria-current]{color:var(--ink);font-weight:600;border-bottom:2px solid var(--gold)}}")
 
 
 def mtabs(lang: str, here: str = "") -> str:
-    """The phone menu row under the header: home, guides, the story library, the free books (with --library only).
+    """The phone menu row under the header: guides, the story library, books and audiobooks (the last two with --library only).
     The section of the current page is marked (aria-current)."""
     lib = CTX["library"].get(lang)
-    items = [(UI[lang]["home"], home_url(lang)), (UI[lang]["guides"], hub_url(lang))]
+    # no "home" item on phones (owner 2026-12-03): the Biblyx logo in the header goes home
+    items = [(UI[lang]["guides"], hub_url(lang))]
     if lib:
         items.append((MENU[lang][0], url_for(lang, lib["path"])))
     if CTX.get("library_on"):

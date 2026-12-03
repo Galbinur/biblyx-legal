@@ -1,6 +1,6 @@
 {
  "book": "de-a2-die-verwandlung-leicht",
- "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "status": "2026-12-03: drafted by Sonnet; mechanical checks (word in text, 14 languages, length, script) passed; context check by 2 Sonnet reviewers (2 fixes) + 25-word spot check by Claude",
  "words": [
   {
    "p": 0,
@@ -106,7 +106,7 @@
     "ru": "подоконник",
     "pl": "parapet okienny",
     "pt": "o peitoril",
-    "ja": "窓枠",
+    "ja": "窓台（まどだい）",
     "ko": "창턱",
     "zh": "窗台",
     "ar": "حافة النافذة"

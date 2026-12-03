@@ -1,7 +1,7 @@
 {
  "book": "en-a2-treasure-island",
  "p": 0,
- "status": "pilot 2026-12-03, written by Claude; language check pending",
+ "status": "2026-12-03: drafted by Sonnet; mechanical checks (word in text, 14 languages, length, script) passed; context check by 2 Sonnet reviewers (2 fixes) + 25-word spot check by Claude",
  "words": [
   {
    "text": "treasure",

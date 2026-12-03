@@ -215,4 +215,4 @@ article h1 .h1-local{display:block; font-size:.52em; font-weight:600; color:var(
 .story[dir="rtl"], [dir="rtl"] p{text-align:right;}
 
 /* phone menu row under the header (owner 2026-12-03, option A) */
-.mtabs{display:none}@media (max-width:720px){.mtabs{display:flex;gap:18px;overflow-x:auto;padding:10px 16px 11px;border-bottom:1px solid var(--rule);font-size:14.5px;white-space:nowrap;scrollbar-width:none}.mtabs a{color:var(--dim);text-decoration:none;padding-bottom:3px}.mtabs a[aria-current]{color:var(--ink);font-weight:600;border-bottom:2px solid var(--gold)}}
+.mtabs{display:none}@media (max-width:720px){.mtabs{display:flex;gap:15px;overflow-x:auto;padding:10px 16px 11px;border-bottom:1px solid var(--rule);font-size:14.5px;white-space:nowrap;scrollbar-width:none}.mtabs a{color:var(--dim);text-decoration:none;padding-bottom:3px}.mtabs a[aria-current]{color:var(--ink);font-weight:600;border-bottom:2px solid var(--gold)}}

@@ -1,0 +1,116 @@
+{
+ "book": "ar-a2-n130",
+ "status": "2026-12-03: drafted by Sonnet; mechanical checks (word in text, 14 languages, length, script) passed; context check by 2 Sonnet reviewers (2 fixes) + 25-word spot check by Claude",
+ "words": [
+  {
+   "p": 0,
+   "text": "ثِيَابَ",
+   "nth": 1,
+   "level": "A1",
+   "m": {
+    "en": "clothes",
+    "tr": "kıyafetler, giysiler",
+    "az": "paltar, geyim",
+    "de": "die Kleidung",
+    "es": "la ropa",
+    "fr": "les vêtements",
+    "it": "i vestiti",
+    "ru": "одежда",
+    "pl": "ubrania",
+    "pt": "as roupas",
+    "ja": "服、衣服",
+    "ko": "옷, 의복",
+    "zh": "衣服",
+    "ar": "ما يلبسه الإنسان على جسمه"
+   }
+  },
+  {
+   "p": 0,
+   "text": "وَانْحَنَى",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "to bow, to bend down",
+    "tr": "eğilmek, selam vermek",
+    "az": "əyilmək, baş əymək",
+    "de": "sich verbeugen",
+    "es": "inclinarse",
+    "fr": "s'incliner",
+    "it": "inchinarsi",
+    "ru": "поклониться",
+    "pl": "ukłonić się",
+    "pt": "curvar-se",
+    "ja": "お辞儀をする",
+    "ko": "허리를 굽혀 인사하다",
+    "zh": "鞠躬",
+    "ar": "مال بجسمه إلى الأمام احتراما"
+   }
+  },
+  {
+   "p": 1,
+   "text": "لَا بُدَّ",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "surely, must be",
+    "tr": "kesinlikle, mutlaka",
+    "az": "mütləq, şübhəsiz",
+    "de": "bestimmt, sicherlich",
+    "es": "seguramente",
+    "fr": "forcément",
+    "it": "di certo",
+    "ru": "наверняка",
+    "pl": "na pewno",
+    "pt": "certamente",
+    "ja": "きっと〜に違いない",
+    "ko": "분명히, 틀림없이",
+    "zh": "一定, 肯定",
+    "ar": "عبارة تعني: من المؤكد"
+   }
+  },
+  {
+   "p": 2,
+   "text": "أَحْتَرِمُكَ",
+   "nth": 1,
+   "level": "A2",
+   "m": {
+    "en": "to respect",
+    "tr": "saygı duymak",
+    "az": "hörmət etmək",
+    "de": "respektieren",
+    "es": "respetar",
+    "fr": "respecter",
+    "it": "rispettare",
+    "ru": "уважать",
+    "pl": "szanować",
+    "pt": "respeitar",
+    "ja": "尊敬する",
+    "ko": "존경하다",
+    "zh": "尊敬",
+    "ar": "أن أقدّر شخصا وأعطيه مكانته"
+   }
+  },
+  {
+   "p": 3,
+   "text": "ظَلَمْتَ",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "to treat unfairly, oppress",
+    "tr": "zulmetmek",
+    "az": "zülm etmək",
+    "de": "ungerecht behandeln",
+    "es": "oprimir, tratar con injusticia",
+    "fr": "opprimer",
+    "it": "opprimere",
+    "ru": "притеснять",
+    "pl": "uciskać, krzywdzić",
+    "pt": "oprimir",
+    "ja": "不当に扱う",
+    "ko": "억압하다",
+    "zh": "欺压, 不公正对待",
+    "ar": "عامل الناس بغير عدل"
+   }
+  }
+ ]
+}

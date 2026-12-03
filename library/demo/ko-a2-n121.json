@@ -1,6 +1,6 @@
 {
  "book": "ko-a2-n121",
- "status": "drafted 2026-12-03 (Sonnet), context check pending",
+ "status": "2026-12-03: drafted by Sonnet; mechanical checks (word in text, 14 languages, length, script) passed; context check by 2 Sonnet reviewers (2 fixes) + 25-word spot check by Claude",
  "words": [
   {
    "p": 0,
@@ -105,7 +105,7 @@
     "it": "l'arresto",
     "ru": "арест",
     "pl": "aresztowanie",
-    "pt": "a prisão, o arresto",
+    "pt": "a prisão, a detenção",
     "ja": "逮捕",
     "ko": "경찰이 범인을 붙잡는 것",
     "zh": "逮捕",

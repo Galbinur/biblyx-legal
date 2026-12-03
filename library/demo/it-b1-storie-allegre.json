@@ -1,0 +1,116 @@
+{
+ "book": "it-b1-storie-allegre",
+ "status": "2026-12-03: drafted by Sonnet; mechanical checks (word in text, 14 languages, length, script) passed; context check by 2 Sonnet reviewers (2 fixes) + 25-word spot check by Claude",
+ "words": [
+  {
+   "p": 1,
+   "text": "conobbi",
+   "nth": 1,
+   "level": "B1",
+   "m": {
+    "en": "to meet, to get to know",
+    "tr": "tanışmak",
+    "az": "tanış olmaq",
+    "de": "kennenlernen",
+    "es": "conocer",
+    "fr": "faire la connaissance de",
+    "it": "ho incontrato per la prima volta",
+    "ru": "познакомиться",
+    "pl": "poznać",
+    "pt": "conhecer",
+    "ja": "知り合う",
+    "ko": "알게 되다",
+    "zh": "认识",
+    "ar": "تعرّف على"
+   }
+  },
+  {
+   "p": 3,
+   "text": "cerulei",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "sky-blue",
+    "tr": "gök mavisi",
+    "az": "göy mavisi",
+    "de": "himmelblau",
+    "es": "celeste",
+    "fr": "bleu ciel",
+    "it": "di colore azzurro chiaro, come il cielo",
+    "ru": "небесно-голубой",
+    "pl": "błękitny",
+    "pt": "azul-celeste",
+    "ja": "空色の",
+    "ko": "하늘색의",
+    "zh": "天蓝色的",
+    "ar": "أزرق سماوي"
+   }
+  },
+  {
+   "p": 4,
+   "text": "figliuolo",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "boy, lad (old)",
+    "tr": "oğlan, çocuk",
+    "az": "oğlan, uşaq",
+    "de": "der Junge",
+    "es": "el muchacho",
+    "fr": "le garçon",
+    "it": "ragazzo, figlio (antico)",
+    "ru": "мальчик, парень",
+    "pl": "chłopiec",
+    "pt": "o rapaz",
+    "ja": "少年",
+    "ko": "소년",
+    "zh": "孩子, 小伙子",
+    "ar": "فتى"
+   }
+  },
+  {
+   "p": 4,
+   "text": "finimondo",
+   "nth": 1,
+   "level": "C1",
+   "m": {
+    "en": "uproar, chaos",
+    "tr": "kıyamet, kargaşa",
+    "az": "qiyamət, qarışıqlıq",
+    "de": "das Chaos",
+    "es": "el alboroto",
+    "fr": "le chaos",
+    "it": "grande confusione e litigio",
+    "ru": "переполох",
+    "pl": "wielka awantura",
+    "pt": "o alvoroço",
+    "ja": "大騒ぎ",
+    "ko": "대소동",
+    "zh": "大乱, 轩然大波",
+    "ar": "ضجة كبيرة"
+   }
+  },
+  {
+   "p": 5,
+   "text": "vergognarsi",
+   "nth": 1,
+   "level": "B2",
+   "m": {
+    "en": "to be ashamed",
+    "tr": "utanmak",
+    "az": "utanmaq",
+    "de": "sich schämen",
+    "es": "avergonzarse",
+    "fr": "avoir honte",
+    "it": "provare vergogna",
+    "ru": "стыдиться",
+    "pl": "wstydzić się",
+    "pt": "ter vergonha",
+    "ja": "恥ずかしがる",
+    "ko": "부끄러워하다",
+    "zh": "感到羞耻",
+    "ar": "يخجل"
+   }
+  }
+ ]
+}
