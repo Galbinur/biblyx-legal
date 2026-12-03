@@ -38,11 +38,11 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 SITE = "https://biblyx.com"
-LANGS = ["en", "tr", "az", "de", "es", "fr", "it", "ru", "pl", "pt"]
+LANGS = ["en", "tr", "az", "de", "es", "fr", "it", "ru", "pl", "pt", "ja", "ko", "ar"]
 LANG_NAMES = {"en": "English", "tr": "Türkçe", "az": "Azərbaycan", "de": "Deutsch", "es": "Español",
-              "fr": "Français", "it": "Italiano", "ru": "Русский", "pl": "Polski", "pt": "Português"}
+              "fr": "Français", "it": "Italiano", "ru": "Русский", "pl": "Polski", "pt": "Português", "ja": "日本語", "ko": "한국어", "ar": "العربية"}
 OG_LOCALE = {"en": "en_US", "tr": "tr_TR", "az": "az_AZ", "de": "de_DE", "es": "es_ES", "fr": "fr_FR",
-             "it": "it_IT", "ru": "ru_RU", "pl": "pl_PL", "pt": "pt_BR"}
+             "it": "it_IT", "ru": "ru_RU", "pl": "pl_PL", "pt": "pt_BR", "ja": "ja_JP", "ko": "ko_KR", "ar": "ar_AR"}
 PLAY = "https://play.google.com/store/apps/details?id=com.biblyx.app"
 APP_STORE = "https://apps.apple.com/app/id6835505938"
 # App Store Connect's provider token (Analytics > Acquisition > Campaigns; the
@@ -106,11 +106,14 @@ UI = {
                cta="Wypróbuj z własną książką", button="Pobierz Biblyx z Google Play", appstore="Pobierz Biblyx z App Store", faq="Częste pytania"),
     "pt": dict(home="Início", guides="Guias", updated="Atualizado", by="Por", also="Leia também",
                cta="Experimente com o seu próprio livro", button="Baixar o Biblyx no Google Play", appstore="Baixar o Biblyx na App Store", faq="Perguntas frequentes"),
+    "ja": dict(home="ホーム", guides="ガイド", updated="更新", by="執筆", also="あわせて読みたい", cta="自分の本で試してみよう", button="BiblyxをGoogle Playで入手", appstore="BiblyxをApp Storeでダウンロード", faq="よくある質問"),
+    "ko": dict(home="홈", guides="가이드", updated="업데이트", by="작성자", also="함께 읽기", cta="내 책으로 써 보기", button="Google Play에서 Biblyx 받기", appstore="App Store에서 Biblyx 받기", faq="자주 묻는 질문"),
+    "ar": dict(home="الرئيسية", guides="الأدلة", updated="آخر تحديث", by="بقلم", also="اقرأ أيضًا", cta="جرّبه مع كتابك الخاص", button="حمّل Biblyx من Google Play", appstore="حمّل Biblyx من App Store", faq="الأسئلة الشائعة"),
 }
 
 ALL_GUIDES = {"en": "All guides", "tr": "Tüm rehberler", "az": "Bütün bələdçilər", "de": "Alle Ratgeber",
               "es": "Todas las guías", "fr": "Tous les guides", "it": "Tutte le guide", "ru": "Все руководства",
-              "pl": "Wszystkie poradniki", "pt": "Todos os guias"}
+              "pl": "Wszystkie poradniki", "pt": "Todos os guias", "ja": "ガイド一覧", "ko": "모든 가이드", "ar": "كل الأدلة"}
 
 # The guides index ("hub") of each language: /<path>/ for en, /<lang>/<path>/ for the others.
 HUB = {
@@ -144,6 +147,9 @@ HUB = {
     "pt": dict(path="guias", title="Guias para aprender idiomas lendo", h1="Guias",
                description="Guias para aprender idiomas lendo: livros para iniciantes por nível, leitura com tradução, comparação de apps e novidades do Biblyx.",
                intro="Páginas práticas sobre aprender idiomas lendo: com quais livros começar no seu nível, como funciona um leitor com tradução, como o Biblyx se compara a outros apps e o que mudou em cada atualização."),
+    "ja": dict(path="gaido", title="多読で外国語を学ぶためのガイド", h1="ガイド", description="本を読んで外国語を学ぶためのガイド集。レベル別の初心者向けの本、翻訳つきで読む方法、アプリの比較、Biblyxの各アップデートの変更点をまとめています。", intro="本を読んで外国語を学ぶための実用的なページです。レベルに合わせて最初に読む本、翻訳つきリーダーの仕組み、Biblyxと他のアプリとの違い、各アップデートでの変更点を紹介します。"),
+    "ko": dict(path="gaideu", title="책 읽기로 외국어 배우는 가이드", h1="가이드", description="책 읽기로 외국어를 배우는 가이드: 레벨별 초보자용 책, 번역 리더로 읽는 방법, 앱 비교, Biblyx 업데이트 소식을 한곳에 모았습니다. 영어 원서 읽기에 도움이 되는 실용 정보입니다.", intro="책을 읽으며 외국어를 배우는 방법을 다룬 실용적인 페이지입니다. 내 레벨에서 어떤 책으로 시작할지, 번역 리더는 어떻게 작동하는지, Biblyx는 다른 앱과 어떻게 다른지, 업데이트마다 무엇이 바뀌었는지를 소개합니다."),
+    "ar": dict(path="adillat-alqiraa", title="أدلة تعلم اللغات بالقراءة", h1="الأدلة", description="أدلة لتعلم اللغات بالقراءة: كتب للمبتدئين بحسب المستوى، والقراءة مع الترجمة، ومقارنات التطبيقات، وجديد Biblyx.", intro="صفحات عملية عن تعلم اللغات بالقراءة: بأي كتب تبدأ بحسب مستواك، وكيف يعمل قارئ مزوّد بالترجمة، وكيف يقارن Biblyx بالتطبيقات الأخرى، وماذا تغيّر في كل تحديث."),
 }
 
 # The slogan, word for word (dil-okuma-app docs/decisions.md).
@@ -151,7 +157,10 @@ SLOGAN = {"en": "Learn languages by reading your own books", "az": "Öz kitablar
           "tr": "Kendi kitaplarını okuyarak dil öğren", "ru": "Учите языки, читая свои книги",
           "de": "Sprachen lernen beim Lesen deiner eigenen Bücher", "es": "Aprende idiomas leyendo tus propios libros",
           "fr": "Apprenez les langues en lisant vos propres livres", "it": "Impara le lingue leggendo i tuoi libri",
-          "pl": "Ucz się języków, czytając własne książki", "pt": "Aprenda idiomas lendo seus próprios livros"}
+          "pl": "Ucz się języków, czytając własne książki", "pt": "Aprenda idiomas lendo seus próprios livros",
+          "ja": "自分の本を読んで、外国語を学ぼう",
+          "ko": "내 책을 읽으며 외국어를 배우세요",
+          "ar": "تعلم اللغات بقراءة كتبك الخاصة"}
 
 # Filled in by main(): the story library texts per language (stories/library.json) and the guides.
 CTX = {"library": {}, "stories": {}, "guides": {}}
@@ -452,7 +461,7 @@ def page_shell(lang: str, *, title: str, description: str, url: str, alternates:
     hreflangs += f'\n<link rel="alternate" hreflang="x-default" href="{x_default}">'
     ld_json = json.dumps({"@context": "https://schema.org", "@graph": ld}, ensure_ascii=False, indent=1).replace("</", "<\\/")
     return f"""<!DOCTYPE html>
-<html lang="{lang}">
+<html lang="{lang}"{' dir="rtl"' if lang in RTL else ""}>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -852,11 +861,13 @@ def is_own(story: dict) -> bool:
 def byline(lang: str, story: dict) -> str:
     """'Oscar Wilde · 1888' for public-domain texts, 'Brothers Grimm · retold in simple English' for our retellings."""
     lib = libof(story, lang)
+    # a Latin author name inside right-to-left text is isolated, so the " · " stays between name and tag
+    author = f'<bdi>{esc(story["author"])}</bdi>' if lang in RTL else esc(story["author"])
     if is_own(story):
         # an original story written for Biblyx is not a retelling
         tag = lib.get("written", lib["retold"]) if story.get("written_for_biblyx") else lib["retold"]
-        return f'{esc(story["author"])} · {esc(tag)}'
-    return f'{esc(story["author"])} · {story["year"]}' if story.get("year") else esc(story["author"])
+        return f'{author} · {esc(tag)}'
+    return f'{author} · {story["year"]}' if story.get("year") else author
 
 
 def level_band(story: dict) -> str:
@@ -1155,7 +1166,10 @@ def build_sitemap(guides: dict) -> str:
 def check_page(lang: str, meta: dict, page: str, warnings: list):
     where = f"{meta['source'].relative_to(ROOT)}"
     check_html(where, page, meta["title"], meta["description"], warnings)
-    words = visible_words(re.search(r"<article>.*?</article>", page, re.S).group(0))
+    art = re.search(r"<article>.*?</article>", page, re.S).group(0)
+    words = visible_words(art)
+    if lang in ("ja", "zh"):  # no spaces between words: about two characters per word
+        words += len(re.findall(r"[\u3040-\u30ff\u4e00-\u9fff]", re.sub(r"<[^>]+>", " ", art))) // 2
     if words < 600 and meta.get("short") != "yes":
         warnings.append(f"{where}: only {words} words in the article (aim 700+)")
     slogan = meta.get("slogan")
@@ -1196,8 +1210,11 @@ def check_html(where: str, page: str, title: str, description: str, warnings: li
         json.loads(m.group(1))
     if len(title) > 60:
         warnings.append(f"{where}: title is {len(title)} characters (keep ≤ 60)")
-    if not 110 <= len(description) <= 165:
-        warnings.append(f"{where}: description is {len(description)} characters (aim 120–160)")
+    m = re.search(r'<html lang="(\w+)"', page)
+    # Search results show fewer wide characters: about 80-120 for Japanese and Chinese, 80-150 for Korean.
+    lo, hi = {"ja": (70, 125), "zh": (70, 125), "ko": (80, 155)}.get(m.group(1) if m else "", (110, 165))
+    if not lo <= len(description) <= hi:
+        warnings.append(f"{where}: description is {len(description)} characters (aim {lo}–{hi})")
 
 
 def main():

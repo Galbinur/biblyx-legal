@@ -1,0 +1,767 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-YLNHMNQKMY"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-YLNHMNQKMY');
+</script>
+
+<title>Biblyx — 多読で外国語を学ぶアプリ</title>
+<meta name="description" content="Biblyxは語学学習者のための読書アプリです。自分で用意したEPUB・PDF・TXTの本を開き、気になる単語をタップするとその文での意味がわかり、単語カードに保存できます。">
+<link rel="canonical" href="https://biblyx.com/ja/">
+<link rel="alternate" hreflang="en" href="https://biblyx.com/">
+<link rel="alternate" hreflang="tr" href="https://biblyx.com/tr/">
+<link rel="alternate" hreflang="az" href="https://biblyx.com/az/">
+<link rel="alternate" hreflang="de" href="https://biblyx.com/de/">
+<link rel="alternate" hreflang="es" href="https://biblyx.com/es/">
+<link rel="alternate" hreflang="fr" href="https://biblyx.com/fr/">
+<link rel="alternate" hreflang="it" href="https://biblyx.com/it/">
+<link rel="alternate" hreflang="ru" href="https://biblyx.com/ru/">
+<link rel="alternate" hreflang="pl" href="https://biblyx.com/pl/">
+<link rel="alternate" hreflang="pt" href="https://biblyx.com/pt/">
+<link rel="alternate" hreflang="ja" href="https://biblyx.com/ja/">
+<link rel="alternate" hreflang="ko" href="https://biblyx.com/ko/">
+<link rel="alternate" hreflang="ar" href="https://biblyx.com/ar/">
+<link rel="alternate" hreflang="x-default" href="https://biblyx.com/">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-48x48.png" type="image/png" sizes="48x48">
+<link rel="icon" href="/favicon-192x192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#14383B">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Biblyx">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:url" content="https://biblyx.com/ja/">
+<meta property="og:title" content="Biblyx — 多読で外国語を学ぶアプリ">
+<meta property="og:description" content="Biblyxは語学学習者のための読書アプリです。自分で用意したEPUB・PDF・TXTの本を開き、気になる単語をタップするとその文での意味がわかり、単語カードに保存できます。">
+<meta property="og:image" content="https://biblyx.com/og-image-ja.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Biblyx — 多読で外国語を学ぶアプリ">
+<meta name="twitter:description" content="Biblyxは語学学習者のための読書アプリです。自分で用意したEPUB・PDF・TXTの本を開き、気になる単語をタップするとその文での意味がわかり、単語カードに保存できます。">
+<meta name="twitter:image" content="https://biblyx.com/og-image-ja.png">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "name": "Biblyx",
+      "url": "https://biblyx.com/",
+      "logo": "https://biblyx.com/apple-touch-icon.png",
+      "email": "support@biblyx.com",
+      "sameAs": [
+        "https://instagram.com/biblyxapp",
+        "https://x.com/biblyx",
+        "https://youtube.com/@Biblyx",
+        "https://tiktok.com/@biblyxapp"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "name": "Biblyx",
+      "url": "https://biblyx.com/"
+    },
+    {
+      "@type": "MobileApplication",
+      "name": "Biblyx",
+      "description": "Biblyxは語学学習者のための読書アプリです。自分で用意したEPUB・PDF・TXTの本を開き、気になる単語をタップするとその文での意味がわかり、単語カードに保存できます。",
+      "operatingSystem": "Android, iOS",
+      "applicationCategory": "EducationalApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "installUrl": [
+        "https://play.google.com/store/apps/details?id=com.biblyx.app",
+        "https://apps.apple.com/app/id6835505938"
+      ]
+    }
+  ]
+}
+</script>
+<!-- aggregateRating intentionally still omitted — Biblyx just went live with
+     zero reviews; fabricating a rating would violate Google's structured-data
+     policies. Add once there are real Play Store reviews to report. -->
+<style>
+  :root{
+    --bg:#faf6f0; --surface:#fffdf9; --ink:#14383b; --dim:#6b7570;
+    --rule:#eae3d6; --teal:#3e8a78; --teal-deep:#2e6e5c; --gold:#c78a2c;
+    --shadow: 40 45 20;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#1c1b19; --surface:#242220; --ink:#f1ede6; --dim:#a69c8c;
+      --rule:#3a362f; --teal:#55bfa5; --teal-deep:#7fc2af; --gold:#d9a24a;
+      --shadow: 0 0 0;
+    }
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    background:var(--bg); color:var(--ink); margin:0;
+    font-family:-apple-system,"Segoe UI",system-ui,sans-serif;
+    line-height:1.6; -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,.wordmark{
+    font-family:"Iowan Old Style","Palatino Linotype",Georgia,"Times New Roman",serif;
+    text-wrap:balance;
+  }
+  .wrap{max-width:1080px; margin:0 auto; padding:0 24px;}
+  a{color:var(--teal-deep);}
+
+  /* Nav */
+  nav.wrap{
+    display:flex; align-items:center; justify-content:space-between;
+    padding-top:28px; padding-bottom:28px;
+  }
+  .brand{display:flex; align-items:center; gap:10px; text-decoration:none; color:var(--ink);}
+  .brand svg{width:30px; height:30px; flex-shrink:0;}
+  .wordmark{font-size:20px; font-weight:600; letter-spacing:.01em;}
+  nav .links{display:flex; gap:28px; font-size:14.5px;}
+  nav .links a{color:var(--dim); text-decoration:none;}
+  nav .links a:hover{color:var(--ink);}
+  .lang-switch{
+    font-size:13px; color:var(--dim); background:var(--surface); border:1px solid var(--rule);
+    border-radius:8px; padding:6px 10px; cursor:pointer; font-family:inherit;
+  }
+  .lang-switch:hover{color:var(--ink);}
+
+  /* Hero */
+  .hero{padding-top:56px; padding-bottom:72px; text-align:center;}
+  .hero .mark{width:96px; height:96px; margin:0 auto 28px;}
+  .hero h1{font-size:44px; font-weight:700; margin:0 0 18px; line-height:1.15;}
+  .hero p.lead{
+    font-size:19px; color:var(--dim); max-width:560px; margin:0 auto 34px;
+  }
+  .cta-row{display:flex; gap:16px; justify-content:center; flex-wrap:wrap;}
+  .store-badges{display:flex; gap:12px; justify-content:center; align-items:center; flex-wrap:wrap;}
+  .store-badges a{display:inline-flex; line-height:0; transition:transform .15s ease;}
+  .store-badges a:hover{transform:translateY(-1px);}
+  .store-badges img{height:52px; width:auto;}
+  @media (max-width:480px){.store-badges img{height:42px;}}
+  .cta-row{align-items:center;}
+  .btn{
+    display:inline-flex; align-items:center; gap:10px; padding:14px 26px;
+    border-radius:12px; font-size:15.5px; font-weight:600; text-decoration:none;
+    transition:transform .15s ease;
+  }
+  .btn:hover{transform:translateY(-1px);}
+  .btn-primary{background:var(--teal-deep); color:#fff;}
+  .btn-secondary{background:transparent; color:var(--ink); border:1px solid var(--rule);}
+  .btn svg{width:20px; height:20px;}
+  .btn-disabled{
+    background:transparent; color:var(--dim); border:1px solid var(--rule);
+    cursor:default; pointer-events:none;
+  }
+  .btn-disabled:hover{transform:none;}
+
+  /* Showcase */
+  .showcase{padding-top:8px; padding-bottom:8px;}
+  .showcase h2{font-size:13px; text-transform:uppercase; letter-spacing:.12em; color:var(--dim); text-align:center; margin-bottom:32px; font-family:inherit; font-weight:700;}
+  .showcase-grid{display:grid; grid-template-columns:repeat(3, 1fr); gap:20px; max-width:720px; margin:0 auto;}
+  .showcase-grid figure{margin:0;}
+  .showcase-grid img{display:block; width:100%; height:auto; border-radius:16px; box-shadow:0 16px 40px -16px rgba(20,56,59,.3);}
+  .showcase-grid figcaption{font-size:13.5px; color:var(--dim); text-align:center; margin-top:12px;}
+  @media (max-width:720px){
+    .showcase-grid{grid-template-columns:1fr; max-width:280px;}
+  }
+
+  /* FAQ */
+  .faq{padding-top:64px; padding-bottom:64px; border-top:1px solid var(--rule);}
+  .faq h2{font-size:32px; text-align:center; margin:0 0 44px;}
+  .faq-list{max-width:720px; margin:0 auto; display:flex; flex-direction:column; gap:14px;}
+  .faq-item{background:var(--surface); border:1px solid var(--rule); border-radius:14px; padding:22px 26px;}
+  .faq-item h3{font-size:16px; margin:0 0 8px; font-family:inherit;}
+  .faq-item p{font-size:14.5px; color:var(--dim); margin:0; line-height:1.65;}
+
+  /* How it works */
+  .steps{padding-top:64px; padding-bottom:64px; border-top:1px solid var(--rule);}
+  .steps h2{font-size:13px; text-transform:uppercase; letter-spacing:.12em; color:var(--dim); text-align:center; margin-bottom:40px; font-family:inherit; font-weight:700;}
+  .steps-grid{display:grid; grid-template-columns:repeat(3, 1fr); gap:32px;}
+  .step{text-align:center;}
+  .step .num{
+    width:40px; height:40px; border-radius:50%; background:var(--surface);
+    border:1px solid var(--rule); display:flex; align-items:center; justify-content:center;
+    font-size:15px; font-weight:700; color:var(--teal-deep); margin:0 auto 16px;
+  }
+  .step h3{font-size:17px; margin:0 0 8px;}
+  .step p{font-size:14.5px; color:var(--dim); margin:0;}
+
+  /* Features */
+  .features{padding-top:64px; padding-bottom:64px; border-top:1px solid var(--rule);}
+  .features h2{font-size:32px; text-align:center; margin:0 0 44px;}
+  .feature-grid{display:grid; grid-template-columns:repeat(2, 1fr); gap:20px;}
+  .feature{
+    background:var(--surface); border:1px solid var(--rule); border-radius:16px;
+    padding:26px 28px;
+  }
+  .feature h3{font-size:16.5px; margin:0 0 8px; font-family:inherit;}
+  .feature p{font-size:14.5px; color:var(--dim); margin:0;}
+
+  /* Premium */
+  .premium{padding-top:64px; padding-bottom:64px; border-top:1px solid var(--rule); text-align:center;}
+  .premium .badge{
+    display:inline-block; background:var(--gold); color:#2b2107; font-size:12.5px;
+    font-weight:700; letter-spacing:.05em; text-transform:uppercase;
+    padding:5px 14px; border-radius:999px; margin-bottom:18px;
+  }
+  .premium h2{font-size:28px; margin:0 0 14px;}
+  .premium p{font-size:16px; color:var(--dim); max-width:480px; margin:0 auto;}
+
+  /* Footer */
+  footer{border-top:1px solid var(--rule); padding:40px 0 56px;}
+  .foot-row{
+    display:flex; justify-content:space-between; align-items:center;
+    flex-wrap:wrap; gap:16px; font-size:14px; color:var(--dim);
+  }
+  .foot-links{display:flex; gap:22px; flex-wrap:wrap;}
+  .foot-links a{color:var(--dim); text-decoration:none;}
+  .foot-links a:hover{color:var(--ink);}
+  .foot-backed{display:flex; align-items:center; flex-wrap:wrap; gap:14px 22px; padding:22px 0 26px; margin:0 0 22px; border-bottom:1px solid var(--rule);}
+  .foot-backed .lbl{font-size:12.5px; font-weight:600; letter-spacing:.08em; text-transform:uppercase; color:var(--dim);}
+  .foot-backed a{display:inline-flex; align-items:center; gap:9px; color:var(--ink); text-decoration:none; opacity:.85; transition:opacity .15s ease;}
+  .foot-backed a:hover{opacity:1;}
+  .foot-backed .el-mark{width:26px; height:26px;}
+  .foot-backed .el-word{font-size:22px; font-weight:700; letter-spacing:-.02em;}
+  .foot-backed .el-sub{font-size:22px; font-weight:400; color:var(--dim); letter-spacing:-.02em;}
+  .foot-social{display:flex; flex-wrap:wrap; align-items:center; gap:14px 18px; margin-bottom:22px;}
+  .foot-social a{color:var(--dim); display:flex; transition:color .15s ease;}
+  .foot-social a:hover{color:var(--teal-deep);}
+  .foot-social svg{width:19px; height:19px;}
+  .foot-social a.foot-badge{align-items:center; gap:6px; padding:5px 11px; border:1px solid var(--rule); border-radius:999px; font-size:13px; line-height:1; text-decoration:none;}
+  .foot-social a.foot-badge svg{width:14px; height:14px;}
+
+  @media (max-width:720px){
+    nav .links{display:none;}
+    .hero h1{font-size:32px;}
+    .steps-grid, .feature-grid{grid-template-columns:1fr;}
+    .foot-row{flex-direction:column; align-items:flex-start;}
+  }
+  .cta-note{font-size:13px; color:var(--dim); margin:14px 0 0;}
+  .foot-langs{display:flex; flex-wrap:wrap; gap:6px 16px; font-size:13.5px; margin-bottom:18px;}
+  .foot-langs a{color:var(--dim); text-decoration:none;}
+  .foot-langs a:hover, .foot-langs a[aria-current]{color:var(--ink);}
+  .foot-made{font-size:13.5px; color:var(--dim); margin:0 0 14px;}
+  @media (max-width:720px){
+    .hero{padding-top:16px; padding-bottom:48px;}
+    .hero .mark{display:none;}
+    .hero p.lead{font-size:17px; margin-bottom:24px;}
+  }
+  /* Guides */
+  .guides{padding-top:64px; padding-bottom:64px; border-top:1px solid var(--rule);}
+  .guides h2{font-size:32px; text-align:center; margin:0 0 14px;}
+  .guides .intro{text-align:center; color:var(--dim); max-width:600px; margin:0 auto 36px; font-size:16px;}
+  .guide-grid{display:grid; grid-template-columns:repeat(2, 1fr); gap:20px;}
+  .guide-more{text-align:center; margin:24px 0 0; color:var(--dim); font-size:15px;}
+  .guide-card{
+    display:block; background:var(--surface); border:1px solid var(--rule); border-radius:16px;
+    padding:24px 26px; text-decoration:none; color:var(--ink); transition:transform .15s ease;
+  }
+  .guide-card:hover{transform:translateY(-2px);}
+  .guide-card h3{font-size:16.5px; margin:0 0 8px; font-family:inherit;}
+  .guide-card p{font-size:14.5px; color:var(--dim); margin:0;}
+  .guide-card .more{display:block; margin-top:14px; font-size:14px; font-weight:600; color:var(--teal-deep);}
+  .guide-card .more::after{content:" \2192";}
+
+  /* Facts */
+  .facts{padding-top:64px; padding-bottom:64px; border-top:1px solid var(--rule);}
+  .facts h2{font-size:32px; text-align:center; margin:0 0 36px;}
+  .facts dl{max-width:760px; margin:0 auto; display:grid; grid-template-columns:200px 1fr; gap:12px 24px; font-size:14.5px;}
+  .facts dt{color:var(--dim); font-weight:600;}
+  .facts dd{margin:0; line-height:1.6;}
+  @media (max-width:720px){
+    .guide-grid{grid-template-columns:1fr;}
+    .facts dl{grid-template-columns:1fr; gap:4px;}
+    .facts dd{margin-bottom:14px;}
+  }
+</style>
+</head>
+<body>
+
+<nav class="wrap">
+  <a class="brand" href="/">
+    <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <defs>
+        <mask id="lens" maskUnits="userSpaceOnUse" x="0" y="0" width="400" height="400">
+          <rect x="0" y="0" width="400" height="400" fill="#fff"></rect>
+          <path d="M200 88 A115 115 0 0 1 200 312 A115 115 0 0 1 200 88 Z" fill="#000"></path>
+        </mask>
+      </defs>
+      <g mask="url(#lens)" fill="var(--ink)">
+        <circle cx="155" cy="200" r="115"></circle>
+        <circle cx="245" cy="200" r="115"></circle>
+      </g>
+      <circle cx="200" cy="200" r="21" fill="var(--gold)"></circle>
+    </svg>
+    <span class="wordmark">Biblyx</span>
+  </a>
+  <div class="links">
+    <a href="#how">使い方</a>
+    <a href="#features">機能</a>
+    <a href="#guides">ガイド</a>
+    <a href="#premium">Premium</a>
+    <a href="#faq">よくある質問</a>
+    <a href="#contact">お問い合わせ</a>
+  </div>
+  <select class="lang-switch" aria-label="言語" onchange="location.href=this.value">
+      <option value="/">English</option>
+      <option value="/tr/">Türkçe</option>
+      <option value="/az/">Azərbaycan</option>
+      <option value="/de/">Deutsch</option>
+      <option value="/es/">Español</option>
+      <option value="/fr/">Français</option>
+      <option value="/it/">Italiano</option>
+      <option value="/ru/">Русский</option>
+      <option value="/pl/">Polski</option>
+      <option value="/pt/">Português</option>
+      <option value="/ja/" selected>日本語</option>
+      <option value="/ko/">한국어</option>
+      <option value="/ar/">العربية</option>
+  </select>
+</nav>
+
+<header class="hero wrap">
+  <svg class="mark" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <defs>
+      <mask id="lens-hero" maskUnits="userSpaceOnUse" x="0" y="0" width="400" height="400">
+        <rect x="0" y="0" width="400" height="400" fill="#fff"></rect>
+        <path d="M200 88 A115 115 0 0 1 200 312 A115 115 0 0 1 200 88 Z" fill="#000"></path>
+      </mask>
+    </defs>
+    <g mask="url(#lens-hero)" fill="var(--ink)">
+      <circle cx="155" cy="200" r="115"></circle>
+      <circle cx="245" cy="200" r="115"></circle>
+    </g>
+    <circle cx="200" cy="200" r="21" fill="var(--gold)"></circle>
+  </svg>
+  <h1>多読で<br>外国語を学ぶ</h1>
+  <p class="lead">自分の本を読んで、外国語を学ぼう。Biblyxは語学学習者のための読書アプリです。EPUB・PDF・TXTの本を開き、単語をタップするとその文での意味がわかります。そのまま単語カードに保存できます。</p>
+  <div class="cta-row">
+    <div class="store-badges" data-page="home">
+      <a href="https://play.google.com/store/apps/details?id=com.biblyx.app&amp;referrer=utm_source%3Dbiblyx.com%26utm_medium%3Dwebsite%26utm_campaign%3Dlanding_ja%26utm_content%3Dhero" target="_blank" rel="noopener" data-store="play" data-placement="hero"><img src="/assets/badges/google-play-ja.png" alt="Google Playで手に入れよう" width="175" height="52"></a>
+      <a href="https://apps.apple.com/app/apple-store/id6835505938?pt=129813313&amp;ct=home_ja_hero&amp;mt=8" target="_blank" rel="noopener" data-store="apple" data-placement="hero"><img src="/assets/badges/app-store-ja.svg" alt="App Storeでダウンロード" width="156" height="52"></a>
+    </div>
+    <a class="btn btn-secondary" href="#how">使い方を見る</a>
+  </div>
+  <p class="cta-note">Android・iPhone対応</p>
+</header>
+
+<section class="showcase wrap">
+  <h2>アプリの画面</h2>
+  <div class="showcase-grid">
+    <figure>
+      <img src="/screens/ja/play-library.jpg" alt="Biblyxのホーム画面。ユーザーの本棚とWord Labの概要" loading="lazy" width="720" height="1280">
+    </figure>
+    <figure>
+      <img src="/screens/ja/play-idioms.jpg" alt="Biblyxのリーダー。タップした単語が熟語の一部になっている例で、熟語の意味と、単語自体の意味・文法が表示されている" loading="lazy" width="720" height="1280">
+    </figure>
+    <figure>
+      <img src="/screens/ja/play-review.jpg" alt="Biblyxの単語カード。保存した単語、その意味、本の中の例文、学習者のメモ" loading="lazy" width="720" height="1280">
+    </figure>
+  </div>
+</section>
+
+<section class="steps wrap" id="how">
+  <h2>使い方</h2>
+  <div class="steps-grid">
+    <div class="step">
+      <div class="num">1</div>
+      <h3>読む</h3>
+      <p>自分の本を取り込むか、14言語・50編の短編と昔話から始めましょう。辞書タブを切り替える必要のない、落ち着いたリーダーで読めます。スターターストーリーには音声も付いていて、自然な声が本文をハイライトしながら読み上げます。</p>
+    </div>
+    <div class="step">
+      <div class="num">2</div>
+      <h3>タップする</h3>
+      <p>単語をタップするとその文での意味が表示されます。文章を選択して翻訳することもできます。覚えたい単語はWord Labに保存します。</p>
+    </div>
+    <div class="step">
+      <div class="num">3</div>
+      <h3>覚える</h3>
+      <p>間隔反復の単語カードで、保存した単語が1日後、3日後、7日後、14日後、30日後に復習へ戻ってきます。その後はさらに間隔が空きます。</p>
+    </div>
+  </div>
+</section>
+
+<section class="features wrap" id="features">
+  <h2>必要なものだけを、シンプルに</h2>
+  <div class="feature-grid">
+    <div class="feature">
+      <h3>自分のEPUB・PDF・TXTの本</h3>
+      <p>EPUB、TXT、テキストベースのPDFを取り込めます。Androidではファイルマネージャー、ブラウザ、メールからBiblyxで直接開くこともできます。目次から好きな章へ移動できます。</p>
+    </div>
+    <div class="feature">
+      <h3>文に合った意味</h3>
+      <p>AIが、いま読んでいる文に合わせて単語を訳し、品詞、原形、推定CEFRレベルを添えます。スマートフォンの読み上げ音声で聞くこともできます。</p>
+    </div>
+    <div class="feature">
+      <h3>熟語・表現</h3>
+      <p>単語が熟語や表現の一部のときは、両方の意味が表示され、どちらもカードとして保存できます。</p>
+    </div>
+    <div class="feature">
+      <h3>文法がひと目でわかる</h3>
+      <p>ドイツ語、スペイン語、フランス語、イタリア語、ポルトガル語の名詞の冠詞や、複合語の構成要素を確認できます。</p>
+    </div>
+    <div class="feature">
+      <h3>文脈つきの単語カード</h3>
+      <p>保存した単語には本の中の文が残り、カードに自分のメモを追加できます。</p>
+    </div>
+    <div class="feature">
+      <h3>自分のペースで復習</h3>
+      <p>1回の復習は10枚、20枚、30枚から選べます。回答の取り消しや、カードを「もう知っている」にすることもできます。何度も忘れる単語は「苦手」としてマークされ、4択のクイックテストで追加の練習もできます。</p>
+    </div>
+    <div class="feature">
+      <h3>AnkiやCSVへエクスポート</h3>
+      <p>単語をAnkiに取り込める.apkgファイルとして、またはスプレッドシート用のCSVファイルとして書き出せます。書き出されるのは単語だけで、本の本文は含まれません。</p>
+    </div>
+    <div class="feature">
+      <h3>検索、ハイライト、同期</h3>
+      <p>本の中を検索し、しおりを付け、4色でハイライトできます。ログインすると、保存した単語、復習の進捗、しおり、ハイライトを端末間で同期できます。本のファイルは端末に残ります。</p>
+    </div>
+    <div class="feature">
+      <h3>テキストを貼り付けて読む</h3>
+      <p>記事、物語、長いメッセージを貼り付けると、本と同じように読めます。タップ翻訳も単語カードも同じように使えます。</p>
+    </div>
+    <div class="feature">
+      <h3>好きな時間に読書リマインダー</h3>
+      <p>毎日のリマインダーを好きな時間に設定できます（任意。最初に読み終えたあと、一度だけご案内します）。日曜に2時間より、毎日10分。</p>
+    </div>
+    <div class="feature">
+      <h3>ライト／ダーク、固定／スクロール</h3>
+      <p>ライトテーマとダークテーマから選べます。自動スクロールをオンにすれば、手を使わずに読めます。</p>
+    </div>
+  </div>
+</section>
+
+<section class="guides wrap" id="guides">
+  <h2>ガイド</h2>
+  <p class="intro">短くて実用的なページです。レベルに合わせて最初に読む本、リーダーの仕組み、そして各アップデートの変更点。</p>
+  <div class="guide-grid">
+    <a class="guide-card" href="/ja/yosho-tadoku-shoshinsha/">
+      <h3>洋書の多読、初心者向けの英語の本: レベル別ガイド</h3>
+      <p>A1〜B2のリスト、本を合法的に無料で入手する方法、スマートフォンで物語を見失わずに読むコツ。</p>
+      <span class="more">続きを読む</span>
+    </a>
+    <a class="guide-card" href="/ja/eigo-tadoku-apuri/">
+      <h3>タップ翻訳つきの英語多読アプリ</h3>
+      <p>単語をタップすると何がわかるのか、どのファイルが開けるのか、単語がどうカードになるのか、そしてこのアプリが向かない使い方。</p>
+      <span class="more">続きを読む</span>
+    </a>
+    <a class="guide-card" href="/whats-new/">
+      <h3>Biblyxの新着情報（英語）</h3>
+      <p>1.1.0以降のすべてのバージョンを、リリースノートの言葉で。最新: 1.6.0、2026年11月28日。</p>
+      <span class="more">続きを読む</span>
+    </a>
+    <a class="guide-card" href="/lingq-alternatives/">
+      <h3>LingQと6つの代替アプリを比較（英語）</h3>
+      <p>LingQ、Linga、Beelinguapp、Smart Book、Readable、Readlang、Biblyxを、自分の本・翻訳・単語カード・広告の面で比較。</p>
+      <span class="more">続きを読む</span>
+    </a>
+  </div>
+  <p class="guide-more">言語別の読書ガイド（英語ページ）: <a href="/learn-german-by-reading/">ドイツ語</a> · <a href="/learn-spanish-by-reading/">スペイン語</a> · <a href="/learn-french-by-reading/">フランス語</a></p>
+  <!-- build:guides-all -->
+  <div class="guide-actions" style="display:flex; flex-wrap:wrap; justify-content:center; gap:12px; margin-top:28px;"><a class="btn btn-secondary" href="/ja/gaido/">ガイド一覧 →</a><a class="btn btn-primary" href="/ja/eigo-no-monogatari/">英語の短編・童話 →</a></div>
+  <!-- /build:guides-all -->
+</section>
+
+<section class="premium wrap" id="premium">
+  <div class="badge">Premium</div>
+  <h2>AI翻訳に1日の上限なし</h2>
+  <p>読書、Word Lab、エクスポート、同期にサブスクリプションは不要で、広告もありません。単語や文章のAI翻訳には1日の利用枠があります。Premiumなら1日の上限がなくなり（フェアユース適用）、月額・6か月・年額のプランから選べます。</p>
+</section>
+
+<section class="faq wrap" id="faq">
+  <h2>よくある質問</h2>
+  <div class="faq-list">
+      <div class="faq-item">
+        <h3>Biblyxは無料ですか？</h3>
+        <p>はい。読書、Word Lab、エクスポート、リマインダー、同期にサブスクリプションは不要で、広告もありません。単語や文章のAI翻訳には1日の利用枠があります。Premiumなら1日の上限がなくなり（フェアユース適用）、月額・6か月・年額のプランから選べます。</p>
+      </div>
+      <div class="faq-item">
+        <h3>どんな形式の本を取り込めますか？</h3>
+        <p>EPUB、TXT、テキストベースのPDFです。ページの画像にすぎないスキャンPDFは、単語ごとに読むことができません。本のファイルは端末に残り、Biblyxのサーバーにはアップロードされません。</p>
+      </div>
+      <div class="faq-item">
+        <h3>Biblyxはオフラインでも使えますか？</h3>
+        <p>はい、読書と単語カードの復習はオフラインで使えます。新しい単語の検索や文章の翻訳には、インターネット接続が必要です。</p>
+      </div>
+      <div class="faq-item">
+        <h3>語彙レベルはどのように把握できますか？</h3>
+        <p>保存した単語にはA1〜C2の推定CEFRレベルが付き、Word Labで保存した単語をレベル別に確認できます。</p>
+      </div>
+      <div class="faq-item">
+        <h3>アカウントは必要ですか？</h3>
+        <p>読むだけ、翻訳するだけならアカウントは不要です。メールまたはGoogleでログインすると、保存した単語、復習の進捗、しおり、ハイライトを端末間で同期できるほか、Premiumも購入できます。</p>
+      </div>
+      <div class="faq-item">
+        <h3>どの言語を学べますか？</h3>
+        <p>英語、ドイツ語、スペイン語、フランス語、イタリア語、ロシア語、ポーランド語、ポルトガル語、トルコ語、アゼルバイジャン語の本は翻訳できます。スウェーデン語、オランダ語、ウクライナ語、タジク語、日本語、韓国語、中国語、アラビア語はベータ版です。それ以外の言語の本は読めますが、翻訳はできません。インターフェースは日本語を含む14言語で、意味はインターフェースの言語で表示されます。</p>
+      </div>
+      <div class="faq-item">
+        <h3>単語をAnkiにエクスポートできますか？</h3>
+        <p>はい。Word Labで単語を.apkgファイルとして書き出し、できあがったカードのままAnkiに取り込めます。ExcelやGoogleスプレッドシート用のCSVファイルでも書き出せます。書き出されるのは単語だけで、本の本文は含まれません。</p>
+      </div>
+      <div class="faq-item">
+        <h3>BiblyxにiPhone版はありますか？</h3>
+        <p>はい。BiblyxはiPhone向けにApp Store、Android向けにGoogle Playで公開しています。</p>
+      </div>
+      <div class="faq-item">
+        <h3>辞書や単語カードアプリとは何が違いますか？</h3>
+        <p>Biblyxは、既成の単語リストではなく、読んだ本から語彙を作ります。意味は読んでいる文に合わせて表示され、保存した単語はその文と一緒にカードに残ります。</p>
+      </div>
+      <div class="faq-item">
+        <h3>コピーした記事や文章も読めますか？</h3>
+        <p>はい。記事、物語、メッセージなど好きなテキストを貼り付けると、Biblyxがライブラリの本と同じように開きます。単語をタップしてその文での意味を見て、単語カードに保存する流れは、本と同じです。</p>
+      </div>
+  </div>
+</section>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Biblyxは無料ですか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "はい。読書、Word Lab、エクスポート、リマインダー、同期にサブスクリプションは不要で、広告もありません。単語や文章のAI翻訳には1日の利用枠があります。Premiumなら1日の上限がなくなり（フェアユース適用）、月額・6か月・年額のプランから選べます。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "どんな形式の本を取り込めますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "EPUB、TXT、テキストベースのPDFです。ページの画像にすぎないスキャンPDFは、単語ごとに読むことができません。本のファイルは端末に残り、Biblyxのサーバーにはアップロードされません。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Biblyxはオフラインでも使えますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "はい、読書と単語カードの復習はオフラインで使えます。新しい単語の検索や文章の翻訳には、インターネット接続が必要です。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "語彙レベルはどのように把握できますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "保存した単語にはA1〜C2の推定CEFRレベルが付き、Word Labで保存した単語をレベル別に確認できます。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "アカウントは必要ですか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "読むだけ、翻訳するだけならアカウントは不要です。メールまたはGoogleでログインすると、保存した単語、復習の進捗、しおり、ハイライトを端末間で同期できるほか、Premiumも購入できます。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "どの言語を学べますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "英語、ドイツ語、スペイン語、フランス語、イタリア語、ロシア語、ポーランド語、ポルトガル語、トルコ語、アゼルバイジャン語の本は翻訳できます。スウェーデン語、オランダ語、ウクライナ語、タジク語、日本語、韓国語、中国語、アラビア語はベータ版です。それ以外の言語の本は読めますが、翻訳はできません。インターフェースは日本語を含む14言語で、意味はインターフェースの言語で表示されます。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "単語をAnkiにエクスポートできますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "はい。Word Labで単語を.apkgファイルとして書き出し、できあがったカードのままAnkiに取り込めます。ExcelやGoogleスプレッドシート用のCSVファイルでも書き出せます。書き出されるのは単語だけで、本の本文は含まれません。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "BiblyxにiPhone版はありますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "はい。BiblyxはiPhone向けにApp Store、Android向けにGoogle Playで公開しています。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "辞書や単語カードアプリとは何が違いますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Biblyxは、既成の単語リストではなく、読んだ本から語彙を作ります。意味は読んでいる文に合わせて表示され、保存した単語はその文と一緒にカードに残ります。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "コピーした記事や文章も読めますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "はい。記事、物語、メッセージなど好きなテキストを貼り付けると、Biblyxがライブラリの本と同じように開きます。単語をタップしてその文での意味を見て、単語カードに保存する流れは、本と同じです。"
+      }
+    }
+  ]
+}
+</script>
+<section class="facts wrap" id="facts">
+  <h2>Biblyxの概要</h2>
+  <dl>
+    <dt>対応機種</dt><dd>Android(Google Play)とiPhone(App Store)。</dd>
+    <dt>ファイル</dt><dd>EPUB、TXT、テキストベースのPDF、貼り付けたテキスト。ストアや図書館アプリに固定された本（Kindle、Apple Books、図書館の貸出）は開けません。</dd>
+    <dt>本の言語</dt><dd>英語、ドイツ語、スペイン語、フランス語、イタリア語、ロシア語、ポーランド語、ポルトガル語、トルコ語、アゼルバイジャン語。ベータ版: スウェーデン語、オランダ語、ウクライナ語、タジク語。</dd>
+    <dt>インターフェース</dt><dd>日本語を含む14言語。意味はインターフェースの言語で表示されます。</dd>
+    <dt>スターターライブラリ</dt><dd>14言語の短編と昔話50編が最初からアプリに入っていて、どれも自然な声の音声つきです。</dd>
+    <dt>料金</dt><dd>読書、Word Lab、エクスポート、リマインダー、同期にサブスクリプションは不要で、広告もありません。AI翻訳には1日の利用枠があり、Premiumで1日の上限がなくなります（月額・6か月・年額のプラン）。</dd>
+    <dt>オフライン</dt><dd>読書と単語カードの復習はオフラインで使えます。新しい単語の検索には接続が必要です。</dd>
+    <dt>データ</dt><dd>本のファイルは端末に残ります。アカウントがあれば、保存した単語、進捗、しおり、ハイライトが同期されます。本が同期されることはありません。</dd>
+    <dt>現在のバージョン</dt><dd>1.6.0。2026年11月28日からGoogle Playで公開中。</dd>
+  </dl>
+</section>
+
+<footer class="wrap">
+  <div class="foot-backed">
+    <span class="lbl">支援</span>
+    <a href="https://elevenlabs.io/" target="_blank" rel="noopener" aria-label="ElevenLabs Grants">
+      <svg class="el-mark" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="3" width="3.6" height="18" rx="0.5"></rect><rect x="14.4" y="3" width="3.6" height="18" rx="0.5"></rect></svg>
+      <span class="el-word">ElevenLabs</span><span class="el-sub">Grants</span>
+    </a>
+  </div>
+  <div class="foot-social">
+    <a href="https://instagram.com/biblyxapp" target="_blank" rel="noopener" aria-label="BiblyxのInstagram">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="2" y="2" width="20" height="20" rx="5"></rect>
+        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+      </svg>
+    </a>
+    <a href="https://x.com/biblyx" target="_blank" rel="noopener" aria-label="BiblyxのX">
+      <svg viewBox="0 0 24 24" fill="currentColor">
+        <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"></path>
+      </svg>
+    </a>
+    <a href="https://youtube.com/@Biblyx" target="_blank" rel="noopener" aria-label="BiblyxのYouTube">
+      <svg viewBox="0 0 24 24" fill="currentColor">
+        <path d="M23.498 6.186a2.999 2.999 0 0 0-2.112-2.122C19.505 3.5 12 3.5 12 3.5s-7.505 0-9.386.564A2.999 2.999 0 0 0 .502 6.186 31.6 31.6 0 0 0 0 12a31.6 31.6 0 0 0 .502 5.814 2.999 2.999 0 0 0 2.112 2.122C4.495 20.5 12 20.5 12 20.5s7.505 0 9.386-.564a2.999 2.999 0 0 0 2.112-2.122A31.6 31.6 0 0 0 24 12a31.6 31.6 0 0 0-.502-5.814zM9.75 15.02V8.98L15.5 12z"></path>
+      </svg>
+    </a>
+    <a href="https://tiktok.com/@biblyxapp" target="_blank" rel="noopener" aria-label="BiblyxのTikTok">
+      <svg viewBox="0 0 24 24" fill="currentColor">
+        <path d="M12.53.02C13.84 0 15.14.01 16.44 0c.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"></path>
+      </svg>
+    </a>
+    <a class="foot-badge" href="https://alternativeto.net/software/biblyx/about/" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+      </svg>
+      AlternativeToのBiblyx
+    </a>
+  </div>
+  <nav class="foot-langs" aria-label="他の言語で見る">
+    <a href="/" hreflang="en" lang="en">English</a>
+    <a href="/tr/" hreflang="tr" lang="tr">Türkçe</a>
+    <a href="/az/" hreflang="az" lang="az">Azərbaycan</a>
+    <a href="/de/" hreflang="de" lang="de">Deutsch</a>
+    <a href="/es/" hreflang="es" lang="es">Español</a>
+    <a href="/fr/" hreflang="fr" lang="fr">Français</a>
+    <a href="/it/" hreflang="it" lang="it">Italiano</a>
+    <a href="/ru/" hreflang="ru" lang="ru">Русский</a>
+    <a href="/pl/" hreflang="pl" lang="pl">Polski</a>
+    <a href="/pt/" hreflang="pt" lang="pt">Português</a>
+    <a href="/ja/" hreflang="ja" lang="ja" aria-current="page">日本語</a>
+    <a href="/ko/" hreflang="ko" lang="ko">한국어</a>
+    <a href="/ar/" hreflang="ar" lang="ar">العربية</a>
+  </nav>
+  <!-- build:foot-hub -->
+  <nav class="foot-langs foot-hub" aria-label="ガイド">
+    <a href="/ja/gaido/">ガイド</a>
+    <a href="/ja/eigo-no-monogatari/">英語の物語</a>
+  </nav>
+  <!-- /build:foot-hub -->
+  <p class="foot-made">アゼルバイジャンの個人開発者、Galbinur Guliyevが制作しました。</p>
+  <div class="foot-row">
+    <div>© 2026 Biblyx. 無断転載を禁じます。</div>
+    <div class="foot-links">
+      <a href="/privacy-policy">プライバシーポリシー</a>
+      <a href="/terms">利用規約</a>
+      <a href="/account-deletion">アカウント削除</a>
+      <a href="mailto:support@biblyx.com" id="contact" class="js-copy-email">support@biblyx.com</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.querySelectorAll('.js-copy-email').forEach(function (link) {
+    link.addEventListener('click', function () {
+      if (!navigator.clipboard) return;
+      var original = link.textContent;
+      navigator.clipboard.writeText('support@biblyx.com').then(function () {
+        link.textContent = 'Copied!';
+        setTimeout(function () { link.textContent = original; }, 1500);
+      });
+    });
+  });
+</script>
+
+<script>
+  // Forward this page's utm_* query params to the store links (since 2026-11,
+  // merged, not replaced): on the Google Play referrer the incoming source and
+  // medium replace the site's, the site's own campaign and placement
+  // (utm_campaign, utm_content) stay, and an incoming campaign goes to
+  // utm_term; the App Store link's campaign token (ct) gets the incoming source
+  // appended. Play Console (Tracked channels > UTM) and App Store Connect
+  // (Campaigns) then show both the outside source and the page. Also one
+  // store_click event per tap on a store badge (store, placement, page_type,
+  // lang), apart from GA4's automatic outbound click.
+  (function () {
+    var page = new URLSearchParams(window.location.search);
+    var src = page.get('utm_source'), med = page.get('utm_medium'), camp = page.get('utm_campaign');
+    if (src || camp) {
+      document.querySelectorAll('a[href*="play.google.com/store/apps/details"]').forEach(function (link) {
+        var url = new URL(link.href);
+        var ref = new URLSearchParams(url.searchParams.get('referrer') || '');
+        if (src) ref.set('utm_source', src);
+        if (med) ref.set('utm_medium', med);
+        if (camp) ref.set('utm_term', camp);
+        url.searchParams.set('referrer', ref.toString());
+        link.href = url.toString();
+      });
+    }
+    if (src) {
+      var tag = src.toLowerCase().replace(/[^a-z0-9.]+/g, '').slice(0, 14);
+      document.querySelectorAll('a[href*="apps.apple.com"][href*="ct="]').forEach(function (link) {
+        var url = new URL(link.href);
+        url.searchParams.set('ct', (url.searchParams.get('ct') + '_' + tag).slice(0, 40));
+        link.href = url.toString();
+      });
+    }
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest ? e.target.closest('.store-badges a[data-store]') : null;
+      if (!a || typeof gtag !== 'function') return;
+      var box = a.closest('.store-badges');
+      gtag('event', 'store_click', {
+        store: a.getAttribute('data-store'),
+        placement: a.getAttribute('data-placement') || '',
+        page_type: (box && box.getAttribute('data-page')) || '',
+        lang: document.documentElement.lang || '',
+        transport_type: 'beacon'
+      });
+    });
+  })();
+</script>
+
+</body>
+</html>
