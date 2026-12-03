@@ -60,3 +60,6 @@
 .excerpt .demo-text{position:relative;}
 .excerpt .g{border-bottom:2px dotted var(--teal); cursor:pointer;}
 .excerpt .g.open{background:var(--tint); border-bottom-style:solid; border-radius:3px;}
+
+.lib-notice{margin:2.5rem 0 0;padding:1rem 1.1rem;border-top:1px solid rgba(20,56,59,.15);font-size:.88rem;color:#4b5a5b;line-height:1.55}
+.lib-notice strong{color:#14383b}

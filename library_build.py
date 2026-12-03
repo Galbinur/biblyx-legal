@@ -66,6 +66,12 @@ def run(B, emit, warnings, ui_lang="en"):
     """B is build.py's module (page_shell, esc, rel, store_badges, play_link, check_html, SITE)."""
     ui, books = load(ui_lang)
     esc, rel, SITE = B.esc, B.rel, B.SITE
+    # B10 legal notice (owner-approved text only): ui["legal_notice"] = [heading, text]. Absent = nothing is shown, so the
+    # notice goes live only together with the approved wording (docs/seo/legal-drafts-website-library-2026-12-03.md §3).
+    ln = ui.get("legal_notice")
+    notice = (f'<aside class="lib-notice"><p><strong>{esc(ln[0])}</strong> '
+              + esc(ln[1]).replace("support@biblyx.com", '<a href="mailto:support@biblyx.com">support@biblyx.com</a>')
+              + '</p></aside>') if ln else ""
     by_lang = {}
     for b in books.values():
         by_lang.setdefault(b["lang"], []).append(b)
@@ -248,7 +254,7 @@ def run(B, emit, warnings, ui_lang="en"):
     <section><h2>{esc(ui["chapters_head"])}</h2><ol class="toc">{toc}</ol></section>
     <section class="about-book">{b["about_html"].replace("<h2>About this book</h2>", f"<h2>{esc(ui['about_head'])}</h2>", 1)}</section>
     <section><h2>{esc(ui["related_head"].format(Language=L))}</h2><div class="book-grid">{related}</div></section>
-  </article>
+  {notice}</article>
 </main>"""
         book_ld = {"@type": "Book", "@id": url, "name": b["title"], "url": url, "inLanguage": b["lang"], "educationalLevel": b["level"],
                    "bookFormat": "https://schema.org/EBook", "isAccessibleForFree": True, "image": f"{SITE}{b['cover']}",
@@ -312,7 +318,7 @@ def run(B, emit, warnings, ui_lang="en"):
     <p class="lede">{esc(ui["shelf_intro"].format(n=len(bl), Language=L) if bl else ui["shelf_intro_stories"].format(n=len(sl), Language=L))}</p>
     <nav class="level-nav">{nav}</nav>
     {"".join(sections)}
-  </article>
+  {notice}</article>
 </main>"""
         ld = [{"@type": "CollectionPage", "@id": url, "name": title, "description": description, "inLanguage": "en",
                "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": u} for i, u in enumerate(
@@ -350,7 +356,7 @@ def run(B, emit, warnings, ui_lang="en"):
     <p class="lede">{esc(ui["ab_intro"].format(k=len(ab_langs)))}</p>
     <nav class="level-nav">{ab_nav}</nav>
     {ab_sections}
-  </article>
+  {notice}</article>
 </main>"""
     ld = [{"@type": "CollectionPage", "@id": ab_url, "name": title, "description": description, "inLanguage": "en",
            "mainEntity": {"@type": "ItemList", "itemListElement": [
@@ -389,7 +395,7 @@ def run(B, emit, warnings, ui_lang="en"):
     <p class="lede">{esc(ui["hub_intro"].format(a=na))}</p>
     {learn}
     <div class="shelf-grid">{shelves}</div>
-  </article>
+  {notice}</article>
 </main>"""
     ld = [{"@type": "CollectionPage", "@id": hub_url, "name": title, "description": description, "inLanguage": "en"}, crumbs_ld([(ui["crumb_library"], hub_url)])]
     page = shell(title, description, hub_url, main, ld)
