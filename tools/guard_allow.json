@@ -952,5 +952,1565 @@
   "field": "hreflang",
   "to": "[[\"en\", \"https://biblyx.com/library/spanish/\"], [\"tr\", \"https://biblyx.com/tr/ucretsiz-kitaplar/ispanyolca/\"], [\"x-default\", \"https://biblyx.com/library/spanish/\"]]",
   "why": "localized library pages, keyword-map re-evaluation, owner 2026-12-04; adds ['tr']"
+ },
+ {
+  "file": "library/arabic/ar-a1-n128/index.html",
+  "field": "title",
+  "to": "قصص أفريقية سهلة 1 in Arabic (A1): original + audiobook",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/arabic/ar-a1-n128/index.html",
+  "field": "og:title",
+  "to": "قصص أفريقية سهلة 1 in Arabic (A1): original + audiobook",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/arabic/ar-a2-n129/index.html",
+  "field": "title",
+  "to": "قصص أفريقية 2 in Arabic (A2): original text for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/arabic/ar-a2-n129/index.html",
+  "field": "og:title",
+  "to": "قصص أفريقية 2 in Arabic (A2): original text for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/arabic/ar-a2-n130/index.html",
+  "field": "title",
+  "to": "كليلة ودمنة – نسخة سهلة (A2): easy Arabic reader, free EPUB",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/arabic/ar-a2-n130/index.html",
+  "field": "og:title",
+  "to": "كليلة ودمنة – نسخة سهلة (A2): easy Arabic reader, free EPUB",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/arabic/ar-a2-n131/index.html",
+  "field": "title",
+  "to": "السندباد البحري: نسخة سهلة (A2): easy Arabic reader",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/arabic/ar-a2-n131/index.html",
+  "field": "og:title",
+  "to": "السندباد البحري: نسخة سهلة (A2): easy Arabic reader",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/arabic/ar-b2-n132/index.html",
+  "field": "title",
+  "to": "قصص المنفلوطي in Arabic (B2): original text for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/arabic/ar-b2-n132/index.html",
+  "field": "og:title",
+  "to": "قصص المنفلوطي in Arabic (B2): original text for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/chinese/zh-a1-n124/index.html",
+  "field": "title",
+  "to": "简单的非洲故事 1 in Chinese (A1): original + audiobook",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/chinese/zh-a1-n124/index.html",
+  "field": "og:title",
+  "to": "简单的非洲故事 1 in Chinese (A1): original + audiobook",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/chinese/zh-a2-n125/index.html",
+  "field": "title",
+  "to": "非洲故事 2 in Chinese (A2): original text for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/chinese/zh-a2-n125/index.html",
+  "field": "og:title",
+  "to": "非洲故事 2 in Chinese (A2): original text for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/chinese/zh-a2-n126/index.html",
+  "field": "title",
+  "to": "西游记：孙悟空 (A2): easy Chinese reader with audiobook",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/chinese/zh-a2-n126/index.html",
+  "field": "og:title",
+  "to": "西游记：孙悟空 (A2): easy Chinese reader with audiobook",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/english/en-a1-aesop-s-fables/index.html",
+  "field": "title",
+  "to": "Aesop's Fables (A1): easy English reader with audiobook",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/english/en-a1-aesop-s-fables/index.html",
+  "field": "og:title",
+  "to": "Aesop's Fables (A1): easy English reader with audiobook",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/english/en-a1-african-folk-tales-for-beginners/index.html",
+  "field": "title",
+  "to": "African Folk Tales for Beginners (A1) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/english/en-a1-african-folk-tales-for-beginners/index.html",
+  "field": "og:title",
+  "to": "African Folk Tales for Beginners (A1) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/english/en-a1-aladdin/index.html",
+  "field": "title",
+  "to": "Aladdin and the Wonderful Lamp (A1): easy English reader",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/english/en-a1-aladdin/index.html",
+  "field": "og:title",
+  "to": "Aladdin and the Wonderful Lamp (A1): easy English reader",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/english/en-a1-alice-in-wonderland/index.html",
+  "field": "title",
+  "to": "Alice in Wonderland (A1): easy English reader with audiobook",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/english/en-a1-alice-in-wonderland/index.html",
+  "field": "og:title",
+  "to": "Alice in Wonderland (A1): easy English reader with audiobook",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/english/en-a1-gulliver-in-lilliput/index.html",
+  "field": "title",
+  "to": "Gulliver in Lilliput (A1): easy English reader, free EPUB",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/english/en-a1-gulliver-in-lilliput/index.html",
+  "field": "og:title",
+  "to": "Gulliver in Lilliput (A1): easy English reader, free EPUB",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/english/en-a1-rip-van-winkle/index.html",
+  "field": "title",
+  "to": "Rip Van Winkle (A1): easy English reader with audiobook",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/english/en-a1-rip-van-winkle/index.html",
+  "field": "og:title",
+  "to": "Rip Van Winkle (A1): easy English reader with audiobook",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/english/en-a1-robin-hood/index.html",
+  "field": "title",
+  "to": "Robin Hood (A1): easy English reader with audiobook",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/english/en-a1-robin-hood/index.html",
+  "field": "og:title",
+  "to": "Robin Hood (A1): easy English reader with audiobook",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/english/en-a1-robinson-crusoe/index.html",
+  "field": "title",
+  "to": "Robinson Crusoe (A1): easy English reader with audiobook",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/english/en-a1-robinson-crusoe/index.html",
+  "field": "og:title",
+  "to": "Robinson Crusoe (A1): easy English reader with audiobook",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/english/en-a1-sinbad-the-sailor/index.html",
+  "field": "title",
+  "to": "Sindbad the Sailor (A1): easy English reader with audiobook",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/english/en-a1-sinbad-the-sailor/index.html",
+  "field": "og:title",
+  "to": "Sindbad the Sailor (A1): easy English reader with audiobook",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/english/en-a1-the-happy-prince-and-other-tales/index.html",
+  "field": "title",
+  "to": "The Happy Prince and Other Tales (A1): easy English reader",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/english/en-a1-the-happy-prince-and-other-tales/index.html",
+  "field": "og:title",
+  "to": "The Happy Prince and Other Tales (A1): easy English reader",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/english/en-a2-a-christmas-carol/index.html",
+  "field": "title",
+  "to": "A Christmas Carol (A2): easy English reader with audiobook",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/english/en-a2-a-christmas-carol/index.html",
+  "field": "og:title",
+  "to": "A Christmas Carol (A2): easy English reader with audiobook",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/english/en-a2-anansi-the-spider-stories-from-ghana/index.html",
+  "field": "title",
+  "to": "Anansi the Spider in English (A2) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/english/en-a2-anansi-the-spider-stories-from-ghana/index.html",
+  "field": "og:title",
+  "to": "Anansi the Spider in English (A2) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/english/en-a2-city-and-village-stories-from-east-and-south-afr/index.html",
+  "field": "title",
+  "to": "City and Village in English (A2): original text for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/english/en-a2-city-and-village-stories-from-east-and-south-afr/index.html",
+  "field": "og:title",
+  "to": "City and Village in English (A2): original text for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/english/en-a2-dr-jekyll-and-mr-hyde/index.html",
+  "field": "title",
+  "to": "Dr Jekyll and Mr Hyde (A2): easy English reader, free EPUB",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/english/en-a2-dr-jekyll-and-mr-hyde/index.html",
+  "field": "og:title",
+  "to": "Dr Jekyll and Mr Hyde (A2): easy English reader, free EPUB",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/english/en-a2-fifty-famous-people/index.html",
+  "field": "title",
+  "to": "Fifty Famous People in English (A2) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/english/en-a2-fifty-famous-people/index.html",
+  "field": "og:title",
+  "to": "Fifty Famous People in English (A2) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/english/en-a2-fifty-famous-stories-retold/index.html",
+  "field": "title",
+  "to": "Fifty Famous Stories Retold in English (A2) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/english/en-a2-fifty-famous-stories-retold/index.html",
+  "field": "og:title",
+  "to": "Fifty Famous Stories Retold in English (A2) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/english/en-a2-the-adventures-of-tom-sawyer/index.html",
+  "field": "title",
+  "to": "The Adventures of Tom Sawyer (A2): easy English reader",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/english/en-a2-the-adventures-of-tom-sawyer/index.html",
+  "field": "og:title",
+  "to": "The Adventures of Tom Sawyer (A2): easy English reader",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/english/en-a2-the-book-of-fables-and-folk-stories/index.html",
+  "field": "title",
+  "to": "The Book of Fables and Folk Stories (A2) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/english/en-a2-the-book-of-fables-and-folk-stories/index.html",
+  "field": "og:title",
+  "to": "The Book of Fables and Folk Stories (A2) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/english/en-a2-the-call-of-the-wild/index.html",
+  "field": "title",
+  "to": "The Call of the Wild (A2): easy English reader, free EPUB",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/english/en-a2-the-call-of-the-wild/index.html",
+  "field": "og:title",
+  "to": "The Call of the Wild (A2): easy English reader, free EPUB",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/english/en-a2-the-secret-garden/index.html",
+  "field": "title",
+  "to": "The Secret Garden (A2): easy English reader with audiobook",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/english/en-a2-the-secret-garden/index.html",
+  "field": "og:title",
+  "to": "The Secret Garden (A2): easy English reader with audiobook",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/english/en-a2-treasure-island/index.html",
+  "field": "title",
+  "to": "Treasure Island (A2): easy English reader with audiobook",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/english/en-a2-treasure-island/index.html",
+  "field": "og:title",
+  "to": "Treasure Island (A2): easy English reader with audiobook",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/english/en-a2-true-lives-five-african-stories/index.html",
+  "field": "title",
+  "to": "True Lives in English (A2): original text for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/english/en-a2-true-lives-five-african-stories/index.html",
+  "field": "og:title",
+  "to": "True Lives in English (A2): original text for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/english/en-b1-a-little-princess/index.html",
+  "field": "title",
+  "to": "A Little Princess in English (B1) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/english/en-b1-a-little-princess/index.html",
+  "field": "og:title",
+  "to": "A Little Princess in English (B1) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/english/en-b1-black-beauty/index.html",
+  "field": "title",
+  "to": "Black Beauty in English (B1): original text for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/english/en-b1-black-beauty/index.html",
+  "field": "og:title",
+  "to": "Black Beauty in English (B1): original text for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/english/en-b1-five-children-and-it/index.html",
+  "field": "title",
+  "to": "Five Children and It in English (B1) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/english/en-b1-five-children-and-it/index.html",
+  "field": "og:title",
+  "to": "Five Children and It in English (B1) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/english/en-b1-giants-ogres-and-clever-girls/index.html",
+  "field": "title",
+  "to": "Giants, Ogres and Clever Girls in English (B1) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/english/en-b1-giants-ogres-and-clever-girls/index.html",
+  "field": "og:title",
+  "to": "Giants, Ogres and Clever Girls in English (B1) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/english/en-b1-little-lord-fauntleroy/index.html",
+  "field": "title",
+  "to": "Little Lord Fauntleroy in English (B1) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/english/en-b1-little-lord-fauntleroy/index.html",
+  "field": "og:title",
+  "to": "Little Lord Fauntleroy in English (B1) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/english/en-b1-pollyanna/index.html",
+  "field": "title",
+  "to": "Pollyanna in English (B1): original text for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/english/en-b1-pollyanna/index.html",
+  "field": "og:title",
+  "to": "Pollyanna in English (B1): original text for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/english/en-b1-the-princess-and-the-goblin/index.html",
+  "field": "title",
+  "to": "The Princess and the Goblin in English (B1) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/english/en-b1-the-princess-and-the-goblin/index.html",
+  "field": "og:title",
+  "to": "The Princess and the Goblin in English (B1) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/english/en-b1-the-railway-children/index.html",
+  "field": "title",
+  "to": "The Railway Children in English (B1) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/english/en-b1-the-railway-children/index.html",
+  "field": "og:title",
+  "to": "The Railway Children in English (B1) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/english/en-b1-the-wonderful-wizard-of-oz/index.html",
+  "field": "title",
+  "to": "The Wonderful Wizard of Oz in English (B1) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/english/en-b1-the-wonderful-wizard-of-oz/index.html",
+  "field": "og:title",
+  "to": "The Wonderful Wizard of Oz in English (B1) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/english/en-b1-viking-tales/index.html",
+  "field": "title",
+  "to": "Viking Tales in English (B1): original text for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/english/en-b1-viking-tales/index.html",
+  "field": "og:title",
+  "to": "Viking Tales in English (B1): original text for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/english/en-b2-around-the-world-in-eighty-days/index.html",
+  "field": "title",
+  "to": "Around the World in Eighty Days in English (B2) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/english/en-b2-around-the-world-in-eighty-days/index.html",
+  "field": "og:title",
+  "to": "Around the World in Eighty Days in English (B2) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/english/en-b2-kidnapped/index.html",
+  "field": "title",
+  "to": "Kidnapped in English (B2): original text for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/english/en-b2-kidnapped/index.html",
+  "field": "og:title",
+  "to": "Kidnapped in English (B2): original text for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/english/en-b2-o-henry-selected-stories/index.html",
+  "field": "title",
+  "to": "O. Henry in English (B2): original text for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/english/en-b2-o-henry-selected-stories/index.html",
+  "field": "og:title",
+  "to": "O. Henry in English (B2): original text for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/english/en-b2-the-canterville-ghost-and-other-stories/index.html",
+  "field": "title",
+  "to": "The Canterville Ghost and Other Stories (B2) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/english/en-b2-the-canterville-ghost-and-other-stories/index.html",
+  "field": "og:title",
+  "to": "The Canterville Ghost and Other Stories (B2) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/english/en-b2-the-picture-of-dorian-gray/index.html",
+  "field": "title",
+  "to": "The Picture of Dorian Gray in English (B2) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/english/en-b2-the-picture-of-dorian-gray/index.html",
+  "field": "og:title",
+  "to": "The Picture of Dorian Gray in English (B2) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/english/en-b2-the-prince-and-the-pauper/index.html",
+  "field": "title",
+  "to": "The Prince and the Pauper in English (B2) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/english/en-b2-the-prince-and-the-pauper/index.html",
+  "field": "og:title",
+  "to": "The Prince and the Pauper in English (B2) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/english/en-c1-edgar-allan-poe-selected-tales/index.html",
+  "field": "title",
+  "to": "Edgar Allan Poe in English (C1): original text for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/english/en-c1-edgar-allan-poe-selected-tales/index.html",
+  "field": "og:title",
+  "to": "Edgar Allan Poe in English (C1): original text for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/english/en-c1-frankenstein/index.html",
+  "field": "title",
+  "to": "Frankenstein in English (C1): original text for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/english/en-c1-frankenstein/index.html",
+  "field": "og:title",
+  "to": "Frankenstein in English (C1): original text for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/french/fr-a1-contes-de-perrault-tres-faciles/index.html",
+  "field": "title",
+  "to": "Contes de Perrault – très faciles (A1): easy French reader",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/french/fr-a1-contes-de-perrault-tres-faciles/index.html",
+  "field": "og:title",
+  "to": "Contes de Perrault – très faciles (A1): easy French reader",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/french/fr-a1-fables-de-la-fontaine-en-prose-facile/index.html",
+  "field": "title",
+  "to": "Fables de La Fontaine – en prose facile (A1) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/french/fr-a1-fables-de-la-fontaine-en-prose-facile/index.html",
+  "field": "og:title",
+  "to": "Fables de La Fontaine – en prose facile (A1) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/french/fr-a2-le-tour-du-monde-en-80-jours-facile/index.html",
+  "field": "title",
+  "to": "Le Tour du monde en 80 jours – facile (A2) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/french/fr-a2-le-tour-du-monde-en-80-jours-facile/index.html",
+  "field": "og:title",
+  "to": "Le Tour du monde en 80 jours – facile (A2) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/french/fr-a2-les-miserables-cosette-facile/index.html",
+  "field": "title",
+  "to": "Les Misérables : Cosette – facile (A2): easy French reader",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/french/fr-a2-les-miserables-cosette-facile/index.html",
+  "field": "og:title",
+  "to": "Les Misérables : Cosette – facile (A2): easy French reader",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/french/fr-b1-contes-de-perrault/index.html",
+  "field": "title",
+  "to": "Contes de Perrault in French (B1) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/french/fr-b1-contes-de-perrault/index.html",
+  "field": "og:title",
+  "to": "Contes de Perrault in French (B1) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/french/fr-b1-la-belle-et-la-bete/index.html",
+  "field": "title",
+  "to": "La Belle et la Bête in French (B1) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/french/fr-b1-la-belle-et-la-bete/index.html",
+  "field": "og:title",
+  "to": "La Belle et la Bête in French (B1) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/french/fr-b1-les-malheurs-de-sophie/index.html",
+  "field": "title",
+  "to": "Les Malheurs de Sophie in French (B1) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/french/fr-b1-les-malheurs-de-sophie/index.html",
+  "field": "og:title",
+  "to": "Les Malheurs de Sophie in French (B1) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/french/fr-b1-lettres-de-mon-moulin-la-derniere-classe/index.html",
+  "field": "title",
+  "to": "Lettres de mon moulin in French (B1) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/french/fr-b1-lettres-de-mon-moulin-la-derniere-classe/index.html",
+  "field": "og:title",
+  "to": "Lettres de mon moulin in French (B1) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/french/fr-b1-mateo-falcone/index.html",
+  "field": "title",
+  "to": "Mateo Falcone in French (B1): original text for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/french/fr-b1-mateo-falcone/index.html",
+  "field": "og:title",
+  "to": "Mateo Falcone in French (B1): original text for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/french/fr-b1-nouvelles-de-maupassant-pierrot-aux-champs-mon-o/index.html",
+  "field": "title",
+  "to": "Nouvelles de Maupassant in French (B1) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/french/fr-b1-nouvelles-de-maupassant-pierrot-aux-champs-mon-o/index.html",
+  "field": "og:title",
+  "to": "Nouvelles de Maupassant in French (B1) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/french/fr-b1-poil-de-carotte/index.html",
+  "field": "title",
+  "to": "Poil de Carotte in French (B1): original text for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/french/fr-b1-poil-de-carotte/index.html",
+  "field": "og:title",
+  "to": "Poil de Carotte in French (B1): original text for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/french/fr-b2-boule-de-suif/index.html",
+  "field": "title",
+  "to": "Boule de suif in French (B2): original text for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/french/fr-b2-boule-de-suif/index.html",
+  "field": "og:title",
+  "to": "Boule de suif in French (B2): original text for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/french/fr-b2-crainquebille/index.html",
+  "field": "title",
+  "to": "Crainquebille in French (B2): original text for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/french/fr-b2-crainquebille/index.html",
+  "field": "og:title",
+  "to": "Crainquebille in French (B2): original text for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/french/fr-b2-la-mare-au-diable/index.html",
+  "field": "title",
+  "to": "La Mare au diable in French (B2): original text for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/french/fr-b2-la-mare-au-diable/index.html",
+  "field": "og:title",
+  "to": "La Mare au diable in French (B2): original text for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/french/fr-c1-candide-ou-l-optimisme/index.html",
+  "field": "title",
+  "to": "Candide, ou l'Optimisme in French (C1) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/french/fr-c1-candide-ou-l-optimisme/index.html",
+  "field": "og:title",
+  "to": "Candide, ou l'Optimisme in French (C1) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/german/de-a1-afrikanische-geschichten-leicht-1/index.html",
+  "field": "title",
+  "to": "Afrikanische Geschichten 1 in German (A1) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/german/de-a1-afrikanische-geschichten-leicht-1/index.html",
+  "field": "og:title",
+  "to": "Afrikanische Geschichten 1 in German (A1) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/german/de-a1-grimms-marchen-ganz-leicht/index.html",
+  "field": "title",
+  "to": "Grimms Märchen – ganz leicht (A1): easy German reader",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/german/de-a1-grimms-marchen-ganz-leicht/index.html",
+  "field": "og:title",
+  "to": "Grimms Märchen – ganz leicht (A1): easy German reader",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/german/de-a2-afrikanische-geschichten-2/index.html",
+  "field": "title",
+  "to": "Afrikanische Geschichten 2 in German (A2) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/german/de-a2-afrikanische-geschichten-2/index.html",
+  "field": "og:title",
+  "to": "Afrikanische Geschichten 2 in German (A2) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/german/de-a2-der-struwwelpeter/index.html",
+  "field": "title",
+  "to": "Der Struwwelpeter in German (A2): original text for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/german/de-a2-der-struwwelpeter/index.html",
+  "field": "og:title",
+  "to": "Der Struwwelpeter in German (A2): original text for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/german/de-a2-die-verwandlung-leicht/index.html",
+  "field": "title",
+  "to": "Die Verwandlung – leicht (A2): easy German reader, free EPUB",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/german/de-a2-die-verwandlung-leicht/index.html",
+  "field": "og:title",
+  "to": "Die Verwandlung – leicht (A2): easy German reader, free EPUB",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/german/de-b1-die-geschichte-von-dem-kleinen-muck/index.html",
+  "field": "title",
+  "to": "Die Geschichte von dem kleinen Muck (B1) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/german/de-b1-die-geschichte-von-dem-kleinen-muck/index.html",
+  "field": "og:title",
+  "to": "Die Geschichte von dem kleinen Muck (B1) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/german/de-b1-die-geschichte-von-kalif-storch/index.html",
+  "field": "title",
+  "to": "Die Geschichte von Kalif Storch in German (B1) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/german/de-b1-die-geschichte-von-kalif-storch/index.html",
+  "field": "og:title",
+  "to": "Die Geschichte von Kalif Storch in German (B1) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/german/de-b1-grimms-marchen/index.html",
+  "field": "title",
+  "to": "Grimms Märchen in German (B1): original text for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/german/de-b1-grimms-marchen/index.html",
+  "field": "og:title",
+  "to": "Grimms Märchen in German (B1): original text for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/german/de-b1-hebel-kalendergeschichten/index.html",
+  "field": "title",
+  "to": "Kalendergeschichten in German (B1) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/german/de-b1-hebel-kalendergeschichten/index.html",
+  "field": "og:title",
+  "to": "Kalendergeschichten in German (B1) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/german/de-b2-das-kalte-herz/index.html",
+  "field": "title",
+  "to": "Das kalte Herz in German (B2): original text for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/german/de-b2-das-kalte-herz/index.html",
+  "field": "og:title",
+  "to": "Das kalte Herz in German (B2): original text for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/german/de-b2-der-zwerg-nase/index.html",
+  "field": "title",
+  "to": "Der Zwerg Nase in German (B2): original text for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/german/de-b2-der-zwerg-nase/index.html",
+  "field": "og:title",
+  "to": "Der Zwerg Nase in German (B2): original text for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/german/de-b2-die-verwandlung/index.html",
+  "field": "title",
+  "to": "Die Verwandlung in German (B2): original text for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/german/de-b2-die-verwandlung/index.html",
+  "field": "og:title",
+  "to": "Die Verwandlung in German (B2): original text for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/german/de-b2-immensee/index.html",
+  "field": "title",
+  "to": "Immensee in German (B2): original text for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/german/de-b2-immensee/index.html",
+  "field": "og:title",
+  "to": "Immensee in German (B2): original text for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/german/de-c1-der-schimmelreiter/index.html",
+  "field": "title",
+  "to": "Der Schimmelreiter in German (C1) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/german/de-c1-der-schimmelreiter/index.html",
+  "field": "og:title",
+  "to": "Der Schimmelreiter in German (C1) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/italian/it-a1-cuore-racconti-facili/index.html",
+  "field": "title",
+  "to": "Cuore – racconti facili (A1): easy Italian reader, free EPUB",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/italian/it-a1-cuore-racconti-facili/index.html",
+  "field": "og:title",
+  "to": "Cuore – racconti facili (A1): easy Italian reader, free EPUB",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/italian/it-a1-racconti-africani-facili-1/index.html",
+  "field": "title",
+  "to": "Racconti africani 1 in Italian (A1): original + audiobook",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/italian/it-a1-racconti-africani-facili-1/index.html",
+  "field": "og:title",
+  "to": "Racconti africani 1 in Italian (A1): original + audiobook",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/italian/it-a2-racconti-africani-2/index.html",
+  "field": "title",
+  "to": "Racconti africani 2 in Italian (A2) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/italian/it-a2-racconti-africani-2/index.html",
+  "field": "og:title",
+  "to": "Racconti africani 2 in Italian (A2) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/italian/it-b1-c-era-una-volta-fiabe/index.html",
+  "field": "title",
+  "to": "C'era una volta... Fiabe in Italian (B1) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/italian/it-b1-c-era-una-volta-fiabe/index.html",
+  "field": "og:title",
+  "to": "C'era una volta... Fiabe in Italian (B1) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/italian/it-b1-dagli-appennini-alle-ande/index.html",
+  "field": "title",
+  "to": "Dagli Appennini alle Ande in Italian (B1) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/italian/it-b1-dagli-appennini-alle-ande/index.html",
+  "field": "og:title",
+  "to": "Dagli Appennini alle Ande in Italian (B1) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/italian/it-b1-le-avventure-di-pinocchio/index.html",
+  "field": "title",
+  "to": "Le avventure di Pinocchio in Italian (B1) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/italian/it-b1-le-avventure-di-pinocchio/index.html",
+  "field": "og:title",
+  "to": "Le avventure di Pinocchio in Italian (B1) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/italian/it-b1-storie-allegre/index.html",
+  "field": "title",
+  "to": "Storie allegre in Italian (B1): original text for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/italian/it-b1-storie-allegre/index.html",
+  "field": "og:title",
+  "to": "Storie allegre in Italian (B1): original text for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/italian/it-b2-nedda/index.html",
+  "field": "title",
+  "to": "Nedda in Italian (B2): original text for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/italian/it-b2-nedda/index.html",
+  "field": "og:title",
+  "to": "Nedda in Italian (B2): original text for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/italian/it-c1-cavalleria-rusticana-la-lupa-rosso-malpelo/index.html",
+  "field": "title",
+  "to": "Cavalleria rusticana, La Lupa, Rosso Malpelo (C1)",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/italian/it-c1-cavalleria-rusticana-la-lupa-rosso-malpelo/index.html",
+  "field": "og:title",
+  "to": "Cavalleria rusticana, La Lupa, Rosso Malpelo (C1)",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/japanese/ja-a1-n114/index.html",
+  "field": "title",
+  "to": "やさしいアフリカのおはなし 1 in Japanese (A1): original + audiobook",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/japanese/ja-a1-n114/index.html",
+  "field": "og:title",
+  "to": "やさしいアフリカのおはなし 1 in Japanese (A1): original + audiobook",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/japanese/ja-a2-n116/index.html",
+  "field": "title",
+  "to": "アフリカのおはなし 2 in Japanese (A2): original text for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/japanese/ja-a2-n116/index.html",
+  "field": "og:title",
+  "to": "アフリカのおはなし 2 in Japanese (A2): original text for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/japanese/ja-b1-n118/index.html",
+  "field": "title",
+  "to": "有島武郎 童話集 in Japanese (B1): original text for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/japanese/ja-b1-n118/index.html",
+  "field": "og:title",
+  "to": "有島武郎 童話集 in Japanese (B1): original text for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/japanese/ja-b2-n119/index.html",
+  "field": "title",
+  "to": "夢十夜 in Japanese (B2): original text for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/japanese/ja-b2-n119/index.html",
+  "field": "og:title",
+  "to": "夢十夜 in Japanese (B2): original text for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/korean/ko-a1-n120/index.html",
+  "field": "title",
+  "to": "쉬운 아프리카 이야기 1 in Korean (A1): original + audiobook",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/korean/ko-a1-n120/index.html",
+  "field": "og:title",
+  "to": "쉬운 아프리카 이야기 1 in Korean (A1): original + audiobook",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/korean/ko-a2-n121/index.html",
+  "field": "title",
+  "to": "아프리카 이야기 2 in Korean (A2): original text for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/korean/ko-a2-n121/index.html",
+  "field": "og:title",
+  "to": "아프리카 이야기 2 in Korean (A2): original text for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/korean/ko-a2-n122/index.html",
+  "field": "title",
+  "to": "심청전 (A2): easy Korean reader with audiobook",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/korean/ko-a2-n122/index.html",
+  "field": "og:title",
+  "to": "심청전 (A2): easy Korean reader with audiobook",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/korean/ko-a2-n123/index.html",
+  "field": "title",
+  "to": "별주부전 – 쉬운 한국어 (A2): easy Korean reader with audiobook",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/korean/ko-a2-n123/index.html",
+  "field": "og:title",
+  "to": "별주부전 – 쉬운 한국어 (A2): easy Korean reader with audiobook",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/polish/pl-a2-afrykanskie-opowiadania-1/index.html",
+  "field": "title",
+  "to": "Afrykańskie opowiadania 1 in Polish (A2) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/polish/pl-a2-afrykanskie-opowiadania-1/index.html",
+  "field": "og:title",
+  "to": "Afrykańskie opowiadania 1 in Polish (A2) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/polish/pl-a2-afrykanskie-opowiadania-2/index.html",
+  "field": "title",
+  "to": "Afrykańskie opowiadania 2 in Polish (A2) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/polish/pl-a2-afrykanskie-opowiadania-2/index.html",
+  "field": "og:title",
+  "to": "Afrykańskie opowiadania 2 in Polish (A2) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/polish/pl-b1-antek/index.html",
+  "field": "title",
+  "to": "Antek in Polish (B1): original text for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/polish/pl-b1-antek/index.html",
+  "field": "og:title",
+  "to": "Antek in Polish (B1): original text for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/polish/pl-b1-nasza-szkapa/index.html",
+  "field": "title",
+  "to": "Nasza szkapa in Polish (B1): original text for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/polish/pl-b1-nasza-szkapa/index.html",
+  "field": "og:title",
+  "to": "Nasza szkapa in Polish (B1): original text for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/polish/pl-b2-latarnik/index.html",
+  "field": "title",
+  "to": "Latarnik in Polish (B2): original text for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/polish/pl-b2-latarnik/index.html",
+  "field": "og:title",
+  "to": "Latarnik in Polish (B2): original text for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/polish/pl-b2-siaczka/index.html",
+  "field": "title",
+  "to": "Siłaczka in Polish (B2): original text for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/polish/pl-b2-siaczka/index.html",
+  "field": "og:title",
+  "to": "Siłaczka in Polish (B2): original text for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/portuguese/pt-a1-historias-africanas-faceis/index.html",
+  "field": "title",
+  "to": "Histórias africanas in Portuguese (A1): original + audiobook",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/portuguese/pt-a1-historias-africanas-faceis/index.html",
+  "field": "og:title",
+  "to": "Histórias africanas in Portuguese (A1): original + audiobook",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/portuguese/pt-a2-contos-de-africa/index.html",
+  "field": "title",
+  "to": "Contos de África in Portuguese (A2) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/portuguese/pt-a2-contos-de-africa/index.html",
+  "field": "og:title",
+  "to": "Contos de África in Portuguese (A2) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/portuguese/pt-a2-o-alienista-facil/index.html",
+  "field": "title",
+  "to": "O Alienista – fácil (A2): easy Portuguese reader, free EPUB",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/portuguese/pt-a2-o-alienista-facil/index.html",
+  "field": "og:title",
+  "to": "O Alienista – fácil (A2): easy Portuguese reader, free EPUB",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/portuguese/pt-b1-contos-curtos-o-tesouro-conto-de-escola/index.html",
+  "field": "title",
+  "to": "Contos curtos in Portuguese (B1): original text for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/portuguese/pt-b1-contos-curtos-o-tesouro-conto-de-escola/index.html",
+  "field": "og:title",
+  "to": "Contos curtos in Portuguese (B1): original text for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/portuguese/pt-b2-contos-de-machado-de-assis-a-cartomante-missa-do/index.html",
+  "field": "title",
+  "to": "Contos de Machado de Assis in Portuguese (B2) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/portuguese/pt-b2-contos-de-machado-de-assis-a-cartomante-missa-do/index.html",
+  "field": "og:title",
+  "to": "Contos de Machado de Assis in Portuguese (B2) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/portuguese/pt-b2-o-homem-que-sabia-javanes/index.html",
+  "field": "title",
+  "to": "O Homem que Sabia Javanês in Portuguese (B2) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/portuguese/pt-b2-o-homem-que-sabia-javanes/index.html",
+  "field": "og:title",
+  "to": "O Homem que Sabia Javanês in Portuguese (B2) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/russian/ru-a1-n098/index.html",
+  "field": "title",
+  "to": "Рассказы Ушинского in Russian (A1): original + audiobook",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/russian/ru-a1-n098/index.html",
+  "field": "og:title",
+  "to": "Рассказы Ушинского in Russian (A1): original + audiobook",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/russian/ru-a2-n099/index.html",
+  "field": "title",
+  "to": "Первая русская книга для чтения in Russian (A2) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/russian/ru-a2-n099/index.html",
+  "field": "og:title",
+  "to": "Первая русская книга для чтения in Russian (A2) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/russian/ru-a2-n100/index.html",
+  "field": "title",
+  "to": "Вторая русская книга для чтения in Russian (A2) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/russian/ru-a2-n100/index.html",
+  "field": "og:title",
+  "to": "Вторая русская книга для чтения in Russian (A2) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/russian/ru-b1-n101/index.html",
+  "field": "title",
+  "to": "Третья русская книга для чтения in Russian (B1) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/russian/ru-b1-n101/index.html",
+  "field": "og:title",
+  "to": "Третья русская книга для чтения in Russian (B1) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/russian/ru-b1-n102/index.html",
+  "field": "title",
+  "to": "Рассказы Чехова in Russian (B1): original text for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/russian/ru-b1-n102/index.html",
+  "field": "og:title",
+  "to": "Рассказы Чехова in Russian (B1): original text for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/russian/ru-b1-n103/index.html",
+  "field": "title",
+  "to": "Кавказский пленник in Russian (B1) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/russian/ru-b1-n103/index.html",
+  "field": "og:title",
+  "to": "Кавказский пленник in Russian (B1) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/russian/ru-b1-n104/index.html",
+  "field": "title",
+  "to": "Лягушка-путешественница in Russian (B1) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/russian/ru-b1-n104/index.html",
+  "field": "og:title",
+  "to": "Лягушка-путешественница in Russian (B1) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/russian/ru-b2-n105/index.html",
+  "field": "title",
+  "to": "Муму in Russian (B2): original text for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/russian/ru-b2-n105/index.html",
+  "field": "og:title",
+  "to": "Муму in Russian (B2): original text for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/russian/ru-b2-n106/index.html",
+  "field": "title",
+  "to": "Повести Пушкина in Russian (B2): original text for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/russian/ru-b2-n106/index.html",
+  "field": "og:title",
+  "to": "Повести Пушкина in Russian (B2): original text for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/russian/ru-c1-n107/index.html",
+  "field": "title",
+  "to": "Шинель in Russian (C1): original text for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/russian/ru-c1-n107/index.html",
+  "field": "og:title",
+  "to": "Шинель in Russian (C1): original text for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/spanish/es-a1-cuentos-africanos-faciles-1/index.html",
+  "field": "title",
+  "to": "Cuentos africanos 1 in Spanish (A1): original + audiobook",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/spanish/es-a1-cuentos-africanos-faciles-1/index.html",
+  "field": "og:title",
+  "to": "Cuentos africanos 1 in Spanish (A1): original + audiobook",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/spanish/es-a1-don-quijote-muy-facil/index.html",
+  "field": "title",
+  "to": "Don Quijote de la Mancha (A1): easy Spanish reader",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/spanish/es-a1-don-quijote-muy-facil/index.html",
+  "field": "og:title",
+  "to": "Don Quijote de la Mancha (A1): easy Spanish reader",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/spanish/es-a2-cuentos-africanos-2/index.html",
+  "field": "title",
+  "to": "Cuentos africanos 2 in Spanish (A2) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/spanish/es-a2-cuentos-africanos-2/index.html",
+  "field": "og:title",
+  "to": "Cuentos africanos 2 in Spanish (A2) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/spanish/es-a2-lazarillo-de-tormes-facil/index.html",
+  "field": "title",
+  "to": "Lazarillo de Tormes – fácil (A2): easy Spanish reader",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/spanish/es-a2-lazarillo-de-tormes-facil/index.html",
+  "field": "og:title",
+  "to": "Lazarillo de Tormes – fácil (A2): easy Spanish reader",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/spanish/es-a2-leyendas-de-becquer-faciles/index.html",
+  "field": "title",
+  "to": "Leyendas de Bécquer – fáciles (A2): easy Spanish reader",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/spanish/es-a2-leyendas-de-becquer-faciles/index.html",
+  "field": "og:title",
+  "to": "Leyendas de Bécquer – fáciles (A2): easy Spanish reader",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/spanish/es-b1-la-edad-de-oro-menique-la-muneca-negra-bebe-y-el/index.html",
+  "field": "title",
+  "to": "La Edad de Oro in Spanish (B1): original text for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/spanish/es-b1-la-edad-de-oro-menique-la-muneca-negra-bebe-y-el/index.html",
+  "field": "og:title",
+  "to": "La Edad de Oro in Spanish (B1): original text for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/spanish/es-b1-raton-perez/index.html",
+  "field": "title",
+  "to": "Ratón Pérez in Spanish (B1): original text for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/spanish/es-b1-raton-perez/index.html",
+  "field": "og:title",
+  "to": "Ratón Pérez in Spanish (B1): original text for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/spanish/es-b2-cuentos-de-pardo-bazan-las-medias-rojas-el-indul/index.html",
+  "field": "title",
+  "to": "Cuentos de Pardo Bazán in Spanish (B2) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/spanish/es-b2-cuentos-de-pardo-bazan-las-medias-rojas-el-indul/index.html",
+  "field": "og:title",
+  "to": "Cuentos de Pardo Bazán in Spanish (B2) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/spanish/es-b2-el-sombrero-de-tres-picos/index.html",
+  "field": "title",
+  "to": "El sombrero de tres picos in Spanish (B2) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/spanish/es-b2-el-sombrero-de-tres-picos/index.html",
+  "field": "og:title",
+  "to": "El sombrero de tres picos in Spanish (B2) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/spanish/es-b2-leyendas-de-becquer-los-ojos-verdes-el-rayo-de-l/index.html",
+  "field": "title",
+  "to": "Leyendas de Bécquer in Spanish (B2) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/spanish/es-b2-leyendas-de-becquer-los-ojos-verdes-el-rayo-de-l/index.html",
+  "field": "og:title",
+  "to": "Leyendas de Bécquer in Spanish (B2) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/spanish/es-b2-marianela/index.html",
+  "field": "title",
+  "to": "Marianela in Spanish (B2): original text for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/spanish/es-b2-marianela/index.html",
+  "field": "og:title",
+  "to": "Marianela in Spanish (B2): original text for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/spanish/es-b2-sub-terra-la-compuerta-numero-12-el-chiflon-del-/index.html",
+  "field": "title",
+  "to": "Sub terra in Spanish (B2): original text for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/spanish/es-b2-sub-terra-la-compuerta-numero-12-el-chiflon-del-/index.html",
+  "field": "og:title",
+  "to": "Sub terra in Spanish (B2): original text for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/spanish/es-b2-tradiciones-peruanas/index.html",
+  "field": "title",
+  "to": "Tradiciones peruanas in Spanish (B2) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/spanish/es-b2-tradiciones-peruanas/index.html",
+  "field": "og:title",
+  "to": "Tradiciones peruanas in Spanish (B2) for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/spanish/es-c1-la-gitanilla/index.html",
+  "field": "title",
+  "to": "La gitanilla in Spanish (C1): original text for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
+ },
+ {
+  "file": "library/spanish/es-c1-la-gitanilla/index.html",
+  "field": "og:title",
+  "to": "La gitanilla in Spanish (C1): original text for learners",
+  "why": "learner-first book titles, owner approved 2026-12-04 ('129 kitabın SEO başlığını da optimallaşdırmağa razılıq verirəm'). Delete once live."
  }
 ]

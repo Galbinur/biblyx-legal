@@ -146,7 +146,12 @@ def run(B, emit, warnings, ui_lang="en"):
         cands = []
         for name in dict.fromkeys([b["title"], short]):
             t = dict(title=name, level=b["level"], Language=L)
-            cands += [ui["book_title_audio"].format(**t)] * bool(b["audio"]) + [ui["book_title"].format(**t), ui["book_title_short"].format(**t)]
+            # learner-first titles (owner 2026-12-04): name, language, level and purpose first; "easy reader" only for
+            # Biblyx retellings, "original" for original texts; audiobook only when the book has one; EPUB only as a tail
+            k = "book_title_" + ("simplified" if b["kind"] == "simplified" else "original")
+            cands += [ui[k + "_audio"].format(**t)] * bool(b["audio"]) + [ui[k].format(**t), ui[k + "_short"].format(**t)]
+        for name in dict.fromkeys([b["title"], short]):
+            cands += [ui["book_title_level"].format(title=name, level=b["level"]), ui["book_title_level_short"].format(title=name, level=b["level"])]
         title = fit(cands + [short])
         size = ui["chars_label" if b["unit"] == "characters" else "words_label"].format(n=f"{b['words']:,}")
         kind_line = ui["kind_" + b["kind"]].format(Language=L)
