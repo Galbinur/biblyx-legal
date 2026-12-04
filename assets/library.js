@@ -131,8 +131,18 @@
     ['wheel', 'touchmove', 'keydown'].forEach(function (t) { window.addEventListener(t, handScroll, { passive: true }); });
     // following comes back only after the line was off screen and the visitor scrolled back to it
     var away = false;
-    window.addEventListener('scroll', function () { var el = litEl(); if (follow || !el) return; if (!onScreen(el)) away = true; else if (away) setFollow(true); }, { passive: true });
-    if (fbtn) fbtn.addEventListener('click', function () { setFollow(true); var el = litEl(); if (el) el.scrollIntoView({ block: 'center', behavior: calm ? 'auto' : 'smooth' }); });
+    // a scroll the page did not make itself is the visitor's (wheel, touch, keys or dragging the scroll bar)
+    var auto = false, autoT;
+    function autoScroll(el) { auto = true; clearTimeout(autoT); autoT = setTimeout(function () { auto = false; }, 1200); el.scrollIntoView({ block: 'center', behavior: calm ? 'auto' : 'smooth' }); }
+    window.addEventListener('scrollend', function () { auto = false; });
+    // grabbing the scroll bar (or pressing on the page) ends a scroll the page started, so the visitor's own scroll counts at once
+    ['mousedown', 'pointerdown'].forEach(function (t) { window.addEventListener(t, function () { auto = false; }, { passive: true }); });
+    window.addEventListener('scroll', function () {
+      var el = litEl(); if (auto || !el) return;
+      if (follow) { if (!abAu.paused && !onScreen(el)) setFollow(false); return; }
+      if (!onScreen(el)) away = true; else if (away) setFollow(true);
+    }, { passive: true });
+    if (fbtn) fbtn.addEventListener('click', function () { setFollow(true); var el = litEl(); if (el) autoScroll(el); });
     function light(t) {
       var k = -1;
       for (var i = 0; i < sents.length; i++) { if (sents[i][2] <= t + 0.05) k = i; else break; }
@@ -143,7 +153,7 @@
       spans[k].forEach(function (e) { e.classList.add('reading'); });
       // the whole chapter is on the page (like the story pages); the page follows the sentence being read
       var el = spans[k][0];
-      if (follow && !abAu.paused && !onScreen(el)) el.scrollIntoView({ block: 'center', behavior: calm ? 'auto' : 'smooth' });
+      if (follow && !abAu.paused && !onScreen(el)) autoScroll(el);
       else if (!follow && fbtn) fbtn.hidden = abAu.paused;
     }
     function select(i, autoplay) {
