@@ -220,6 +220,9 @@
                  ru: 'Русский', pl: 'Polski', pt: 'Português', ja: '日本語', ko: '한국어', ar: 'العربية' };
   var KEY = 'bx-ui', ui = null;
   function store(v) { try { localStorage.setItem(KEY, v); } catch (e) {} }
+  // a page built in the visitor's language (/tr/ucretsiz-okuma-kitaplari/, ...) needs nothing; remember the choice
+  var pl = document.documentElement.lang;
+  if (pl && pl !== 'en') { if (LANGS.indexOf(pl) > 0) store(pl); return; }
   try {
     var ref = document.referrer && new URL(document.referrer);
     if (ref && ref.host === location.host && ref.pathname.indexOf('/library/') !== 0) {
@@ -235,7 +238,13 @@
   }
   // the header's language menu: on library pages it chooses the interface language
   var sw = document.querySelector('select.lang-switch');
-  if (sw) {
+  function codeOf(v) { var seg = (v || '').split('/')[1]; return LANGS.indexOf(seg) > 0 ? seg : 'en'; }
+  if (sw && sw.options.length > 1) {
+    // the hub, a shelf or the Audiobooks page: the menu goes to the same page in each language; keep it, remember the choice
+    for (var i = 0; i < sw.options.length; i++) if (codeOf(sw.options[i].value) === ui) sw.selectedIndex = i;
+    sw.addEventListener('change', function () { store(codeOf(sw.value)); });
+  } else if (sw) {
+    // a book page (English only): the menu chooses the interface language
     sw.onchange = null; sw.removeAttribute('onchange'); sw.innerHTML = '';
     LANGS.forEach(function (l) { var o = document.createElement('option'); o.value = l; o.textContent = NATIVE[l]; o.lang = l; if (l === ui) o.selected = true; sw.appendChild(o); });
     sw.addEventListener('change', function () { store(sw.value); location.reload(); });

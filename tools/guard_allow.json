@@ -886,5 +886,101 @@
   "field": "hreflang",
   "to": "[[\"ar\", \"https://biblyx.com/ar/adillat-alqiraa/\"], [\"az\", \"https://biblyx.com/az/beledciler/\"], [\"de\", \"https://biblyx.com/de/ratgeber/\"], [\"en\", \"https://biblyx.com/reading-guides/\"], [\"es\", \"https://biblyx.com/es/guias/\"], [\"fr\", \"https://biblyx.com/fr/guides/\"], [\"it\", \"https://biblyx.com/it/guide/\"], [\"ja\", \"https://biblyx.com/ja/gaido/\"], [\"ko\", \"https://biblyx.com/ko/gaideu/\"], [\"pl\", \"https://biblyx.com/pl/poradniki/\"], [\"pt\", \"https://biblyx.com/pt/guias/\"], [\"ru\", \"https://biblyx.com/ru/rukovodstva/\"], [\"tr\", \"https://biblyx.com/tr/rehberler/\"], [\"x-default\", \"https://biblyx.com/reading-guides/\"]]",
   "why": "owner 2026-12-03 decision 2: hreflang additions for real counterparts only; adds ['ar', 'ja', 'ko']"
+ },
+ {
+  "file": "library/arabic/index.html",
+  "field": "hreflang",
+  "to": "[[\"az\", \"https://biblyx.com/az/pulsuz-kitablar/ereb-dili/\"], [\"de\", \"https://biblyx.com/de/kostenlose-buecher/arabisch/\"], [\"en\", \"https://biblyx.com/library/arabic/\"], [\"es\", \"https://biblyx.com/es/libros-gratis/arabe/\"], [\"fr\", \"https://biblyx.com/fr/livres-gratuits/arabe/\"], [\"it\", \"https://biblyx.com/it/libri-gratis/arabo/\"], [\"ja\", \"https://biblyx.com/ja/muryo-tadoku/arabiago/\"], [\"ko\", \"https://biblyx.com/ko/muryo-wonseo/arabeo/\"], [\"pl\", \"https://biblyx.com/pl/darmowe-ksiazki/arabski/\"], [\"pt\", \"https://biblyx.com/pt/livros-gratis/arabe/\"], [\"ru\", \"https://biblyx.com/ru/besplatnye-knigi/arabskiy/\"], [\"tr\", \"https://biblyx.com/tr/ucretsiz-okuma-kitaplari/arapca/\"], [\"x-default\", \"https://biblyx.com/library/arabic/\"]]",
+  "why": "localized library pages (option C), owner 2026-12-04; adds ['az', 'de', 'es', 'fr', 'it', 'ja', 'ko', 'pl', 'pt', 'ru', 'tr']"
+ },
+ {
+  "file": "library/audiobooks/index.html",
+  "field": "hreflang",
+  "to": "[[\"ar\", \"https://biblyx.com/ar/kutub-majjaniyya/kutub-sawtiyya/\"], [\"az\", \"https://biblyx.com/az/pulsuz-kitablar/sesli-kitablar/\"], [\"de\", \"https://biblyx.com/de/kostenlose-buecher/hoerbuecher/\"], [\"en\", \"https://biblyx.com/library/audiobooks/\"], [\"es\", \"https://biblyx.com/es/libros-gratis/audiolibros/\"], [\"fr\", \"https://biblyx.com/fr/livres-gratuits/livres-audio/\"], [\"it\", \"https://biblyx.com/it/libri-gratis/audiolibri/\"], [\"ja\", \"https://biblyx.com/ja/muryo-tadoku/audiobook/\"], [\"ko\", \"https://biblyx.com/ko/muryo-wonseo/odiobuk/\"], [\"pl\", \"https://biblyx.com/pl/darmowe-ksiazki/audiobooki/\"], [\"pt\", \"https://biblyx.com/pt/livros-gratis/audiolivros/\"], [\"ru\", \"https://biblyx.com/ru/besplatnye-knigi/audioknigi/\"], [\"tr\", \"https://biblyx.com/tr/ucretsiz-okuma-kitaplari/sesli-kitaplar/\"], [\"x-default\", \"https://biblyx.com/library/audiobooks/\"]]",
+  "why": "localized library pages (option C), owner 2026-12-04; adds ['ar', 'az', 'de', 'es', 'fr', 'it', 'ja', 'ko', 'pl', 'pt', 'ru', 'tr']"
+ },
+ {
+  "file": "library/azerbaijani/index.html",
+  "field": "hreflang",
+  "to": "[[\"ar\", \"https://biblyx.com/ar/kutub-majjaniyya/adharbayjaniyya/\"], [\"de\", \"https://biblyx.com/de/kostenlose-buecher/aserbaidschanisch/\"], [\"en\", \"https://biblyx.com/library/azerbaijani/\"], [\"es\", \"https://biblyx.com/es/libros-gratis/azerbaiyano/\"], [\"fr\", \"https://biblyx.com/fr/livres-gratuits/azerbaidjanais/\"], [\"it\", \"https://biblyx.com/it/libri-gratis/azero/\"], [\"ja\", \"https://biblyx.com/ja/muryo-tadoku/azerubaijango/\"], [\"ko\", \"https://biblyx.com/ko/muryo-wonseo/azereubaijaneo/\"], [\"pl\", \"https://biblyx.com/pl/darmowe-ksiazki/azerski/\"], [\"pt\", \"https://biblyx.com/pt/livros-gratis/azerbaijano/\"], [\"ru\", \"https://biblyx.com/ru/besplatnye-knigi/azerbaydzhanskiy/\"], [\"tr\", \"https://biblyx.com/tr/ucretsiz-okuma-kitaplari/azerbaycanca/\"], [\"x-default\", \"https://biblyx.com/library/azerbaijani/\"]]",
+  "why": "localized library pages (option C), owner 2026-12-04; adds ['ar', 'de', 'es', 'fr', 'it', 'ja', 'ko', 'pl', 'pt', 'ru', 'tr']"
+ },
+ {
+  "file": "library/chinese/index.html",
+  "field": "hreflang",
+  "to": "[[\"ar\", \"https://biblyx.com/ar/kutub-majjaniyya/siniyya/\"], [\"az\", \"https://biblyx.com/az/pulsuz-kitablar/cin-dili/\"], [\"de\", \"https://biblyx.com/de/kostenlose-buecher/chinesisch/\"], [\"en\", \"https://biblyx.com/library/chinese/\"], [\"es\", \"https://biblyx.com/es/libros-gratis/chino/\"], [\"fr\", \"https://biblyx.com/fr/livres-gratuits/chinois/\"], [\"it\", \"https://biblyx.com/it/libri-gratis/cinese/\"], [\"ja\", \"https://biblyx.com/ja/muryo-tadoku/chugokugo/\"], [\"ko\", \"https://biblyx.com/ko/muryo-wonseo/junggugeo/\"], [\"pl\", \"https://biblyx.com/pl/darmowe-ksiazki/chinski/\"], [\"pt\", \"https://biblyx.com/pt/livros-gratis/chines/\"], [\"ru\", \"https://biblyx.com/ru/besplatnye-knigi/kitayskiy/\"], [\"tr\", \"https://biblyx.com/tr/ucretsiz-okuma-kitaplari/cince/\"], [\"x-default\", \"https://biblyx.com/library/chinese/\"]]",
+  "why": "localized library pages (option C), owner 2026-12-04; adds ['ar', 'az', 'de', 'es', 'fr', 'it', 'ja', 'ko', 'pl', 'pt', 'ru', 'tr']"
+ },
+ {
+  "file": "library/english/index.html",
+  "field": "hreflang",
+  "to": "[[\"ar\", \"https://biblyx.com/ar/kutub-majjaniyya/injliziyya/\"], [\"az\", \"https://biblyx.com/az/pulsuz-kitablar/ingilis-dili/\"], [\"de\", \"https://biblyx.com/de/kostenlose-buecher/englisch/\"], [\"en\", \"https://biblyx.com/library/english/\"], [\"es\", \"https://biblyx.com/es/libros-gratis/ingles/\"], [\"fr\", \"https://biblyx.com/fr/livres-gratuits/anglais/\"], [\"it\", \"https://biblyx.com/it/libri-gratis/inglese/\"], [\"ja\", \"https://biblyx.com/ja/muryo-tadoku/eigo/\"], [\"ko\", \"https://biblyx.com/ko/muryo-wonseo/yeongeo/\"], [\"pl\", \"https://biblyx.com/pl/darmowe-ksiazki/angielski/\"], [\"pt\", \"https://biblyx.com/pt/livros-gratis/ingles/\"], [\"ru\", \"https://biblyx.com/ru/besplatnye-knigi/angliyskiy/\"], [\"tr\", \"https://biblyx.com/tr/ucretsiz-okuma-kitaplari/ingilizce/\"], [\"x-default\", \"https://biblyx.com/library/english/\"]]",
+  "why": "localized library pages (option C), owner 2026-12-04; adds ['ar', 'az', 'de', 'es', 'fr', 'it', 'ja', 'ko', 'pl', 'pt', 'ru', 'tr']"
+ },
+ {
+  "file": "library/french/index.html",
+  "field": "hreflang",
+  "to": "[[\"ar\", \"https://biblyx.com/ar/kutub-majjaniyya/faransiyya/\"], [\"az\", \"https://biblyx.com/az/pulsuz-kitablar/fransiz-dili/\"], [\"de\", \"https://biblyx.com/de/kostenlose-buecher/franzoesisch/\"], [\"en\", \"https://biblyx.com/library/french/\"], [\"es\", \"https://biblyx.com/es/libros-gratis/frances/\"], [\"it\", \"https://biblyx.com/it/libri-gratis/francese/\"], [\"ja\", \"https://biblyx.com/ja/muryo-tadoku/furansugo/\"], [\"ko\", \"https://biblyx.com/ko/muryo-wonseo/peurangseueo/\"], [\"pl\", \"https://biblyx.com/pl/darmowe-ksiazki/francuski/\"], [\"pt\", \"https://biblyx.com/pt/livros-gratis/frances/\"], [\"ru\", \"https://biblyx.com/ru/besplatnye-knigi/frantsuzskiy/\"], [\"tr\", \"https://biblyx.com/tr/ucretsiz-okuma-kitaplari/fransizca/\"], [\"x-default\", \"https://biblyx.com/library/french/\"]]",
+  "why": "localized library pages (option C), owner 2026-12-04; adds ['ar', 'az', 'de', 'es', 'it', 'ja', 'ko', 'pl', 'pt', 'ru', 'tr']"
+ },
+ {
+  "file": "library/german/index.html",
+  "field": "hreflang",
+  "to": "[[\"ar\", \"https://biblyx.com/ar/kutub-majjaniyya/almaniyya/\"], [\"az\", \"https://biblyx.com/az/pulsuz-kitablar/alman-dili/\"], [\"en\", \"https://biblyx.com/library/german/\"], [\"es\", \"https://biblyx.com/es/libros-gratis/aleman/\"], [\"fr\", \"https://biblyx.com/fr/livres-gratuits/allemand/\"], [\"it\", \"https://biblyx.com/it/libri-gratis/tedesco/\"], [\"ja\", \"https://biblyx.com/ja/muryo-tadoku/doitsugo/\"], [\"ko\", \"https://biblyx.com/ko/muryo-wonseo/dogileo/\"], [\"pl\", \"https://biblyx.com/pl/darmowe-ksiazki/niemiecki/\"], [\"pt\", \"https://biblyx.com/pt/livros-gratis/alemao/\"], [\"ru\", \"https://biblyx.com/ru/besplatnye-knigi/nemetskiy/\"], [\"tr\", \"https://biblyx.com/tr/ucretsiz-okuma-kitaplari/almanca/\"], [\"x-default\", \"https://biblyx.com/library/german/\"]]",
+  "why": "localized library pages (option C), owner 2026-12-04; adds ['ar', 'az', 'es', 'fr', 'it', 'ja', 'ko', 'pl', 'pt', 'ru', 'tr']"
+ },
+ {
+  "file": "library/index.html",
+  "field": "hreflang",
+  "to": "[[\"ar\", \"https://biblyx.com/ar/kutub-majjaniyya/\"], [\"az\", \"https://biblyx.com/az/pulsuz-kitablar/\"], [\"de\", \"https://biblyx.com/de/kostenlose-buecher/\"], [\"en\", \"https://biblyx.com/library/\"], [\"es\", \"https://biblyx.com/es/libros-gratis/\"], [\"fr\", \"https://biblyx.com/fr/livres-gratuits/\"], [\"it\", \"https://biblyx.com/it/libri-gratis/\"], [\"ja\", \"https://biblyx.com/ja/muryo-tadoku/\"], [\"ko\", \"https://biblyx.com/ko/muryo-wonseo/\"], [\"pl\", \"https://biblyx.com/pl/darmowe-ksiazki/\"], [\"pt\", \"https://biblyx.com/pt/livros-gratis/\"], [\"ru\", \"https://biblyx.com/ru/besplatnye-knigi/\"], [\"tr\", \"https://biblyx.com/tr/ucretsiz-okuma-kitaplari/\"], [\"x-default\", \"https://biblyx.com/library/\"]]",
+  "why": "localized library pages (option C), owner 2026-12-04; adds ['ar', 'az', 'de', 'es', 'fr', 'it', 'ja', 'ko', 'pl', 'pt', 'ru', 'tr']"
+ },
+ {
+  "file": "library/italian/index.html",
+  "field": "hreflang",
+  "to": "[[\"ar\", \"https://biblyx.com/ar/kutub-majjaniyya/italiyya/\"], [\"az\", \"https://biblyx.com/az/pulsuz-kitablar/italyan-dili/\"], [\"de\", \"https://biblyx.com/de/kostenlose-buecher/italienisch/\"], [\"en\", \"https://biblyx.com/library/italian/\"], [\"es\", \"https://biblyx.com/es/libros-gratis/italiano/\"], [\"fr\", \"https://biblyx.com/fr/livres-gratuits/italien/\"], [\"ja\", \"https://biblyx.com/ja/muryo-tadoku/itariago/\"], [\"ko\", \"https://biblyx.com/ko/muryo-wonseo/italliaeo/\"], [\"pl\", \"https://biblyx.com/pl/darmowe-ksiazki/wloski/\"], [\"pt\", \"https://biblyx.com/pt/livros-gratis/italiano/\"], [\"ru\", \"https://biblyx.com/ru/besplatnye-knigi/italyanskiy/\"], [\"tr\", \"https://biblyx.com/tr/ucretsiz-okuma-kitaplari/italyanca/\"], [\"x-default\", \"https://biblyx.com/library/italian/\"]]",
+  "why": "localized library pages (option C), owner 2026-12-04; adds ['ar', 'az', 'de', 'es', 'fr', 'ja', 'ko', 'pl', 'pt', 'ru', 'tr']"
+ },
+ {
+  "file": "library/japanese/index.html",
+  "field": "hreflang",
+  "to": "[[\"ar\", \"https://biblyx.com/ar/kutub-majjaniyya/yabaniyya/\"], [\"az\", \"https://biblyx.com/az/pulsuz-kitablar/yapon-dili/\"], [\"de\", \"https://biblyx.com/de/kostenlose-buecher/japanisch/\"], [\"en\", \"https://biblyx.com/library/japanese/\"], [\"es\", \"https://biblyx.com/es/libros-gratis/japones/\"], [\"fr\", \"https://biblyx.com/fr/livres-gratuits/japonais/\"], [\"it\", \"https://biblyx.com/it/libri-gratis/giapponese/\"], [\"ko\", \"https://biblyx.com/ko/muryo-wonseo/ilboneo/\"], [\"pl\", \"https://biblyx.com/pl/darmowe-ksiazki/japonski/\"], [\"pt\", \"https://biblyx.com/pt/livros-gratis/japones/\"], [\"ru\", \"https://biblyx.com/ru/besplatnye-knigi/yaponskiy/\"], [\"tr\", \"https://biblyx.com/tr/ucretsiz-okuma-kitaplari/japonca/\"], [\"x-default\", \"https://biblyx.com/library/japanese/\"]]",
+  "why": "localized library pages (option C), owner 2026-12-04; adds ['ar', 'az', 'de', 'es', 'fr', 'it', 'ko', 'pl', 'pt', 'ru', 'tr']"
+ },
+ {
+  "file": "library/korean/index.html",
+  "field": "hreflang",
+  "to": "[[\"ar\", \"https://biblyx.com/ar/kutub-majjaniyya/kuriyya/\"], [\"az\", \"https://biblyx.com/az/pulsuz-kitablar/koreya-dili/\"], [\"de\", \"https://biblyx.com/de/kostenlose-buecher/koreanisch/\"], [\"en\", \"https://biblyx.com/library/korean/\"], [\"es\", \"https://biblyx.com/es/libros-gratis/coreano/\"], [\"fr\", \"https://biblyx.com/fr/livres-gratuits/coreen/\"], [\"it\", \"https://biblyx.com/it/libri-gratis/coreano/\"], [\"ja\", \"https://biblyx.com/ja/muryo-tadoku/kankokugo/\"], [\"pl\", \"https://biblyx.com/pl/darmowe-ksiazki/koreanski/\"], [\"pt\", \"https://biblyx.com/pt/livros-gratis/coreano/\"], [\"ru\", \"https://biblyx.com/ru/besplatnye-knigi/koreyskiy/\"], [\"tr\", \"https://biblyx.com/tr/ucretsiz-okuma-kitaplari/korece/\"], [\"x-default\", \"https://biblyx.com/library/korean/\"]]",
+  "why": "localized library pages (option C), owner 2026-12-04; adds ['ar', 'az', 'de', 'es', 'fr', 'it', 'ja', 'pl', 'pt', 'ru', 'tr']"
+ },
+ {
+  "file": "library/polish/index.html",
+  "field": "hreflang",
+  "to": "[[\"ar\", \"https://biblyx.com/ar/kutub-majjaniyya/bulandiyya/\"], [\"az\", \"https://biblyx.com/az/pulsuz-kitablar/polyak-dili/\"], [\"de\", \"https://biblyx.com/de/kostenlose-buecher/polnisch/\"], [\"en\", \"https://biblyx.com/library/polish/\"], [\"es\", \"https://biblyx.com/es/libros-gratis/polaco/\"], [\"fr\", \"https://biblyx.com/fr/livres-gratuits/polonais/\"], [\"it\", \"https://biblyx.com/it/libri-gratis/polacco/\"], [\"ja\", \"https://biblyx.com/ja/muryo-tadoku/porandogo/\"], [\"ko\", \"https://biblyx.com/ko/muryo-wonseo/pollandeueo/\"], [\"pt\", \"https://biblyx.com/pt/livros-gratis/polones/\"], [\"ru\", \"https://biblyx.com/ru/besplatnye-knigi/polskiy/\"], [\"tr\", \"https://biblyx.com/tr/ucretsiz-okuma-kitaplari/lehce/\"], [\"x-default\", \"https://biblyx.com/library/polish/\"]]",
+  "why": "localized library pages (option C), owner 2026-12-04; adds ['ar', 'az', 'de', 'es', 'fr', 'it', 'ja', 'ko', 'pt', 'ru', 'tr']"
+ },
+ {
+  "file": "library/portuguese/index.html",
+  "field": "hreflang",
+  "to": "[[\"ar\", \"https://biblyx.com/ar/kutub-majjaniyya/burtughaliyya/\"], [\"az\", \"https://biblyx.com/az/pulsuz-kitablar/portuqal-dili/\"], [\"de\", \"https://biblyx.com/de/kostenlose-buecher/portugiesisch/\"], [\"en\", \"https://biblyx.com/library/portuguese/\"], [\"es\", \"https://biblyx.com/es/libros-gratis/portugues/\"], [\"fr\", \"https://biblyx.com/fr/livres-gratuits/portugais/\"], [\"it\", \"https://biblyx.com/it/libri-gratis/portoghese/\"], [\"ja\", \"https://biblyx.com/ja/muryo-tadoku/porutogarugo/\"], [\"ko\", \"https://biblyx.com/ko/muryo-wonseo/poreutugaleo/\"], [\"pl\", \"https://biblyx.com/pl/darmowe-ksiazki/portugalski/\"], [\"ru\", \"https://biblyx.com/ru/besplatnye-knigi/portugalskiy/\"], [\"tr\", \"https://biblyx.com/tr/ucretsiz-okuma-kitaplari/portekizce/\"], [\"x-default\", \"https://biblyx.com/library/portuguese/\"]]",
+  "why": "localized library pages (option C), owner 2026-12-04; adds ['ar', 'az', 'de', 'es', 'fr', 'it', 'ja', 'ko', 'pl', 'ru', 'tr']"
+ },
+ {
+  "file": "library/russian/index.html",
+  "field": "hreflang",
+  "to": "[[\"ar\", \"https://biblyx.com/ar/kutub-majjaniyya/rusiyya/\"], [\"az\", \"https://biblyx.com/az/pulsuz-kitablar/rus-dili/\"], [\"de\", \"https://biblyx.com/de/kostenlose-buecher/russisch/\"], [\"en\", \"https://biblyx.com/library/russian/\"], [\"es\", \"https://biblyx.com/es/libros-gratis/ruso/\"], [\"fr\", \"https://biblyx.com/fr/livres-gratuits/russe/\"], [\"it\", \"https://biblyx.com/it/libri-gratis/russo/\"], [\"ja\", \"https://biblyx.com/ja/muryo-tadoku/roshiago/\"], [\"ko\", \"https://biblyx.com/ko/muryo-wonseo/reosiaeo/\"], [\"pl\", \"https://biblyx.com/pl/darmowe-ksiazki/rosyjski/\"], [\"pt\", \"https://biblyx.com/pt/livros-gratis/russo/\"], [\"tr\", \"https://biblyx.com/tr/ucretsiz-okuma-kitaplari/rusca/\"], [\"x-default\", \"https://biblyx.com/library/russian/\"]]",
+  "why": "localized library pages (option C), owner 2026-12-04; adds ['ar', 'az', 'de', 'es', 'fr', 'it', 'ja', 'ko', 'pl', 'pt', 'tr']"
+ },
+ {
+  "file": "library/spanish/index.html",
+  "field": "hreflang",
+  "to": "[[\"ar\", \"https://biblyx.com/ar/kutub-majjaniyya/isbaniyya/\"], [\"az\", \"https://biblyx.com/az/pulsuz-kitablar/ispan-dili/\"], [\"de\", \"https://biblyx.com/de/kostenlose-buecher/spanisch/\"], [\"en\", \"https://biblyx.com/library/spanish/\"], [\"fr\", \"https://biblyx.com/fr/livres-gratuits/espagnol/\"], [\"it\", \"https://biblyx.com/it/libri-gratis/spagnolo/\"], [\"ja\", \"https://biblyx.com/ja/muryo-tadoku/supeingo/\"], [\"ko\", \"https://biblyx.com/ko/muryo-wonseo/seupeineueo/\"], [\"pl\", \"https://biblyx.com/pl/darmowe-ksiazki/hiszpanski/\"], [\"pt\", \"https://biblyx.com/pt/livros-gratis/espanhol/\"], [\"ru\", \"https://biblyx.com/ru/besplatnye-knigi/ispanskiy/\"], [\"tr\", \"https://biblyx.com/tr/ucretsiz-okuma-kitaplari/ispanyolca/\"], [\"x-default\", \"https://biblyx.com/library/spanish/\"]]",
+  "why": "localized library pages (option C), owner 2026-12-04; adds ['ar', 'az', 'de', 'fr', 'it', 'ja', 'ko', 'pl', 'pt', 'ru', 'tr']"
+ },
+ {
+  "file": "library/turkish/index.html",
+  "field": "hreflang",
+  "to": "[[\"ar\", \"https://biblyx.com/ar/kutub-majjaniyya/turkiyya/\"], [\"az\", \"https://biblyx.com/az/pulsuz-kitablar/turk-dili/\"], [\"de\", \"https://biblyx.com/de/kostenlose-buecher/tuerkisch/\"], [\"en\", \"https://biblyx.com/library/turkish/\"], [\"es\", \"https://biblyx.com/es/libros-gratis/turco/\"], [\"fr\", \"https://biblyx.com/fr/livres-gratuits/turc/\"], [\"it\", \"https://biblyx.com/it/libri-gratis/turco/\"], [\"ja\", \"https://biblyx.com/ja/muryo-tadoku/torukogo/\"], [\"ko\", \"https://biblyx.com/ko/muryo-wonseo/tyurikieeo/\"], [\"pl\", \"https://biblyx.com/pl/darmowe-ksiazki/turecki/\"], [\"pt\", \"https://biblyx.com/pt/livros-gratis/turco/\"], [\"ru\", \"https://biblyx.com/ru/besplatnye-knigi/turetskiy/\"], [\"x-default\", \"https://biblyx.com/library/turkish/\"]]",
+  "why": "localized library pages (option C), owner 2026-12-04; adds ['ar', 'az', 'de', 'es', 'fr', 'it', 'ja', 'ko', 'pl', 'pt', 'ru']"
  }
 ]

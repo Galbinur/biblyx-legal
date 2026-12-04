@@ -448,6 +448,19 @@ MTABS_CSS = (".mtabs{display:none}@media (max-width:720px){.mtabs{display:flex;g
              ".mtabs a[aria-current]{color:var(--ink);font-weight:600;border-bottom:2px solid var(--gold)}}")
 
 
+def lib_urls(lang: str) -> tuple:
+    """The library's hub and audiobooks URLs for a site language: English at /library/, the others at their own
+    localized pages (owner 2026-12-04, option C; slugs in library/ui/i18n.json)."""
+    if lang != "en":
+        f = ROOT / "library" / "ui" / "i18n.json"
+        if f.exists():
+            d = json.loads(f.read_text(encoding="utf-8")).get(lang)
+            if d:
+                hub = f"{SITE}/{lang}/{d['slugs']['hub']}/"
+                return hub, f"{hub}{d['slugs']['audiobooks']}/"
+    return f"{SITE}/library/", f"{SITE}/library/audiobooks/"
+
+
 def mtabs(lang: str, here: str = "") -> str:
     """The phone menu row under the header: guides, the story library, books and audiobooks (the last two with --library only).
     The section of the current page is marked (aria-current)."""
@@ -457,8 +470,9 @@ def mtabs(lang: str, here: str = "") -> str:
     if lib:
         items.append((MENU[lang][0], url_for(lang, lib["path"])))
     if CTX.get("library_on"):
-        items.append((MENU[lang][1], f"{SITE}/library/"))
-        items.append((MENU[lang][2], f"{SITE}/library/audiobooks/"))
+        lh, la = lib_urls(lang)
+        items.append((MENU[lang][1], lh))
+        items.append((MENU[lang][2], la))
     cur = max((u for _, u in items if here and (here == u or (u != home_url(lang) and here.startswith(u)))), key=len, default="")
     links = "".join(f'<a href="{rel(u)}"{" aria-current=\"page\"" if u == cur else ""}>{esc(t)}</a>' for t, u in items)
     return f'<div class="mtabs">{links}</div>'
@@ -472,8 +486,9 @@ def nav_html(lang: str, alternates: dict) -> str:
     if lib:
         links.append(f'<a href="{rel(url_for(lang, lib["path"]))}">{esc(lib["crumb"])}</a>')
     if CTX.get("library_on"):
-        links.append(f'<a href="/library/">{esc(MENU[lang][1])}</a>')
-        links.append(f'<a href="/library/audiobooks/">{esc(MENU[lang][2])}</a>')
+        lh, la = lib_urls(lang)
+        links.append(f'<a href="{rel(lh)}">{esc(MENU[lang][1])}</a>')
+        links.append(f'<a href="{rel(la)}">{esc(MENU[lang][2])}</a>')
     return f"""<nav class="wrap">
   <a class="brand" href="{rel(home_url(lang))}">
     {BRAND_SVG}
