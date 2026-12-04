@@ -78,7 +78,7 @@ T["az"] = [
  "Pulsuz kitablar", "Səsli kitablar", "Dil öyrənənlər üçün pulsuz kitablar",
  "Dil öyrənənlər üçün pulsuz EPUB kitablar, dilə və səviyyəyə görə sıralanıb. Onlardan {a} kitabın burada dinləyə biləcəyin tam səsli versiyası var. İstənilən kitabı Biblyx-də aç, sözə və ya cümləyə toxun və tərcüməsini kontekstdə gör.",
  "Öyrəndiyim dil:", "Öyrənənlər üçün {Language} kitablar: pulsuz EPUB və səs", "Öyrənənlər üçün {Language} kitablar: pulsuz EPUB",
- "İngilis dilində mənaları ilə {Language} qısa hekayələr", "Öyrənənlər üçün {Language} {n} pulsuz kitab: asan təkrar nağıllardan orijinal klassiklərə qədər.",
+ "İngilis dilində mənaları ilə {Language} qısa hekayələr", "Öyrənənlər üçün {Language} {n} pulsuz kitab: sadələşdirilmiş uyğunlaşdırmalardan orijinal klassiklərə qədər.",
  "{Language} {n} qısa hekayə: hamısı tam və burada pulsuz, hər birində ingiliscə söz mənaları və səsləndirmə var.",
  "Səviyyə {lv}", "Səsli kitablar", "Bu kitabların tam səsli versiyası var. Burada fəsil-fəsil dinlə və ya EPUB-da izləyərək oxu.",
  "{Language} qısa hekayələr", "Qısa hekayələr", "İngiliscə söz mənaları, suallar və oxuyarkən dinləyə biləcəyin səsləndirmə ilə qısa mətnlər.",
@@ -209,7 +209,7 @@ T["pt"] = [
 T["ru"] = [
  "Бесплатные книги", "Аудиокниги", "Бесплатные книги для изучающих языки",
  "Бесплатные книги EPUB для изучающих языки, по языкам и уровням. У некоторых из них ({a}) есть полная аудиокнига, которую можно послушать здесь. Откройте любую книгу в Biblyx, нажмите на слово или предложение и увидите перевод в контексте.",
- "Я изучаю:", "Книги на {Language} для изучающих: бесплатно EPUB и аудио", "Книги на {Language} для изучающих: бесплатно EPUB",
+ "Я изучаю:", "Книги на {Language} для изучающих язык: бесплатный EPUB и аудио", "Книги на {Language} для изучающих язык: бесплатный EPUB",
  "Рассказы на {Language} со значениями на английском", "Бесплатные книги на {Language} для изучающих ({n}): от простых пересказов до оригинальной классики.",
  "Рассказы на {Language} ({n}): полностью и бесплатно здесь, у каждого значения слов на английском и озвучка.",
  "Уровень {lv}", "Аудиокниги", "У этих книг есть полная аудиокнига. Слушайте здесь по главам или следите за текстом в EPUB.",
@@ -247,7 +247,7 @@ T["pl"] = [
  "W aplikacji Biblyx działa to z każdym słowem Twoich własnych książek, w Twoim języku.",
  "Darmowe audiobooki dla uczących się języków",
  "Łatwe książki z pełnym audiobookiem w różnych językach ({k}). Słuchaj każdego rozdziału na stronie książki, pobierz ten sam tekst jako darmowy EPUB i czytaj równolegle: w Biblyx dotykasz słowa i widzisz jego znaczenie.",
- "Audiobooki po {Language}", "{min} min", "Słuchaj", "Tempo", "Słuchaj", "Wszystkie rozdziały z tekstem", "Wróć do czytanego miejsca",
+ "Audiobooki po {Language}", "{min} min", "Słuchaj", "Tempo", "Słuchaj", "Wszystkie rozdziały z tekstem", "Wróć do czytania",
  "Czytaj dalej: cała książka jest w darmowym EPUB",
  "Otwórz go w Biblyx i dotknij dowolnego słowa, aby zobaczyć, co znaczy w tym zdaniu, w Twoim języku. Zapisuj nowe słowa i ćwicz je później."]
 T["ja"] = [
@@ -274,7 +274,7 @@ T["ja"] = [
  "Biblyxで開き、単語をタップすると、その文での意味があなたの言語で表示されます。新しい単語を保存して、あとで復習しましょう。"]
 T["ko"] = [
  "무료 도서", "오디오북", "언어 학습자를 위한 무료 도서",
- "학습자를 위한 무료 EPUB 도서를 언어와 수준별로 모았습니다. 그중 {a}권은 여기서 들을 수 있는 완전한 오디오북이 있습니다. Biblyx에서 책을 열고 단어나 문장을 탭하면 문맥에 맞는 번역이 나옵니다.",
+ "학습자를 위한 무료 EPUB 도서를 언어와 레벨별로 모았습니다. 그중 {a}권에는 여기서 들을 수 있는 완전한 오디오북이 있습니다. Biblyx에서 책을 열고 단어나 문장을 탭하면 문맥에 맞는 번역이 나옵니다.",
  "배우는 언어:", "학습자를 위한 {Language} 책: 무료 EPUB과 오디오", "학습자를 위한 {Language} 책: 무료 EPUB",
  "영어 뜻이 있는 {Language} 단편", "학습자를 위한 무료 {Language} 책 {n}권. 쉬운 각색본부터 원작 고전까지.",
  "{Language} 단편 {n}편. 여기서 전문을 무료로 읽을 수 있고, 모두 영어 단어 뜻과 낭독이 있습니다.",
