@@ -397,7 +397,7 @@ SEO = {
         "shelf_audio_part": ", {a} con audiolibro completo", "shelf_description_more": "Lee aquí el primer capítulo.",
         "shelf_description_stories": "{n} cuentos gratis en {Language} ({levels}), completos, con significados de palabras en inglés, preguntas y narración con voz de IA.",
         "ab_title": "Audiolibros gratis para aprender idiomas (A1–A2)",
-        "ab_description": "{n} audiolibros gratis en {k} idiomas para nivel A1–A2: escucha cada capítulo aquí y descarga el mismo texto como EPUB gratis para leer a la vez."},
+        "ab_description": "{n} audiolibros gratis en {k} idiomas de nivel A1–A2: escucha cada capítulo aquí y descarga el mismo texto como EPUB gratis para leer mientras escuchas."},
  "fr": {"hub_title": "Livres gratuits pour apprendre les langues : EPUB et audio",
         "hub_description": "{n} livres gratuits pour apprendre {k} langues, du niveau A1 au C1 : versions faciles et classiques, {a} avec livre audio. Téléchargez l'EPUB et lisez-le dans Biblyx.",
         "shelf_title": "Livres gratuits en {Language} : EPUB et livres audio", "shelf_title_noaudio": "Livres gratuits en {Language} pour apprenants (EPUB)",
@@ -435,14 +435,14 @@ SEO = {
         "ab_title": "Аудиокниги для изучения языков бесплатно (A1–A2)",
         "ab_description": "{n} бесплатных аудиокниг на {k} языках для уровня A1–A2. Слушайте каждую главу здесь и скачайте тот же текст в бесплатном EPUB."},
  "pl": {"hub_title": "Darmowe książki do nauki języków: EPUB i audiobooki",
-        "hub_description": "Darmowe książki dla uczących się ({n}) w {k} językach, od A1 do C1: łatwe adaptacje i klasyka, w tym {a} z audiobookiem. Pobierz EPUB i czytaj w Biblyx.",
+        "hub_description": "{n} darmowych książek dla uczących się w {k} językach, od A1 do C1: łatwe adaptacje i klasyka, w tym {a} z audiobookiem. Pobierz EPUB i czytaj w Biblyx.",
         "shelf_title": "Książki po {Language} dla uczących się: EPUB i audio", "shelf_title_noaudio": "Książki po {Language} dla uczących się (EPUB)",
         "shelf_title_stories": "Opowiadania po {Language} za darmo, z audio",
         "shelf_description": "Darmowe książki po {Language} dla uczących się ({levels}), razem: {n}{audio}. Pobierz EPUB bez rejestracji i czytaj w Biblyx z tłumaczeniem.",
         "shelf_audio_part": ", w tym z pełnym audiobookiem: {a}", "shelf_description_more": "Pierwszy rozdział przeczytasz tutaj.",
         "shelf_description_stories": "Darmowe opowiadania po {Language} ({levels}), razem: {n}. Pełne teksty, znaczenia słów po angielsku, pytania i lektor AI. Czytaj tutaj, bez rejestracji.",
         "ab_title": "Darmowe audiobooki do nauki języków (A1–A2)",
-        "ab_description": "Darmowe audiobooki do nauki języków na poziomie A1–A2 w {k} językach: {n}. Słuchaj tu każdego rozdziału i pobierz ten sam tekst w EPUB."},
+        "ab_description": "{n} darmowych audiobooków do nauki języków na poziomie A1–A2 w {k} językach. Słuchaj każdego rozdziału tutaj i pobierz ten sam tekst jako darmowy EPUB."},
  "ja": {"hub_title": "語学学習者向けの無料の本：12言語のEPUBとオーディオブック",
         "hub_description": "語学学習者向けの無料の本{n}冊。{k}言語、A1〜C1のやさしいリライトと名作、{a}冊はオーディオブック付き。EPUBをダウンロードしてBiblyxでタップ翻訳しながら読めます。",
         "shelf_title": "学習者向けの{LanguageN}の本：無料EPUBと音声", "shelf_title_noaudio": "学習者向けの{LanguageN}の本：無料EPUB",
@@ -466,7 +466,7 @@ SEO = {
         "shelf_title": "كتب باللغة {Language} مجانًا: EPUB وكتب صوتية", "shelf_title_noaudio": "كتب باللغة {Language} مجانًا (EPUB)",
         "shelf_title_stories": "قصص قصيرة باللغة {Language} مجانًا مع الصوت",
         "shelf_description": "كتب مجانية باللغة {Language} للمتعلمين ({levels})، عددها {n}{audio}. حمّل ملف EPUB بلا تسجيل واقرأه في Biblyx مع الترجمة باللمس.",
-        "shelf_audio_part": "، منها {a} بكتاب صوتي كامل", "shelf_description_more": "اقرأ الفصل الأول هنا.",
+        "shelf_audio_part": "، منها {a} بكتاب صوتي كامل", "shelf_audio_part_1": "، منها كتاب واحد بنسخة صوتية كاملة", "shelf_description_more": "اقرأ الفصل الأول هنا.",
         "shelf_description_stories": "قصص قصيرة مجانية باللغة {Language} ({levels})، عددها {n}، كاملة، مع معاني الكلمات بالإنجليزية وأسئلة للفهم وقراءة صوتية بالذكاء الاصطناعي لكل قصة.",
         "ab_title": "كتب صوتية مجانية لتعلم اللغات (A1–A2)",
         "ab_description": "كتب صوتية مجانية للمبتدئين بمستوى A1–A2 بـ{k} لغة، عددها {n}. استمع إلى كل فصل هنا وحمّل النص نفسه كملف EPUB مجاني لتتابع القراءة."},
@@ -490,11 +490,11 @@ INDEX_SHELVES = {
   "Korean": {"map": "C251 korece okuma metinleri (500)",
    "title": "Korece okuma metinleri: kolay kitaplar ve masallar, sesli",
    "h1": "Korece okuma metinleri: kolay kitaplar ve masallar",
-   "description": "Korece öğrenenler için {n} kolay kitap ({levels}){audio} ve {s} Kore masalı. Burada oku ve dinle, Biblyx'te dokunarak çevirisini gör."},
+   "description": "Korece öğrenenler için {n} kolay kitap ({levels}){audio}; ayrıca {s} Kore masalı var. Burada oku ve dinle, Biblyx'te dokunarak çevirisini gör."},
   "Arabic": {"map": "C243 arapça okuma / arapça kolay okuma metinleri (500)",
    "title": "Arapça kolay okuma metinleri: kitaplar ve hikâyeler, sesli",
    "h1": "Arapça kolay okuma metinleri: kitaplar ve hikâyeler",
-   "description": "Arapça öğrenenler için {n} kitap ({levels}){audio} ve {s} kısa hikâye. Burada oku ve dinle, Biblyx'te dokunarak çevirisini gör."},
+   "description": "Arapça öğrenenler için {n} kitap ({levels}){audio}; ayrıca {s} kısa hikâye var. Burada oku ve dinle, Biblyx'te dokunarak çevirisini gör."},
  },
  "de": {
   "Korean": {"map": "C146 koreanisch lesen üben (500; 'lesen lernen' 5K means learning the alphabet and is not promised)",
@@ -504,7 +504,7 @@ INDEX_SHELVES = {
   "Russian": {"map": "C176 russisch lesen üben / russische Lektüre für Anfänger (500)",
    "title": "Russisch lesen üben: kostenlose Lektüre von A1 bis C1",
    "h1": "Russisch lesen üben: Lektüre für Lernende",
-   "description": "{n} kostenlose russische Bücher ({levels}){audio}, von leichten Nacherzählungen bis zu Originalen. In Biblyx Wörter antippen und übersetzen."},
+   "description": "{n} kostenlose russische Bücher ({levels}){audio}, alle im Originaltext. In Biblyx Wörter antippen und übersetzen."},
   "Arabic": {"map": "C168 arabisch lesen üben / arabisch Text Anfänger (500)",
    "title": "Arabisch lesen üben: leichte Bücher und Geschichten",
    "h1": "Arabisch lesen üben: leichte Bücher und Geschichten",
@@ -518,14 +518,14 @@ INDEX_SHELVES = {
  },
  "fr": {
   "Arabic": {"map": "C208 lire l'arabe / lecture arabe débutant (500)",
-   "title": "Lecture arabe débutant : livres et histoires avec audio",
-   "h1": "Lecture en arabe pour débutants : livres et histoires",
+   "title": "Lire l'arabe : livres et histoires avec audio",
+   "h1": "Lire l'arabe : livres et histoires pour apprenants",
    "description": "{n} livres en arabe ({levels}){audio} et {s} histoires courtes. Lisez et écoutez ici, puis touchez les mots dans Biblyx pour les traduire."},
  },
  "pt": {
   "Japanese": {"map": "C159 textos em japonês para iniciantes (5K)",
-   "title": "Textos em japonês para iniciantes: livros e contos com áudio",
-   "h1": "Textos em japonês para iniciantes",
+   "title": "Textos em japonês para iniciantes e além, com áudio",
+   "h1": "Textos em japonês do A1 ao B2: livros e contos",
    "description": "{n} livros em japonês ({levels}){audio} e {s} contos. Leia e ouça aqui e toque nas palavras no Biblyx para ver a tradução."},
   "Korean": {"map": "C238 textos em coreano para iniciantes (500)",
    "title": "Textos em coreano para iniciantes: livros e contos com áudio",
@@ -536,7 +536,7 @@ INDEX_SHELVES = {
   "Chinese": {"map": "C242 тексты на китайском (500; the 'HSK 1' part is not promised: our levels are CEFR)",
    "title": "Тексты на китайском для начинающих: книги и сказки с аудио",
    "h1": "Тексты на китайском для начинающих",
-   "description": "Книги на китайском ({levels}), всего {n}{audio}, и сказки. Читайте и слушайте здесь, а в Biblyx нажмите на слово, чтобы увидеть перевод."},
+   "description": "Книги на китайском ({levels}), всего {n}{audio}. Есть и сказки. Читайте и слушайте здесь, а в Biblyx нажмите на слово, чтобы увидеть перевод."},
  },
  "ar": {
   "German": {"map": "C269 كتاب تعلم اللغة الألمانية a1 (500)",
@@ -548,9 +548,9 @@ INDEX_SHELVES = {
    "h1": "نصوص باللغة الإيطالية للمتعلمين",
    "description": "كتب مجانية باللغة الإيطالية للمتعلمين ({levels})، عددها {n}{audio}. اقرأ واستمع هنا، وحمّل ملف EPUB بلا تسجيل واقرأه في Biblyx مع الترجمة باللمس."},
   "Japanese": {"map": "C275 كتب يابانية (500)",
-   "title": "كتب يابانية سهلة للمتعلمين: قراءة مجانية مع صوت",
+   "title": "كتب يابانية للمتعلمين: قراءة مجانية مع صوت",
    "h1": "كتب يابانية للمتعلمين",
-   "description": "كتب يابانية مجانية للمتعلمين ({levels})، عددها {n}{audio}، و{s} قصص مع معاني الكلمات بالإنجليزية. اقرأ واستمع هنا، والمس الكلمات في Biblyx للترجمة."},
+   "description": "كتب يابانية مجانية للمتعلمين ({levels})، عددها {n}{audio}، و{s} قصص مع معاني الكلمات. اقرأ واستمع هنا، والمس الكلمات في Biblyx للترجمة."},
   "Korean": {"map": "C276 نص باللغة الكورية (500)",
    "title": "نصوص باللغة الكورية للمبتدئين: كتب وقصص مع صوت",
    "h1": "نصوص باللغة الكورية للمبتدئين",
@@ -564,11 +564,11 @@ INDEX_SHELVES = {
   "Korean": {"map": "C291 韓国語 本 初心者 (500)",
    "title": "韓国語の本 初心者向け：やさしい本と昔話、音声付き",
    "h1": "初心者向けの韓国語の本",
-   "description": "初心者向けの韓国語の本{n}冊（{levels}）{audio}と、英語の単語の意味が付いた昔話{s}話。ここで読んで聞き、Biblyxで単語をタップして訳を確認できます。"},
+   "description": "初心者向けの韓国語の本{n}冊（{levels}）{audio}。英語の単語の意味が付いた昔話{s}話もあります。ここで読んで聞き、Biblyxで単語をタップして訳を確認できます。"},
  },
  "ko": {
   "Japanese": {"map": "C295 일본어 동화 / 일본어 동화 읽기 (500)",
-   "title": "일본어 동화 읽기: 쉬운 책과 동화, 오디오 포함",
+   "title": "일본어 동화 읽기: 학습자용 책과 동화, 오디오 포함",
    "h1": "일본어 동화와 쉬운 책 읽기",
    "description": "일본어 동화와 단편 {s}편, 학습자용 일본어 책 {n}권({levels}){audio}. 여기서 읽고 들으며, Biblyx에서 단어를 탭해 번역을 확인하세요."},
   "Chinese": {"map": "C296 중국어 동화 (500)",
@@ -594,6 +594,23 @@ INTRO_ORIG = {
  "ar": "كتب مجانية باللغة {Language} للمتعلمين ({n})، كلها بنصها الأصلي.",
 }
 
+# The shelf intro when a shelf stops at A2 (ko, zh): easy retellings and simple original stories (African Storybook),
+# no "original classics".
+INTRO_EASY = {
+ "tr": "A1–A2 seviyesindeki öğrenciler için {n} ücretsiz {Language} kitap: kolay uyarlamalar ve basit özgün hikâyeler.",
+ "az": "A1–A2 səviyyəsində öyrənənlər üçün {Language} {n} pulsuz kitab: asan uyğunlaşdırmalar və sadə orijinal hekayələr.",
+ "de": "{n} kostenlose Bücher auf {Language} für Lernende auf A1–A2: leichte Nacherzählungen und einfache Originalgeschichten.",
+ "es": "{n} libros gratis en {Language} para estudiantes de nivel A1–A2: versiones fáciles y cuentos originales sencillos.",
+ "fr": "{n} livres gratuits en {Language} pour apprenants de niveau A1–A2 : versions faciles et histoires originales simples.",
+ "it": "{n} libri gratis in {Language} per chi impara, livello A1–A2: versioni facili e semplici storie originali.",
+ "pt": "{n} livros grátis em {Language} para estudantes de nível A1–A2: versões fáceis e histórias originais simples.",
+ "ru": "Бесплатные книги на {Language} для уровня A1–A2, всего {n}: простые пересказы и несложные оригинальные истории.",
+ "pl": "Darmowe książki po {Language} na poziomie A1–A2 ({n}): łatwe adaptacje i proste oryginalne opowiadania.",
+ "ja": "A1〜A2の学習者向けの{Language}の無料の本{n}冊。やさしいリライトと、短いオリジナルの物語です。",
+ "ko": "A1~A2 학습자를 위한 무료 {Language} 책 {n}권. 쉬운 각색본과 짧은 원작 이야기입니다.",
+ "ar": "كتب مجانية باللغة {Language} لمستوى A1–A2 ({n}): إعادة صياغة سهلة وقصص أصلية بسيطة.",
+}
+
 # Singular counts ("1 audiobook"): languages whose plural template would read wrong with 1. The others reuse the plural.
 COUNT1 = {
  "de": ("{n} Buch", "{n} Hörbuch", "{n} Geschichte"), "es": ("{n} libro", "{n} audiolibro", "{n} cuento"),
@@ -609,6 +626,7 @@ for lang, vals in T.items():
     for k, v in zip(("count_books_1", "count_audiobooks_1", "count_stories_1"), COUNT1.get(lang, ())):
         ui[k] = v
     ui["shelf_intro_orig"] = INTRO_ORIG[lang]
+    ui["shelf_intro_easy"] = INTRO_EASY[lang]
     for k in ("count_books", "count_audiobooks", "count_stories"):
         ui.setdefault(k + "_1", ui[k])
     out[lang] = {"ui": ui, "names": names(lang), "nav": nav(lang), "seo": SEO[lang], "index_shelves": INDEX_SHELVES.get(lang, {}),

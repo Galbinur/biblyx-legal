@@ -395,7 +395,8 @@ def run(B, emit, warnings, ui_lang="en"):
                 lv_txt = f"{levels[0]}{dash}{levels[-1]}" if len(levels) > 1 else levels[0]
                 title = fit([U["shelf_title" if na else "shelf_title_noaudio"].format(Language=L, LanguageC=cap(L), LanguageN=Ln), U["shelf_title_noaudio"].format(Language=L, LanguageC=cap(L), LanguageN=Ln)])
                 h1 = U["shelf_h1" if na else "shelf_h1_noaudio"].format(Language=L, LanguageC=cap(L))
-                d = U["shelf_description"].format(n=len(bl), Language=L, LanguageC=cap(L), LanguageN=Ln, levels=lv_txt, audio=U["shelf_audio_part"].format(a=na) if na else "")
+                apart = U.get("shelf_audio_part_1", U["shelf_audio_part"]) if na == 1 else U["shelf_audio_part"]
+                d = U["shelf_description"].format(n=len(bl), Language=L, LanguageC=cap(L), LanguageN=Ln, levels=lv_txt, audio=apart.format(a=na) if na else "")
                 description = pick([d + " " + U["shelf_description_more"], d], *DB(lc))
             else:  # stories only (tr, az): never promise e-books
                 lvs = sorted({m for st in sl for m in re.findall(r"[ABC][12]", st["level"])}, key=LEVELS.index)
@@ -405,7 +406,8 @@ def run(B, emit, warnings, ui_lang="en"):
                 description = pick([U["shelf_description_stories"].format(n=len(sl), Language=L, LanguageC=cap(L), LanguageN=Ln, levels=lv_txt)], *DB(lc))
             ov = I18N[lc].get("index_shelves", {}).get(LANGUAGE[lang]) if lc != "en" else None
             if ov:
-                fv = dict(n=len(bl), s=len(sl), levels=lv_txt, audio=U["shelf_audio_part"].format(a=na) if na else "")
+                apart = U.get("shelf_audio_part_1", U["shelf_audio_part"]) if na == 1 else U["shelf_audio_part"]
+                fv = dict(n=len(bl), s=len(sl), levels=lv_txt, audio=apart.format(a=na) if na else "")
                 title, h1, description = ov["title"], ov["h1"], ov["description"].format(**fv)
             sections = []
             for lv in levels:
@@ -425,7 +427,7 @@ def run(B, emit, warnings, ui_lang="en"):
   <article>
     {lcrumbs([(U["crumb_library"], HU), (Ln, None)])}
     <h1>{esc(h1)}</h1>
-    <p class="lede">{esc(U["shelf_intro" if any(b["kind"] == "simplified" for b in bl) else "shelf_intro_orig"].format(n=len(bl), Language=L, LanguageC=cap(L)) if bl else U["shelf_intro_stories"].format(n=len(sl), Language=L, LanguageC=cap(L)))}</p>
+    <p class="lede">{esc(U["shelf_intro_orig" if not any(b["kind"] == "simplified" for b in bl) else "shelf_intro_easy" if levels[-1] in ("A1", "A2") else "shelf_intro"].format(n=len(bl), Language=L, LanguageC=cap(L)) if bl else U["shelf_intro_stories"].format(n=len(sl), Language=L, LanguageC=cap(L)))}</p>
     <nav class="level-nav">{nav}</nav>
     {"".join(sections)}
   {notice}</article>
