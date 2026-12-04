@@ -14,7 +14,7 @@
 .book-cover{width:200px; height:auto; aspect-ratio:2/3; border-radius:10px; box-shadow:0 6px 20px rgba(0,0,0,.16); flex-shrink:0;}
 .book-head h1{margin:0 0 4px;}
 .book-sub{color:var(--dim); font-size:14.5px; margin:0 0 10px;}
-.btn-epub{display:inline-block; background:var(--teal-deep); color:#fff; text-decoration:none; font-weight:600; padding:11px 18px; border-radius:10px; margin:6px 10px 6px 0;}
+.btn-epub{display:inline-block; background:var(--teal-deep); color:var(--on-accent,#fff); text-decoration:none; font-weight:600; padding:11px 18px; border-radius:10px; margin:6px 10px 6px 0;}
 .epub-size{display:inline-block; white-space:nowrap;}
 .content-note{font-size:14px; color:var(--dim); margin:0 0 10px; padding:8px 12px; border-left:3px solid var(--rule);}
 .how{margin:14px 0 0; padding:12px 16px; border:1px solid var(--tint-rule); background:var(--tint); border-radius:12px;}
@@ -61,8 +61,8 @@
 .excerpt .g{border-bottom:2px dotted var(--teal); cursor:pointer;}
 .excerpt .g.open{background:var(--tint); border-bottom-style:solid; border-radius:3px;}
 
-.lib-notice{margin:2.5rem 0 0;padding:1rem 1.1rem;border-top:1px solid rgba(20,56,59,.15);font-size:.88rem;color:#4b5a5b;line-height:1.55}
-.lib-notice strong{color:#14383b}
+.lib-notice{margin:2.5rem 0 0;padding:1rem 1.1rem;border-top:1px solid var(--rule);font-size:.88rem;color:var(--dim);line-height:1.55}
+.lib-notice strong{color:var(--ink)}
 
 /* Audiobook player on book pages and quick play on the Audiobooks page (owner 2026-12-04: like the story pages) */
 .ab .listen{margin:10px 0 12px;}

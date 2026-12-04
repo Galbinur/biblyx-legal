@@ -1,13 +1,18 @@
 /* Guide pages (built by build.py). Same tokens as the home pages. */
 :root{
   --bg:#faf6f0; --surface:#fffdf9; --ink:#14383b; --dim:#6b7570;
-  --rule:#eae3d6; --teal:#3e8a78; --teal-deep:#2e6e5c; --gold:#c78a2c; --tint:#e3f0ec; --tint-rule:#cfe3dc;
+  --rule:#eae3d6; --teal:#3e8a78; --teal-deep:#2e6e5c; --gold:#c78a2c; --tint:#e3f0ec; --tint-rule:#cfe3dc; --on-accent:#fff;
 }
+/* dark: the system setting, unless the visitor chose light; or the visitor chose dark (tools/theme.py, data-theme on <html>) */
 @media (prefers-color-scheme: dark){
-  :root{
+  :root:not([data-theme="light"]){
     --bg:#1c1b19; --surface:#242220; --ink:#f1ede6; --dim:#a69c8c;
-    --rule:#3a362f; --teal:#55bfa5; --teal-deep:#7fc2af; --gold:#d9a24a; --tint:#22342f; --tint-rule:#2f4a42;
+    --rule:#3a362f; --teal:#55bfa5; --teal-deep:#7fc2af; --gold:#d9a24a; --tint:#22342f; --tint-rule:#2f4a42; --on-accent:#14231f;
   }
+}
+:root[data-theme="dark"]{
+  --bg:#1c1b19; --surface:#242220; --ink:#f1ede6; --dim:#a69c8c;
+  --rule:#3a362f; --teal:#55bfa5; --teal-deep:#7fc2af; --gold:#d9a24a; --tint:#22342f; --tint-rule:#2f4a42; --on-accent:#14231f;
 }
 *{box-sizing:border-box;}
 html{scroll-behavior:smooth;}
@@ -47,7 +52,7 @@ th{background:var(--surface);}
 .cta h2{margin:0 0 6px; font-size:22px;}
 .cta p{margin:0 0 16px; color:var(--dim);}
 .btn{display:inline-block; padding:12px 20px; border-radius:12px; text-decoration:none; font-weight:600; font-size:15.5px;}
-.btn-primary{background:var(--teal-deep); color:#fff;}
+.btn-primary{background:var(--teal-deep); color:var(--on-accent,#fff);}
 .also{margin-top:36px;}
 .also h2{font-size:20px; margin:0 0 8px;}
 .also ul{padding-left:20px;}
