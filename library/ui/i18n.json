@@ -65,7 +65,7 @@
    "shelf_intro_easy": "A1–A2 seviyesindeki öğrenciler için {n} ücretsiz {Language} kitap: kolay uyarlamalar ve basit özgün hikâyeler.",
    "legal_notice": [
     "Bu kütüphanedeki kitaplar hakkında.",
-    "Bu kitapları katı bir kurala göre seçtik: özgün metnin tüm yazarları ve çevirmenleri 1926'dan önce ölmüştür ve eser ilk kez 1930'dan önce yayımlanmıştır ya da kitap açık bir lisansla (Creative Commons CC BY veya CC0; hak sahipleri kitabın sayfasında belirtilir) yayımlanmaktadır. “Biblyx uyarlaması” olarak işaretlenen kolay sürümler, bu tür eserlerin bizim kendi yeniden yazdığımız hâlleridir. Telif hakkı kuralları ülkeden ülkeye farklıdır ve değişebilir; bu bizim değerlendirmemizdir, hukuki bir güvence değildir. Bir kitabın yaşadığınız ülkede hâlâ koruma altında olduğunu ya da bir hata yaptığımızı düşünüyorsanız support@biblyx.com adresine yazın; biz kontrol ederken kitabı hemen kaldırırız."
+    "Bu kitapları katı bir kurala göre seçtik: özgün metnin tüm yazarları ve çevirmenleri 1926'dan önce ölmüştür ve eser ilk kez 1930'dan önce yayımlanmıştır ya da kitap açık bir lisansla (Creative Commons CC BY veya CC0; atıf kitabın sayfasında yapılır) yayımlanmaktadır. “Biblyx uyarlaması” olarak işaretlenen kolay sürümler, bu tür eserlerin bizim kendi yeniden yazdığımız hâlleridir. Telif hakkı kuralları ülkeden ülkeye farklıdır ve değişebilir; bu bizim değerlendirmemizdir, hukuki bir güvence değildir. Bir kitabın yaşadığınız ülkede hâlâ koruma altında olduğunu ya da bir hata yaptığımızı düşünüyorsanız support@biblyx.com adresine yazın; biz kontrol ederken kitabı hemen kaldırırız."
    ],
    "count_books_1": "{n} kitap",
    "count_audiobooks_1": "{n} sesli kitap",
@@ -1651,7 +1651,7 @@
    "shelf_intro_easy": "Darmowe książki po {Language} na poziomie A1–A2 ({n}): łatwe adaptacje i proste oryginalne opowiadania.",
    "legal_notice": [
     "O książkach w tej bibliotece.",
-    "Wybraliśmy te książki według ścisłej zasady: wszyscy autorzy i tłumacze tekstu oryginalnego zmarli przed 1926 rokiem, a utwór został po raz pierwszy opublikowany przed 1930 rokiem, albo książka jest udostępniona na otwartej licencji (Creative Commons CC BY lub CC0, z informacją o autorach na jej stronie). Łatwe wersje oznaczone „Adaptacja Biblyx” to nasze własne przeróbki takich utworów. Zasady prawa autorskiego różnią się w poszczególnych krajach i mogą się zmieniać; to nasza ocena, a nie gwarancja prawna. Jeśli uważasz, że książka jest nadal chroniona w kraju, w którym mieszkasz, albo że popełniliśmy błąd, napisz na support@biblyx.com, a na czas sprawdzenia natychmiast usuniemy książkę."
+    "Wybraliśmy te książki według ścisłej zasady: wszyscy autorzy i tłumacze tekstu oryginalnego zmarli przed 1926 rokiem, a utwór został po raz pierwszy opublikowany przed 1930 rokiem, albo książka jest udostępniona na otwartej licencji (Creative Commons CC BY lub CC0, z informacją o autorach na jej stronie). Łatwe wersje oznaczone „Adaptacja Biblyx” to nasze własne, opowiedziane na nowo wersje takich utworów. Zasady prawa autorskiego różnią się w poszczególnych krajach i mogą się zmieniać; to nasza ocena, a nie gwarancja prawna. Jeśli uważasz, że książka jest nadal chroniona w kraju, w którym mieszkasz, albo że popełniliśmy błąd, napisz na support@biblyx.com, a na czas sprawdzenia natychmiast usuniemy książkę."
    ],
    "count_books_1": "Książki: {n}",
    "count_audiobooks_1": "Audiobooki: {n}",
@@ -2238,7 +2238,7 @@
    "shelf_intro_easy": "كتب مجانية باللغة {Language} لمستوى A1–A2 ({n}): إعادة صياغة سهلة وقصص أصلية بسيطة.",
    "legal_notice": [
     "عن الكتب في هذه المكتبة.",
-    "اخترنا هذه الكتب وفق قاعدة صارمة: جميع مؤلفي النص الأصلي ومترجميه توفوا قبل عام 1926 ونُشر العمل لأول مرة قبل عام 1930، أو أن الكتاب منشور بترخيص مفتوح (Creative Commons CC BY أو CC0، مع ذكر أصحاب الحقوق في صفحته). النسخ السهلة التي تحمل علامة «إعادة صياغة Biblyx» هي إعادة كتابة من إعدادنا لهذه الأعمال. تختلف قواعد حقوق النشر من بلد إلى آخر وقد تتغير؛ وهذا تقديرنا وليس ضمانًا قانونيًا. إذا كنت تعتقد أن كتابًا ما لا يزال محميًا في البلد الذي تعيش فيه، أو أننا أخطأنا، فاكتب إلى support@biblyx.com وسنزيل الكتاب فورًا ريثما نتحقق."
+    "اخترنا هذه الكتب وفق قاعدة صارمة: جميع مؤلفي النص الأصلي ومترجميه توفوا قبل عام 1926 ونُشر العمل لأول مرة قبل عام 1930، أو أن الكتاب منشور بترخيص مفتوح (Creative Commons CC BY أو CC0، مع ذكر الإسناد في صفحته). النسخ السهلة التي تحمل علامة «إعادة صياغة Biblyx» هي إعادة كتابة من إعدادنا لهذه الأعمال. تختلف قواعد حقوق النشر من بلد إلى آخر وقد تتغير؛ وهذا تقديرنا وليس ضمانًا قانونيًا. إذا كنت تعتقد أن كتابًا ما لا يزال محميًا في البلد الذي تعيش فيه، أو أننا أخطأنا، فاكتب إلى support@biblyx.com وسنزيل الكتاب فورًا ريثما نتحقق."
    ],
    "count_books_1": "الكتب: {n}",
    "count_audiobooks_1": "الكتب الصوتية: {n}",
