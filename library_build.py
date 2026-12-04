@@ -102,7 +102,7 @@ def run(B, emit, warnings, ui_lang="en"):
     hub_url = f"{SITE}/library/"
     pages, sitemap = [], []
 
-    def shell(title, description, url, main, ld, robots=None, scripts=""):
+    def shell(title, description, url, main, ld, robots=None, scripts='<script defer src="/assets/library.js"></script>'):
         page = B.page_shell("en", title=title, description=description, url=url, alternates={"en": url}, og_type="website",
                             image="/og-image.png", ld=ld, main=main, scripts=scripts)
         page = page.replace('<link rel="stylesheet" href="/assets/guide.css">',

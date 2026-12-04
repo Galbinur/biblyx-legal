@@ -208,3 +208,105 @@
     qAu.addEventListener('timeupdate', function () { qTime.textContent = fmt(qAu.currentTime) + ' / ' + fmt(qAu.duration); });
   }
 })();
+
+/* 6. Interface language (owner 2026-12-04, option B): the library pages stay English in the HTML (same URLs, same
+      titles for search engines); for a visitor whose site language is another one, the interface text is switched in
+      the browser. Language: the site page the visitor came from (/tr/..., /az/..., ...), else the one chosen before
+      (localStorage "bx-ui"), else the browser's. The header menu on library pages chooses it. Book texts, descriptions,
+      the About block and the legal notice stay English. Translations: /library/ui/i18n.json (tools/library_ui_i18n.py). */
+(function () {
+  var LANGS = ['en', 'tr', 'az', 'de', 'es', 'fr', 'it', 'ru', 'pl', 'pt', 'ja', 'ko', 'ar'];
+  var NATIVE = { en: 'English', tr: 'Türkçe', az: 'Azərbaycan', de: 'Deutsch', es: 'Español', fr: 'Français', it: 'Italiano',
+                 ru: 'Русский', pl: 'Polski', pt: 'Português', ja: '日本語', ko: '한국어', ar: 'العربية' };
+  var KEY = 'bx-ui', ui = null;
+  function store(v) { try { localStorage.setItem(KEY, v); } catch (e) {} }
+  try {
+    var ref = document.referrer && new URL(document.referrer);
+    if (ref && ref.host === location.host && ref.pathname.indexOf('/library/') !== 0) {
+      var seg = ref.pathname.split('/')[1];
+      ui = LANGS.indexOf(seg) > 0 ? seg : 'en';
+      store(ui);
+    }
+  } catch (e) {}
+  if (!ui) { try { ui = localStorage.getItem(KEY); } catch (e) {} }
+  if (!ui || LANGS.indexOf(ui) < 0) {
+    var nav = (navigator.languages || [navigator.language || 'en']).map(function (x) { return x.slice(0, 2).toLowerCase(); });
+    ui = nav.filter(function (x) { return LANGS.indexOf(x) >= 0; })[0] || 'en';
+  }
+  // the header's language menu: on library pages it chooses the interface language
+  var sw = document.querySelector('select.lang-switch');
+  if (sw) {
+    sw.onchange = null; sw.removeAttribute('onchange'); sw.innerHTML = '';
+    LANGS.forEach(function (l) { var o = document.createElement('option'); o.value = l; o.textContent = NATIVE[l]; o.lang = l; if (l === ui) o.selected = true; sw.appendChild(o); });
+    sw.addEventListener('change', function () { store(sw.value); location.reload(); });
+  }
+  if (ui === 'en') return;
+  var SKIP = '.demo-text, .ab-read, .about-book, .lib-notice, .excerpt h3, .bc-title, .bc-author, .book-desc, .desc, option, script, style, select.lang-switch, h1[lang]:not([lang="en"])';
+  Promise.all([fetch('/library/ui/en.json').then(function (r) { return r.json(); }), fetch('/library/ui/i18n.json').then(function (r) { return r.json(); })]).then(function (res) {
+    var en = res[0], pack = res[1][ui];
+    if (!pack) return;
+    var names = pack.names, rules = [];
+    Object.keys(pack.ui).forEach(function (k) {
+      var src = en[k]; if (typeof src !== 'string' || !src) return;
+      var vars = [], re = '^' + src.replace(/[.*+?^$()|[\]\\]/g, '\\$&').replace(/\{(\w+)\}/g, function (m, v) { vars.push(v); return '(.+?)'; }) + '$';
+      rules.push({ re: new RegExp(re), vars: vars, to: pack.ui[k] });
+    });
+    function langName(s, form) { var n = names[s]; return n ? n[form] : s; }
+    function tr1(s) {
+      for (var i = 0; i < rules.length; i++) {
+        var m = s.match(rules[i].re); if (!m) continue;
+        var r = rules[i], out = r.to;
+        r.vars.forEach(function (v, j) { out = out.split('{' + v + '}').join(v === 'Language' ? langName(m[j + 1], 't') : m[j + 1]); });
+        return out;
+      }
+      if (names[s]) return langName(s, 'n');
+      return null;
+    }
+    function translate(text) {
+      var m = text.match(/^(\s*(?:[›·]\s*)?)([\s\S]*?)(\s*)$/), lead = m[1], core = m[2], tail = m[3];
+      if (!core) return null;
+      var t = tr1(core);
+      if (t === null && core.slice(-1) === ':') { t = tr1(core.slice(0, -1)); if (t !== null) t += ':'; }
+      if (t === null && core.indexOf(' · ') > 0) {
+        var parts = core.split(' · '), any = false;
+        parts = parts.map(function (p) { var c = p.replace(/:$/, ''), x = tr1(c); if (x !== null) { any = true; return x + (p !== c ? ':' : ''); } return p; });
+        if (any) t = parts.join(' · ');
+      }
+      return t === null ? null : lead + t + tail;
+    }
+    function walk(root) {
+      function skip(el) { return el.closest(SKIP) && !el.closest('.pop'); }
+      if (root.nodeType === 1 && root.closest && skip(root)) return;
+      var it = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, { acceptNode: function (n) {
+        var p = n.parentElement; return !p || skip(p) || !n.nodeValue.trim() ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT; } });
+      var nodes = []; while (it.nextNode()) nodes.push(it.currentNode);
+      nodes.forEach(function (n) {
+        if (n.__bx) return; var t = translate(n.nodeValue);
+        if (t !== null && t !== n.nodeValue) { n.nodeValue = t; n.__bx = 1; if (ui === 'ar' && n.parentElement.childNodes.length === 1) n.parentElement.dir = 'rtl'; }
+      });
+      (root.querySelectorAll ? root.querySelectorAll('[alt], [aria-label]') : []).forEach(function (el) {
+        if (skip(el)) return;
+        ['alt', 'aria-label'].forEach(function (a) { var v = el.getAttribute(a); if (v) { var t = translate(v); if (t !== null) el.setAttribute(a, t); } });
+      });
+    }
+    // the menus: the language's own guides and stories, the library items in its words
+    if (pack.nav) {
+      var here = location.pathname.indexOf('/library/audiobooks/') === 0 ? '/library/audiobooks/' : '/library/';
+      function link(it) { var a = document.createElement('a'); a.href = it[0]; a.textContent = it[1]; if (it[0] === here) a.setAttribute('aria-current', 'page'); return a; }
+      var mt = document.querySelector('.mtabs');
+      if (mt) { mt.innerHTML = ''; pack.nav.items.forEach(function (it) { mt.appendChild(link(it)); }); if (ui === 'ar') mt.dir = 'rtl'; }
+      var dl = document.querySelector('nav .links');
+      if (dl) { dl.innerHTML = ''; [pack.nav.home].concat(pack.nav.items).forEach(function (it) { var a = link(it); a.removeAttribute('aria-current'); dl.appendChild(a); }); }
+      var brand = document.querySelector('nav .brand'); if (brand) brand.href = pack.nav.home[0];
+    }
+    var main = document.querySelector('main') || document.body;
+    walk(main);
+    new MutationObserver(function (ms) {
+      ms.forEach(function (m) {
+        m.addedNodes.forEach(function (n) { if (n.nodeType === 1) walk(n); else if (n.nodeType === 3 && n.parentElement) walk(n.parentElement); });
+        if (m.type === 'characterData' && m.target.parentElement && !m.target.__bx) walk(m.target.parentElement);
+      });
+    }).observe(main, { childList: true, subtree: true, characterData: true });
+    document.documentElement.setAttribute('data-ui', ui);
+  }).catch(function () {});
+})();

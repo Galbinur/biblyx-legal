@@ -1,0 +1,1750 @@
+{
+ "tr": {
+  "ui": {
+   "crumb_library": "Ücretsiz kitaplar",
+   "crumb_audiobooks": "Sesli kitaplar",
+   "hub_h1": "Dil öğrenenler için ücretsiz kitaplar",
+   "hub_intro": "Dil öğrenenler için ücretsiz EPUB kitaplar, dile ve seviyeye göre sıralı. {a} tanesinin burada dinleyebileceğin tam sesli kitabı var. Herhangi bir kitabı Biblyx'te aç, bir kelimeye ya da cümleye dokun ve çevirisini bağlamıyla gör.",
+   "hub_learning": "Öğrendiğim dil:",
+   "shelf_h1": "Öğrenenler için {Language} kitaplar: ücretsiz EPUB ve ses",
+   "shelf_h1_noaudio": "Öğrenenler için {Language} kitaplar: ücretsiz EPUB",
+   "shelf_h1_stories": "İngilizce anlamlarıyla {Language} kısa hikâyeler",
+   "shelf_intro": "Öğrenenler için {n} ücretsiz {Language} kitap: kolay uyarlamalardan özgün klasiklere.",
+   "shelf_intro_stories": "{Language} {n} kısa hikâye: tamamı burada ücretsiz, her birinde İngilizce kelime anlamları ve seslendirme var.",
+   "level_head": "Seviye {lv}",
+   "audiobooks_head": "Sesli kitaplar",
+   "audiobooks_intro": "Bu kitapların tam sesli kitabı var. Burada bölüm bölüm dinle ya da EPUB'da takip ederek oku.",
+   "stories_head": "{Language} kısa hikâyeler",
+   "stories_nav": "Kısa hikâyeler",
+   "stories_intro": "İngilizce kelime anlamları, sorular ve okurken dinleyebileceğin seslendirmeyle kısa metinler.",
+   "stories_all": "Tüm {Language} hikâyeler →",
+   "story_audio_label": "Ses",
+   "count_books": "{n} kitap",
+   "count_audiobooks": "{n} sesli kitap",
+   "count_stories": "{n} hikâye",
+   "level_label": "Seviye",
+   "words_label": "{n} kelime",
+   "chars_label": "{n} karakter",
+   "chapters_label": "{n} bölüm",
+   "audio_label": "Sesli kitap",
+   "audio_badge": "Sesli kitap · {min} dk · yapay zekâ seslendirmesi",
+   "retold": "Biblyx uyarlaması",
+   "original_label": "Kaynak",
+   "download_epub": "Ücretsiz EPUB'u indir",
+   "epub_size": "EPUB, {mb} MB · kayıt gerekmez",
+   "how_title": "Dokunarak çeviriyle oku",
+   "how_android": "Android'de: EPUB'u indir, aç ve Biblyx'i seç.",
+   "how_ios": "iPhone'da: EPUB'u indir, sonra Biblyx'te + simgesine dokunup dosyayı seç.",
+   "how_desktop": "Bilgisayarda: Biblyx'i telefonuna kur ve EPUB'u orada aç.",
+   "how_qr": "Bu sayfayı telefonunda açmak için tara, EPUB'u orada indir ve Biblyx'te aç.",
+   "how_qr_alt": "QR kod: bu sayfa",
+   "how_other": "Diğer cihazlar",
+   "excerpt_head": "Başlangıcını oku",
+   "chapters_head": "İçindekiler",
+   "chapters_all": "{n} bölümün tümü",
+   "listen_head": "Sesli kitabı dinle",
+   "listen_note": "Yapay zekâ seslendirmesi. Duyduğun metin bu baskının metnidir.",
+   "related_head": "Daha fazla {Language} kitap",
+   "about_head": "Bu kitap hakkında",
+   "content_note_label": "İçerik notu",
+   "demo_hint": "Denemek için altı çizili bir kelimeye dokun.",
+   "demo_lang": "Anlamlar:",
+   "demo_note": "Biblyx uygulamasında bu, kendi kitaplarındaki her kelimede ve senin dilinde çalışır.",
+   "ab_h1": "Dil öğrenenler için ücretsiz sesli kitaplar",
+   "ab_intro": "{k} dilde tam sesli kitabı olan kolay kitaplar. Her bölümü kitabın sayfasında dinle, aynı metni ücretsiz EPUB olarak indir ve takip ederek oku: Biblyx'te anlamını görmek için herhangi bir kelimeye dokunabilirsin.",
+   "ab_lang_head": "{Language} sesli kitaplar",
+   "ab_minutes": "{min} dk",
+   "ab_listen": "Dinle",
+   "ab_speed": "Hız",
+   "ab_quick": "Dinle",
+   "ab_open": "Tüm bölümler, metniyle",
+   "ab_follow": "Okunan yere dön",
+   "cont_head": "Okumaya devam et: kitabın tamamı ücretsiz EPUB'da",
+   "cont_text": "Biblyx'te aç ve bir kelimeye dokunarak o cümledeki anlamını kendi dilinde gör. Yeni kelimeleri kaydet, sonra tekrar et."
+  },
+  "names": {
+   "English": {
+    "n": "İngilizce",
+    "t": "İngilizce"
+   },
+   "French": {
+    "n": "Fransızca",
+    "t": "Fransızca"
+   },
+   "Spanish": {
+    "n": "İspanyolca",
+    "t": "İspanyolca"
+   },
+   "German": {
+    "n": "Almanca",
+    "t": "Almanca"
+   },
+   "Italian": {
+    "n": "İtalyanca",
+    "t": "İtalyanca"
+   },
+   "Portuguese": {
+    "n": "Portekizce",
+    "t": "Portekizce"
+   },
+   "Russian": {
+    "n": "Rusça",
+    "t": "Rusça"
+   },
+   "Polish": {
+    "n": "Lehçe",
+    "t": "Lehçe"
+   },
+   "Japanese": {
+    "n": "Japonca",
+    "t": "Japonca"
+   },
+   "Korean": {
+    "n": "Korece",
+    "t": "Korece"
+   },
+   "Chinese": {
+    "n": "Çince",
+    "t": "Çince"
+   },
+   "Arabic": {
+    "n": "Arapça",
+    "t": "Arapça"
+   },
+   "Turkish": {
+    "n": "Türkçe",
+    "t": "Türkçe"
+   },
+   "Azerbaijani": {
+    "n": "Azerbaycanca",
+    "t": "Azerbaycanca"
+   }
+  },
+  "nav": {
+   "home": [
+    "/tr/",
+    "Ana sayfa"
+   ],
+   "items": [
+    [
+     "/tr/rehberler/",
+     "Rehberler"
+    ],
+    [
+     "/tr/ingilizce-hikayeler/",
+     "Hikayeler"
+    ],
+    [
+     "/library/",
+     "Kitaplar"
+    ],
+    [
+     "/library/audiobooks/",
+     "Sesli kitaplar"
+    ]
+   ]
+  }
+ },
+ "az": {
+  "ui": {
+   "crumb_library": "Pulsuz kitablar",
+   "crumb_audiobooks": "Səsli kitablar",
+   "hub_h1": "Dil öyrənənlər üçün pulsuz kitablar",
+   "hub_intro": "Dil öyrənənlər üçün pulsuz EPUB kitablar, dilə və səviyyəyə görə sıralanıb. Onlardan {a} kitabın burada dinləyə biləcəyin tam səsli versiyası var. İstənilən kitabı Biblyx-də aç, sözə və ya cümləyə toxun və tərcüməsini kontekstdə gör.",
+   "hub_learning": "Öyrəndiyim dil:",
+   "shelf_h1": "Öyrənənlər üçün {Language} kitablar: pulsuz EPUB və səs",
+   "shelf_h1_noaudio": "Öyrənənlər üçün {Language} kitablar: pulsuz EPUB",
+   "shelf_h1_stories": "İngilis dilində mənaları ilə {Language} qısa hekayələr",
+   "shelf_intro": "Öyrənənlər üçün {Language} {n} pulsuz kitab: asan təkrar nağıllardan orijinal klassiklərə qədər.",
+   "shelf_intro_stories": "{Language} {n} qısa hekayə: hamısı tam və burada pulsuz, hər birində ingiliscə söz mənaları və səsləndirmə var.",
+   "level_head": "Səviyyə {lv}",
+   "audiobooks_head": "Səsli kitablar",
+   "audiobooks_intro": "Bu kitabların tam səsli versiyası var. Burada fəsil-fəsil dinlə və ya EPUB-da izləyərək oxu.",
+   "stories_head": "{Language} qısa hekayələr",
+   "stories_nav": "Qısa hekayələr",
+   "stories_intro": "İngiliscə söz mənaları, suallar və oxuyarkən dinləyə biləcəyin səsləndirmə ilə qısa mətnlər.",
+   "stories_all": "{Language} bütün hekayələr →",
+   "story_audio_label": "Səs",
+   "count_books": "{n} kitab",
+   "count_audiobooks": "{n} səsli kitab",
+   "count_stories": "{n} hekayə",
+   "level_label": "Səviyyə",
+   "words_label": "{n} söz",
+   "chars_label": "{n} simvol",
+   "chapters_label": "{n} fəsil",
+   "audio_label": "Səsli kitab",
+   "audio_badge": "Səsli kitab · {min} dəq · süni intellekt səsi",
+   "retold": "Biblyx tərəfindən uyğunlaşdırılıb",
+   "original_label": "Mənbə",
+   "download_epub": "Pulsuz EPUB-u yüklə",
+   "epub_size": "EPUB, {mb} MB · qeydiyyat tələb olunmur",
+   "how_title": "Toxunaraq tərcümə ilə oxu",
+   "how_android": "Android-də: EPUB-u yüklə, aç və Biblyx-i seç.",
+   "how_ios": "iPhone-da: EPUB-u yüklə, sonra Biblyx-də + işarəsinə toxun və faylı seç.",
+   "how_desktop": "Kompüterdə: Biblyx-i telefonuna qur və EPUB-u orada aç.",
+   "how_qr": "Bu səhifəni telefonunda açmaq üçün skan et, EPUB-u orada yüklə və Biblyx-də aç.",
+   "how_qr_alt": "QR kod: bu səhifə",
+   "how_other": "Digər cihazlar",
+   "excerpt_head": "Əvvəlini oxu",
+   "chapters_head": "Mündəricat",
+   "chapters_all": "Bütün {n} fəsil",
+   "listen_head": "Səsli kitabı dinlə",
+   "listen_note": "Süni intellekt səsi. Eşitdiyin mətn bu nəşrin mətnidir.",
+   "related_head": "{Language} daha çox kitab",
+   "about_head": "Bu kitab haqqında",
+   "content_note_label": "Məzmun qeydi",
+   "demo_hint": "Sınamaq üçün altından xətt çəkilmiş sözə toxun.",
+   "demo_lang": "Mənalar:",
+   "demo_note": "Biblyx tətbiqində bu, öz kitablarındakı hər sözdə və sənin dilində işləyir.",
+   "ab_h1": "Dil öyrənənlər üçün pulsuz səsli kitablar",
+   "ab_intro": "{k} dildə tam səsli versiyası olan asan kitablar. Hər fəsli kitabın səhifəsində dinlə, eyni mətni pulsuz EPUB kimi yüklə və izləyərək oxu: Biblyx-də mənasını görmək üçün istənilən sözə toxuna bilərsən.",
+   "ab_lang_head": "{Language} səsli kitablar",
+   "ab_minutes": "{min} dəq",
+   "ab_listen": "Dinlə",
+   "ab_speed": "Sürət",
+   "ab_quick": "Dinlə",
+   "ab_open": "Bütün fəsillər, mətni ilə",
+   "ab_follow": "Oxunan yerə qayıt",
+   "cont_head": "Oxumağa davam et: kitabın tamamı pulsuz EPUB-dadır",
+   "cont_text": "Onu Biblyx-də aç və istənilən sözə toxunaraq həmin cümlədəki mənasını öz dilində gör. Yeni sözləri saxla və sonra məşq et."
+  },
+  "names": {
+   "English": {
+    "n": "İngilis dili",
+    "t": "İngilis dilində"
+   },
+   "French": {
+    "n": "Fransız dili",
+    "t": "Fransız dilində"
+   },
+   "Spanish": {
+    "n": "İspan dili",
+    "t": "İspan dilində"
+   },
+   "German": {
+    "n": "Alman dili",
+    "t": "Alman dilində"
+   },
+   "Italian": {
+    "n": "İtalyan dili",
+    "t": "İtalyan dilində"
+   },
+   "Portuguese": {
+    "n": "Portuqal dili",
+    "t": "Portuqal dilində"
+   },
+   "Russian": {
+    "n": "Rus dili",
+    "t": "Rus dilində"
+   },
+   "Polish": {
+    "n": "Polyak dili",
+    "t": "Polyak dilində"
+   },
+   "Japanese": {
+    "n": "Yapon dili",
+    "t": "Yapon dilində"
+   },
+   "Korean": {
+    "n": "Koreya dili",
+    "t": "Koreya dilində"
+   },
+   "Chinese": {
+    "n": "Çin dili",
+    "t": "Çin dilində"
+   },
+   "Arabic": {
+    "n": "Ərəb dili",
+    "t": "Ərəb dilində"
+   },
+   "Turkish": {
+    "n": "Türk dili",
+    "t": "Türk dilində"
+   },
+   "Azerbaijani": {
+    "n": "Azərbaycan dili",
+    "t": "Azərbaycan dilində"
+   }
+  },
+  "nav": {
+   "home": [
+    "/az/",
+    "Ana səhifə"
+   ],
+   "items": [
+    [
+     "/az/beledciler/",
+     "Bələdçilər"
+    ],
+    [
+     "/library/",
+     "Kitablar"
+    ],
+    [
+     "/library/audiobooks/",
+     "Səsli kitablar"
+    ]
+   ]
+  }
+ },
+ "de": {
+  "ui": {
+   "crumb_library": "Kostenlose Bücher",
+   "crumb_audiobooks": "Hörbücher",
+   "hub_h1": "Kostenlose Bücher für Sprachlernende",
+   "hub_intro": "Kostenlose EPUB-Bücher für Lernende, sortiert nach Sprache und Niveau. {a} davon gibt es als vollständiges Hörbuch, das du hier anhören kannst. Öffne ein Buch in Biblyx, tippe auf ein Wort oder einen Satz und sieh die Übersetzung im Zusammenhang.",
+   "hub_learning": "Ich lerne:",
+   "shelf_h1": "Bücher auf {Language} für Lernende: kostenloses EPUB und Audio",
+   "shelf_h1_noaudio": "Bücher auf {Language} für Lernende: kostenloses EPUB",
+   "shelf_h1_stories": "Kurzgeschichten auf {Language} mit englischen Bedeutungen",
+   "shelf_intro": "{n} kostenlose Bücher auf {Language} für Lernende, von leichten Nacherzählungen bis zu den Originalklassikern.",
+   "shelf_intro_stories": "{n} Kurzgeschichten auf {Language}, vollständig und hier kostenlos zu lesen, jeweils mit englischen Wortbedeutungen und Vertonung.",
+   "level_head": "Niveau {lv}",
+   "audiobooks_head": "Hörbücher",
+   "audiobooks_intro": "Zu diesen Büchern gibt es ein vollständiges Hörbuch. Hör es hier Kapitel für Kapitel oder lies im EPUB mit.",
+   "stories_head": "Kurzgeschichten auf {Language}",
+   "stories_nav": "Kurzgeschichten",
+   "stories_intro": "Kurze Texte mit englischen Wortbedeutungen, Fragen und einer Vertonung, die du beim Lesen abspielen kannst.",
+   "stories_all": "Alle Geschichten auf {Language} →",
+   "story_audio_label": "Audio",
+   "count_books": "{n} Bücher",
+   "count_audiobooks": "{n} Hörbücher",
+   "count_stories": "{n} Geschichten",
+   "level_label": "Niveau",
+   "words_label": "{n} Wörter",
+   "chars_label": "{n} Zeichen",
+   "chapters_label": "{n} Kapitel",
+   "audio_label": "Hörbuch",
+   "audio_badge": "Hörbuch · {min} Min. · KI-Stimme",
+   "retold": "Bearbeitet von Biblyx",
+   "original_label": "Grundlage",
+   "download_epub": "Kostenloses EPUB herunterladen",
+   "epub_size": "EPUB, {mb} MB · ohne Anmeldung",
+   "how_title": "Mit Antipp-Übersetzung lesen",
+   "how_android": "Auf Android: EPUB herunterladen, öffnen und Biblyx wählen.",
+   "how_ios": "Auf dem iPhone: EPUB herunterladen, dann in Biblyx auf + tippen und die Datei wählen.",
+   "how_desktop": "Am Computer: Biblyx auf dem Handy installieren und das EPUB dort öffnen.",
+   "how_qr": "Scannen, um diese Seite auf dem Handy zu öffnen, das EPUB dort herunterzuladen und in Biblyx zu öffnen.",
+   "how_qr_alt": "QR-Code: diese Seite",
+   "how_other": "Andere Geräte",
+   "excerpt_head": "Den Anfang lesen",
+   "chapters_head": "Inhalt",
+   "chapters_all": "Alle {n} Kapitel",
+   "listen_head": "Hörbuch anhören",
+   "listen_note": "KI-Stimme. Du hörst den Text dieser Ausgabe.",
+   "related_head": "Mehr Bücher auf {Language}",
+   "about_head": "Über dieses Buch",
+   "content_note_label": "Inhaltshinweis",
+   "demo_hint": "Tippe auf ein unterstrichenes Wort, um es auszuprobieren.",
+   "demo_lang": "Bedeutungen auf",
+   "demo_note": "In der Biblyx-App funktioniert das mit jedem Wort deiner eigenen Bücher, in deiner Sprache.",
+   "ab_h1": "Kostenlose Hörbücher für Sprachlernende",
+   "ab_intro": "Leichte Bücher mit vollständigem Hörbuch in {k} Sprachen. Hör jedes Kapitel auf der Seite des Buches, lade denselben Text als kostenloses EPUB herunter und lies mit: In Biblyx tippst du auf ein Wort und siehst seine Bedeutung.",
+   "ab_lang_head": "Hörbücher auf {Language}",
+   "ab_minutes": "{min} Min.",
+   "ab_listen": "Anhören",
+   "ab_speed": "Tempo",
+   "ab_quick": "Anhören",
+   "ab_open": "Alle Kapitel, mit Text",
+   "ab_follow": "Zurück zur Vorlesestelle",
+   "cont_head": "Weiterlesen: Das ganze Buch steckt im kostenlosen EPUB",
+   "cont_text": "Öffne es in Biblyx und tippe auf ein Wort, um seine Bedeutung in diesem Satz in deiner Sprache zu sehen. Speichere neue Wörter und übe sie später."
+  },
+  "names": {
+   "English": {
+    "n": "Englisch",
+    "t": "Englisch"
+   },
+   "French": {
+    "n": "Französisch",
+    "t": "Französisch"
+   },
+   "Spanish": {
+    "n": "Spanisch",
+    "t": "Spanisch"
+   },
+   "German": {
+    "n": "Deutsch",
+    "t": "Deutsch"
+   },
+   "Italian": {
+    "n": "Italienisch",
+    "t": "Italienisch"
+   },
+   "Portuguese": {
+    "n": "Portugiesisch",
+    "t": "Portugiesisch"
+   },
+   "Russian": {
+    "n": "Russisch",
+    "t": "Russisch"
+   },
+   "Polish": {
+    "n": "Polnisch",
+    "t": "Polnisch"
+   },
+   "Japanese": {
+    "n": "Japanisch",
+    "t": "Japanisch"
+   },
+   "Korean": {
+    "n": "Koreanisch",
+    "t": "Koreanisch"
+   },
+   "Chinese": {
+    "n": "Chinesisch",
+    "t": "Chinesisch"
+   },
+   "Arabic": {
+    "n": "Arabisch",
+    "t": "Arabisch"
+   },
+   "Turkish": {
+    "n": "Türkisch",
+    "t": "Türkisch"
+   },
+   "Azerbaijani": {
+    "n": "Aserbaidschanisch",
+    "t": "Aserbaidschanisch"
+   }
+  },
+  "nav": {
+   "home": [
+    "/de/",
+    "Startseite"
+   ],
+   "items": [
+    [
+     "/de/ratgeber/",
+     "Ratgeber"
+    ],
+    [
+     "/de/englische-kurzgeschichten/",
+     "Geschichten"
+    ],
+    [
+     "/library/",
+     "Bücher"
+    ],
+    [
+     "/library/audiobooks/",
+     "Hörbücher"
+    ]
+   ]
+  }
+ },
+ "es": {
+  "ui": {
+   "crumb_library": "Libros gratis",
+   "crumb_audiobooks": "Audiolibros",
+   "hub_h1": "Libros gratis para estudiantes de idiomas",
+   "hub_intro": "Libros EPUB gratis para estudiantes, ordenados por idioma y nivel. {a} tienen un audiolibro completo que puedes escuchar aquí. Abre cualquier libro en Biblyx, toca una palabra o una frase y mira su traducción en contexto.",
+   "hub_learning": "Estoy aprendiendo:",
+   "shelf_h1": "Libros en {Language} para estudiantes: EPUB y audio gratis",
+   "shelf_h1_noaudio": "Libros en {Language} para estudiantes: EPUB gratis",
+   "shelf_h1_stories": "Cuentos en {Language} con significados en inglés",
+   "shelf_intro": "{n} libros gratis en {Language} para estudiantes, desde versiones fáciles hasta los clásicos originales.",
+   "shelf_intro_stories": "{n} cuentos en {Language}, completos y gratis para leer aquí, cada uno con significados de palabras en inglés y narración.",
+   "level_head": "Nivel {lv}",
+   "audiobooks_head": "Audiolibros",
+   "audiobooks_intro": "Estos libros tienen un audiolibro completo. Escúchalo aquí capítulo a capítulo o sigue la lectura en el EPUB.",
+   "stories_head": "Cuentos en {Language}",
+   "stories_nav": "Cuentos",
+   "stories_intro": "Textos cortos con significados de palabras en inglés, preguntas y una narración que puedes escuchar mientras lees.",
+   "stories_all": "Todos los cuentos en {Language} →",
+   "story_audio_label": "Audio",
+   "count_books": "{n} libros",
+   "count_audiobooks": "{n} audiolibros",
+   "count_stories": "{n} cuentos",
+   "level_label": "Nivel",
+   "words_label": "{n} palabras",
+   "chars_label": "{n} caracteres",
+   "chapters_label": "{n} capítulos",
+   "audio_label": "Audiolibro",
+   "audio_badge": "Audiolibro · {min} min · narración con IA",
+   "retold": "Adaptado por Biblyx",
+   "original_label": "Basado en",
+   "download_epub": "Descargar el EPUB gratis",
+   "epub_size": "EPUB, {mb} MB · sin registro",
+   "how_title": "Léelo con traducción al tocar",
+   "how_android": "En Android: descarga el EPUB, ábrelo y elige Biblyx.",
+   "how_ios": "En iPhone: descarga el EPUB y luego, en Biblyx, toca + y elige el archivo.",
+   "how_desktop": "En el ordenador: instala Biblyx en tu móvil y abre el EPUB allí.",
+   "how_qr": "Escanea para abrir esta página en tu móvil, descargar allí el EPUB y abrirlo en Biblyx.",
+   "how_qr_alt": "Código QR: esta página",
+   "how_other": "Otros dispositivos",
+   "excerpt_head": "Lee el comienzo",
+   "chapters_head": "Índice",
+   "chapters_all": "Los {n} capítulos",
+   "listen_head": "Escucha el audiolibro",
+   "listen_note": "Narración con IA. El texto que oyes es el de esta edición.",
+   "related_head": "Más libros en {Language}",
+   "about_head": "Sobre este libro",
+   "content_note_label": "Aviso de contenido",
+   "demo_hint": "Toca una palabra subrayada para probarlo.",
+   "demo_lang": "Significados en",
+   "demo_note": "En la app Biblyx esto funciona con cada palabra de tus propios libros, en tu idioma.",
+   "ab_h1": "Audiolibros gratis para estudiantes de idiomas",
+   "ab_intro": "Libros fáciles con audiolibro completo en {k} idiomas. Escucha cada capítulo en la página del libro, descarga el mismo texto como EPUB gratis y sigue la lectura: en Biblyx puedes tocar cualquier palabra para ver su significado.",
+   "ab_lang_head": "Audiolibros en {Language}",
+   "ab_minutes": "{min} min",
+   "ab_listen": "Escuchar",
+   "ab_speed": "Velocidad",
+   "ab_quick": "Escuchar",
+   "ab_open": "Todos los capítulos, con el texto",
+   "ab_follow": "Volver a la lectura",
+   "cont_head": "Sigue leyendo: el libro completo está en el EPUB gratis",
+   "cont_text": "Ábrelo en Biblyx y toca cualquier palabra para ver qué significa en esa frase, en tu idioma. Guarda las palabras nuevas y practícalas después."
+  },
+  "names": {
+   "English": {
+    "n": "Inglés",
+    "t": "inglés"
+   },
+   "French": {
+    "n": "Francés",
+    "t": "francés"
+   },
+   "Spanish": {
+    "n": "Español",
+    "t": "español"
+   },
+   "German": {
+    "n": "Alemán",
+    "t": "alemán"
+   },
+   "Italian": {
+    "n": "Italiano",
+    "t": "italiano"
+   },
+   "Portuguese": {
+    "n": "Portugués",
+    "t": "portugués"
+   },
+   "Russian": {
+    "n": "Ruso",
+    "t": "ruso"
+   },
+   "Polish": {
+    "n": "Polaco",
+    "t": "polaco"
+   },
+   "Japanese": {
+    "n": "Japonés",
+    "t": "japonés"
+   },
+   "Korean": {
+    "n": "Coreano",
+    "t": "coreano"
+   },
+   "Chinese": {
+    "n": "Chino",
+    "t": "chino"
+   },
+   "Arabic": {
+    "n": "Árabe",
+    "t": "árabe"
+   },
+   "Turkish": {
+    "n": "Turco",
+    "t": "turco"
+   },
+   "Azerbaijani": {
+    "n": "Azerbaiyano",
+    "t": "azerbaiyano"
+   }
+  },
+  "nav": {
+   "home": [
+    "/es/",
+    "Inicio"
+   ],
+   "items": [
+    [
+     "/es/guias/",
+     "Guías"
+    ],
+    [
+     "/es/cuentos-en-ingles/",
+     "Cuentos"
+    ],
+    [
+     "/library/",
+     "Libros"
+    ],
+    [
+     "/library/audiobooks/",
+     "Audiolibros"
+    ]
+   ]
+  }
+ },
+ "fr": {
+  "ui": {
+   "crumb_library": "Livres gratuits",
+   "crumb_audiobooks": "Livres audio",
+   "hub_h1": "Livres gratuits pour apprendre les langues",
+   "hub_intro": "Des livres EPUB gratuits pour les apprenants, classés par langue et par niveau. {a} d'entre eux ont un livre audio complet à écouter ici. Ouvrez un livre dans Biblyx, touchez un mot ou une phrase et voyez sa traduction en contexte.",
+   "hub_learning": "J'apprends :",
+   "shelf_h1": "Livres en {Language} pour apprenants : EPUB et audio gratuits",
+   "shelf_h1_noaudio": "Livres en {Language} pour apprenants : EPUB gratuit",
+   "shelf_h1_stories": "Histoires courtes en {Language} avec le sens en anglais",
+   "shelf_intro": "{n} livres gratuits en {Language} pour apprenants, des versions faciles aux classiques originaux.",
+   "shelf_intro_stories": "{n} histoires courtes en {Language}, complètes et gratuites à lire ici, chacune avec le sens des mots en anglais et une narration.",
+   "level_head": "Niveau {lv}",
+   "audiobooks_head": "Livres audio",
+   "audiobooks_intro": "Ces livres ont un livre audio complet. Écoutez-le ici chapitre par chapitre ou suivez la lecture dans l'EPUB.",
+   "stories_head": "Histoires courtes en {Language}",
+   "stories_nav": "Histoires courtes",
+   "stories_intro": "Des textes courts avec le sens des mots en anglais, des questions et une narration à écouter pendant la lecture.",
+   "stories_all": "Toutes les histoires en {Language} →",
+   "story_audio_label": "Audio",
+   "count_books": "{n} livres",
+   "count_audiobooks": "{n} livres audio",
+   "count_stories": "{n} histoires",
+   "level_label": "Niveau",
+   "words_label": "{n} mots",
+   "chars_label": "{n} caractères",
+   "chapters_label": "{n} chapitres",
+   "audio_label": "Livre audio",
+   "audio_badge": "Livre audio · {min} min · voix IA",
+   "retold": "Adapté par Biblyx",
+   "original_label": "D'après",
+   "download_epub": "Télécharger l'EPUB gratuit",
+   "epub_size": "EPUB, {mb} Mo · sans inscription",
+   "how_title": "Lisez-le avec la traduction au toucher",
+   "how_android": "Sur Android : téléchargez l'EPUB, ouvrez-le et choisissez Biblyx.",
+   "how_ios": "Sur iPhone : téléchargez l'EPUB, puis dans Biblyx touchez + et choisissez le fichier.",
+   "how_desktop": "Sur ordinateur : installez Biblyx sur votre téléphone et ouvrez-y l'EPUB.",
+   "how_qr": "Scannez pour ouvrir cette page sur votre téléphone, y télécharger l'EPUB et l'ouvrir dans Biblyx.",
+   "how_qr_alt": "Code QR : cette page",
+   "how_other": "Autres appareils",
+   "excerpt_head": "Lire le début",
+   "chapters_head": "Sommaire",
+   "chapters_all": "Les {n} chapitres",
+   "listen_head": "Écouter le livre audio",
+   "listen_note": "Voix IA. Le texte que vous entendez est celui de cette édition.",
+   "related_head": "Plus de livres en {Language}",
+   "about_head": "À propos de ce livre",
+   "content_note_label": "Avertissement",
+   "demo_hint": "Touchez un mot souligné pour essayer.",
+   "demo_lang": "Sens en",
+   "demo_note": "Dans l'application Biblyx, cela marche avec chaque mot de vos propres livres, dans votre langue.",
+   "ab_h1": "Livres audio gratuits pour apprendre les langues",
+   "ab_intro": "Des livres faciles avec un livre audio complet, en {k} langues. Écoutez chaque chapitre sur la page du livre, téléchargez le même texte en EPUB gratuit et suivez la lecture : dans Biblyx, touchez un mot pour voir son sens.",
+   "ab_lang_head": "Livres audio en {Language}",
+   "ab_minutes": "{min} min",
+   "ab_listen": "Écouter",
+   "ab_speed": "Vitesse",
+   "ab_quick": "Écouter",
+   "ab_open": "Tous les chapitres, avec le texte",
+   "ab_follow": "Revenir à la lecture",
+   "cont_head": "Continuez la lecture : le livre entier est dans l'EPUB gratuit",
+   "cont_text": "Ouvrez-le dans Biblyx et touchez un mot pour voir son sens dans cette phrase, dans votre langue. Enregistrez les nouveaux mots et révisez-les plus tard."
+  },
+  "names": {
+   "English": {
+    "n": "Anglais",
+    "t": "anglais"
+   },
+   "French": {
+    "n": "Français",
+    "t": "français"
+   },
+   "Spanish": {
+    "n": "Espagnol",
+    "t": "espagnol"
+   },
+   "German": {
+    "n": "Allemand",
+    "t": "allemand"
+   },
+   "Italian": {
+    "n": "Italien",
+    "t": "italien"
+   },
+   "Portuguese": {
+    "n": "Portugais",
+    "t": "portugais"
+   },
+   "Russian": {
+    "n": "Russe",
+    "t": "russe"
+   },
+   "Polish": {
+    "n": "Polonais",
+    "t": "polonais"
+   },
+   "Japanese": {
+    "n": "Japonais",
+    "t": "japonais"
+   },
+   "Korean": {
+    "n": "Coréen",
+    "t": "coréen"
+   },
+   "Chinese": {
+    "n": "Chinois",
+    "t": "chinois"
+   },
+   "Arabic": {
+    "n": "Arabe",
+    "t": "arabe"
+   },
+   "Turkish": {
+    "n": "Turc",
+    "t": "turc"
+   },
+   "Azerbaijani": {
+    "n": "Azerbaïdjanais",
+    "t": "azerbaïdjanais"
+   }
+  },
+  "nav": {
+   "home": [
+    "/fr/",
+    "Accueil"
+   ],
+   "items": [
+    [
+     "/fr/guides/",
+     "Guides"
+    ],
+    [
+     "/fr/histoires-en-anglais/",
+     "Histoires"
+    ],
+    [
+     "/library/",
+     "Livres"
+    ],
+    [
+     "/library/audiobooks/",
+     "Livres audio"
+    ]
+   ]
+  }
+ },
+ "it": {
+  "ui": {
+   "crumb_library": "Libri gratis",
+   "crumb_audiobooks": "Audiolibri",
+   "hub_h1": "Libri gratis per chi studia le lingue",
+   "hub_intro": "Libri EPUB gratis per chi impara, ordinati per lingua e livello. {a} hanno un audiolibro completo da ascoltare qui. Apri un libro in Biblyx, tocca una parola o una frase e vedi la traduzione nel contesto.",
+   "hub_learning": "Sto imparando:",
+   "shelf_h1": "Libri in {Language} per chi impara: EPUB e audio gratis",
+   "shelf_h1_noaudio": "Libri in {Language} per chi impara: EPUB gratis",
+   "shelf_h1_stories": "Racconti in {Language} con i significati in inglese",
+   "shelf_intro": "{n} libri gratis in {Language} per chi impara, dalle versioni facili ai classici originali.",
+   "shelf_intro_stories": "{n} racconti in {Language}, completi e gratis da leggere qui, ognuno con i significati delle parole in inglese e una narrazione.",
+   "level_head": "Livello {lv}",
+   "audiobooks_head": "Audiolibri",
+   "audiobooks_intro": "Questi libri hanno un audiolibro completo. Ascoltalo qui capitolo per capitolo o segui la lettura nell'EPUB.",
+   "stories_head": "Racconti in {Language}",
+   "stories_nav": "Racconti",
+   "stories_intro": "Testi brevi con i significati delle parole in inglese, domande e una narrazione da ascoltare mentre leggi.",
+   "stories_all": "Tutti i racconti in {Language} →",
+   "story_audio_label": "Audio",
+   "count_books": "{n} libri",
+   "count_audiobooks": "{n} audiolibri",
+   "count_stories": "{n} racconti",
+   "level_label": "Livello",
+   "words_label": "{n} parole",
+   "chars_label": "{n} caratteri",
+   "chapters_label": "{n} capitoli",
+   "audio_label": "Audiolibro",
+   "audio_badge": "Audiolibro · {min} min · voce IA",
+   "retold": "Adattato da Biblyx",
+   "original_label": "Basato su",
+   "download_epub": "Scarica l'EPUB gratis",
+   "epub_size": "EPUB, {mb} MB · senza registrazione",
+   "how_title": "Leggilo con la traduzione al tocco",
+   "how_android": "Su Android: scarica l'EPUB, aprilo e scegli Biblyx.",
+   "how_ios": "Su iPhone: scarica l'EPUB, poi in Biblyx tocca + e scegli il file.",
+   "how_desktop": "Sul computer: installa Biblyx sul telefono e apri lì l'EPUB.",
+   "how_qr": "Scansiona per aprire questa pagina sul telefono, scaricare lì l'EPUB e aprirlo in Biblyx.",
+   "how_qr_alt": "Codice QR: questa pagina",
+   "how_other": "Altri dispositivi",
+   "excerpt_head": "Leggi l'inizio",
+   "chapters_head": "Indice",
+   "chapters_all": "Tutti i {n} capitoli",
+   "listen_head": "Ascolta l'audiolibro",
+   "listen_note": "Voce IA. Il testo che ascolti è quello di questa edizione.",
+   "related_head": "Altri libri in {Language}",
+   "about_head": "Informazioni sul libro",
+   "content_note_label": "Avviso sui contenuti",
+   "demo_hint": "Tocca una parola sottolineata per provare.",
+   "demo_lang": "Significati in",
+   "demo_note": "Nell'app Biblyx funziona con ogni parola dei tuoi libri, nella tua lingua.",
+   "ab_h1": "Audiolibri gratis per chi studia le lingue",
+   "ab_intro": "Libri facili con audiolibro completo in {k} lingue. Ascolta ogni capitolo nella pagina del libro, scarica lo stesso testo come EPUB gratis e segui la lettura: in Biblyx tocchi una parola e ne vedi il significato.",
+   "ab_lang_head": "Audiolibri in {Language}",
+   "ab_minutes": "{min} min",
+   "ab_listen": "Ascolta",
+   "ab_speed": "Velocità",
+   "ab_quick": "Ascolta",
+   "ab_open": "Tutti i capitoli, con il testo",
+   "ab_follow": "Torna alla lettura",
+   "cont_head": "Continua a leggere: il libro intero è nell'EPUB gratis",
+   "cont_text": "Aprilo in Biblyx e tocca una parola per vedere cosa significa in quella frase, nella tua lingua. Salva le parole nuove e ripassale più tardi."
+  },
+  "names": {
+   "English": {
+    "n": "Inglese",
+    "t": "inglese"
+   },
+   "French": {
+    "n": "Francese",
+    "t": "francese"
+   },
+   "Spanish": {
+    "n": "Spagnolo",
+    "t": "spagnolo"
+   },
+   "German": {
+    "n": "Tedesco",
+    "t": "tedesco"
+   },
+   "Italian": {
+    "n": "Italiano",
+    "t": "italiano"
+   },
+   "Portuguese": {
+    "n": "Portoghese",
+    "t": "portoghese"
+   },
+   "Russian": {
+    "n": "Russo",
+    "t": "russo"
+   },
+   "Polish": {
+    "n": "Polacco",
+    "t": "polacco"
+   },
+   "Japanese": {
+    "n": "Giapponese",
+    "t": "giapponese"
+   },
+   "Korean": {
+    "n": "Coreano",
+    "t": "coreano"
+   },
+   "Chinese": {
+    "n": "Cinese",
+    "t": "cinese"
+   },
+   "Arabic": {
+    "n": "Arabo",
+    "t": "arabo"
+   },
+   "Turkish": {
+    "n": "Turco",
+    "t": "turco"
+   },
+   "Azerbaijani": {
+    "n": "Azero",
+    "t": "azero"
+   }
+  },
+  "nav": {
+   "home": [
+    "/it/",
+    "Home"
+   ],
+   "items": [
+    [
+     "/it/guide/",
+     "Guide"
+    ],
+    [
+     "/it/storie-in-inglese/",
+     "Storie"
+    ],
+    [
+     "/library/",
+     "Libri"
+    ],
+    [
+     "/library/audiobooks/",
+     "Audiolibri"
+    ]
+   ]
+  }
+ },
+ "pt": {
+  "ui": {
+   "crumb_library": "Livros grátis",
+   "crumb_audiobooks": "Audiolivros",
+   "hub_h1": "Livros grátis para quem aprende idiomas",
+   "hub_intro": "Livros EPUB grátis para estudantes, organizados por idioma e nível. {a} têm um audiolivro completo que você pode ouvir aqui. Abra qualquer livro no Biblyx, toque em uma palavra ou frase e veja a tradução no contexto.",
+   "hub_learning": "Estou aprendendo:",
+   "shelf_h1": "Livros em {Language} para estudantes: EPUB e áudio grátis",
+   "shelf_h1_noaudio": "Livros em {Language} para estudantes: EPUB grátis",
+   "shelf_h1_stories": "Contos em {Language} com significados em inglês",
+   "shelf_intro": "{n} livros grátis em {Language} para estudantes, de versões fáceis aos clássicos originais.",
+   "shelf_intro_stories": "{n} contos em {Language}, completos e grátis para ler aqui, cada um com significados das palavras em inglês e narração.",
+   "level_head": "Nível {lv}",
+   "audiobooks_head": "Audiolivros",
+   "audiobooks_intro": "Estes livros têm um audiolivro completo. Ouça aqui, capítulo por capítulo, ou acompanhe a leitura no EPUB.",
+   "stories_head": "Contos em {Language}",
+   "stories_nav": "Contos",
+   "stories_intro": "Textos curtos com significados das palavras em inglês, perguntas e uma narração para ouvir enquanto você lê.",
+   "stories_all": "Todos os contos em {Language} →",
+   "story_audio_label": "Áudio",
+   "count_books": "{n} livros",
+   "count_audiobooks": "{n} audiolivros",
+   "count_stories": "{n} contos",
+   "level_label": "Nível",
+   "words_label": "{n} palavras",
+   "chars_label": "{n} caracteres",
+   "chapters_label": "{n} capítulos",
+   "audio_label": "Audiolivro",
+   "audio_badge": "Audiolivro · {min} min · narração por IA",
+   "retold": "Adaptado pela Biblyx",
+   "original_label": "Baseado em",
+   "download_epub": "Baixar o EPUB grátis",
+   "epub_size": "EPUB, {mb} MB · sem cadastro",
+   "how_title": "Leia com tradução ao tocar",
+   "how_android": "No Android: baixe o EPUB, abra-o e escolha o Biblyx.",
+   "how_ios": "No iPhone: baixe o EPUB e, no Biblyx, toque em + e escolha o arquivo.",
+   "how_desktop": "No computador: instale o Biblyx no celular e abra o EPUB lá.",
+   "how_qr": "Escaneie para abrir esta página no celular, baixar o EPUB lá e abri-lo no Biblyx.",
+   "how_qr_alt": "Código QR: esta página",
+   "how_other": "Outros dispositivos",
+   "excerpt_head": "Leia o começo",
+   "chapters_head": "Sumário",
+   "chapters_all": "Todos os {n} capítulos",
+   "listen_head": "Ouça o audiolivro",
+   "listen_note": "Narração por IA. O texto que você ouve é o desta edição.",
+   "related_head": "Mais livros em {Language}",
+   "about_head": "Sobre este livro",
+   "content_note_label": "Aviso de conteúdo",
+   "demo_hint": "Toque em uma palavra sublinhada para experimentar.",
+   "demo_lang": "Significados em",
+   "demo_note": "No app Biblyx isso funciona com cada palavra dos seus próprios livros, no seu idioma.",
+   "ab_h1": "Audiolivros grátis para quem aprende idiomas",
+   "ab_intro": "Livros fáceis com audiolivro completo em {k} idiomas. Ouça cada capítulo na página do livro, baixe o mesmo texto como EPUB grátis e acompanhe a leitura: no Biblyx você toca em qualquer palavra e vê o significado.",
+   "ab_lang_head": "Audiolivros em {Language}",
+   "ab_minutes": "{min} min",
+   "ab_listen": "Ouvir",
+   "ab_speed": "Velocidade",
+   "ab_quick": "Ouvir",
+   "ab_open": "Todos os capítulos, com o texto",
+   "ab_follow": "Voltar à leitura",
+   "cont_head": "Continue lendo: o livro inteiro está no EPUB grátis",
+   "cont_text": "Abra no Biblyx e toque em qualquer palavra para ver o que ela significa naquela frase, no seu idioma. Salve as palavras novas e pratique depois."
+  },
+  "names": {
+   "English": {
+    "n": "Inglês",
+    "t": "inglês"
+   },
+   "French": {
+    "n": "Francês",
+    "t": "francês"
+   },
+   "Spanish": {
+    "n": "Espanhol",
+    "t": "espanhol"
+   },
+   "German": {
+    "n": "Alemão",
+    "t": "alemão"
+   },
+   "Italian": {
+    "n": "Italiano",
+    "t": "italiano"
+   },
+   "Portuguese": {
+    "n": "Português",
+    "t": "português"
+   },
+   "Russian": {
+    "n": "Russo",
+    "t": "russo"
+   },
+   "Polish": {
+    "n": "Polonês",
+    "t": "polonês"
+   },
+   "Japanese": {
+    "n": "Japonês",
+    "t": "japonês"
+   },
+   "Korean": {
+    "n": "Coreano",
+    "t": "coreano"
+   },
+   "Chinese": {
+    "n": "Chinês",
+    "t": "chinês"
+   },
+   "Arabic": {
+    "n": "Árabe",
+    "t": "árabe"
+   },
+   "Turkish": {
+    "n": "Turco",
+    "t": "turco"
+   },
+   "Azerbaijani": {
+    "n": "Azerbaijano",
+    "t": "azerbaijano"
+   }
+  },
+  "nav": {
+   "home": [
+    "/pt/",
+    "Início"
+   ],
+   "items": [
+    [
+     "/pt/guias/",
+     "Guias"
+    ],
+    [
+     "/pt/historias-em-ingles/",
+     "Histórias"
+    ],
+    [
+     "/library/",
+     "Livros"
+    ],
+    [
+     "/library/audiobooks/",
+     "Audiolivros"
+    ]
+   ]
+  }
+ },
+ "ru": {
+  "ui": {
+   "crumb_library": "Бесплатные книги",
+   "crumb_audiobooks": "Аудиокниги",
+   "hub_h1": "Бесплатные книги для изучающих языки",
+   "hub_intro": "Бесплатные книги EPUB для изучающих языки, по языкам и уровням. У некоторых из них ({a}) есть полная аудиокнига, которую можно послушать здесь. Откройте любую книгу в Biblyx, нажмите на слово или предложение и увидите перевод в контексте.",
+   "hub_learning": "Я изучаю:",
+   "shelf_h1": "Книги на {Language} для изучающих: бесплатно EPUB и аудио",
+   "shelf_h1_noaudio": "Книги на {Language} для изучающих: бесплатно EPUB",
+   "shelf_h1_stories": "Рассказы на {Language} со значениями на английском",
+   "shelf_intro": "Бесплатные книги на {Language} для изучающих ({n}): от простых пересказов до оригинальной классики.",
+   "shelf_intro_stories": "Рассказы на {Language} ({n}): полностью и бесплатно здесь, у каждого значения слов на английском и озвучка.",
+   "level_head": "Уровень {lv}",
+   "audiobooks_head": "Аудиокниги",
+   "audiobooks_intro": "У этих книг есть полная аудиокнига. Слушайте здесь по главам или следите за текстом в EPUB.",
+   "stories_head": "Рассказы на {Language}",
+   "stories_nav": "Рассказы",
+   "stories_intro": "Короткие тексты со значениями слов на английском, вопросами и озвучкой, которую можно слушать во время чтения.",
+   "stories_all": "Все рассказы на {Language} →",
+   "story_audio_label": "Аудио",
+   "count_books": "Книг: {n}",
+   "count_audiobooks": "Аудиокниг: {n}",
+   "count_stories": "Рассказов: {n}",
+   "level_label": "Уровень",
+   "words_label": "Слов: {n}",
+   "chars_label": "Символов: {n}",
+   "chapters_label": "Глав: {n}",
+   "audio_label": "Аудиокнига",
+   "audio_badge": "Аудиокнига · {min} мин · озвучка ИИ",
+   "retold": "Адаптация Biblyx",
+   "original_label": "По произведению",
+   "download_epub": "Скачать бесплатный EPUB",
+   "epub_size": "EPUB, {mb} МБ · без регистрации",
+   "how_title": "Читайте с переводом по нажатию",
+   "how_android": "На Android: скачайте EPUB, откройте его и выберите Biblyx.",
+   "how_ios": "На iPhone: скачайте EPUB, затем в Biblyx нажмите + и выберите файл.",
+   "how_desktop": "На компьютере: установите Biblyx на телефон и откройте EPUB там.",
+   "how_qr": "Отсканируйте, чтобы открыть эту страницу на телефоне, скачать там EPUB и открыть его в Biblyx.",
+   "how_qr_alt": "QR-код: эта страница",
+   "how_other": "Другие устройства",
+   "excerpt_head": "Читать начало",
+   "chapters_head": "Содержание",
+   "chapters_all": "Все главы ({n})",
+   "listen_head": "Слушать аудиокнигу",
+   "listen_note": "Озвучка ИИ. Вы слышите текст этого издания.",
+   "related_head": "Ещё книги на {Language}",
+   "about_head": "Об этой книге",
+   "content_note_label": "Предупреждение о содержании",
+   "demo_hint": "Нажмите на подчёркнутое слово, чтобы попробовать.",
+   "demo_lang": "Значения на",
+   "demo_note": "В приложении Biblyx это работает с каждым словом ваших собственных книг, на вашем языке.",
+   "ab_h1": "Бесплатные аудиокниги для изучающих языки",
+   "ab_intro": "Простые книги с полной аудиокнигой на разных языках ({k}). Слушайте каждую главу на странице книги, скачайте тот же текст бесплатно в EPUB и следите за чтением: в Biblyx можно нажать на любое слово и увидеть его значение.",
+   "ab_lang_head": "Аудиокниги на {Language}",
+   "ab_minutes": "{min} мин",
+   "ab_listen": "Слушать",
+   "ab_speed": "Скорость",
+   "ab_quick": "Слушать",
+   "ab_open": "Все главы с текстом",
+   "ab_follow": "Вернуться к чтению",
+   "cont_head": "Читайте дальше: вся книга в бесплатном EPUB",
+   "cont_text": "Откройте его в Biblyx и нажмите на любое слово, чтобы увидеть его значение в этом предложении на вашем языке. Сохраняйте новые слова и повторяйте их позже."
+  },
+  "names": {
+   "English": {
+    "n": "Английский",
+    "t": "английском"
+   },
+   "French": {
+    "n": "Французский",
+    "t": "французском"
+   },
+   "Spanish": {
+    "n": "Испанский",
+    "t": "испанском"
+   },
+   "German": {
+    "n": "Немецкий",
+    "t": "немецком"
+   },
+   "Italian": {
+    "n": "Итальянский",
+    "t": "итальянском"
+   },
+   "Portuguese": {
+    "n": "Португальский",
+    "t": "португальском"
+   },
+   "Russian": {
+    "n": "Русский",
+    "t": "русском"
+   },
+   "Polish": {
+    "n": "Польский",
+    "t": "польском"
+   },
+   "Japanese": {
+    "n": "Японский",
+    "t": "японском"
+   },
+   "Korean": {
+    "n": "Корейский",
+    "t": "корейском"
+   },
+   "Chinese": {
+    "n": "Китайский",
+    "t": "китайском"
+   },
+   "Arabic": {
+    "n": "Арабский",
+    "t": "арабском"
+   },
+   "Turkish": {
+    "n": "Турецкий",
+    "t": "турецком"
+   },
+   "Azerbaijani": {
+    "n": "Азербайджанский",
+    "t": "азербайджанском"
+   }
+  },
+  "nav": {
+   "home": [
+    "/ru/",
+    "Главная"
+   ],
+   "items": [
+    [
+     "/ru/rukovodstva/",
+     "Руководства"
+    ],
+    [
+     "/ru/rasskazy-na-angliyskom/",
+     "Рассказы"
+    ],
+    [
+     "/library/",
+     "Книги"
+    ],
+    [
+     "/library/audiobooks/",
+     "Аудиокниги"
+    ]
+   ]
+  }
+ },
+ "pl": {
+  "ui": {
+   "crumb_library": "Darmowe książki",
+   "crumb_audiobooks": "Audiobooki",
+   "hub_h1": "Darmowe książki dla uczących się języków",
+   "hub_intro": "Darmowe książki EPUB dla uczących się, według języka i poziomu. Część z nich ({a}) ma pełny audiobook do wysłuchania tutaj. Otwórz dowolną książkę w Biblyx, dotknij słowa lub zdania i zobacz tłumaczenie w kontekście.",
+   "hub_learning": "Uczę się:",
+   "shelf_h1": "Książki po {Language} dla uczących się: darmowy EPUB i audio",
+   "shelf_h1_noaudio": "Książki po {Language} dla uczących się: darmowy EPUB",
+   "shelf_h1_stories": "Opowiadania po {Language} ze znaczeniami po angielsku",
+   "shelf_intro": "Darmowe książki po {Language} dla uczących się ({n}): od łatwych adaptacji po oryginalną klasykę.",
+   "shelf_intro_stories": "Opowiadania po {Language} ({n}): całe i za darmo do czytania tutaj, każde ze znaczeniami słów po angielsku i nagraniem lektora.",
+   "level_head": "Poziom {lv}",
+   "audiobooks_head": "Audiobooki",
+   "audiobooks_intro": "Te książki mają pełny audiobook. Słuchaj tutaj rozdział po rozdziale albo czytaj równolegle w EPUB.",
+   "stories_head": "Opowiadania po {Language}",
+   "stories_nav": "Opowiadania",
+   "stories_intro": "Krótkie teksty ze znaczeniami słów po angielsku, pytaniami i nagraniem, które możesz włączyć podczas czytania.",
+   "stories_all": "Wszystkie opowiadania po {Language} →",
+   "story_audio_label": "Audio",
+   "count_books": "Książki: {n}",
+   "count_audiobooks": "Audiobooki: {n}",
+   "count_stories": "Opowiadania: {n}",
+   "level_label": "Poziom",
+   "words_label": "Słowa: {n}",
+   "chars_label": "Znaki: {n}",
+   "chapters_label": "Rozdziały: {n}",
+   "audio_label": "Audiobook",
+   "audio_badge": "Audiobook · {min} min · lektor AI",
+   "retold": "Adaptacja Biblyx",
+   "original_label": "Na podstawie",
+   "download_epub": "Pobierz darmowy EPUB",
+   "epub_size": "EPUB, {mb} MB · bez rejestracji",
+   "how_title": "Czytaj z tłumaczeniem po dotknięciu",
+   "how_android": "Na Androidzie: pobierz EPUB, otwórz go i wybierz Biblyx.",
+   "how_ios": "Na iPhonie: pobierz EPUB, a potem w Biblyx dotknij + i wybierz plik.",
+   "how_desktop": "Na komputerze: zainstaluj Biblyx na telefonie i otwórz tam EPUB.",
+   "how_qr": "Zeskanuj, aby otworzyć tę stronę na telefonie, pobrać tam EPUB i otworzyć go w Biblyx.",
+   "how_qr_alt": "Kod QR: ta strona",
+   "how_other": "Inne urządzenia",
+   "excerpt_head": "Przeczytaj początek",
+   "chapters_head": "Spis treści",
+   "chapters_all": "Wszystkie rozdziały ({n})",
+   "listen_head": "Posłuchaj audiobooka",
+   "listen_note": "Lektor AI. Słyszysz tekst tego wydania.",
+   "related_head": "Więcej książek po {Language}",
+   "about_head": "O tej książce",
+   "content_note_label": "Uwaga dotycząca treści",
+   "demo_hint": "Dotknij podkreślonego słowa, aby spróbować.",
+   "demo_lang": "Znaczenia po",
+   "demo_note": "W aplikacji Biblyx działa to z każdym słowem Twoich własnych książek, w Twoim języku.",
+   "ab_h1": "Darmowe audiobooki dla uczących się języków",
+   "ab_intro": "Łatwe książki z pełnym audiobookiem w różnych językach ({k}). Słuchaj każdego rozdziału na stronie książki, pobierz ten sam tekst jako darmowy EPUB i czytaj równolegle: w Biblyx dotykasz słowa i widzisz jego znaczenie.",
+   "ab_lang_head": "Audiobooki po {Language}",
+   "ab_minutes": "{min} min",
+   "ab_listen": "Słuchaj",
+   "ab_speed": "Tempo",
+   "ab_quick": "Słuchaj",
+   "ab_open": "Wszystkie rozdziały z tekstem",
+   "ab_follow": "Wróć do czytanego miejsca",
+   "cont_head": "Czytaj dalej: cała książka jest w darmowym EPUB",
+   "cont_text": "Otwórz go w Biblyx i dotknij dowolnego słowa, aby zobaczyć, co znaczy w tym zdaniu, w Twoim języku. Zapisuj nowe słowa i ćwicz je później."
+  },
+  "names": {
+   "English": {
+    "n": "Angielski",
+    "t": "angielsku"
+   },
+   "French": {
+    "n": "Francuski",
+    "t": "francusku"
+   },
+   "Spanish": {
+    "n": "Hiszpański",
+    "t": "hiszpańsku"
+   },
+   "German": {
+    "n": "Niemiecki",
+    "t": "niemiecku"
+   },
+   "Italian": {
+    "n": "Włoski",
+    "t": "włosku"
+   },
+   "Portuguese": {
+    "n": "Portugalski",
+    "t": "portugalsku"
+   },
+   "Russian": {
+    "n": "Rosyjski",
+    "t": "rosyjsku"
+   },
+   "Polish": {
+    "n": "Polski",
+    "t": "polsku"
+   },
+   "Japanese": {
+    "n": "Japoński",
+    "t": "japońsku"
+   },
+   "Korean": {
+    "n": "Koreański",
+    "t": "koreańsku"
+   },
+   "Chinese": {
+    "n": "Chiński",
+    "t": "chińsku"
+   },
+   "Arabic": {
+    "n": "Arabski",
+    "t": "arabsku"
+   },
+   "Turkish": {
+    "n": "Turecki",
+    "t": "turecku"
+   },
+   "Azerbaijani": {
+    "n": "Azerski",
+    "t": "azersku"
+   }
+  },
+  "nav": {
+   "home": [
+    "/pl/",
+    "Strona główna"
+   ],
+   "items": [
+    [
+     "/pl/poradniki/",
+     "Poradniki"
+    ],
+    [
+     "/pl/opowiadania-po-angielsku/",
+     "Opowiadania"
+    ],
+    [
+     "/library/",
+     "Książki"
+    ],
+    [
+     "/library/audiobooks/",
+     "Audiobooki"
+    ]
+   ]
+  }
+ },
+ "ja": {
+  "ui": {
+   "crumb_library": "無料の本",
+   "crumb_audiobooks": "オーディオブック",
+   "hub_h1": "語学学習者のための無料の本",
+   "hub_intro": "学習者向けの無料EPUB本を言語とレベル別に並べています。そのうち{a}冊はここで聞ける完全版オーディオブック付きです。Biblyxで本を開き、単語や文をタップすると、文脈に合った訳が表示されます。",
+   "hub_learning": "学習中の言語:",
+   "shelf_h1": "学習者向けの{Language}の本：無料EPUBと音声",
+   "shelf_h1_noaudio": "学習者向けの{Language}の本：無料EPUB",
+   "shelf_h1_stories": "英語の意味付き{Language}の短編",
+   "shelf_intro": "学習者向けの{Language}の無料の本{n}冊。やさしいリライトから原作の名作まで。",
+   "shelf_intro_stories": "{Language}の短編{n}話。ここで全文を無料で読め、どれも英語の単語の意味と朗読付きです。",
+   "level_head": "レベル{lv}",
+   "audiobooks_head": "オーディオブック",
+   "audiobooks_intro": "これらの本には完全版オーディオブックがあります。ここで章ごとに聞くか、EPUBで読みながら聞けます。",
+   "stories_head": "{Language}の短編",
+   "stories_nav": "短編",
+   "stories_intro": "英語の単語の意味と質問付きの短いテキスト。読みながら朗読を再生できます。",
+   "stories_all": "{Language}の短編をすべて見る →",
+   "story_audio_label": "音声",
+   "count_books": "{n}冊",
+   "count_audiobooks": "オーディオブック{n}冊",
+   "count_stories": "{n}話",
+   "level_label": "レベル",
+   "words_label": "{n}語",
+   "chars_label": "{n}文字",
+   "chapters_label": "{n}章",
+   "audio_label": "オーディオブック",
+   "audio_badge": "オーディオブック · {min}分 · AI音声",
+   "retold": "Biblyxによるリライト",
+   "original_label": "原作",
+   "download_epub": "無料のEPUBをダウンロード",
+   "epub_size": "EPUB、{mb} MB · 登録不要",
+   "how_title": "タップ翻訳で読む",
+   "how_android": "Androidの場合：EPUBをダウンロードして開き、Biblyxを選びます。",
+   "how_ios": "iPhoneの場合：EPUBをダウンロードし、Biblyxで＋をタップしてファイルを選びます。",
+   "how_desktop": "パソコンの場合：スマホにBiblyxを入れて、EPUBをスマホで開きます。",
+   "how_qr": "スキャンしてこのページをスマホで開き、EPUBをダウンロードしてBiblyxで開きます。",
+   "how_qr_alt": "QRコード：このページ",
+   "how_other": "ほかの端末",
+   "excerpt_head": "冒頭を読む",
+   "chapters_head": "目次",
+   "chapters_all": "全{n}章",
+   "listen_head": "オーディオブックを聞く",
+   "listen_note": "AI音声。聞こえるのはこの版のテキストです。",
+   "related_head": "{Language}の本をもっと見る",
+   "about_head": "この本について",
+   "content_note_label": "内容に関する注意",
+   "demo_hint": "下線のある単語をタップして試してみましょう。",
+   "demo_lang": "意味の言語:",
+   "demo_note": "Biblyxアプリでは、自分の本のどの単語でも、あなたの言語でこれができます。",
+   "ab_h1": "語学学習者のための無料オーディオブック",
+   "ab_intro": "完全版オーディオブック付きのやさしい本を{k}言語で。本のページで各章を聞き、同じテキストを無料EPUBでダウンロードして読みながら聞けます。Biblyxでは単語をタップすると意味が表示されます。",
+   "ab_lang_head": "{Language}のオーディオブック",
+   "ab_minutes": "{min}分",
+   "ab_listen": "聞く",
+   "ab_speed": "速度",
+   "ab_quick": "聞く",
+   "ab_open": "全章とテキスト",
+   "ab_follow": "読み上げ位置に戻る",
+   "cont_head": "続きを読む：本の全文は無料EPUBに",
+   "cont_text": "Biblyxで開き、単語をタップすると、その文での意味があなたの言語で表示されます。新しい単語を保存して、あとで復習しましょう。"
+  },
+  "names": {
+   "English": {
+    "n": "英語",
+    "t": "英語"
+   },
+   "French": {
+    "n": "フランス語",
+    "t": "フランス語"
+   },
+   "Spanish": {
+    "n": "スペイン語",
+    "t": "スペイン語"
+   },
+   "German": {
+    "n": "ドイツ語",
+    "t": "ドイツ語"
+   },
+   "Italian": {
+    "n": "イタリア語",
+    "t": "イタリア語"
+   },
+   "Portuguese": {
+    "n": "ポルトガル語",
+    "t": "ポルトガル語"
+   },
+   "Russian": {
+    "n": "ロシア語",
+    "t": "ロシア語"
+   },
+   "Polish": {
+    "n": "ポーランド語",
+    "t": "ポーランド語"
+   },
+   "Japanese": {
+    "n": "日本語",
+    "t": "日本語"
+   },
+   "Korean": {
+    "n": "韓国語",
+    "t": "韓国語"
+   },
+   "Chinese": {
+    "n": "中国語",
+    "t": "中国語"
+   },
+   "Arabic": {
+    "n": "アラビア語",
+    "t": "アラビア語"
+   },
+   "Turkish": {
+    "n": "トルコ語",
+    "t": "トルコ語"
+   },
+   "Azerbaijani": {
+    "n": "アゼルバイジャン語",
+    "t": "アゼルバイジャン語"
+   }
+  },
+  "nav": {
+   "home": [
+    "/ja/",
+    "ホーム"
+   ],
+   "items": [
+    [
+     "/ja/gaido/",
+     "ガイド"
+    ],
+    [
+     "/ja/eigo-no-monogatari/",
+     "物語"
+    ],
+    [
+     "/library/",
+     "本"
+    ],
+    [
+     "/library/audiobooks/",
+     "オーディオブック"
+    ]
+   ]
+  }
+ },
+ "ko": {
+  "ui": {
+   "crumb_library": "무료 도서",
+   "crumb_audiobooks": "오디오북",
+   "hub_h1": "언어 학습자를 위한 무료 도서",
+   "hub_intro": "학습자를 위한 무료 EPUB 도서를 언어와 수준별로 모았습니다. 그중 {a}권은 여기서 들을 수 있는 완전한 오디오북이 있습니다. Biblyx에서 책을 열고 단어나 문장을 탭하면 문맥에 맞는 번역이 나옵니다.",
+   "hub_learning": "배우는 언어:",
+   "shelf_h1": "학습자를 위한 {Language} 책: 무료 EPUB과 오디오",
+   "shelf_h1_noaudio": "학습자를 위한 {Language} 책: 무료 EPUB",
+   "shelf_h1_stories": "영어 뜻이 있는 {Language} 단편",
+   "shelf_intro": "학습자를 위한 무료 {Language} 책 {n}권. 쉬운 각색본부터 원작 고전까지.",
+   "shelf_intro_stories": "{Language} 단편 {n}편. 여기서 전문을 무료로 읽을 수 있고, 모두 영어 단어 뜻과 낭독이 있습니다.",
+   "level_head": "레벨 {lv}",
+   "audiobooks_head": "오디오북",
+   "audiobooks_intro": "이 책들에는 완전한 오디오북이 있습니다. 여기서 장별로 듣거나 EPUB으로 따라 읽으세요.",
+   "stories_head": "{Language} 단편",
+   "stories_nav": "단편",
+   "stories_intro": "영어 단어 뜻, 질문, 읽으면서 들을 수 있는 낭독이 있는 짧은 글입니다.",
+   "stories_all": "{Language} 단편 전체 보기 →",
+   "story_audio_label": "오디오",
+   "count_books": "{n}권",
+   "count_audiobooks": "오디오북 {n}권",
+   "count_stories": "{n}편",
+   "level_label": "레벨",
+   "words_label": "{n}단어",
+   "chars_label": "{n}자",
+   "chapters_label": "{n}장",
+   "audio_label": "오디오북",
+   "audio_badge": "오디오북 · {min}분 · AI 낭독",
+   "retold": "Biblyx 각색",
+   "original_label": "원작",
+   "download_epub": "무료 EPUB 다운로드",
+   "epub_size": "EPUB, {mb} MB · 가입 불필요",
+   "how_title": "탭 번역으로 읽기",
+   "how_android": "Android: EPUB을 다운로드해 열고 Biblyx를 선택하세요.",
+   "how_ios": "iPhone: EPUB을 다운로드한 다음 Biblyx에서 +를 탭하고 파일을 선택하세요.",
+   "how_desktop": "컴퓨터: 휴대폰에 Biblyx를 설치하고 거기서 EPUB을 여세요.",
+   "how_qr": "스캔해서 이 페이지를 휴대폰에서 열고, EPUB을 다운로드해 Biblyx에서 여세요.",
+   "how_qr_alt": "QR 코드: 이 페이지",
+   "how_other": "다른 기기",
+   "excerpt_head": "처음 부분 읽기",
+   "chapters_head": "목차",
+   "chapters_all": "전체 {n}장",
+   "listen_head": "오디오북 듣기",
+   "listen_note": "AI 낭독. 들리는 내용은 이 판의 텍스트입니다.",
+   "related_head": "{Language} 책 더 보기",
+   "about_head": "이 책에 대해",
+   "content_note_label": "내용 안내",
+   "demo_hint": "밑줄 친 단어를 탭해 보세요.",
+   "demo_lang": "뜻 언어:",
+   "demo_note": "Biblyx 앱에서는 내 책의 모든 단어에서, 내 언어로 이렇게 됩니다.",
+   "ab_h1": "언어 학습자를 위한 무료 오디오북",
+   "ab_intro": "완전한 오디오북이 있는 쉬운 책을 {k}개 언어로 제공합니다. 책 페이지에서 각 장을 듣고, 같은 텍스트를 무료 EPUB으로 받아 따라 읽으세요. Biblyx에서는 단어를 탭하면 뜻이 나옵니다.",
+   "ab_lang_head": "{Language} 오디오북",
+   "ab_minutes": "{min}분",
+   "ab_listen": "듣기",
+   "ab_speed": "속도",
+   "ab_quick": "듣기",
+   "ab_open": "전체 장과 텍스트",
+   "ab_follow": "읽는 위치로 돌아가기",
+   "cont_head": "계속 읽기: 책 전체는 무료 EPUB에 있습니다",
+   "cont_text": "Biblyx에서 열고 단어를 탭하면 그 문장에서의 뜻을 내 언어로 볼 수 있습니다. 새 단어를 저장하고 나중에 복습하세요."
+  },
+  "names": {
+   "English": {
+    "n": "영어",
+    "t": "영어"
+   },
+   "French": {
+    "n": "프랑스어",
+    "t": "프랑스어"
+   },
+   "Spanish": {
+    "n": "스페인어",
+    "t": "스페인어"
+   },
+   "German": {
+    "n": "독일어",
+    "t": "독일어"
+   },
+   "Italian": {
+    "n": "이탈리아어",
+    "t": "이탈리아어"
+   },
+   "Portuguese": {
+    "n": "포르투갈어",
+    "t": "포르투갈어"
+   },
+   "Russian": {
+    "n": "러시아어",
+    "t": "러시아어"
+   },
+   "Polish": {
+    "n": "폴란드어",
+    "t": "폴란드어"
+   },
+   "Japanese": {
+    "n": "일본어",
+    "t": "일본어"
+   },
+   "Korean": {
+    "n": "한국어",
+    "t": "한국어"
+   },
+   "Chinese": {
+    "n": "중국어",
+    "t": "중국어"
+   },
+   "Arabic": {
+    "n": "아랍어",
+    "t": "아랍어"
+   },
+   "Turkish": {
+    "n": "튀르키예어",
+    "t": "튀르키예어"
+   },
+   "Azerbaijani": {
+    "n": "아제르바이잔어",
+    "t": "아제르바이잔어"
+   }
+  },
+  "nav": {
+   "home": [
+    "/ko/",
+    "홈"
+   ],
+   "items": [
+    [
+     "/ko/gaideu/",
+     "가이드"
+    ],
+    [
+     "/ko/yeongeo-donghwa/",
+     "이야기"
+    ],
+    [
+     "/library/",
+     "책"
+    ],
+    [
+     "/library/audiobooks/",
+     "오디오북"
+    ]
+   ]
+  }
+ },
+ "ar": {
+  "ui": {
+   "crumb_library": "كتب مجانية",
+   "crumb_audiobooks": "كتب صوتية",
+   "hub_h1": "كتب مجانية لمتعلمي اللغات",
+   "hub_intro": "كتب EPUB مجانية للمتعلمين، مرتبة حسب اللغة والمستوى. لعدد منها ({a}) كتاب صوتي كامل يمكنك الاستماع إليه هنا. افتح أي كتاب في Biblyx، والمس كلمة أو جملة لترى ترجمتها في سياقها.",
+   "hub_learning": "أتعلّم:",
+   "shelf_h1": "كتب باللغة {Language} للمتعلمين: EPUB وصوت مجانًا",
+   "shelf_h1_noaudio": "كتب باللغة {Language} للمتعلمين: EPUB مجانًا",
+   "shelf_h1_stories": "قصص قصيرة باللغة {Language} مع معاني الكلمات بالإنجليزية",
+   "shelf_intro": "كتب مجانية باللغة {Language} للمتعلمين ({n})، من إعادة صياغة سهلة إلى الكلاسيكيات الأصلية.",
+   "shelf_intro_stories": "قصص قصيرة باللغة {Language} ({n})، كاملة ومجانية للقراءة هنا، ولكل منها معاني الكلمات بالإنجليزية وقراءة صوتية.",
+   "level_head": "المستوى {lv}",
+   "audiobooks_head": "كتب صوتية",
+   "audiobooks_intro": "لهذه الكتب كتاب صوتي كامل. استمع هنا فصلًا فصلًا أو تابع القراءة في ملف EPUB.",
+   "stories_head": "قصص قصيرة باللغة {Language}",
+   "stories_nav": "قصص قصيرة",
+   "stories_intro": "نصوص قصيرة مع معاني الكلمات بالإنجليزية وأسئلة وقراءة صوتية يمكنك تشغيلها أثناء القراءة.",
+   "stories_all": "كل القصص باللغة {Language} ←",
+   "story_audio_label": "صوت",
+   "count_books": "الكتب: {n}",
+   "count_audiobooks": "الكتب الصوتية: {n}",
+   "count_stories": "القصص: {n}",
+   "level_label": "المستوى",
+   "words_label": "الكلمات: {n}",
+   "chars_label": "الحروف: {n}",
+   "chapters_label": "الفصول: {n}",
+   "audio_label": "كتاب صوتي",
+   "audio_badge": "كتاب صوتي · {min} د · صوت بالذكاء الاصطناعي",
+   "retold": "إعادة صياغة Biblyx",
+   "original_label": "مأخوذ عن",
+   "download_epub": "حمّل ملف EPUB المجاني",
+   "epub_size": "EPUB، {mb} م.ب · بلا تسجيل",
+   "how_title": "اقرأه مع الترجمة باللمس",
+   "how_android": "على Android: حمّل ملف EPUB وافتحه واختر Biblyx.",
+   "how_ios": "على iPhone: حمّل ملف EPUB، ثم في Biblyx المس + واختر الملف.",
+   "how_desktop": "على الكمبيوتر: ثبّت Biblyx على هاتفك وافتح ملف EPUB هناك.",
+   "how_qr": "امسح الرمز لفتح هذه الصفحة على هاتفك وتحميل ملف EPUB هناك وفتحه في Biblyx.",
+   "how_qr_alt": "رمز QR: هذه الصفحة",
+   "how_other": "أجهزة أخرى",
+   "excerpt_head": "اقرأ البداية",
+   "chapters_head": "المحتويات",
+   "chapters_all": "كل الفصول ({n})",
+   "listen_head": "استمع إلى الكتاب الصوتي",
+   "listen_note": "صوت بالذكاء الاصطناعي. النص الذي تسمعه هو نص هذه الطبعة.",
+   "related_head": "مزيد من الكتب باللغة {Language}",
+   "about_head": "عن هذا الكتاب",
+   "content_note_label": "ملاحظة عن المحتوى",
+   "demo_hint": "المس كلمة تحتها خط لتجرّب.",
+   "demo_lang": "المعاني باللغة",
+   "demo_note": "في تطبيق Biblyx يعمل هذا مع كل كلمة في كتبك أنت، وبلغتك.",
+   "ab_h1": "كتب صوتية مجانية لمتعلمي اللغات",
+   "ab_intro": "كتب سهلة مع كتاب صوتي كامل بعدة لغات ({k}). استمع إلى كل فصل في صفحة الكتاب، وحمّل النص نفسه كملف EPUB مجاني وتابع القراءة: في Biblyx يمكنك لمس أي كلمة لترى معناها.",
+   "ab_lang_head": "كتب صوتية باللغة {Language}",
+   "ab_minutes": "{min} د",
+   "ab_listen": "استمع",
+   "ab_speed": "السرعة",
+   "ab_quick": "استمع",
+   "ab_open": "كل الفصول مع النص",
+   "ab_follow": "العودة إلى موضع القراءة",
+   "cont_head": "تابع القراءة: الكتاب كاملًا في ملف EPUB المجاني",
+   "cont_text": "افتحه في Biblyx والمس أي كلمة لترى معناها في تلك الجملة بلغتك. احفظ الكلمات الجديدة وتدرّب عليها لاحقًا."
+  },
+  "names": {
+   "English": {
+    "n": "الإنجليزية",
+    "t": "الإنجليزية"
+   },
+   "French": {
+    "n": "الفرنسية",
+    "t": "الفرنسية"
+   },
+   "Spanish": {
+    "n": "الإسبانية",
+    "t": "الإسبانية"
+   },
+   "German": {
+    "n": "الألمانية",
+    "t": "الألمانية"
+   },
+   "Italian": {
+    "n": "الإيطالية",
+    "t": "الإيطالية"
+   },
+   "Portuguese": {
+    "n": "البرتغالية",
+    "t": "البرتغالية"
+   },
+   "Russian": {
+    "n": "الروسية",
+    "t": "الروسية"
+   },
+   "Polish": {
+    "n": "البولندية",
+    "t": "البولندية"
+   },
+   "Japanese": {
+    "n": "اليابانية",
+    "t": "اليابانية"
+   },
+   "Korean": {
+    "n": "الكورية",
+    "t": "الكورية"
+   },
+   "Chinese": {
+    "n": "الصينية",
+    "t": "الصينية"
+   },
+   "Arabic": {
+    "n": "العربية",
+    "t": "العربية"
+   },
+   "Turkish": {
+    "n": "التركية",
+    "t": "التركية"
+   },
+   "Azerbaijani": {
+    "n": "الأذربيجانية",
+    "t": "الأذربيجانية"
+   }
+  },
+  "nav": {
+   "home": [
+    "/ar/",
+    "الرئيسية"
+   ],
+   "items": [
+    [
+     "/ar/adillat-alqiraa/",
+     "الأدلة"
+    ],
+    [
+     "/ar/qisas-ingliziyya-qasira/",
+     "قصص"
+    ],
+    [
+     "/library/",
+     "كتب"
+    ],
+    [
+     "/library/audiobooks/",
+     "كتب صوتية"
+    ]
+   ]
+  }
+ }
+}
