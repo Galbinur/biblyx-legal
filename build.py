@@ -1001,7 +1001,7 @@ def audio_bar(lang: str, story: dict) -> str:
 
 # The button that brings the page back to the text being read after the visitor scrolled away (owner 2026-12-04:
 # scrolling up while the narration plays must not be pulled back down).
-FOLLOW = {"en": "Back to the reading", "tr": "Okunan yere dön", "az": "Oxunan yerə qayıt", "de": "Zurück zur Vorlesestelle",
+FOLLOW = {"en": "Back to the reading", "tr": "Okunan yere dön", "az": "Oxunan yerə qayıt", "de": "Zurück zur aktuellen Stelle",
           "es": "Volver a la lectura", "fr": "Revenir à la lecture", "it": "Torna alla lettura", "ru": "Вернуться к чтению",
           "pl": "Wróć do czytanego miejsca", "pt": "Voltar à leitura", "ja": "読み上げ位置に戻る", "ko": "읽는 위치로 돌아가기",
           "ar": "العودة إلى موضع القراءة"}

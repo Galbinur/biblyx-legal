@@ -8,9 +8,9 @@
    "hub_learning": "Öğrendiğim dil:",
    "shelf_h1": "Öğrenenler için {Language} kitaplar: ücretsiz EPUB ve ses",
    "shelf_h1_noaudio": "Öğrenenler için {Language} kitaplar: ücretsiz EPUB",
-   "shelf_h1_stories": "İngilizce anlamlarıyla {Language} kısa hikâyeler",
+   "shelf_h1_stories": "İngilizce kelime anlamlarıyla {Language} kısa hikâyeler",
    "shelf_intro": "Öğrenenler için {n} ücretsiz {Language} kitap: kolay uyarlamalardan özgün klasiklere.",
-   "shelf_intro_stories": "{Language} {n} kısa hikâye: tamamı burada ücretsiz, her birinde İngilizce kelime anlamları ve seslendirme var.",
+   "shelf_intro_stories": "{n} {Language} kısa hikâye: tamamı burada ücretsiz, her birinde İngilizce kelime anlamları ve seslendirme var.",
    "level_head": "Seviye {lv}",
    "audiobooks_head": "Sesli kitaplar",
    "audiobooks_intro": "Bu kitapların tam sesli kitabı var. Burada bölüm bölüm dinle ya da EPUB'da takip ederek oku.",
@@ -60,7 +60,11 @@
    "ab_open": "Tüm bölümler, metniyle",
    "ab_follow": "Okunan yere dön",
    "cont_head": "Okumaya devam et: kitabın tamamı ücretsiz EPUB'da",
-   "cont_text": "Biblyx'te aç ve bir kelimeye dokunarak o cümledeki anlamını kendi dilinde gör. Yeni kelimeleri kaydet, sonra tekrar et."
+   "cont_text": "Biblyx'te aç ve bir kelimeye dokunarak o cümledeki anlamını kendi dilinde gör. Yeni kelimeleri kaydet, sonra tekrar et.",
+   "shelf_intro_orig": "Öğrenenler için {n} ücretsiz {Language} kitap, hepsi özgün metniyle.",
+   "count_books_1": "{n} kitap",
+   "count_audiobooks_1": "{n} sesli kitap",
+   "count_stories_1": "{n} hikâye"
   },
   "names": {
    "English": {
@@ -135,30 +139,56 @@
      "Hikayeler"
     ],
     [
-     "/tr/ucretsiz-okuma-kitaplari/",
+     "/tr/ucretsiz-kitaplar/",
      "Kitaplar"
     ],
     [
-     "/tr/ucretsiz-okuma-kitaplari/sesli-kitaplar/",
+     "/tr/ucretsiz-kitaplar/sesli-kitaplar/",
      "Sesli kitaplar"
     ]
    ]
   },
   "seo": {
-   "hub_title": "Ücretsiz okuma kitapları: 12 dilde EPUB ve sesli kitap",
-   "hub_description": "Dil öğrenenler için {n} ücretsiz okuma kitabı: {k} dilde, A1'den C1'e kolay uyarlamalar ve klasikler, {a} tanesi sesli. EPUB'u indir, Biblyx'te çeviriyle oku.",
-   "shelf_title": "{LanguageN} okuma kitapları: ücretsiz EPUB ve sesli kitap",
-   "shelf_title_noaudio": "{LanguageN} okuma kitapları: ücretsiz EPUB indir",
+   "hub_title": "Dil öğrenenler için ücretsiz kitaplar: 12 dilde, A1–C1",
+   "hub_description": "Dil öğrenenler için {n} ücretsiz kitap: {k} dilde, A1'den C1'e kolay uyarlamalar ve klasikler, {a} tanesi sesli. EPUB'u indir, Biblyx'te çeviriyle oku.",
+   "shelf_title": "Öğrenenler için {LanguageN} kitaplar: ücretsiz EPUB ve ses",
+   "shelf_title_noaudio": "Öğrenenler için {LanguageN} kitaplar: ücretsiz EPUB",
    "shelf_title_stories": "{LanguageN} kısa hikâyeler: ücretsiz, sesli",
-   "shelf_description": "{n} ücretsiz {Language} okuma kitabı ({levels}){audio}. EPUB'u kayıt olmadan indir ve Biblyx'te kelimelere dokunarak çevirisiyle oku.",
-   "shelf_audio_part": ", {a} tanesi tam sesli kitaplı",
+   "shelf_description": "Dil öğrenenler için {n} ücretsiz {Language} kitap ({levels}){audio}. EPUB'u kayıt olmadan indir, Biblyx'te dokunarak çevirisiyle oku.",
+   "shelf_audio_part": ", {a} tanesinin sesli kitabı var",
    "shelf_description_more": "İlk bölümü burada oku.",
-   "shelf_description_stories": "{n} ücretsiz {Language} kısa hikâye ({levels}): tamamı burada, İngilizce kelime anlamları, sorular ve her hikâyede doğal sesle seslendirme.",
-   "ab_title": "Ücretsiz sesli kitaplar: {k} dilde A1–A2, dinle ve oku",
+   "shelf_description_stories": "{n} ücretsiz {Language} kısa hikâye ({levels}): tamamı burada, İngilizce kelime anlamları, sorular ve yapay zekâ sesiyle seslendirme.",
+   "ab_title": "Dil öğrenmek için ücretsiz sesli kitaplar: {k} dilde A1–A2",
    "ab_description": "Dil öğrenenler için {k} dilde {n} ücretsiz sesli kitap (A1–A2): her bölümü burada dinle, aynı metni ücretsiz EPUB olarak indir ve takip ederek oku."
   },
+  "index_shelves": {
+   "Spanish": {
+    "map": "C247 ispanyolca a1 kitap (500)",
+    "title": "İspanyolca okuma kitapları A1'den C1'e: ücretsiz, sesli",
+    "h1": "İspanyolca okuma kitapları: A1'den C1'e",
+    "description": "İspanyolca öğrenenler için {n} ücretsiz okuma kitabı ({levels}){audio}. A1'den başla, EPUB'u indir, Biblyx'te dokunarak çevirisini gör."
+   },
+   "French": {
+    "map": "C249 fransızca a1 kitap / başlangıç seviyesi fransızca (500; the head 'edito' is a textbook and is not used)",
+    "title": "Fransızca okuma kitapları A1'den C1'e: ücretsiz, sesli",
+    "h1": "Fransızca okuma kitapları: A1'den C1'e",
+    "description": "Fransızca öğrenenler için {n} ücretsiz okuma kitabı ({levels}){audio}. A1'den başla, EPUB'u indir, Biblyx'te dokunarak çevirisini gör."
+   },
+   "Korean": {
+    "map": "C251 korece okuma metinleri (500)",
+    "title": "Korece okuma metinleri: kolay kitaplar ve masallar, sesli",
+    "h1": "Korece okuma metinleri: kolay kitaplar ve masallar",
+    "description": "Korece öğrenenler için {n} kolay kitap ({levels}){audio} ve {s} Kore masalı. Burada oku ve dinle, Biblyx'te dokunarak çevirisini gör."
+   },
+   "Arabic": {
+    "map": "C243 arapça okuma / arapça kolay okuma metinleri (500)",
+    "title": "Arapça kolay okuma metinleri: kitaplar ve hikâyeler, sesli",
+    "h1": "Arapça kolay okuma metinleri: kitaplar ve hikâyeler",
+    "description": "Arapça öğrenenler için {n} kitap ({levels}){audio} ve {s} kısa hikâye. Burada oku ve dinle, Biblyx'te dokunarak çevirisini gör."
+   }
+  },
   "slugs": {
-   "hub": "ucretsiz-okuma-kitaplari",
+   "hub": "ucretsiz-kitaplar",
    "audiobooks": "sesli-kitaplar",
    "shelves": {
     "English": "ingilizce",
@@ -187,9 +217,9 @@
    "hub_learning": "Öyrəndiyim dil:",
    "shelf_h1": "Öyrənənlər üçün {Language} kitablar: pulsuz EPUB və səs",
    "shelf_h1_noaudio": "Öyrənənlər üçün {Language} kitablar: pulsuz EPUB",
-   "shelf_h1_stories": "İngilis dilində mənaları ilə {Language} qısa hekayələr",
+   "shelf_h1_stories": "{LanguageC} qısa hekayələr, ingiliscə söz mənaları ilə",
    "shelf_intro": "Öyrənənlər üçün {Language} {n} pulsuz kitab: sadələşdirilmiş uyğunlaşdırmalardan orijinal klassiklərə qədər.",
-   "shelf_intro_stories": "{Language} {n} qısa hekayə: hamısı tam və burada pulsuz, hər birində ingiliscə söz mənaları və səsləndirmə var.",
+   "shelf_intro_stories": "{LanguageC} {n} qısa hekayə: hamısı burada tam mətnlə və pulsuz, hər birində ingiliscə söz mənaları və səsləndirmə var.",
    "level_head": "Səviyyə {lv}",
    "audiobooks_head": "Səsli kitablar",
    "audiobooks_intro": "Bu kitabların tam səsli versiyası var. Burada fəsil-fəsil dinlə və ya EPUB-da izləyərək oxu.",
@@ -239,64 +269,68 @@
    "ab_open": "Bütün fəsillər, mətni ilə",
    "ab_follow": "Oxunan yerə qayıt",
    "cont_head": "Oxumağa davam et: kitabın tamamı pulsuz EPUB-dadır",
-   "cont_text": "Onu Biblyx-də aç və istənilən sözə toxunaraq həmin cümlədəki mənasını öz dilində gör. Yeni sözləri saxla və sonra məşq et."
+   "cont_text": "Onu Biblyx-də aç və istənilən sözə toxunaraq həmin cümlədəki mənasını öz dilində gör. Yeni sözləri saxla və sonra məşq et.",
+   "shelf_intro_orig": "Öyrənənlər üçün {Language} {n} pulsuz kitab, hamısı orijinal mətnlə.",
+   "count_books_1": "{n} kitab",
+   "count_audiobooks_1": "{n} səsli kitab",
+   "count_stories_1": "{n} hekayə"
   },
   "names": {
    "English": {
     "n": "İngilis dili",
-    "t": "İngilis dilində"
+    "t": "ingilis dilində"
    },
    "French": {
     "n": "Fransız dili",
-    "t": "Fransız dilində"
+    "t": "fransız dilində"
    },
    "Spanish": {
     "n": "İspan dili",
-    "t": "İspan dilində"
+    "t": "ispan dilində"
    },
    "German": {
     "n": "Alman dili",
-    "t": "Alman dilində"
+    "t": "alman dilində"
    },
    "Italian": {
     "n": "İtalyan dili",
-    "t": "İtalyan dilində"
+    "t": "italyan dilində"
    },
    "Portuguese": {
     "n": "Portuqal dili",
-    "t": "Portuqal dilində"
+    "t": "portuqal dilində"
    },
    "Russian": {
     "n": "Rus dili",
-    "t": "Rus dilində"
+    "t": "rus dilində"
    },
    "Polish": {
     "n": "Polyak dili",
-    "t": "Polyak dilində"
+    "t": "polyak dilində"
    },
    "Japanese": {
     "n": "Yapon dili",
-    "t": "Yapon dilində"
+    "t": "yapon dilində"
    },
    "Korean": {
     "n": "Koreya dili",
-    "t": "Koreya dilində"
+    "t": "koreya dilində"
    },
    "Chinese": {
     "n": "Çin dili",
-    "t": "Çin dilində"
+    "t": "çin dilində"
    },
    "Arabic": {
     "n": "Ərəb dili",
-    "t": "Ərəb dilində"
+    "t": "ərəb dilində"
    },
    "Turkish": {
     "n": "Türk dili",
-    "t": "Türk dilində"
+    "t": "türk dilində"
    },
    "Azerbaijani": {
     "n": "Azərbaycan dili",
-    "t": "Azərbaycan dilində"
+    "t": "azərbaycan dilində"
    }
   },
   "nav": {
@@ -320,18 +354,19 @@
    ]
   },
   "seo": {
-   "hub_title": "Pulsuz kitablar: 12 dildə EPUB və səsli kitablar",
+   "hub_title": "Dil öyrənənlər üçün pulsuz kitablar: 12 dildə, A1–C1",
    "hub_description": "Dil öyrənənlər üçün {n} pulsuz kitab: {k} dildə, A1-dən C1-ə asan uyğunlaşdırmalar və klassiklər, {a} kitab səsli. EPUB-u yüklə, Biblyx-də tərcümə ilə oxu.",
-   "shelf_title": "Pulsuz {Language} kitablar: EPUB və səsli kitab",
-   "shelf_title_noaudio": "Pulsuz {Language} kitablar: EPUB yüklə",
-   "shelf_title_stories": "{Language} qısa hekayələr: pulsuz, səsli",
+   "shelf_title": "{LanguageC} pulsuz kitablar: EPUB və səsli kitab",
+   "shelf_title_noaudio": "{LanguageC} pulsuz kitablar: EPUB yüklə",
+   "shelf_title_stories": "{LanguageC} qısa hekayələr: pulsuz, səsli",
    "shelf_description": "Öyrənənlər üçün {Language} {n} pulsuz kitab ({levels}){audio}. EPUB-u qeydiyyatsız yüklə və Biblyx-də sözə toxunaraq tərcüməsi ilə oxu.",
    "shelf_audio_part": ", {a} kitab tam səsli",
    "shelf_description_more": "Birinci fəsli burada oxu.",
-   "shelf_description_stories": "{Language} {n} pulsuz qısa hekayə ({levels}): hamısı burada tam, ingiliscə söz mənaları, suallar və hər hekayədə təbii səslə səsləndirmə.",
-   "ab_title": "Pulsuz səsli kitablar: {k} dildə A1–A2, dinlə və oxu",
+   "shelf_description_stories": "{LanguageC} {n} pulsuz qısa hekayə ({levels}): hamısı burada tam mətnlə, ingiliscə söz mənaları, suallar və süni intellekt səsi ilə səsləndirmə.",
+   "ab_title": "Dil öyrənmək üçün pulsuz səsli kitablar: {k} dildə A1–A2",
    "ab_description": "Dil öyrənənlər üçün {k} dildə {n} pulsuz səsli kitab (A1–A2): hər fəsli burada dinlə, eyni mətni pulsuz EPUB kimi yüklə və izləyərək oxu."
   },
+  "index_shelves": {},
   "slugs": {
    "hub": "pulsuz-kitablar",
    "audiobooks": "sesli-kitablar",
@@ -364,13 +399,13 @@
    "shelf_h1_noaudio": "Bücher auf {Language} für Lernende: kostenloses EPUB",
    "shelf_h1_stories": "Kurzgeschichten auf {Language} mit englischen Bedeutungen",
    "shelf_intro": "{n} kostenlose Bücher auf {Language} für Lernende, von leichten Nacherzählungen bis zu den Originalklassikern.",
-   "shelf_intro_stories": "{n} Kurzgeschichten auf {Language}, vollständig und hier kostenlos zu lesen, jeweils mit englischen Wortbedeutungen und Vertonung.",
+   "shelf_intro_stories": "{n} Kurzgeschichten auf {Language}, vollständig und hier kostenlos zu lesen, jeweils mit englischen Wortbedeutungen und Audio.",
    "level_head": "Niveau {lv}",
    "audiobooks_head": "Hörbücher",
    "audiobooks_intro": "Zu diesen Büchern gibt es ein vollständiges Hörbuch. Hör es hier Kapitel für Kapitel oder lies im EPUB mit.",
    "stories_head": "Kurzgeschichten auf {Language}",
    "stories_nav": "Kurzgeschichten",
-   "stories_intro": "Kurze Texte mit englischen Wortbedeutungen, Fragen und einer Vertonung, die du beim Lesen abspielen kannst.",
+   "stories_intro": "Kurze Texte mit englischen Wortbedeutungen, Fragen und einer KI-Stimme, die du beim Lesen abspielen kannst.",
    "stories_all": "Alle Geschichten auf {Language} →",
    "story_audio_label": "Audio",
    "count_books": "{n} Bücher",
@@ -412,9 +447,13 @@
    "ab_speed": "Tempo",
    "ab_quick": "Anhören",
    "ab_open": "Alle Kapitel, mit Text",
-   "ab_follow": "Zurück zur Vorlesestelle",
+   "ab_follow": "Zurück zur aktuellen Stelle",
    "cont_head": "Weiterlesen: Das ganze Buch steckt im kostenlosen EPUB",
-   "cont_text": "Öffne es in Biblyx und tippe auf ein Wort, um seine Bedeutung in diesem Satz in deiner Sprache zu sehen. Speichere neue Wörter und übe sie später."
+   "cont_text": "Öffne es in Biblyx und tippe auf ein Wort, um seine Bedeutung in diesem Satz in deiner Sprache zu sehen. Speichere neue Wörter und übe sie später.",
+   "count_books_1": "{n} Buch",
+   "count_audiobooks_1": "{n} Hörbuch",
+   "count_stories_1": "{n} Geschichte",
+   "shelf_intro_orig": "{n} kostenlose Bücher auf {Language} für Lernende, alle im Originaltext."
   },
   "names": {
    "English": {
@@ -501,15 +540,35 @@
   "seo": {
    "hub_title": "Kostenlose Bücher zum Sprachenlernen: EPUB und Hörbücher",
    "hub_description": "{n} kostenlose Bücher für Lernende in {k} Sprachen, A1 bis C1: leichte Nacherzählungen und Klassiker, {a} mit Hörbuch. EPUB laden und in Biblyx mit Übersetzung lesen.",
-   "shelf_title": "Bücher auf {Language} kostenlos: EPUB und Hörbuch",
-   "shelf_title_noaudio": "Bücher auf {Language} kostenlos lesen (EPUB)",
+   "shelf_title": "Bücher auf {Language} für Lernende: EPUB und Hörbuch",
+   "shelf_title_noaudio": "Bücher auf {Language} für Lernende: kostenloses EPUB",
    "shelf_title_stories": "Kurzgeschichten auf {Language} kostenlos, mit Audio",
-   "shelf_description": "{n} kostenlose Bücher auf {Language} für Anfänger und Lernende ({levels}){audio}. EPUB ohne Anmeldung laden und in Biblyx mit Übersetzung lesen.",
-   "shelf_audio_part": ", {a} mit vollständigem Hörbuch",
+   "shelf_description": "{n} kostenlose Bücher auf {Language} für Lernende ({levels}){audio}. EPUB ohne Anmeldung laden und in Biblyx mit Übersetzung lesen.",
+   "shelf_audio_part": ", {a} davon mit Hörbuch",
    "shelf_description_more": "Das erste Kapitel hier lesen.",
-   "shelf_description_stories": "{n} kostenlose Kurzgeschichten auf {Language} ({levels}), vollständig, mit englischen Wortbedeutungen, Fragen und Vertonung in natürlicher Stimme.",
+   "shelf_description_stories": "{n} kostenlose Kurzgeschichten auf {Language} ({levels}), vollständig, mit englischen Wortbedeutungen, Fragen und einer KI-Sprecherstimme.",
    "ab_title": "Kostenlose Hörbücher zum Sprachenlernen (A1–A2)",
    "ab_description": "{n} kostenlose Hörbücher in {k} Sprachen für Lernende auf A1–A2: Kapitel für Kapitel hier anhören, denselben Text als kostenloses EPUB laden, ohne Anmeldung."
+  },
+  "index_shelves": {
+   "Korean": {
+    "map": "C146 koreanisch lesen üben (500; 'lesen lernen' 5K means learning the alphabet and is not promised)",
+    "title": "Koreanisch lesen üben: leichte Bücher und Märchen mit Audio",
+    "h1": "Koreanisch lesen üben: leichte Bücher und Märchen",
+    "description": "{n} leichte koreanische Bücher ({levels}){audio} und {s} Märchen. Hier lesen und anhören, in Biblyx Wörter antippen und übersetzen."
+   },
+   "Russian": {
+    "map": "C176 russisch lesen üben / russische Lektüre für Anfänger (500)",
+    "title": "Russisch lesen üben: kostenlose Lektüre von A1 bis C1",
+    "h1": "Russisch lesen üben: Lektüre für Lernende",
+    "description": "{n} kostenlose russische Bücher ({levels}){audio}, von leichten Nacherzählungen bis zu Originalen. In Biblyx Wörter antippen und übersetzen."
+   },
+   "Arabic": {
+    "map": "C168 arabisch lesen üben / arabisch Text Anfänger (500)",
+    "title": "Arabisch lesen üben: leichte Bücher und Geschichten",
+    "h1": "Arabisch lesen üben: leichte Bücher und Geschichten",
+    "description": "{n} kostenlose arabische Bücher ({levels}){audio} und {s} kurze Geschichten. Hier lesen und anhören, in Biblyx Wörter antippen und übersetzen."
+   }
   },
   "slugs": {
    "hub": "kostenlose-buecher",
@@ -593,7 +652,11 @@
    "ab_open": "Todos los capítulos, con el texto",
    "ab_follow": "Volver a la lectura",
    "cont_head": "Sigue leyendo: el libro completo está en el EPUB gratis",
-   "cont_text": "Ábrelo en Biblyx y toca cualquier palabra para ver qué significa en esa frase, en tu idioma. Guarda las palabras nuevas y practícalas después."
+   "cont_text": "Ábrelo en Biblyx y toca cualquier palabra para ver qué significa en esa frase, en tu idioma. Guarda las palabras nuevas y practícalas después.",
+   "count_books_1": "{n} libro",
+   "count_audiobooks_1": "{n} audiolibro",
+   "count_stories_1": "{n} cuento",
+   "shelf_intro_orig": "{n} libros gratis en {Language} para estudiantes, todos en su texto original."
   },
   "names": {
    "English": {
@@ -680,15 +743,23 @@
   "seo": {
    "hub_title": "Libros gratis para aprender idiomas: EPUB y audiolibros",
    "hub_description": "{n} libros gratis para estudiantes de {k} idiomas, de A1 a C1: versiones fáciles y clásicos, {a} con audiolibro. Descarga el EPUB y léelo en Biblyx con traducción.",
-   "shelf_title": "Libros gratis en {Language} para principiantes y audio",
-   "shelf_title_noaudio": "Libros gratis en {Language} para principiantes (EPUB)",
+   "shelf_title": "Libros gratis en {Language}: EPUB y audiolibros",
+   "shelf_title_noaudio": "Libros gratis en {Language} para estudiantes (EPUB)",
    "shelf_title_stories": "Cuentos en {Language} gratis, con audio",
-   "shelf_description": "{n} libros gratis en {Language} para principiantes y estudiantes ({levels}){audio}. Descarga el EPUB sin registro y léelo en Biblyx con traducción.",
+   "shelf_description": "{n} libros gratis en {Language} para estudiantes ({levels}){audio}. Descarga el EPUB sin registro y léelo en Biblyx con traducción.",
    "shelf_audio_part": ", {a} con audiolibro completo",
    "shelf_description_more": "Lee aquí el primer capítulo.",
-   "shelf_description_stories": "{n} cuentos gratis en {Language} ({levels}), completos, con significados de palabras en inglés, preguntas y narración con voz natural.",
+   "shelf_description_stories": "{n} cuentos gratis en {Language} ({levels}), completos, con significados de palabras en inglés, preguntas y narración con voz de IA.",
    "ab_title": "Audiolibros gratis para aprender idiomas (A1–A2)",
    "ab_description": "{n} audiolibros gratis en {k} idiomas para nivel A1–A2: escucha cada capítulo aquí y descarga el mismo texto como EPUB gratis para leer a la vez."
+  },
+  "index_shelves": {
+   "Korean": {
+    "map": "C203 lectura en coreano nivel básico + C204 leer coreano / lectura en coreano para principiantes (500)",
+    "title": "Lectura en coreano para principiantes: libros y cuentos",
+    "h1": "Lectura en coreano para principiantes",
+    "description": "{n} libros fáciles en coreano ({levels}){audio} y {s} cuentos populares. Léelos y escúchalos aquí, y toca las palabras en Biblyx para traducirlas."
+   }
   },
   "slugs": {
    "hub": "libros-gratis",
@@ -772,7 +843,11 @@
    "ab_open": "Tous les chapitres, avec le texte",
    "ab_follow": "Revenir à la lecture",
    "cont_head": "Continuez la lecture : le livre entier est dans l'EPUB gratuit",
-   "cont_text": "Ouvrez-le dans Biblyx et touchez un mot pour voir son sens dans cette phrase, dans votre langue. Enregistrez les nouveaux mots et révisez-les plus tard."
+   "cont_text": "Ouvrez-le dans Biblyx et touchez un mot pour voir son sens dans cette phrase, dans votre langue. Enregistrez les nouveaux mots et révisez-les plus tard.",
+   "count_books_1": "{n} livre",
+   "count_audiobooks_1": "{n} livre audio",
+   "count_stories_1": "{n} histoire",
+   "shelf_intro_orig": "{n} livres gratuits en {Language} pour apprenants, tous dans leur texte original."
   },
   "names": {
    "English": {
@@ -859,15 +934,23 @@
   "seo": {
    "hub_title": "Livres gratuits pour apprendre les langues : EPUB et audio",
    "hub_description": "{n} livres gratuits pour apprendre {k} langues, du niveau A1 au C1 : versions faciles et classiques, {a} avec livre audio. Téléchargez l'EPUB et lisez-le dans Biblyx.",
-   "shelf_title": "Livres en {Language} gratuits pour débutants et audio",
-   "shelf_title_noaudio": "Livres en {Language} gratuits pour débutants (EPUB)",
-   "shelf_title_stories": "Histoires en {Language} gratuites, avec audio",
-   "shelf_description": "{n} livres gratuits en {Language} pour débutants et apprenants ({levels}){audio}. Téléchargez l'EPUB sans inscription et lisez-le dans Biblyx.",
+   "shelf_title": "Livres gratuits en {Language} : EPUB et livres audio",
+   "shelf_title_noaudio": "Livres gratuits en {Language} pour apprenants (EPUB)",
+   "shelf_title_stories": "Histoires courtes en {Language} gratuites, avec audio",
+   "shelf_description": "{n} livres gratuits en {Language} pour apprenants ({levels}){audio}. Téléchargez l'EPUB sans inscription et lisez-le dans Biblyx.",
    "shelf_audio_part": ", dont {a} avec livre audio complet",
    "shelf_description_more": "Lisez le premier chapitre ici.",
-   "shelf_description_stories": "{n} histoires courtes gratuites en {Language} ({levels}), complètes, avec le sens des mots en anglais, des questions et une narration.",
+   "shelf_description_stories": "{n} histoires courtes gratuites en {Language} ({levels}), complètes, avec le sens des mots en anglais, des questions et une narration par voix IA.",
    "ab_title": "Livres audio gratuits pour apprendre les langues (A1–A2)",
    "ab_description": "{n} livres audio gratuits en {k} langues pour le niveau A1–A2 : écoutez chaque chapitre ici et téléchargez le même texte en EPUB gratuit."
+  },
+  "index_shelves": {
+   "Arabic": {
+    "map": "C208 lire l'arabe / lecture arabe débutant (500)",
+    "title": "Lecture arabe débutant : livres et histoires avec audio",
+    "h1": "Lecture en arabe pour débutants : livres et histoires",
+    "description": "{n} livres en arabe ({levels}){audio} et {s} histoires courtes. Lisez et écoutez ici, puis touchez les mots dans Biblyx pour les traduire."
+   }
   },
   "slugs": {
    "hub": "livres-gratuits",
@@ -951,7 +1034,11 @@
    "ab_open": "Tutti i capitoli, con il testo",
    "ab_follow": "Torna alla lettura",
    "cont_head": "Continua a leggere: il libro intero è nell'EPUB gratis",
-   "cont_text": "Aprilo in Biblyx e tocca una parola per vedere cosa significa in quella frase, nella tua lingua. Salva le parole nuove e ripassale più tardi."
+   "cont_text": "Aprilo in Biblyx e tocca una parola per vedere cosa significa in quella frase, nella tua lingua. Salva le parole nuove e ripassale più tardi.",
+   "count_books_1": "{n} libro",
+   "count_audiobooks_1": "{n} audiolibro",
+   "count_stories_1": "{n} racconto",
+   "shelf_intro_orig": "{n} libri gratis in {Language} per chi impara, tutti nel testo originale."
   },
   "names": {
    "English": {
@@ -1038,16 +1125,17 @@
   "seo": {
    "hub_title": "Libri gratis per imparare le lingue: EPUB e audiolibri",
    "hub_description": "{n} libri gratis per chi studia {k} lingue, dal livello A1 al C1: versioni facili e classici, {a} con audiolibro. Scarica l'EPUB e leggilo in Biblyx con la traduzione.",
-   "shelf_title": "Libri in {Language} per principianti gratis e audiolibri",
-   "shelf_title_noaudio": "Libri in {Language} per principianti gratis (EPUB)",
+   "shelf_title": "Libri gratis in {Language}: EPUB e audiolibri",
+   "shelf_title_noaudio": "Libri gratis in {Language} per chi impara (EPUB)",
    "shelf_title_stories": "Racconti in {Language} gratis, con audio",
-   "shelf_description": "{n} libri in {Language} gratis per principianti ({levels}){audio}. Scarica l'EPUB senza registrazione e leggilo in Biblyx con la traduzione.",
+   "shelf_description": "{n} libri gratis in {Language} per chi impara ({levels}){audio}. Scarica l'EPUB senza registrazione e leggilo in Biblyx con la traduzione.",
    "shelf_audio_part": ", {a} con audiolibro completo",
    "shelf_description_more": "Leggi qui il primo capitolo.",
-   "shelf_description_stories": "{n} racconti gratis in {Language} ({levels}), completi, con i significati delle parole in inglese, domande e una narrazione con voce naturale.",
+   "shelf_description_stories": "{n} racconti gratis in {Language} ({levels}), completi, con i significati delle parole in inglese, domande e una narrazione con voce IA.",
    "ab_title": "Audiolibri gratis per imparare le lingue (A1–A2)",
-   "ab_description": "{n} audiolibri gratis in {k} lingue per il livello A1–A2: ascolta ogni capitolo qui e scarica lo stesso testo come EPUB gratis da seguire."
+   "ab_description": "{n} audiolibri gratis in {k} lingue per il livello A1–A2: ascolta ogni capitolo qui e scarica lo stesso testo come EPUB gratis per leggere mentre ascolti."
   },
+  "index_shelves": {},
   "slugs": {
    "hub": "libri-gratis",
    "audiobooks": "audiolibri",
@@ -1098,7 +1186,7 @@
    "chapters_label": "{n} capítulos",
    "audio_label": "Audiolivro",
    "audio_badge": "Audiolivro · {min} min · narração por IA",
-   "retold": "Adaptado pela Biblyx",
+   "retold": "Adaptado pelo Biblyx",
    "original_label": "Baseado em",
    "download_epub": "Baixar o EPUB grátis",
    "epub_size": "EPUB, {mb} MB · sem cadastro",
@@ -1130,7 +1218,11 @@
    "ab_open": "Todos os capítulos, com o texto",
    "ab_follow": "Voltar à leitura",
    "cont_head": "Continue lendo: o livro inteiro está no EPUB grátis",
-   "cont_text": "Abra no Biblyx e toque em qualquer palavra para ver o que ela significa naquela frase, no seu idioma. Salve as palavras novas e pratique depois."
+   "cont_text": "Abra no Biblyx e toque em qualquer palavra para ver o que ela significa naquela frase, no seu idioma. Salve as palavras novas e pratique depois.",
+   "count_books_1": "{n} livro",
+   "count_audiobooks_1": "{n} audiolivro",
+   "count_stories_1": "{n} conto",
+   "shelf_intro_orig": "{n} livros grátis em {Language} para estudantes, todos no texto original."
   },
   "names": {
    "English": {
@@ -1217,15 +1309,29 @@
   "seo": {
    "hub_title": "Livros grátis para aprender idiomas: EPUB e audiolivros",
    "hub_description": "{n} livros grátis para quem aprende {k} idiomas, do A1 ao C1: versões fáceis e clássicos, {a} com audiolivro. Baixe o EPUB e leia no Biblyx com tradução ao tocar.",
-   "shelf_title": "Livros em {Language} para iniciantes grátis e áudio",
-   "shelf_title_noaudio": "Livros em {Language} para iniciantes grátis (EPUB)",
+   "shelf_title": "Livros grátis em {Language}: EPUB e áudio",
+   "shelf_title_noaudio": "Livros grátis em {Language} para estudantes (EPUB)",
    "shelf_title_stories": "Contos em {Language} grátis, com áudio",
-   "shelf_description": "{n} livros em {Language} para iniciantes grátis ({levels}){audio}. Baixe o EPUB sem cadastro e leia no Biblyx tocando nas palavras para ver a tradução.",
+   "shelf_description": "{n} livros grátis em {Language} para estudantes ({levels}){audio}. Baixe o EPUB sem cadastro e leia no Biblyx tocando nas palavras para ver a tradução.",
    "shelf_audio_part": ", {a} com audiolivro completo",
    "shelf_description_more": "Leia aqui o primeiro capítulo.",
-   "shelf_description_stories": "{n} contos grátis em {Language} ({levels}), completos, com significados das palavras em inglês, perguntas e narração com voz natural.",
+   "shelf_description_stories": "{n} contos grátis em {Language} ({levels}), completos, com significados das palavras em inglês, perguntas e narração com voz de IA.",
    "ab_title": "Audiolivros grátis para aprender idiomas (A1–A2)",
-   "ab_description": "{n} audiolivros grátis em {k} idiomas para o nível A1–A2: ouça cada capítulo aqui e baixe o mesmo texto como EPUB grátis para acompanhar."
+   "ab_description": "{n} audiolivros grátis em {k} idiomas para o nível A1–A2: ouça cada capítulo aqui e baixe o mesmo texto como EPUB grátis para acompanhar a leitura."
+  },
+  "index_shelves": {
+   "Japanese": {
+    "map": "C159 textos em japonês para iniciantes (5K)",
+    "title": "Textos em japonês para iniciantes: livros e contos com áudio",
+    "h1": "Textos em japonês para iniciantes",
+    "description": "{n} livros em japonês ({levels}){audio} e {s} contos. Leia e ouça aqui e toque nas palavras no Biblyx para ver a tradução."
+   },
+   "Korean": {
+    "map": "C238 textos em coreano para iniciantes (500)",
+    "title": "Textos em coreano para iniciantes: livros e contos com áudio",
+    "h1": "Textos em coreano para iniciantes",
+    "description": "{n} livros fáceis em coreano ({levels}){audio} e {s} contos populares. Leia e ouça aqui e toque nas palavras no Biblyx para ver a tradução."
+   }
   },
   "slugs": {
    "hub": "livros-gratis",
@@ -1253,13 +1359,13 @@
    "crumb_library": "Бесплатные книги",
    "crumb_audiobooks": "Аудиокниги",
    "hub_h1": "Бесплатные книги для изучающих языки",
-   "hub_intro": "Бесплатные книги EPUB для изучающих языки, по языкам и уровням. У некоторых из них ({a}) есть полная аудиокнига, которую можно послушать здесь. Откройте любую книгу в Biblyx, нажмите на слово или предложение и увидите перевод в контексте.",
+   "hub_intro": "Бесплатные книги EPUB для изучающих языки, по языкам и уровням. У {a} из них есть полная аудиокнига, которую можно послушать здесь. Откройте любую книгу в Biblyx, нажмите на слово или предложение и увидите перевод в контексте.",
    "hub_learning": "Я изучаю:",
    "shelf_h1": "Книги на {Language} для изучающих язык: бесплатный EPUB и аудио",
    "shelf_h1_noaudio": "Книги на {Language} для изучающих язык: бесплатный EPUB",
    "shelf_h1_stories": "Рассказы на {Language} со значениями на английском",
-   "shelf_intro": "Бесплатные книги на {Language} для изучающих ({n}): от простых пересказов до оригинальной классики.",
-   "shelf_intro_stories": "Рассказы на {Language} ({n}): полностью и бесплатно здесь, у каждого значения слов на английском и озвучка.",
+   "shelf_intro": "Бесплатные книги на {Language} для изучающих язык, всего {n}: от простых пересказов до оригинальной классики.",
+   "shelf_intro_stories": "Рассказы на {Language}, всего {n}: полностью и бесплатно здесь, у каждого значения слов на английском и озвучка.",
    "level_head": "Уровень {lv}",
    "audiobooks_head": "Аудиокниги",
    "audiobooks_intro": "У этих книг есть полная аудиокнига. Слушайте здесь по главам или следите за текстом в EPUB.",
@@ -1300,7 +1406,7 @@
    "demo_lang": "Значения на",
    "demo_note": "В приложении Biblyx это работает с каждым словом ваших собственных книг, на вашем языке.",
    "ab_h1": "Бесплатные аудиокниги для изучающих языки",
-   "ab_intro": "Простые книги с полной аудиокнигой на разных языках ({k}). Слушайте каждую главу на странице книги, скачайте тот же текст бесплатно в EPUB и следите за чтением: в Biblyx можно нажать на любое слово и увидеть его значение.",
+   "ab_intro": "Простые книги с полной аудиокнигой на {k} языках. Слушайте каждую главу на странице книги, скачайте тот же текст бесплатно в EPUB и следите за чтением: в Biblyx можно нажать на любое слово и увидеть его значение.",
    "ab_lang_head": "Аудиокниги на {Language}",
    "ab_minutes": "{min} мин",
    "ab_listen": "Слушать",
@@ -1309,7 +1415,11 @@
    "ab_open": "Все главы с текстом",
    "ab_follow": "Вернуться к чтению",
    "cont_head": "Читайте дальше: вся книга в бесплатном EPUB",
-   "cont_text": "Откройте его в Biblyx и нажмите на любое слово, чтобы увидеть его значение в этом предложении на вашем языке. Сохраняйте новые слова и повторяйте их позже."
+   "cont_text": "Откройте его в Biblyx и нажмите на любое слово, чтобы увидеть его значение в этом предложении на вашем языке. Сохраняйте новые слова и повторяйте их позже.",
+   "shelf_intro_orig": "Бесплатные книги на {Language} для изучающих язык, всего {n}, все в оригинальном тексте.",
+   "count_books_1": "Книг: {n}",
+   "count_audiobooks_1": "Аудиокниг: {n}",
+   "count_stories_1": "Рассказов: {n}"
   },
   "names": {
    "English": {
@@ -1395,16 +1505,24 @@
   },
   "seo": {
    "hub_title": "Книги для изучения языков бесплатно: EPUB и аудиокниги",
-   "hub_description": "Бесплатные книги для изучающих языки: {n} книг на разных языках ({k}), от A1 до C1, адаптации и классика, {a} с аудиокнигой. Скачайте EPUB и читайте в Biblyx.",
-   "shelf_title": "Книги на {Language} читать бесплатно: EPUB и аудио",
-   "shelf_title_noaudio": "Книги на {Language} читать бесплатно (EPUB)",
+   "hub_description": "Бесплатные книги для изучающих языки: {n} книг на {k} языках, от A1 до C1, адаптации и классика, из них {a} с аудиокнигой. Скачайте EPUB и читайте в Biblyx.",
+   "shelf_title": "Книги на {Language} для изучающих язык: EPUB и аудио",
+   "shelf_title_noaudio": "Книги на {Language} для изучающих язык (EPUB)",
    "shelf_title_stories": "Рассказы на {Language} бесплатно, с аудио",
-   "shelf_description": "Книги на {Language} для начинающих ({levels}), бесплатно: {n}{audio}. Скачайте EPUB без регистрации и читайте в Biblyx с переводом.",
+   "shelf_description": "Бесплатные книги на {Language} для изучающих язык ({levels}), всего {n}{audio}. Скачайте EPUB без регистрации и читайте в Biblyx с переводом.",
    "shelf_audio_part": ", из них с аудиокнигой: {a}",
    "shelf_description_more": "Первую главу можно прочитать здесь.",
-   "shelf_description_stories": "Рассказы на {Language} бесплатно ({levels}): {n}, полностью, со значениями слов на английском, вопросами и озвучкой естественным голосом.",
+   "shelf_description_stories": "Бесплатные рассказы на {Language} ({levels}), всего {n}: полный текст, значения слов на английском, вопросы и озвучка ИИ.",
    "ab_title": "Аудиокниги для изучения языков бесплатно (A1–A2)",
-   "ab_description": "Бесплатные аудиокниги для уровня A1–A2 на разных языках ({k}): {n}. Слушайте каждую главу здесь и скачайте тот же текст в бесплатном EPUB."
+   "ab_description": "{n} бесплатных аудиокниг на {k} языках для уровня A1–A2. Слушайте каждую главу здесь и скачайте тот же текст в бесплатном EPUB."
+  },
+  "index_shelves": {
+   "Chinese": {
+    "map": "C242 тексты на китайском (500; the 'HSK 1' part is not promised: our levels are CEFR)",
+    "title": "Тексты на китайском для начинающих: книги и сказки с аудио",
+    "h1": "Тексты на китайском для начинающих",
+    "description": "Книги на китайском ({levels}), всего {n}{audio}, и сказки. Читайте и слушайте здесь, а в Biblyx нажмите на слово, чтобы увидеть перевод."
+   }
   },
   "slugs": {
    "hub": "besplatnye-knigi",
@@ -1438,7 +1556,7 @@
    "shelf_h1_noaudio": "Książki po {Language} dla uczących się: darmowy EPUB",
    "shelf_h1_stories": "Opowiadania po {Language} ze znaczeniami po angielsku",
    "shelf_intro": "Darmowe książki po {Language} dla uczących się ({n}): od łatwych adaptacji po oryginalną klasykę.",
-   "shelf_intro_stories": "Opowiadania po {Language} ({n}): całe i za darmo do czytania tutaj, każde ze znaczeniami słów po angielsku i nagraniem lektora.",
+   "shelf_intro_stories": "Opowiadania po {Language} ({n}): całe i za darmo do czytania tutaj, każde ze znaczeniami słów po angielsku i nagraniem lektora AI.",
    "level_head": "Poziom {lv}",
    "audiobooks_head": "Audiobooki",
    "audiobooks_intro": "Te książki mają pełny audiobook. Słuchaj tutaj rozdział po rozdziale albo czytaj równolegle w EPUB.",
@@ -1479,7 +1597,7 @@
    "demo_lang": "Znaczenia po",
    "demo_note": "W aplikacji Biblyx działa to z każdym słowem Twoich własnych książek, w Twoim języku.",
    "ab_h1": "Darmowe audiobooki dla uczących się języków",
-   "ab_intro": "Łatwe książki z pełnym audiobookiem w różnych językach ({k}). Słuchaj każdego rozdziału na stronie książki, pobierz ten sam tekst jako darmowy EPUB i czytaj równolegle: w Biblyx dotykasz słowa i widzisz jego znaczenie.",
+   "ab_intro": "Łatwe książki z pełnym audiobookiem w {k} językach. Słuchaj każdego rozdziału na stronie książki, pobierz ten sam tekst jako darmowy EPUB i czytaj równolegle: w Biblyx dotykasz słowa i widzisz jego znaczenie.",
    "ab_lang_head": "Audiobooki po {Language}",
    "ab_minutes": "{min} min",
    "ab_listen": "Słuchaj",
@@ -1488,7 +1606,11 @@
    "ab_open": "Wszystkie rozdziały z tekstem",
    "ab_follow": "Wróć do czytania",
    "cont_head": "Czytaj dalej: cała książka jest w darmowym EPUB",
-   "cont_text": "Otwórz go w Biblyx i dotknij dowolnego słowa, aby zobaczyć, co znaczy w tym zdaniu, w Twoim języku. Zapisuj nowe słowa i ćwicz je później."
+   "cont_text": "Otwórz go w Biblyx i dotknij dowolnego słowa, aby zobaczyć, co znaczy w tym zdaniu, w Twoim języku. Zapisuj nowe słowa i ćwicz je później.",
+   "shelf_intro_orig": "Darmowe książki po {Language} dla uczących się ({n}), wszystkie w oryginalnym tekście.",
+   "count_books_1": "Książki: {n}",
+   "count_audiobooks_1": "Audiobooki: {n}",
+   "count_stories_1": "Opowiadania: {n}"
   },
   "names": {
    "English": {
@@ -1574,17 +1696,18 @@
   },
   "seo": {
    "hub_title": "Darmowe książki do nauki języków: EPUB i audiobooki",
-   "hub_description": "Darmowe książki dla uczących się języków ({n}) w różnych językach ({k}), od A1 do C1: łatwe adaptacje i klasyka, z audiobookiem: {a}. Pobierz EPUB i czytaj w Biblyx.",
-   "shelf_title": "Darmowe książki po {Language}: EPUB i audiobooki",
-   "shelf_title_noaudio": "Darmowe książki po {Language} dla początkujących (EPUB)",
+   "hub_description": "Darmowe książki dla uczących się ({n}) w {k} językach, od A1 do C1: łatwe adaptacje i klasyka, w tym {a} z audiobookiem. Pobierz EPUB i czytaj w Biblyx.",
+   "shelf_title": "Książki po {Language} dla uczących się: EPUB i audio",
+   "shelf_title_noaudio": "Książki po {Language} dla uczących się (EPUB)",
    "shelf_title_stories": "Opowiadania po {Language} za darmo, z audio",
-   "shelf_description": "Darmowe książki po {Language} dla początkujących ({levels}): {n}{audio}. Pobierz EPUB bez rejestracji i czytaj w Biblyx z tłumaczeniem.",
-   "shelf_audio_part": ", z pełnym audiobookiem: {a}",
+   "shelf_description": "Darmowe książki po {Language} dla uczących się ({levels}), razem: {n}{audio}. Pobierz EPUB bez rejestracji i czytaj w Biblyx z tłumaczeniem.",
+   "shelf_audio_part": ", w tym z pełnym audiobookiem: {a}",
    "shelf_description_more": "Pierwszy rozdział przeczytasz tutaj.",
-   "shelf_description_stories": "Darmowe opowiadania po {Language} ({levels}): {n}, całe, ze znaczeniami słów po angielsku, pytaniami i nagraniem lektora.",
+   "shelf_description_stories": "Darmowe opowiadania po {Language} ({levels}), razem: {n}. Pełne teksty, znaczenia słów po angielsku, pytania i lektor AI. Czytaj tutaj, bez rejestracji.",
    "ab_title": "Darmowe audiobooki do nauki języków (A1–A2)",
-   "ab_description": "Darmowe audiobooki do nauki języków na poziomie A1–A2 w różnych językach ({k}): {n}. Słuchaj tu każdego rozdziału i pobierz ten sam tekst w EPUB."
+   "ab_description": "Darmowe audiobooki do nauki języków na poziomie A1–A2 w {k} językach: {n}. Słuchaj tu każdego rozdziału i pobierz ten sam tekst w EPUB."
   },
+  "index_shelves": {},
   "slugs": {
    "hub": "darmowe-ksiazki",
    "audiobooks": "audiobooki",
@@ -1667,7 +1790,11 @@
    "ab_open": "全章とテキスト",
    "ab_follow": "読み上げ位置に戻る",
    "cont_head": "続きを読む：本の全文は無料EPUBに",
-   "cont_text": "Biblyxで開き、単語をタップすると、その文での意味があなたの言語で表示されます。新しい単語を保存して、あとで復習しましょう。"
+   "cont_text": "Biblyxで開き、単語をタップすると、その文での意味があなたの言語で表示されます。新しい単語を保存して、あとで復習しましょう。",
+   "shelf_intro_orig": "学習者向けの{Language}の無料の本{n}冊。すべて原文のままです。",
+   "count_books_1": "{n}冊",
+   "count_audiobooks_1": "オーディオブック{n}冊",
+   "count_stories_1": "{n}話"
   },
   "names": {
    "English": {
@@ -1742,30 +1869,38 @@
      "物語"
     ],
     [
-     "/ja/muryo-tadoku/",
+     "/ja/muryo-no-hon/",
      "本"
     ],
     [
-     "/ja/muryo-tadoku/audiobook/",
+     "/ja/muryo-no-hon/audiobook/",
      "オーディオブック"
     ]
    ]
   },
   "seo": {
-   "hub_title": "多読 無料：12言語のやさしい本とオーディオブック",
+   "hub_title": "語学学習者向けの無料の本：12言語のEPUBとオーディオブック",
    "hub_description": "語学学習者向けの無料の本{n}冊。{k}言語、A1〜C1のやさしいリライトと名作、{a}冊はオーディオブック付き。EPUBをダウンロードしてBiblyxでタップ翻訳しながら読めます。",
-   "shelf_title": "{LanguageN}多読 無料：やさしい本のEPUBと音声",
-   "shelf_title_noaudio": "{LanguageN}多読 無料：やさしい本のEPUB",
+   "shelf_title": "学習者向けの{LanguageN}の本：無料EPUBと音声",
+   "shelf_title_noaudio": "学習者向けの{LanguageN}の本：無料EPUB",
    "shelf_title_stories": "{LanguageN}の短編 無料：音声付き",
-   "shelf_description": "{LanguageN}多読に使える無料の本{n}冊（{levels}）{audio}。登録不要でEPUBをダウンロードし、Biblyxで単語をタップして訳を見ながら読めます。",
+   "shelf_description": "学習者向けの{LanguageN}の無料の本{n}冊（{levels}）{audio}。登録不要でEPUBをダウンロードし、Biblyxで単語をタップして訳を見ながら読めます。",
    "shelf_audio_part": "、うち{a}冊はオーディオブック付き",
    "shelf_description_more": "第1章はこのページで読めます。",
-   "shelf_description_stories": "{LanguageN}の無料短編{n}話（{levels}）。全文をこのページで読めます。各話に英語の単語の意味、内容を確かめる質問、自然な声の朗読が付いていて、登録は不要です。",
-   "ab_title": "無料オーディオブックで多読：{k}言語・A1〜A2",
+   "shelf_description_stories": "{LanguageN}の無料短編{n}話（{levels}）。全文をこのページで読めます。各話に英語の単語の意味、内容を確かめる質問、AI音声の朗読が付いていて、登録は不要です。",
+   "ab_title": "語学学習のための無料オーディオブック：{k}言語・A1〜A2",
    "ab_description": "A1〜A2の学習者向け、{k}言語の無料オーディオブック{n}冊。各章をここで聞き、同じテキストを無料EPUBでダウンロードして読みながら聞けます。"
   },
+  "index_shelves": {
+   "Korean": {
+    "map": "C291 韓国語 本 初心者 (500)",
+    "title": "韓国語の本 初心者向け：やさしい本と昔話、音声付き",
+    "h1": "初心者向けの韓国語の本",
+    "description": "初心者向けの韓国語の本{n}冊（{levels}）{audio}と、英語の単語の意味が付いた昔話{s}話。ここで読んで聞き、Biblyxで単語をタップして訳を確認できます。"
+   }
+  },
   "slugs": {
-   "hub": "muryo-tadoku",
+   "hub": "muryo-no-hon",
    "audiobooks": "audiobook",
    "shelves": {
     "English": "eigo",
@@ -1846,7 +1981,11 @@
    "ab_open": "전체 장과 텍스트",
    "ab_follow": "읽는 위치로 돌아가기",
    "cont_head": "계속 읽기: 책 전체는 무료 EPUB에 있습니다",
-   "cont_text": "Biblyx에서 열고 단어를 탭하면 그 문장에서의 뜻을 내 언어로 볼 수 있습니다. 새 단어를 저장하고 나중에 복습하세요."
+   "cont_text": "Biblyx에서 열고 단어를 탭하면 그 문장에서의 뜻을 내 언어로 볼 수 있습니다. 새 단어를 저장하고 나중에 복습하세요.",
+   "shelf_intro_orig": "학습자를 위한 무료 {Language} 책 {n}권. 모두 원문 그대로입니다.",
+   "count_books_1": "{n}권",
+   "count_audiobooks_1": "오디오북 {n}권",
+   "count_stories_1": "{n}편"
   },
   "names": {
    "English": {
@@ -1931,17 +2070,31 @@
    ]
   },
   "seo": {
-   "hub_title": "무료 원서 읽기: 12개 언어 EPUB과 오디오북",
+   "hub_title": "언어 학습자를 위한 무료 책: 12개 언어 EPUB과 오디오북",
    "hub_description": "언어 학습자를 위한 무료 책 {n}권. {k}개 언어, A1~C1 쉬운 각색본과 고전, {a}권은 오디오북 포함. EPUB을 받아 Biblyx에서 단어를 탭해 번역을 보며 읽으세요.",
-   "shelf_title": "무료 {LanguageN} 원서 읽기: EPUB과 오디오북",
-   "shelf_title_noaudio": "무료 {LanguageN} 원서 읽기: EPUB 다운로드",
+   "shelf_title": "학습자를 위한 {LanguageN} 책: 무료 EPUB과 오디오북",
+   "shelf_title_noaudio": "학습자를 위한 {LanguageN} 책: 무료 EPUB",
    "shelf_title_stories": "무료 {LanguageN} 단편: 오디오 포함",
-   "shelf_description": "학습자를 위한 무료 {LanguageN} 원서 {n}권({levels}){audio}. 가입 없이 EPUB을 받아 Biblyx에서 단어를 탭해 번역을 보며 읽으세요.",
+   "shelf_description": "학습자를 위한 무료 {LanguageN} 책 {n}권({levels}){audio}. 가입 없이 EPUB을 받아 Biblyx에서 단어를 탭해 번역을 보며 읽으세요.",
    "shelf_audio_part": ", 그중 {a}권은 오디오북 포함",
    "shelf_description_more": "1장은 여기서 읽을 수 있습니다.",
-   "shelf_description_stories": "무료 {LanguageN} 단편 {n}편({levels}). 전문을 여기서 읽을 수 있고, 각 이야기마다 영어 단어 뜻, 내용 확인 질문, 자연스러운 목소리의 낭독이 있습니다. 가입은 필요 없습니다.",
-   "ab_title": "무료 오디오북으로 언어 공부: {k}개 언어 A1~A2",
+   "shelf_description_stories": "무료 {LanguageN} 단편 {n}편({levels}). 전문을 여기서 읽을 수 있고, 각 이야기마다 영어 단어 뜻, 내용 확인 질문, AI 음성 낭독이 있습니다. 가입은 필요 없습니다.",
+   "ab_title": "언어 공부를 위한 무료 오디오북: {k}개 언어 A1~A2",
    "ab_description": "A1~A2 학습자를 위한 {k}개 언어의 무료 오디오북 {n}권. 각 장을 여기서 듣고, 같은 텍스트를 가입 없이 무료 EPUB으로 받아 따라 읽으세요."
+  },
+  "index_shelves": {
+   "Japanese": {
+    "map": "C295 일본어 동화 / 일본어 동화 읽기 (500)",
+    "title": "일본어 동화 읽기: 쉬운 책과 동화, 오디오 포함",
+    "h1": "일본어 동화와 쉬운 책 읽기",
+    "description": "일본어 동화와 단편 {s}편, 학습자용 일본어 책 {n}권({levels}){audio}. 여기서 읽고 들으며, Biblyx에서 단어를 탭해 번역을 확인하세요."
+   },
+   "Chinese": {
+    "map": "C296 중국어 동화 (500)",
+    "title": "중국어 동화 읽기: 쉬운 책과 동화, 오디오 포함",
+    "h1": "중국어 동화와 쉬운 책 읽기",
+    "description": "중국어 동화 {s}편과 학습자용 중국어 책 {n}권({levels}){audio}. 여기서 읽고 들으며, Biblyx에서 단어를 탭해 번역을 확인하세요."
+   }
   },
   "slugs": {
    "hub": "muryo-wonseo",
@@ -1959,8 +2112,8 @@
     "Korean": "hangugeo",
     "Chinese": "junggugeo",
     "Arabic": "arabeo",
-    "Turkish": "tyurikieeo",
-    "Azerbaijani": "azereubaijaneo"
+    "Turkish": "twireukiyeeo",
+    "Azerbaijani": "ajereubaijaneo"
    }
   }
  },
@@ -1969,7 +2122,7 @@
    "crumb_library": "كتب مجانية",
    "crumb_audiobooks": "كتب صوتية",
    "hub_h1": "كتب مجانية لمتعلمي اللغات",
-   "hub_intro": "كتب EPUB مجانية للمتعلمين، مرتبة حسب اللغة والمستوى. لعدد منها ({a}) كتاب صوتي كامل يمكنك الاستماع إليه هنا. افتح أي كتاب في Biblyx، والمس كلمة أو جملة لترى ترجمتها في سياقها.",
+   "hub_intro": "كتب EPUB مجانية للمتعلمين، مرتبة حسب اللغة والمستوى. لـ{a} منها كتاب صوتي كامل يمكنك الاستماع إليه هنا. افتح أي كتاب في Biblyx، والمس كلمة أو جملة لترى ترجمتها في سياقها.",
    "hub_learning": "أتعلّم:",
    "shelf_h1": "كتب باللغة {Language} للمتعلمين: EPUB وصوت مجانًا",
    "shelf_h1_noaudio": "كتب باللغة {Language} للمتعلمين: EPUB مجانًا",
@@ -1989,7 +2142,7 @@
    "count_stories": "القصص: {n}",
    "level_label": "المستوى",
    "words_label": "الكلمات: {n}",
-   "chars_label": "الحروف: {n}",
+   "chars_label": "الأحرف: {n}",
    "chapters_label": "الفصول: {n}",
    "audio_label": "كتاب صوتي",
    "audio_badge": "كتاب صوتي · {min} د · صوت بالذكاء الاصطناعي",
@@ -2016,7 +2169,7 @@
    "demo_lang": "المعاني باللغة",
    "demo_note": "في تطبيق Biblyx يعمل هذا مع كل كلمة في كتبك أنت، وبلغتك.",
    "ab_h1": "كتب صوتية مجانية لمتعلمي اللغات",
-   "ab_intro": "كتب سهلة مع كتاب صوتي كامل بعدة لغات ({k}). استمع إلى كل فصل في صفحة الكتاب، وحمّل النص نفسه كملف EPUB مجاني وتابع القراءة: في Biblyx يمكنك لمس أي كلمة لترى معناها.",
+   "ab_intro": "كتب سهلة مع كتاب صوتي كامل بـ{k} لغة. استمع إلى كل فصل في صفحة الكتاب، وحمّل النص نفسه كملف EPUB مجاني وتابع القراءة: في Biblyx يمكنك لمس أي كلمة لترى معناها.",
    "ab_lang_head": "كتب صوتية باللغة {Language}",
    "ab_minutes": "{min} د",
    "ab_listen": "استمع",
@@ -2025,7 +2178,11 @@
    "ab_open": "كل الفصول مع النص",
    "ab_follow": "العودة إلى موضع القراءة",
    "cont_head": "تابع القراءة: الكتاب كاملًا في ملف EPUB المجاني",
-   "cont_text": "افتحه في Biblyx والمس أي كلمة لترى معناها في تلك الجملة بلغتك. احفظ الكلمات الجديدة وتدرّب عليها لاحقًا."
+   "cont_text": "افتحه في Biblyx والمس أي كلمة لترى معناها في تلك الجملة بلغتك. احفظ الكلمات الجديدة وتدرّب عليها لاحقًا.",
+   "shelf_intro_orig": "كتب مجانية باللغة {Language} للمتعلمين ({n})، كلها بنصها الأصلي.",
+   "count_books_1": "الكتب: {n}",
+   "count_audiobooks_1": "الكتب الصوتية: {n}",
+   "count_stories_1": "القصص: {n}"
   },
   "names": {
    "English": {
@@ -2110,17 +2267,49 @@
    ]
   },
   "seo": {
-   "hub_title": "كتب مجانية لتعلم اللغات للمبتدئين: EPUB وكتب صوتية",
-   "hub_description": "كتب مجانية لمتعلمي اللغات ({n}) بعدة لغات ({k})، من A1 إلى C1: إعادة صياغة سهلة وكلاسيكيات، ولعدد منها ({a}) كتاب صوتي. حمّل EPUB واقرأ في Biblyx.",
-   "shelf_title": "كتب باللغة {Language} للمبتدئين مجانا: EPUB وصوت",
-   "shelf_title_noaudio": "كتب باللغة {Language} للمبتدئين مجانا (EPUB)",
-   "shelf_title_stories": "قصص قصيرة باللغة {Language} مجانا مع الصوت",
-   "shelf_description": "كتب باللغة {Language} للمبتدئين والمتعلمين مجانا ({levels}): {n}{audio}. حمّل ملف EPUB بلا تسجيل واقرأه في Biblyx مع الترجمة باللمس.",
-   "shelf_audio_part": "، منها مع كتاب صوتي كامل: {a}",
+   "hub_title": "كتب مجانية لتعلم اللغات: EPUB وكتب صوتية",
+   "hub_description": "كتب مجانية لمتعلمي اللغات ({n}) بـ{k} لغة، من A1 إلى C1: إعادة صياغة سهلة وكلاسيكيات، ولـ{a} منها كتاب صوتي. حمّل EPUB واقرأ في Biblyx مع الترجمة.",
+   "shelf_title": "كتب باللغة {Language} مجانًا: EPUB وكتب صوتية",
+   "shelf_title_noaudio": "كتب باللغة {Language} مجانًا (EPUB)",
+   "shelf_title_stories": "قصص قصيرة باللغة {Language} مجانًا مع الصوت",
+   "shelf_description": "كتب مجانية باللغة {Language} للمتعلمين ({levels})، عددها {n}{audio}. حمّل ملف EPUB بلا تسجيل واقرأه في Biblyx مع الترجمة باللمس.",
+   "shelf_audio_part": "، منها {a} بكتاب صوتي كامل",
    "shelf_description_more": "اقرأ الفصل الأول هنا.",
-   "shelf_description_stories": "قصص قصيرة باللغة {Language} مجانا ({levels}): {n}، كاملة، مع معاني الكلمات بالإنجليزية وأسئلة للفهم وقراءة بصوت طبيعي لكل قصة.",
-   "ab_title": "كتب صوتية مجانية لتعلم اللغات للمبتدئين (A1–A2)",
-   "ab_description": "كتب صوتية مجانية للمبتدئين بمستوى A1–A2 بعدة لغات ({k}): {n}. استمع إلى كل فصل هنا وحمّل النص نفسه كملف EPUB مجاني لتتابع القراءة."
+   "shelf_description_stories": "قصص قصيرة مجانية باللغة {Language} ({levels})، عددها {n}، كاملة، مع معاني الكلمات بالإنجليزية وأسئلة للفهم وقراءة صوتية بالذكاء الاصطناعي لكل قصة.",
+   "ab_title": "كتب صوتية مجانية لتعلم اللغات (A1–A2)",
+   "ab_description": "كتب صوتية مجانية للمبتدئين بمستوى A1–A2 بـ{k} لغة، عددها {n}. استمع إلى كل فصل هنا وحمّل النص نفسه كملف EPUB مجاني لتتابع القراءة."
+  },
+  "index_shelves": {
+   "German": {
+    "map": "C269 كتاب تعلم اللغة الألمانية a1 (500)",
+    "title": "كتب لتعلم اللغة الألمانية من مستوى A1: قراءة مجانية",
+    "h1": "كتب لتعلم الألمانية بالقراءة من مستوى A1",
+    "description": "كتب مجانية باللغة الألمانية للمتعلمين ({levels})، عددها {n}{audio}. ابدأ من مستوى A1، وحمّل ملف EPUB بلا تسجيل واقرأه في Biblyx مع الترجمة باللمس."
+   },
+   "Italian": {
+    "map": "C274 نص باللغة الايطالية (500)",
+    "title": "نصوص باللغة الإيطالية للمتعلمين: كتب مجانية مع صوت",
+    "h1": "نصوص باللغة الإيطالية للمتعلمين",
+    "description": "كتب مجانية باللغة الإيطالية للمتعلمين ({levels})، عددها {n}{audio}. اقرأ واستمع هنا، وحمّل ملف EPUB بلا تسجيل واقرأه في Biblyx مع الترجمة باللمس."
+   },
+   "Japanese": {
+    "map": "C275 كتب يابانية (500)",
+    "title": "كتب يابانية سهلة للمتعلمين: قراءة مجانية مع صوت",
+    "h1": "كتب يابانية للمتعلمين",
+    "description": "كتب يابانية مجانية للمتعلمين ({levels})، عددها {n}{audio}، و{s} قصص مع معاني الكلمات بالإنجليزية. اقرأ واستمع هنا، والمس الكلمات في Biblyx للترجمة."
+   },
+   "Korean": {
+    "map": "C276 نص باللغة الكورية (500)",
+    "title": "نصوص باللغة الكورية للمبتدئين: كتب وقصص مع صوت",
+    "h1": "نصوص باللغة الكورية للمبتدئين",
+    "description": "كتب سهلة باللغة الكورية ({levels})، عددها {n}{audio}، و{s} قصص شعبية مع معاني الكلمات بالإنجليزية. اقرأ واستمع هنا، والمس الكلمات في Biblyx للترجمة."
+   },
+   "Chinese": {
+    "map": "C278 كتاب اللغة الصينية للمبتدئين (the head 'هيا نتعلم' is a textbook and is not used)",
+    "title": "كتب باللغة الصينية للمبتدئين: قراءة مجانية مع صوت",
+    "h1": "كتب باللغة الصينية للمبتدئين",
+    "description": "كتب سهلة باللغة الصينية ({levels})، عددها {n}{audio}، و{s} حكايات مع معاني الكلمات بالإنجليزية. اقرأ واستمع هنا، والمس الكلمات في Biblyx للترجمة."
+   }
   },
   "slugs": {
    "hub": "kutub-majjaniyya",

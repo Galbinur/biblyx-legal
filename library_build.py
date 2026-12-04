@@ -323,14 +323,26 @@ def run(B, emit, warnings, ui_lang="en"):
     def shelf_u(lc, l): return f"{SITE}/library/{slug_of[l]}/" if lc == "en" else f"{hub_u(lc)}{I18N[lc]['slugs']['shelves'][LANGUAGE[l]]}/"
     def shelves_of(lc): return shelf_langs if lc == "en" else [l for l in shelf_langs if l != lc]
     alt = {"hub": {lc: hub_u(lc) for lc in LCS}, "ab": {lc: ab_u(lc) for lc in LCS}}
+    # A localized shelf is indexed only when tools/library_ui_i18n.py INDEX_SHELVES lists it (a keyword-map cluster no live
+    # page owns, owner 2026-12-04); the others are pages for visitors: noindex,follow, no sitemap, no hreflang. The language
+    # menu still offers every language; hreflang links only indexed counterparts.
+    def indexed(lc, l): return lc == "en" or LANGUAGE[l] in I18N[lc].get("index_shelves", {})
+    menu = {"hub": dict(alt["hub"]), "ab": dict(alt["ab"])}
     for l in shelf_langs:
-        alt[l] = {lc: shelf_u(lc, l) for lc in LCS if l in shelves_of(lc)}
+        menu[l] = {lc: shelf_u(lc, l) for lc in LCS if l in shelves_of(lc)}
+        alt[l] = {lc: u for lc, u in menu[l].items() if indexed(lc, l)}
     B.CTX["library_urls"] = {lc: (rel(hub_u(lc)), rel(ab_u(lc))) for lc in LCS}
 
-    def cshell(lc, key, title, description, url, main, ld):
-        page = B.page_shell(lc, title=title, description=description, url=url, alternates=alt[key], og_type="website",
+    def cshell(lc, key, title, description, url, main, ld, robots=None):
+        page = B.page_shell(lc, title=title, description=description, url=url, alternates=menu[key], og_type="website",
                             image="/og-image.png" if lc == "en" else f"/og-image-{lc}.png", ld=ld, main=main,
                             scripts='<script defer src="/assets/library.js"></script>', x_default=alt[key]["en"])
+        page = re.sub(r'<link rel="alternate" hreflang="[^"]+" href="[^"]+">\n', "", page)
+        if robots:
+            page = page.replace('<meta name="description"', f'<meta name="robots" content="{robots}">\n<meta name="description"', 1)
+        else:
+            hl = "".join(f'<link rel="alternate" hreflang="{l}" href="{u}">\n' for l, u in sorted(alt[key].items()))
+            page = page.replace('<link rel="icon"', hl + f'<link rel="alternate" hreflang="x-default" href="{alt[key]["en"]}">\n<link rel="icon"', 1)
         return page.replace('<link rel="stylesheet" href="/assets/guide.css">',
                             f'<link rel="stylesheet" href="/assets/guide.css">\n<link rel="stylesheet" href="{CSS}">', 1)
 
@@ -339,6 +351,8 @@ def run(B, emit, warnings, ui_lang="en"):
         names = None if lc == "en" else I18N[lc]["names"]
         def LT(l): return LANGUAGE[l] if names is None else names[LANGUAGE[l]]["t"]
         def LN(l): return LANGUAGE[l] if names is None else names[LANGUAGE[l]]["n"]
+        def cap(x): return ("İ" + x[1:]) if lc in ("az", "tr") and x[:1] == "i" else x[:1].upper() + x[1:]
+        dash = {"ja": "〜", "ko": "~"}.get(lc, "–")
         home = "/" if lc == "en" else f"/{lc}/"
         rtl = ' dir="rtl"' if lc == "ar" else ""
         HU, AU = hub_u(lc), ab_u(lc)
@@ -378,24 +392,28 @@ def run(B, emit, warnings, ui_lang="en"):
             na = sum(1 for b in bl if b["audio"])
             levels = [lv for lv in LEVELS if any(b["level"] == lv for b in bl)]
             if bl:
-                lv_txt = f"{levels[0]}–{levels[-1]}" if len(levels) > 1 else levels[0]
-                title = fit([U["shelf_title" if na else "shelf_title_noaudio"].format(Language=L, LanguageN=Ln), U["shelf_title_noaudio"].format(Language=L, LanguageN=Ln)])
-                h1 = U["shelf_h1" if na else "shelf_h1_noaudio"].format(Language=L)
-                d = U["shelf_description"].format(n=len(bl), Language=L, LanguageN=Ln, levels=lv_txt, audio=U["shelf_audio_part"].format(a=na) if na else "")
+                lv_txt = f"{levels[0]}{dash}{levels[-1]}" if len(levels) > 1 else levels[0]
+                title = fit([U["shelf_title" if na else "shelf_title_noaudio"].format(Language=L, LanguageC=cap(L), LanguageN=Ln), U["shelf_title_noaudio"].format(Language=L, LanguageC=cap(L), LanguageN=Ln)])
+                h1 = U["shelf_h1" if na else "shelf_h1_noaudio"].format(Language=L, LanguageC=cap(L))
+                d = U["shelf_description"].format(n=len(bl), Language=L, LanguageC=cap(L), LanguageN=Ln, levels=lv_txt, audio=U["shelf_audio_part"].format(a=na) if na else "")
                 description = pick([d + " " + U["shelf_description_more"], d], *DB(lc))
             else:  # stories only (tr, az): never promise e-books
                 lvs = sorted({m for st in sl for m in re.findall(r"[ABC][12]", st["level"])}, key=LEVELS.index)
-                lv_txt = f"{lvs[0]}–{lvs[-1]}" if len(lvs) > 1 else lvs[0]
-                title = U["shelf_title_stories"].format(Language=L, LanguageN=Ln)
-                h1 = U["shelf_h1_stories"].format(Language=L)
-                description = pick([U["shelf_description_stories"].format(n=len(sl), Language=L, LanguageN=Ln, levels=lv_txt)], *DB(lc))
+                lv_txt = f"{lvs[0]}{dash}{lvs[-1]}" if len(lvs) > 1 else lvs[0]
+                title = U["shelf_title_stories"].format(Language=L, LanguageC=cap(L), LanguageN=Ln)
+                h1 = U["shelf_h1_stories"].format(Language=L, LanguageC=cap(L))
+                description = pick([U["shelf_description_stories"].format(n=len(sl), Language=L, LanguageC=cap(L), LanguageN=Ln, levels=lv_txt)], *DB(lc))
+            ov = I18N[lc].get("index_shelves", {}).get(LANGUAGE[lang]) if lc != "en" else None
+            if ov:
+                fv = dict(n=len(bl), s=len(sl), levels=lv_txt, audio=U["shelf_audio_part"].format(a=na) if na else "")
+                title, h1, description = ov["title"], ov["h1"], ov["description"].format(**fv)
             sections = []
             for lv in levels:
                 sections.append(f'<h2 id="{lv.lower()}">{esc(U["level_head"].format(lv=lv))}</h2><div class="book-grid">'
                                 + "".join(lcard(b) for b in bl if b["level"] == lv) + "</div>")
             if sl:
-                more = (f' <a href="{hub_of[lang]}">{esc(U["stories_all"].format(Language=L))}</a>' if hub_of.get(lang) else "")
-                sections.append(f'<h2 id="stories">{esc(U["stories_head"].format(Language=L))}</h2><p>{esc(U["stories_intro"])}{more}</p>'
+                more = (f' <a href="{hub_of[lang]}">{esc(U["stories_all"].format(Language=L, LanguageC=cap(L)))}</a>' if hub_of.get(lang) else "")
+                sections.append(f'<h2 id="stories">{esc(U["stories_head"].format(Language=L, LanguageC=cap(L)))}</h2><p>{esc(U["stories_intro"])}{more}</p>'
                                 '<div class="book-grid">' + "".join(lstory_card(st) for st in sl) + "</div>")
             if na:
                 sections.append(f'<h2 id="audiobooks">{esc(U["audiobooks_head"])}</h2><p>{esc(U["audiobooks_intro"])}</p><div class="book-grid">'
@@ -407,7 +425,7 @@ def run(B, emit, warnings, ui_lang="en"):
   <article>
     {lcrumbs([(U["crumb_library"], HU), (Ln, None)])}
     <h1>{esc(h1)}</h1>
-    <p class="lede">{esc(U["shelf_intro"].format(n=len(bl), Language=L) if bl else U["shelf_intro_stories"].format(n=len(sl), Language=L))}</p>
+    <p class="lede">{esc(U["shelf_intro" if any(b["kind"] == "simplified" for b in bl) else "shelf_intro_orig"].format(n=len(bl), Language=L, LanguageC=cap(L)) if bl else U["shelf_intro_stories"].format(n=len(sl), Language=L, LanguageC=cap(L)))}</p>
     <nav class="level-nav">{nav}</nav>
     {"".join(sections)}
   {notice}</article>
@@ -416,12 +434,13 @@ def run(B, emit, warnings, ui_lang="en"):
                    "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": u} for i, u in enumerate(
                        [f"{SITE}{b['url']}" for b in bl] + [B.story_url("en", st) for st in sl])]}},
                   lcrumbs_ld([(U["crumb_library"], HU), (Ln, url)])]
-            page = cshell(lc, lang, title, description, url, main, ld)
+            page = cshell(lc, lang, title, description, url, main, ld, robots=None if indexed(lc, lang) else "noindex,follow")
             B.check_html(f"library-shelf:{lc}:{lang}", page, title, description, warnings)
             if not bl and re.search(r"\b(e-?books?|EPUB)\b", title + description + h1, re.I):
                 warnings.append(f"library-shelf:{lc}:{lang}: a stories-only shelf promises e-books")
             emit(url, page)
-            sitemap.append(url)
+            if indexed(lc, lang):
+                sitemap.append(url)
 
         # ---- audiobooks (owner 2026-12-03: one page for all of them)
         def ab_card(b):
@@ -436,7 +455,7 @@ def run(B, emit, warnings, ui_lang="en"):
                     f'<button type="button" class="ab-quick" data-src="{ch["mp3"]}" data-title="{esc(b["title"])}" data-ch="{esc(ch["title"])}" '
                     f'data-lang="{b["lang"]}" data-url="{b["url"]}#listen"><span class="ic" aria-hidden="true"></span>{esc(U["ab_quick"])}</button></div>')
         ab_sections = "".join(
-            f'<h2 id="{slug_of[l]}">{esc(U["ab_lang_head"].format(Language=LT(l)))}</h2><div class="book-grid">'
+            f'<h2 id="{slug_of[l]}">{esc(U["ab_lang_head"].format(Language=LT(l), LanguageC=cap(LT(l))))}</h2><div class="book-grid">'
             + "".join(ab_card(b) for b in by_lang[l] if b["audio"]) + "</div>" for l in ab_langs)
         ab_nav = "".join(f'<a class="chip level" href="#{slug_of[l]}">{esc(LN(l))}</a>' for l in ab_langs)
         title = U["ab_title"].format(k=len(ab_langs))
@@ -468,11 +487,15 @@ def run(B, emit, warnings, ui_lang="en"):
         def shelf_counts(l):
             bl, sl = by_lang.get(l, []), stories_by.get(l, [])
             parts = []
+            def cnt(key, k):
+                return U.get(key + "_1", U[key]).format(n=k) if k == 1 else U[key].format(n=k)
+            nab = sum(1 for b in bl if b["audio"])
             if bl:
-                parts.append(U["count_books"].format(n=len(bl)))
-                parts.append(U["count_audiobooks"].format(n=sum(1 for b in bl if b["audio"])))
+                parts.append(cnt("count_books", len(bl)))
+            if nab:
+                parts.append(cnt("count_audiobooks", nab))
             if sl:
-                parts.append(U["count_stories"].format(n=len(sl)))
+                parts.append(cnt("count_stories", len(sl)))
             return " · ".join(parts)
         def covers(l):
             cs = [x["cover"] for x in by_lang.get(l, [])[:3]] or [st["cover"] for st in stories_by.get(l, [])[:3]]

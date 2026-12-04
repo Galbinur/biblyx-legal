@@ -261,11 +261,16 @@
       rules.push({ re: new RegExp(re), vars: vars, to: pack.ui[k] });
     });
     function langName(s, form) { var n = names[s]; return n ? n[form] : s; }
+    function cap(x) { return (ui === 'az' || ui === 'tr') && x.charAt(0) === 'i' ? 'İ' + x.slice(1) : x.charAt(0).toUpperCase() + x.slice(1); }
     function tr1(s) {
       for (var i = 0; i < rules.length; i++) {
         var m = s.match(rules[i].re); if (!m) continue;
         var r = rules[i], out = r.to;
-        r.vars.forEach(function (v, j) { out = out.split('{' + v + '}').join(v === 'Language' ? langName(m[j + 1], 't') : m[j + 1]); });
+        r.vars.forEach(function (v, j) {
+          var val = v === 'Language' ? langName(m[j + 1], 't') : m[j + 1];
+          out = out.split('{' + v + '}').join(val);
+          if (v === 'Language') out = out.split('{LanguageC}').join(cap(val));
+        });
         return out;
       }
       if (names[s]) return langName(s, 'n');
@@ -307,6 +312,13 @@
       var dl = document.querySelector('nav .links');
       if (dl) { dl.innerHTML = ''; [pack.nav.home].concat(pack.nav.items).forEach(function (it) { var a = link(it); a.removeAttribute('aria-current'); dl.appendChild(a); }); }
       var brand = document.querySelector('nav .brand'); if (brand) brand.href = pack.nav.home[0];
+    }
+    // links to the library's collection pages go to the same page in the visitor's language
+    if (pack.slugs) {
+      var base = '/' + ui + '/' + pack.slugs.hub + '/', to = { '/library/': base, '/library/audiobooks/': base + pack.slugs.audiobooks + '/' };
+      Object.keys(pack.slugs.shelves).forEach(function (n) { to['/library/' + n.toLowerCase() + '/'] = base + pack.slugs.shelves[n] + '/'; });
+      document.querySelectorAll('.crumbs a[href="/"], nav.crumbs a[href="/"]').forEach(function (a) { a.setAttribute('href', pack.nav.home[0]); });
+      document.querySelectorAll('a[href]').forEach(function (a) { var h = a.getAttribute('href'), t = to[h.split('#')[0]]; if (t) a.setAttribute('href', t + (h.indexOf('#') > 0 ? h.slice(h.indexOf('#')) : '')); });
     }
     var main = document.querySelector('main') || document.body;
     walk(main);
