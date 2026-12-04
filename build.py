@@ -469,8 +469,6 @@ def mtabs(lang: str, here: str = "") -> str:
     items = [(UI[lang]["guides"], hub_url(lang))]
     if lib:
         items.append((MENU[lang][0], url_for(lang, lib["path"])))
-    elif CTX["library"].get("en"):  # a language without its own story library (az): the English one (owner 2026-12-04)
-        items.append((MENU[lang][0], url_for("en", CTX["library"]["en"]["path"])))
     if CTX.get("library_on"):
         lh, la = lib_urls(lang)
         items.append((MENU[lang][1], lh))
@@ -487,8 +485,6 @@ def nav_html(lang: str, alternates: dict) -> str:
     lib = CTX["library"].get(lang)
     if lib:
         links.append(f'<a href="{rel(url_for(lang, lib["path"]))}">{esc(lib["crumb"])}</a>')
-    elif CTX["library"].get("en"):  # no own story library (az): the English one
-        links.append(f'<a href="{rel(url_for("en", CTX["library"]["en"]["path"]))}">{esc(MENU[lang][0])}</a>')
     if CTX.get("library_on"):
         lh, la = lib_urls(lang)
         links.append(f'<a href="{rel(lh)}">{esc(MENU[lang][1])}</a>')

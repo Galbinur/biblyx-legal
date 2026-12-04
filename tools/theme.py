@@ -4,7 +4,8 @@
     python3 tools/theme.py apply     add the switch to every page (idempotent)
     python3 tools/theme.py check     count pages with / without it
 
-What it does, per HTML page (the 3 legal pages are left alone; they keep following the system setting):
+What it does, per HTML page (the 3 legal pages too, owner 2026-12-04: their text is not touched; the button sits at the
+top of the page, since they have no language menu):
 - In <head>, right after <meta charset>, a tiny script that sets <html data-theme="light|dark"> from the visitor's
   saved choice before any CSS is applied (so the page never flashes the other theme), plus the switch's own CSS.
   With no saved choice nothing is set and the page follows the system setting, as before.
@@ -39,7 +40,8 @@ HEAD = ('<script id="bx-theme">(function(){var d=document.documentElement,k="bx-
         '.nav-tools{display:flex;align-items:center;gap:8px}'
         '.theme-toggle{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;padding:0;'
         'border:1px solid var(--rule);border-radius:999px;background:transparent;color:var(--dim);cursor:pointer;flex-shrink:0}'
-        '.theme-toggle:hover,.theme-toggle:focus-visible{color:var(--ink);border-color:var(--gold)}'
+        '.theme-toggle:hover,.theme-toggle:focus-visible{color:var(--ink);border-color:var(--gold,var(--accent,currentColor))}'
+        '.theme-corner{float:right;margin:0 0 12px 12px}'
         '.theme-toggle svg{width:17px;height:17px}.theme-toggle .i-sun{display:none}'
         ':root[data-theme="dark"] .theme-toggle .i-sun{display:block}:root[data-theme="dark"] .theme-toggle .i-moon{display:none}'
         '@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .theme-toggle .i-sun{display:block}'
@@ -64,7 +66,10 @@ def apply(t: str) -> str:
     t = re.sub(r'(<meta charset="[^"]*">\n?)', lambda m: m.group(1) + HEAD, t, count=1)
     label = LABEL[page_lang(t)]
     btn = f'<button class="theme-toggle" type="button" aria-label="{label}" title="{label}">{MOON}{SUN}</button>'
-    t = re.sub(r'(<select class="lang-switch".*?</select>)', lambda m: f'<div class="nav-tools">{btn}{m.group(1)}</div>', t, count=1, flags=re.S)
+    if '<select class="lang-switch"' in t:
+        t = re.sub(r'(<select class="lang-switch".*?</select>)', lambda m: f'<div class="nav-tools">{btn}{m.group(1)}</div>', t, count=1, flags=re.S)
+    else:  # the legal pages: no language menu; the button goes to the top right of the page column
+        t = t.replace('<div class="wrap">', '<div class="wrap">\n' + btn.replace('class="theme-toggle"', 'class="theme-toggle theme-corner"'), 1)
     t = DARK_BLOCK.sub(lambda m: '@media (prefers-color-scheme: dark){\n    :root:not([data-theme="light"]){' + m.group(1)
                        + '}\n  }\n  :root[data-theme="dark"]{' + m.group(1) + '}', t)
     return t
@@ -72,7 +77,7 @@ def apply(t: str) -> str:
 
 def pages():
     for p in sorted(ROOT.rglob("*.html")):
-        if SKIP_DIRS & set(p.relative_to(ROOT).parts) or p.name in LEGAL and p.parent == ROOT:
+        if SKIP_DIRS & set(p.relative_to(ROOT).parts):
             continue
         yield p
 

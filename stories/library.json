@@ -753,5 +753,68 @@
   "in_src": "بالإنجليزية",
   "answers": "الإجابات",
   "print_line": "استمع إلى هذه القصة في تطبيق Biblyx"
+ },
+ "az": {
+  "path": "ingilisce-hekayeler",
+  "title": "İngiliscə hekayələr: azərbaycanca tərcüməli, A1–B2",
+  "h1": "İngilis dilində hekayələr, azərbaycanca tərcümə ilə",
+  "crumb": "İngiliscə hekayələr",
+  "description": "Başlayanlar üçün qısa ingiliscə hekayələr, azərbaycanca tərcümə ilə və pulsuz: sözə toxun, mənasını gör. A1, A2, B1 və B2 səviyyəsi, tətbiqdə səsli.",
+  "intro": "Səviyyənə uyğun qısa ingiliscə hekayələr, tam mətni ilə və pulsuz: A1 üçün sadə ingiliscə danışılan nağıllar, sonra B2-yə qədər klassik hekayələr. Altından xətt çəkilmiş sözə toxunanda onun hekayədəki mənası açılır; hər paraqrafın altında azərbaycanca tərcüməsi var. Bunlar həm də səsli ingiliscə hekayələrdir: Biblyx tətbiqində süni intellekt səsi oxuyur və oxunan yer işıqlanır, belə ki ingiliscə hekayəni dinləyərkən mətni də izləyirsən.",
+  "howto": "<b>Necə oxumalı:</b> altından xətt çəkilmiş sözə toxun, bu cümlədəki mənasını gör. Əvvəlcə paraqrafı özün oxu; çətinlik çəksən, altındakı “Azərbaycanca” düyməsi ilə tərcüməni aç.",
+  "toggle": "Azərbaycanca",
+  "show_all": "Bütün tərcümələri göstər",
+  "minutes": "{n} dəq oxu",
+  "words": "{n} söz",
+  "pd": "İctimai mülkiyyət",
+  "vocab": "Bu hekayədəki sözlər",
+  "cols": [
+   "İngiliscə",
+   "Mənası",
+   "Səviyyə"
+  ],
+  "shelf": "Digər hekayələr",
+  "source": "Mətn: {link}, ictimai mülkiyyət.",
+  "mid": "<b>Öz kitablarını da belə oxu.</b> Biblyx-də EPUB, PDF və ya TXT kitabını açıb istənilən sözə toxunursan; cümləyə uyğun mənası gəlir, saxladığın sözlər karta çevrilir.",
+  "cta_line": "{slogan}: Biblyx Android və iPhone-da pulsuz və reklamsızdır.",
+  "read": "Oxu",
+  "pos": {
+   "noun": "isim",
+   "verb": "feil",
+   "adjective": "sifət",
+   "adverb": "zərf",
+   "phrase": "ifadə",
+   "phrasal verb": "phrasal verb",
+   "idiom": "idiom",
+   "pronoun": "əvəzlik"
+  },
+  "level_head": "{lv} səviyyəsi",
+  "retold": "sadə ingiliscə ilə yenidən danışılıb",
+  "free": "Pulsuz",
+  "source_own": "Mətn: xalq nağılının bizim yazdığımız sadə danışığı.",
+  "app_h": "Bu hekayə Biblyx tətbiqində səni gözləyir",
+  "app_points": [
+   "İstənilən sözə toxun: bu cümlədəki mənası azərbaycanca gəlir",
+   "Bilmədiyin sözləri saxla, kartlarla təkrar et",
+   "Süni intellekt səsi ilə dinlə, oxunan yer işıqlanır",
+   "14 dildə A1-dən B2-yə 50 qısa hekayə, üstəlik öz EPUB, PDF və TXT kitabların"
+  ],
+  "app_how": "Tətbiqdə: + işarəsinə toxun və “Hazır hekayələr”i seç.",
+  "app_shot_alt": "Biblyx tətbiqində hazır hekayələr",
+  "listen": "Hekayəni dinlə",
+  "listen_note": "Süni intellekt səsi oxuyur; oxunan paraqraf işıqlanır.",
+  "questions": "Nə qədər başa düşdün?",
+  "answer": "Cavabı göstər",
+  "print": "Çap et və ya PDF kimi saxla",
+  "speed": "Sürət",
+  "popular": "Populyar hekayələr",
+  "in_src": "İngiliscə",
+  "answers": "Cavablar",
+  "print_line": "Bu hekayəni Biblyx tətbiqində dinlə",
+  "more_h": "Qısa və asan ingiliscə hekayələr: böyüklər üçün də",
+  "more": [
+   "A1 səviyyəsindəki altı nağıl sadə ingiliscə ilə yenidən danışılıb: qısa cümlələr, gündəlik sözlər. Ona görə bunlar təkcə uşaqlar üçün deyil, yeni başlayan böyüklər üçün də asan ingiliscə oxu təcrübəsidir. Digər üç hekayə müəlliflərin öz mətnidir, tam və dəyişdirilmədən: Oscar Wilde-ın <i>The Selfish Giant</i> (A2–B1), O. Henry-nin <i>The Gift of the Magi</i> (B1) və Edgar Allan Poe-nun <i>The Tell-Tale Heart</i> (B2) hekayəsi.",
+   "Hər hekayə həm də qısa ingiliscə oxu mətnidir: paraqrafların altında azərbaycanca tərcüməsi, sonunda söz siyahısı və bir neçə sual var. Daha uzun mətnlərə keçmək istəsən, <a href=\"/az/ingilis-dili-oyrenmek-ucun-kitablar/\">ingilis dili öyrənmək üçün kitablar</a> siyahısı səviyyə-səviyyə irəliləyir. <a href=\"/az/tercumeli-kitab-oxuyucu/\">Biblyx tətbiqi ilə</a> öz EPUB, PDF və ya TXT kitabını da eyni cür oxuyursan."
+  ]
  }
 }
