@@ -167,6 +167,7 @@
       <label class="listen-speed">速度 <select id="listen-speed"><option value="0.75">0.75×</option><option value="1" selected>1×</option><option value="1.25">1.25×</option></select></label>
       <p class="listen-note">自然な声が読み上げ、読まれている段落がハイライトされます。</p>
       <audio id="story-audio" preload="none" src="https://audio.biblyx.com/en/en_tell_tale_heart/audio.mp3" data-story="the-tell-tale-heart"></audio>
+      <button class="listen-follow" id="listen-follow" type="button" hidden><span aria-hidden="true">↓</span> 読み上げ位置に戻る</button>
     </div>
     <div class="howto"><p><b>読み方:</b> 下線の単語をタップすると、この場面での意味が表示されます。まず段落を通して読み、止まったときだけ単語を調べましょう。</p><div class="howto-actions"><button class="print-btn" id="print-btn" type="button">印刷またはPDFとして保存</button></div></div>
     <div class="story" lang="en">
@@ -390,6 +391,20 @@
     }
     function fmt(t) { t = Math.max(0, Math.floor(t || 0)); return Math.floor(t / 60) + ':' + ('0' + t % 60).slice(-2); }
     function paraAt(t) { var p = -1; for (var i = 0; i < cues.length && cues[i][0] <= t + 0.05; i++) p = cues[i][1]; return p; }
+    // The page follows the paragraph being read until the visitor scrolls by hand; then a button brings it back,
+    // and following resumes by itself when the visitor scrolls back to it.
+    var follow = true, fbtn = document.getElementById('listen-follow');
+    function onScreen(el) { var r = el.getBoundingClientRect(); return r.top >= 80 && r.bottom <= window.innerHeight - 40; }
+    function setFollow(v) { follow = v; away = false; if (fbtn) fbtn.hidden = v || au.paused; }
+    function handScroll(e) {
+      if (e.type === 'keydown' && (!/^(PageUp|PageDown|ArrowUp|ArrowDown|Home|End| )$/.test(e.key) || /INPUT|SELECT|TEXTAREA|BUTTON/.test(e.target.tagName))) return;
+      if (!au.paused) setFollow(false);
+    }
+    ['wheel', 'touchmove', 'keydown'].forEach(function (t) { window.addEventListener(t, handScroll, { passive: true }); });
+    // following comes back only after the paragraph was off screen and the visitor scrolled back to it
+    var away = false;
+    window.addEventListener('scroll', function () { if (follow || !lit) return; if (!onScreen(lit)) away = true; else if (away) setFollow(true); }, { passive: true });
+    if (fbtn) fbtn.addEventListener('click', function () { setFollow(true); if (lit) lit.scrollIntoView({ block: 'center', behavior: calm ? 'auto' : 'smooth' }); });
     function light(p) {
       var el = p >= 0 ? document.getElementById('p' + (p + 1)) : null;
       if (el === lit) return;
@@ -397,8 +412,7 @@
       lit = el;
       if (!el) return;
       el.classList.add('reading');
-      var r = el.getBoundingClientRect();
-      if (!au.paused && (r.top < 80 || r.bottom > window.innerHeight - 40))
+      if (follow && !au.paused && !onScreen(el))
         el.scrollIntoView({ block: 'center', behavior: calm ? 'auto' : 'smooth' });
     }
     function sync() {
@@ -407,16 +421,17 @@
       time.textContent = fmt(t) + ' / ' + fmt(parts ? total : au.duration || total);
       light(t > 0 ? paraAt(t) : -1);
     }
-    play.addEventListener('click', function () { if (au.paused) au.play(); else au.pause(); });
+    play.addEventListener('click', function () { if (au.paused) { setFollow(true); au.play(); } else au.pause(); });
     var listened = false;
     au.addEventListener('play', function () {
       play.setAttribute('aria-pressed', 'true');
+      if (fbtn) fbtn.hidden = follow;
       // Once per page view (since 2026-11, marketing.md), with the story and the page's language.
       if (listened || typeof gtag !== 'function') return;
       listened = true;
       gtag('event', 'story_listen', { story: au.dataset.story || '', lang: document.documentElement.lang || '' });
     });
-    au.addEventListener('pause', function () { play.setAttribute('aria-pressed', 'false'); });
+    au.addEventListener('pause', function () { play.setAttribute('aria-pressed', 'false'); if (fbtn) fbtn.hidden = true; });
     au.addEventListener('timeupdate', sync);
     au.addEventListener('ended', function () {
       if (parts && part + 1 < parts.length) { goTo(parts[part + 1][1], true); return; }

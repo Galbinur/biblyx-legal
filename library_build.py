@@ -235,6 +235,7 @@ def run(B, emit, warnings, ui_lang="en"):
                       f'<ol class="ab-list">{rows}</ol>'
                       f'<button type="button" class="chip ch-more" hidden>{esc(ui["chapters_all"].format(n=len(chs)))}</button>'
                       f'<div class="ab-read" id="ab-read" lang="{b["lang"]}"{rtl} hidden></div>'
+                      f'<button class="listen-follow" id="ab-follow" type="button" hidden><span aria-hidden="true">↓</span> {esc(ui["ab_follow"])}</button>'
                       f'<noscript><ol class="ab-list">{noscript}</ol></noscript></section>')
         toc = "".join(f'<li lang="{b["lang"]}">{esc(c["title"])}</li>' for c in b["chapters"])
         # an audiobook's chapter names are already in the player's list, so "Contents" only for the books without audio

@@ -861,6 +861,20 @@ STORY_JS = """<script>
     }
     function fmt(t) { t = Math.max(0, Math.floor(t || 0)); return Math.floor(t / 60) + ':' + ('0' + t % 60).slice(-2); }
     function paraAt(t) { var p = -1; for (var i = 0; i < cues.length && cues[i][0] <= t + 0.05; i++) p = cues[i][1]; return p; }
+    // The page follows the paragraph being read until the visitor scrolls by hand; then a button brings it back,
+    // and following resumes by itself when the visitor scrolls back to it.
+    var follow = true, fbtn = document.getElementById('listen-follow');
+    function onScreen(el) { var r = el.getBoundingClientRect(); return r.top >= 80 && r.bottom <= window.innerHeight - 40; }
+    function setFollow(v) { follow = v; away = false; if (fbtn) fbtn.hidden = v || au.paused; }
+    function handScroll(e) {
+      if (e.type === 'keydown' && (!/^(PageUp|PageDown|ArrowUp|ArrowDown|Home|End| )$/.test(e.key) || /INPUT|SELECT|TEXTAREA|BUTTON/.test(e.target.tagName))) return;
+      if (!au.paused) setFollow(false);
+    }
+    ['wheel', 'touchmove', 'keydown'].forEach(function (t) { window.addEventListener(t, handScroll, { passive: true }); });
+    // following comes back only after the paragraph was off screen and the visitor scrolled back to it
+    var away = false;
+    window.addEventListener('scroll', function () { if (follow || !lit) return; if (!onScreen(lit)) away = true; else if (away) setFollow(true); }, { passive: true });
+    if (fbtn) fbtn.addEventListener('click', function () { setFollow(true); if (lit) lit.scrollIntoView({ block: 'center', behavior: calm ? 'auto' : 'smooth' }); });
     function light(p) {
       var el = p >= 0 ? document.getElementById('p' + (p + 1)) : null;
       if (el === lit) return;
@@ -868,8 +882,7 @@ STORY_JS = """<script>
       lit = el;
       if (!el) return;
       el.classList.add('reading');
-      var r = el.getBoundingClientRect();
-      if (!au.paused && (r.top < 80 || r.bottom > window.innerHeight - 40))
+      if (follow && !au.paused && !onScreen(el))
         el.scrollIntoView({ block: 'center', behavior: calm ? 'auto' : 'smooth' });
     }
     function sync() {
@@ -878,16 +891,17 @@ STORY_JS = """<script>
       time.textContent = fmt(t) + ' / ' + fmt(parts ? total : au.duration || total);
       light(t > 0 ? paraAt(t) : -1);
     }
-    play.addEventListener('click', function () { if (au.paused) au.play(); else au.pause(); });
+    play.addEventListener('click', function () { if (au.paused) { setFollow(true); au.play(); } else au.pause(); });
     var listened = false;
     au.addEventListener('play', function () {
       play.setAttribute('aria-pressed', 'true');
+      if (fbtn) fbtn.hidden = follow;
       // Once per page view (since 2026-11, marketing.md), with the story and the page's language.
       if (listened || typeof gtag !== 'function') return;
       listened = true;
       gtag('event', 'story_listen', { story: au.dataset.story || '', lang: document.documentElement.lang || '' });
     });
-    au.addEventListener('pause', function () { play.setAttribute('aria-pressed', 'false'); });
+    au.addEventListener('pause', function () { play.setAttribute('aria-pressed', 'false'); if (fbtn) fbtn.hidden = true; });
     au.addEventListener('timeupdate', sync);
     au.addEventListener('ended', function () {
       if (parts && part + 1 < parts.length) { goTo(parts[part + 1][1], true); return; }
@@ -957,7 +971,16 @@ def audio_bar(lang: str, story: dict) -> str:
       <label class="listen-speed">{esc(lib["speed"])} <select id="listen-speed">{speeds}</select></label>
       <p class="listen-note">{esc(lib["listen_note"])}</p>
       <audio id="story-audio" preload="none" src="{au["src"]}" data-story="{esc(story["slug"])}"{parts_attr(au)}></audio>
+      <button class="listen-follow" id="listen-follow" type="button" hidden><span aria-hidden="true">↓</span> {esc(FOLLOW.get(lang, FOLLOW["en"]))}</button>
     </div>"""
+
+
+# The button that brings the page back to the text being read after the visitor scrolled away (owner 2026-12-04:
+# scrolling up while the narration plays must not be pulled back down).
+FOLLOW = {"en": "Back to the reading", "tr": "Okunan yere dön", "az": "Oxunan yerə qayıt", "de": "Zurück zur Vorlesestelle",
+          "es": "Volver a la lectura", "fr": "Revenir à la lecture", "it": "Torna alla lettura", "ru": "Вернуться к чтению",
+          "pl": "Wróć do czytanego miejsca", "pt": "Voltar à leitura", "ja": "読み上げ位置に戻る", "ko": "읽는 위치로 돌아가기",
+          "ar": "العودة إلى موضع القراءة"}
 
 
 def parts_attr(au: dict) -> str:

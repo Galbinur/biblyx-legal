@@ -117,6 +117,21 @@
       fetch(url).then(function (r) { return r.json(); }).then(function (d) { if (loadedText === i) render(d, chs[i].textContent); })
         .catch(function () { box.hidden = true; });
     }
+    // the page follows the sentence being read until the visitor scrolls by hand; a button brings it back, and
+    // following resumes by itself when the visitor scrolls back to it (owner 2026-12-04)
+    var follow = true, fbtn = document.getElementById('ab-follow');
+    function onScreen(el) { var r = el.getBoundingClientRect(); return r.top >= 80 && r.bottom <= window.innerHeight - 40; }
+    function litEl() { return lit >= 0 && spans[lit] ? spans[lit][0] : null; }
+    function setFollow(v) { follow = v; away = false; if (fbtn) fbtn.hidden = v || abAu.paused || !litEl(); }
+    function handScroll(e) {
+      if (e.type === 'keydown' && (!/^(PageUp|PageDown|ArrowUp|ArrowDown|Home|End| )$/.test(e.key) || /INPUT|SELECT|TEXTAREA|BUTTON/.test(e.target.tagName))) return;
+      if (!abAu.paused) setFollow(false);
+    }
+    ['wheel', 'touchmove', 'keydown'].forEach(function (t) { window.addEventListener(t, handScroll, { passive: true }); });
+    // following comes back only after the line was off screen and the visitor scrolled back to it
+    var away = false;
+    window.addEventListener('scroll', function () { var el = litEl(); if (follow || !el) return; if (!onScreen(el)) away = true; else if (away) setFollow(true); }, { passive: true });
+    if (fbtn) fbtn.addEventListener('click', function () { setFollow(true); var el = litEl(); if (el) el.scrollIntoView({ block: 'center', behavior: calm ? 'auto' : 'smooth' }); });
     function light(t) {
       var k = -1;
       for (var i = 0; i < sents.length; i++) { if (sents[i][2] <= t + 0.05) k = i; else break; }
@@ -126,9 +141,9 @@
       if (k < 0 || !spans[k]) return;
       spans[k].forEach(function (e) { e.classList.add('reading'); });
       // the whole chapter is on the page (like the story pages); the page follows the sentence being read
-      var el = spans[k][0], r = el.getBoundingClientRect();
-      if (!abAu.paused && (r.top < 80 || r.bottom > window.innerHeight - 40))
-        el.scrollIntoView({ block: 'center', behavior: calm ? 'auto' : 'smooth' });
+      var el = spans[k][0];
+      if (follow && !abAu.paused && !onScreen(el)) el.scrollIntoView({ block: 'center', behavior: calm ? 'auto' : 'smooth' });
+      else if (!follow && fbtn) fbtn.hidden = abAu.paused;
     }
     function select(i, autoplay) {
       cur = i;
@@ -141,10 +156,10 @@
       sents = []; spans = []; lit = -1; loadText(i);
       if (autoplay) abAu.play();
     }
-    chs.forEach(function (c, k) { c.addEventListener('click', function () { if (k === cur && !abAu.paused) return; select(k, true); }); });
-    play.addEventListener('click', function () { loadText(cur); if (abAu.paused) abAu.play(); else abAu.pause(); });
+    chs.forEach(function (c, k) { c.addEventListener('click', function () { setFollow(true); if (k === cur && !abAu.paused) return; select(k, true); }); });
+    play.addEventListener('click', function () { loadText(cur); if (abAu.paused) { setFollow(true); abAu.play(); } else abAu.pause(); });
     abAu.addEventListener('play', function () { play.setAttribute('aria-pressed', 'true'); chs[cur].parentNode.classList.add('current'); });
-    abAu.addEventListener('pause', function () { play.setAttribute('aria-pressed', 'false'); });
+    abAu.addEventListener('pause', function () { play.setAttribute('aria-pressed', 'false'); if (fbtn) fbtn.hidden = true; });
     abAu.addEventListener('timeupdate', function () {
       if (!dragging) seek.value = abAu.currentTime;
       time.textContent = fmt(abAu.currentTime) + ' / ' + fmt(dur());
@@ -158,7 +173,7 @@
     box.addEventListener('click', function (e) {
       var sp = e.target.closest && e.target.closest('.s');
       if (!sp || !sents[+sp.dataset.k]) return;
-      abAu.currentTime = sents[+sp.dataset.k][2]; if (abAu.paused) abAu.play();
+      setFollow(true); abAu.currentTime = sents[+sp.dataset.k][2]; if (abAu.paused) abAu.play();
     });
     if (location.hash === '#listen') loadText(0);
   }
