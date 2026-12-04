@@ -320,6 +320,34 @@
       document.querySelectorAll('.crumbs a[href="/"], nav.crumbs a[href="/"]').forEach(function (a) { a.setAttribute('href', pack.nav.home[0]); });
       document.querySelectorAll('a[href]').forEach(function (a) { var h = a.getAttribute('href'), t = to[h.split('#')[0]]; if (t) a.setAttribute('href', t + (h.indexOf('#') > 0 ? h.slice(h.indexOf('#')) : '')); });
     }
+    function esc(x) { return String(x).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
+    // the B10 notice in the visitor's language (owner 2026-12-04)
+    var ln = pack.ui.legal_notice, nt = document.querySelector('.lib-notice p');
+    if (ln && nt) {
+      nt.innerHTML = '<strong>' + esc(ln[0]) + '</strong> ' + esc(ln[1]).replace('support@biblyx.com', '<a href="mailto:support@biblyx.com">support@biblyx.com</a>');
+      nt.lang = ui; if (ui === 'ar') nt.dir = 'rtl';
+    }
+    // a book page: the description (and content note) in the visitor's language; the book's own text is not touched
+    var ep = document.querySelector('.btn-epub[data-book]'), exc = document.querySelector('section.excerpt');
+    if (ep && exc) {
+      fetch('/library/descriptions/' + ep.getAttribute('data-book') + '.json').then(function (r) { return r.json(); }).then(function (d) {
+        var tx = d[ui];
+        if (tx) {
+          var old = [], n = exc.previousElementSibling;
+          while (n && n.tagName === 'P') { old.push(n); n = n.previousElementSibling; }
+          old.forEach(function (x) { x.remove(); });
+          tx.split('\n\n').forEach(function (para) {
+            var q = document.createElement('p'); q.textContent = para; q.lang = ui; if (ui === 'ar') q.dir = 'rtl';
+            exc.parentNode.insertBefore(q, exc);
+          });
+        }
+        var cn = (d.content_note || {})[ui], cp = document.querySelector('.content-note');
+        if (cn && cp) {
+          var lab = cp.querySelector('b'); while (lab && lab.nextSibling) cp.removeChild(lab.nextSibling);
+          cp.appendChild(document.createTextNode(' ' + cn)); cp.lang = ui; if (ui === 'ar') cp.dir = 'rtl';
+        }
+      }).catch(function () {});
+    }
     var main = document.querySelector('main') || document.body;
     walk(main);
     new MutationObserver(function (ms) {

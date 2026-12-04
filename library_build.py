@@ -73,10 +73,11 @@ def run(B, emit, warnings, ui_lang="en"):
     esc, rel, SITE = B.esc, B.rel, B.SITE
     # B10 legal notice (owner-approved text only): ui["legal_notice"] = [heading, text]. Absent = nothing is shown, so the
     # notice goes live only together with the approved wording (docs/seo/legal-drafts-website-library-2026-12-03.md §3).
-    ln = ui.get("legal_notice")
-    notice = (f'<aside class="lib-notice"><p><strong>{esc(ln[0])}</strong> '
-              + esc(ln[1]).replace("support@biblyx.com", '<a href="mailto:support@biblyx.com">support@biblyx.com</a>')
-              + '</p></aside>') if ln else ""
+    def mk_notice(ln):
+        return (f'<aside class="lib-notice"><p><strong>{esc(ln[0])}</strong> '
+                + esc(ln[1]).replace("support@biblyx.com", '<a href="mailto:support@biblyx.com">support@biblyx.com</a>')
+                + '</p></aside>') if ln else ""
+    notice = mk_notice(ui.get("legal_notice"))
     by_lang = {}
     for b in books.values():
         by_lang.setdefault(b["lang"], []).append(b)
@@ -348,6 +349,7 @@ def run(B, emit, warnings, ui_lang="en"):
 
     for lc in LCS:
         U = ui if lc == "en" else {**ui, **I18N[lc]["ui"], **I18N[lc]["seo"]}
+        notice = mk_notice(U.get("legal_notice"))  # B10 in the page's language
         names = None if lc == "en" else I18N[lc]["names"]
         def LT(l): return LANGUAGE[l] if names is None else names[LANGUAGE[l]]["t"]
         def LN(l): return LANGUAGE[l] if names is None else names[LANGUAGE[l]]["n"]

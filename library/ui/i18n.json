@@ -63,6 +63,10 @@
    "cont_text": "Biblyx'te aç ve bir kelimeye dokunarak o cümledeki anlamını kendi dilinde gör. Yeni kelimeleri kaydet, sonra tekrar et.",
    "shelf_intro_orig": "Öğrenenler için {n} ücretsiz {Language} kitap, hepsi özgün metniyle.",
    "shelf_intro_easy": "A1–A2 seviyesindeki öğrenciler için {n} ücretsiz {Language} kitap: kolay uyarlamalar ve basit özgün hikâyeler.",
+   "legal_notice": [
+    "Bu kütüphanedeki kitaplar hakkında.",
+    "Bu kitapları katı bir kurala göre seçtik: özgün metnin tüm yazarları ve çevirmenleri 1926'dan önce ölmüştür ve eser ilk kez 1930'dan önce yayımlanmıştır ya da kitap açık bir lisansla (Creative Commons CC BY veya CC0; hak sahipleri kitabın sayfasında belirtilir) yayımlanmaktadır. “Biblyx uyarlaması” olarak işaretlenen kolay sürümler, bu tür eserlerin bizim kendi yeniden yazdığımız hâlleridir. Telif hakkı kuralları ülkeden ülkeye farklıdır ve değişebilir; bu bizim değerlendirmemizdir, hukuki bir güvence değildir. Bir kitabın yaşadığınız ülkede hâlâ koruma altında olduğunu ya da bir hata yaptığımızı düşünüyorsanız support@biblyx.com adresine yazın; biz kontrol ederken kitabı hemen kaldırırız."
+   ],
    "count_books_1": "{n} kitap",
    "count_audiobooks_1": "{n} sesli kitap",
    "count_stories_1": "{n} hikâye"
@@ -273,6 +277,10 @@
    "cont_text": "Onu Biblyx-də aç və istənilən sözə toxunaraq həmin cümlədəki mənasını öz dilində gör. Yeni sözləri saxla və sonra məşq et.",
    "shelf_intro_orig": "Öyrənənlər üçün {Language} {n} pulsuz kitab, hamısı orijinal mətnlə.",
    "shelf_intro_easy": "A1–A2 səviyyəsində öyrənənlər üçün {Language} {n} pulsuz kitab: asan uyğunlaşdırmalar və sadə orijinal hekayələr.",
+   "legal_notice": [
+    "Bu kitabxanadakı kitablar haqqında.",
+    "Bu kitabları ciddi bir qayda ilə seçmişik: orijinal mətnin bütün müəllif və tərcüməçiləri 1926-dan əvvəl vəfat edib və əsər ilk dəfə 1930-dan əvvəl nəşr olunub, ya da kitab açıq lisenziya ilə (Creative Commons CC BY və ya CC0, səhifəsində müəllifləri göstərilir) yayımlanıb. \"Biblyx tərəfindən uyğunlaşdırılıb\" işarəli asan versiyalar bu əsərlərin bizim öz yenidən yazdığımız variantlarıdır. Müəllif hüququ qaydaları ölkədən ölkəyə fərqlənir və dəyişə bilər; bu, bizim qiymətləndirməmizdir, hüquqi zəmanət deyil. Kitabın yaşadığınız ölkədə hələ qorunduğunu və ya səhv etdiyimizi düşünürsünüzsə, support@biblyx.com ünvanına yazın, yoxlayana qədər kitabı dərhal çıxaracağıq."
+   ],
    "count_books_1": "{n} kitab",
    "count_audiobooks_1": "{n} səsli kitab",
    "count_stories_1": "{n} hekayə"
@@ -456,7 +464,11 @@
    "count_audiobooks_1": "{n} Hörbuch",
    "count_stories_1": "{n} Geschichte",
    "shelf_intro_orig": "{n} kostenlose Bücher auf {Language} für Lernende, alle im Originaltext.",
-   "shelf_intro_easy": "{n} kostenlose Bücher auf {Language} für Lernende auf A1–A2: leichte Nacherzählungen und einfache Originalgeschichten."
+   "shelf_intro_easy": "{n} kostenlose Bücher auf {Language} für Lernende auf A1–A2: leichte Nacherzählungen und einfache Originalgeschichten.",
+   "legal_notice": [
+    "Über die Bücher in dieser Bibliothek.",
+    "Wir haben diese Bücher nach einer strengen Regel ausgewählt: Alle Autoren und Übersetzer des Originaltextes sind vor 1926 gestorben und das Werk wurde erstmals vor 1930 veröffentlicht, oder das Buch steht unter einer offenen Lizenz (Creative Commons CC BY oder CC0, mit Namensnennung auf seiner Seite). Die leichten Fassungen mit dem Hinweis „Bearbeitet von Biblyx“ sind unsere eigenen Nacherzählungen solcher Werke. Die Regeln des Urheberrechts unterscheiden sich von Land zu Land und können sich ändern; dies ist unsere Einschätzung, keine rechtliche Garantie. Wenn Sie glauben, dass ein Buch in Ihrem Land noch geschützt ist oder dass uns ein Fehler unterlaufen ist, schreiben Sie an support@biblyx.com. Wir nehmen das Buch dann sofort offline, während wir es prüfen."
+   ]
   },
   "names": {
    "English": {
@@ -660,7 +672,11 @@
    "count_audiobooks_1": "{n} audiolibro",
    "count_stories_1": "{n} cuento",
    "shelf_intro_orig": "{n} libros gratis en {Language} para estudiantes, todos en su texto original.",
-   "shelf_intro_easy": "{n} libros gratis en {Language} para estudiantes de nivel A1–A2: versiones fáciles y cuentos originales sencillos."
+   "shelf_intro_easy": "{n} libros gratis en {Language} para estudiantes de nivel A1–A2: versiones fáciles y cuentos originales sencillos.",
+   "legal_notice": [
+    "Sobre los libros de esta biblioteca.",
+    "Elegimos estos libros con una regla estricta: todos los autores y traductores del texto original murieron antes de 1926 y la obra se publicó por primera vez antes de 1930, o bien el libro se publica con una licencia abierta (Creative Commons CC BY o CC0, con los créditos en su página). Las versiones fáciles marcadas como «Adaptado por Biblyx» son nuestras propias reescrituras de esas obras. Las normas de derechos de autor varían de un país a otro y pueden cambiar; esta es nuestra valoración, no una garantía jurídica. Si crees que un libro sigue protegido en el país donde vives o que nos hemos equivocado, escribe a support@biblyx.com y retiraremos el libro de inmediato mientras lo comprobamos."
+   ]
   },
   "names": {
    "English": {
@@ -852,7 +868,11 @@
    "count_audiobooks_1": "{n} livre audio",
    "count_stories_1": "{n} histoire",
    "shelf_intro_orig": "{n} livres gratuits en {Language} pour apprenants, tous dans leur texte original.",
-   "shelf_intro_easy": "{n} livres gratuits en {Language} pour apprenants de niveau A1–A2 : versions faciles et histoires originales simples."
+   "shelf_intro_easy": "{n} livres gratuits en {Language} pour apprenants de niveau A1–A2 : versions faciles et histoires originales simples.",
+   "legal_notice": [
+    "À propos des livres de cette bibliothèque.",
+    "Nous avons choisi ces livres selon une règle stricte : tous les auteurs et traducteurs du texte original sont morts avant 1926 et l'œuvre a été publiée pour la première fois avant 1930, ou bien le livre est publié sous une licence ouverte (Creative Commons CC BY ou CC0, avec les crédits sur sa page). Les versions faciles marquées « Adapté par Biblyx » sont nos propres réécritures de ces œuvres. Les règles du droit d'auteur varient d'un pays à l'autre et peuvent changer ; il s'agit de notre appréciation, et non d'une garantie juridique. Si vous pensez qu'un livre est encore protégé là où vous vivez, ou que nous avons commis une erreur, écrivez à support@biblyx.com : nous retirerons le livre immédiatement, le temps de vérifier."
+   ]
   },
   "names": {
    "English": {
@@ -1044,7 +1064,11 @@
    "count_audiobooks_1": "{n} audiolibro",
    "count_stories_1": "{n} racconto",
    "shelf_intro_orig": "{n} libri gratis in {Language} per chi impara, tutti nel testo originale.",
-   "shelf_intro_easy": "{n} libri gratis in {Language} per chi impara, livello A1–A2: versioni facili e semplici storie originali."
+   "shelf_intro_easy": "{n} libri gratis in {Language} per chi impara, livello A1–A2: versioni facili e semplici storie originali.",
+   "legal_notice": [
+    "Sui libri di questa biblioteca.",
+    "Abbiamo scelto questi libri con una regola rigorosa: tutti gli autori e i traduttori del testo originale sono morti prima del 1926 e l'opera è stata pubblicata per la prima volta prima del 1930, oppure il libro è pubblicato con una licenza aperta (Creative Commons CC BY o CC0, con i crediti nella sua pagina). Le versioni facili contrassegnate con «Adattato da Biblyx» sono nostre riscritture di queste opere. Le norme sul diritto d'autore variano da paese a paese e possono cambiare; questa è una nostra valutazione, non una garanzia legale. Se ritieni che un libro sia ancora protetto nel paese in cui vivi, o che abbiamo commesso un errore, scrivi a support@biblyx.com: ritireremo subito il libro mentre verifichiamo."
+   ]
   },
   "names": {
    "English": {
@@ -1229,7 +1253,11 @@
    "count_audiobooks_1": "{n} audiolivro",
    "count_stories_1": "{n} conto",
    "shelf_intro_orig": "{n} livros grátis em {Language} para estudantes, todos no texto original.",
-   "shelf_intro_easy": "{n} livros grátis em {Language} para estudantes de nível A1–A2: versões fáceis e histórias originais simples."
+   "shelf_intro_easy": "{n} livros grátis em {Language} para estudantes de nível A1–A2: versões fáceis e histórias originais simples.",
+   "legal_notice": [
+    "Sobre os livros desta biblioteca.",
+    "Escolhemos estes livros com uma regra rigorosa: todos os autores e tradutores do texto original morreram antes de 1926 e a obra foi publicada pela primeira vez antes de 1930, ou o livro é publicado sob uma licença aberta (Creative Commons CC BY ou CC0, com os créditos na sua página). As versões fáceis marcadas como “Adaptado pelo Biblyx” são recontos feitos por nós dessas obras. As regras de direitos autorais variam de país para país e podem mudar; esta é a nossa avaliação, não uma garantia jurídica. Se você acredita que um livro ainda está protegido no país onde mora, ou que cometemos um erro, escreva para support@biblyx.com e retiraremos o livro imediatamente enquanto verificamos."
+   ]
   },
   "names": {
    "English": {
@@ -1425,6 +1453,10 @@
    "cont_text": "Откройте его в Biblyx и нажмите на любое слово, чтобы увидеть его значение в этом предложении на вашем языке. Сохраняйте новые слова и повторяйте их позже.",
    "shelf_intro_orig": "Бесплатные книги на {Language} для изучающих язык, всего {n}, все в оригинальном тексте.",
    "shelf_intro_easy": "Бесплатные книги на {Language} для уровня A1–A2, всего {n}: простые пересказы и несложные оригинальные истории.",
+   "legal_notice": [
+    "О книгах этой библиотеки.",
+    "Мы отбирали эти книги по строгому правилу: все авторы и переводчики оригинального текста умерли до 1926 года, и произведение впервые опубликовано до 1930 года, либо книга распространяется по открытой лицензии (Creative Commons CC BY или CC0, с указанием авторов на её странице). Лёгкие версии с пометкой «Адаптация Biblyx» — это наши собственные пересказы таких произведений. Правила авторского права различаются в разных странах и могут меняться; это наша оценка, а не юридическая гарантия. Если вы считаете, что книга всё ещё охраняется в стране, где вы живёте, или что мы допустили ошибку, напишите на support@biblyx.com, и мы сразу уберём книгу на время проверки."
+   ],
    "count_books_1": "Книг: {n}",
    "count_audiobooks_1": "Аудиокниг: {n}",
    "count_stories_1": "Рассказов: {n}"
@@ -1617,6 +1649,10 @@
    "cont_text": "Otwórz go w Biblyx i dotknij dowolnego słowa, aby zobaczyć, co znaczy w tym zdaniu, w Twoim języku. Zapisuj nowe słowa i ćwicz je później.",
    "shelf_intro_orig": "Darmowe książki po {Language} dla uczących się ({n}), wszystkie w oryginalnym tekście.",
    "shelf_intro_easy": "Darmowe książki po {Language} na poziomie A1–A2 ({n}): łatwe adaptacje i proste oryginalne opowiadania.",
+   "legal_notice": [
+    "O książkach w tej bibliotece.",
+    "Wybraliśmy te książki według ścisłej zasady: wszyscy autorzy i tłumacze tekstu oryginalnego zmarli przed 1926 rokiem, a utwór został po raz pierwszy opublikowany przed 1930 rokiem, albo książka jest udostępniona na otwartej licencji (Creative Commons CC BY lub CC0, z informacją o autorach na jej stronie). Łatwe wersje oznaczone „Adaptacja Biblyx” to nasze własne przeróbki takich utworów. Zasady prawa autorskiego różnią się w poszczególnych krajach i mogą się zmieniać; to nasza ocena, a nie gwarancja prawna. Jeśli uważasz, że książka jest nadal chroniona w kraju, w którym mieszkasz, albo że popełniliśmy błąd, napisz na support@biblyx.com, a na czas sprawdzenia natychmiast usuniemy książkę."
+   ],
    "count_books_1": "Książki: {n}",
    "count_audiobooks_1": "Audiobooki: {n}",
    "count_stories_1": "Opowiadania: {n}"
@@ -1802,6 +1838,10 @@
    "cont_text": "Biblyxで開き、単語をタップすると、その文での意味があなたの言語で表示されます。新しい単語を保存して、あとで復習しましょう。",
    "shelf_intro_orig": "学習者向けの{Language}の無料の本{n}冊。すべて原文のままです。",
    "shelf_intro_easy": "A1〜A2の学習者向けの{Language}の無料の本{n}冊。やさしいリライトと、短いオリジナルの物語です。",
+   "legal_notice": [
+    "このライブラリーの本について。",
+    "これらの本は厳格な基準で選んでいます。原文の著者と翻訳者が全員1926年より前に亡くなっていて、作品が1930年より前に初めて出版されたもの、またはオープンライセンス（Creative Commons CC BY または CC0。クレジットは各本のページに記載）で公開されている本です。「Biblyxによるリライト」と表示されたやさしい版は、こうした作品を私たちが独自に書き直したものです。著作権のルールは国によって異なり、変わることもあります。これは私たちの判断であり、法的な保証ではありません。お住まいの国でまだ保護されている本がある、または私たちが誤っていると思われる場合は、support@biblyx.com までご連絡ください。確認が終わるまで、その本をすぐに公開停止します。"
+   ],
    "count_books_1": "{n}冊",
    "count_audiobooks_1": "オーディオブック{n}冊",
    "count_stories_1": "{n}話"
@@ -1994,6 +2034,10 @@
    "cont_text": "Biblyx에서 열고 단어를 탭하면 그 문장에서의 뜻을 내 언어로 볼 수 있습니다. 새 단어를 저장하고 나중에 복습하세요.",
    "shelf_intro_orig": "학습자를 위한 무료 {Language} 책 {n}권. 모두 원문 그대로입니다.",
    "shelf_intro_easy": "A1~A2 학습자를 위한 무료 {Language} 책 {n}권. 쉬운 각색본과 짧은 원작 이야기입니다.",
+   "legal_notice": [
+    "이 도서관의 책에 대하여.",
+    "이 책들은 엄격한 기준으로 골랐습니다. 원문의 모든 저자와 번역자가 1926년 이전에 사망했고 작품이 1930년 이전에 처음 출판된 경우, 또는 책이 오픈 라이선스(Creative Commons CC BY 또는 CC0, 저작자 표시는 각 책 페이지에 있음)로 공개된 경우입니다. 'Biblyx 각색'으로 표시된 쉬운 버전은 이러한 작품을 저희가 직접 다시 쓴 것입니다. 저작권 규정은 나라마다 다르고 바뀔 수 있습니다. 이는 저희의 판단이며 법적 보장이 아닙니다. 거주하는 나라에서 아직 저작권이 보호되는 책이라고 생각하시거나 저희가 실수했다고 생각하시면 support@biblyx.com으로 알려 주세요. 확인하는 동안 해당 책을 즉시 내리겠습니다."
+   ],
    "count_books_1": "{n}권",
    "count_audiobooks_1": "오디오북 {n}권",
    "count_stories_1": "{n}편"
@@ -2192,6 +2236,10 @@
    "cont_text": "افتحه في Biblyx والمس أي كلمة لترى معناها في تلك الجملة بلغتك. احفظ الكلمات الجديدة وتدرّب عليها لاحقًا.",
    "shelf_intro_orig": "كتب مجانية باللغة {Language} للمتعلمين ({n})، كلها بنصها الأصلي.",
    "shelf_intro_easy": "كتب مجانية باللغة {Language} لمستوى A1–A2 ({n}): إعادة صياغة سهلة وقصص أصلية بسيطة.",
+   "legal_notice": [
+    "عن الكتب في هذه المكتبة.",
+    "اخترنا هذه الكتب وفق قاعدة صارمة: جميع مؤلفي النص الأصلي ومترجميه توفوا قبل عام 1926 ونُشر العمل لأول مرة قبل عام 1930، أو أن الكتاب منشور بترخيص مفتوح (Creative Commons CC BY أو CC0، مع ذكر أصحاب الحقوق في صفحته). النسخ السهلة التي تحمل علامة «إعادة صياغة Biblyx» هي إعادة كتابة من إعدادنا لهذه الأعمال. تختلف قواعد حقوق النشر من بلد إلى آخر وقد تتغير؛ وهذا تقديرنا وليس ضمانًا قانونيًا. إذا كنت تعتقد أن كتابًا ما لا يزال محميًا في البلد الذي تعيش فيه، أو أننا أخطأنا، فاكتب إلى support@biblyx.com وسنزيل الكتاب فورًا ريثما نتحقق."
+   ],
    "count_books_1": "الكتب: {n}",
    "count_audiobooks_1": "الكتب الصوتية: {n}",
    "count_stories_1": "القصص: {n}"
