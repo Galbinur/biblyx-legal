@@ -630,7 +630,8 @@ def home_with_rows(lang: str) -> str:
     else:
         i = page.index("\n</nav>\n") + len("\n</nav>\n")
         page = page[:i] + f"{MTABS_MARK[0]}\n{tabs}\n{MTABS_MARK[1]}\n" + page[i:]
-    books = (f'<a href="/library/">{esc(MENU[lang][1])}</a><a href="/library/audiobooks/">{esc(MENU[lang][2])}</a>'
+    lh, la = lib_urls(lang)  # the library in the page's language (owner 2026-12-04: every menu link in its own language)
+    books = (f'<a href="{rel(lh)}">{esc(MENU[lang][1])}</a><a href="{rel(la)}">{esc(MENU[lang][2])}</a>'
              if CTX.get("library_on") else "")
     if NAVBOOKS_MARK[0] in page:
         page = re.sub(re.escape(NAVBOOKS_MARK[0]) + r".*?" + re.escape(NAVBOOKS_MARK[1]), lambda _: f"{NAVBOOKS_MARK[0]}{books}{NAVBOOKS_MARK[1]}", page, count=1, flags=re.S)

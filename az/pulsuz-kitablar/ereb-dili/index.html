@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <script id="bx-theme">(function(){var d=document.documentElement,k="bx-theme";try{var t=localStorage.getItem(k);if(t==="dark"||t==="light")d.setAttribute("data-theme",t)}catch(e){}document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".theme-toggle");if(!b)return;var c=d.getAttribute("data-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"),n=c==="dark"?"light":"dark";d.setAttribute("data-theme",n);try{localStorage.setItem(k,n)}catch(e){}})})();</script>
-<style id="bx-theme-css">:root{color-scheme:light}:root[data-theme="dark"]{color-scheme:dark}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark}}.nav-tools{display:flex;align-items:center;gap:8px}.theme-toggle{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;padding:0;border:1px solid var(--rule);border-radius:999px;background:transparent;color:var(--dim);cursor:pointer;flex-shrink:0}.theme-toggle:hover,.theme-toggle:focus-visible{color:var(--ink);border-color:var(--gold)}.theme-toggle svg{width:17px;height:17px}.theme-toggle .i-sun{display:none}:root[data-theme="dark"] .theme-toggle .i-sun{display:block}:root[data-theme="dark"] .theme-toggle .i-moon{display:none}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .theme-toggle .i-sun{display:block}:root:not([data-theme="light"]) .theme-toggle .i-moon{display:none}}</style>
+<style id="bx-theme-css">:root{color-scheme:light}:root[data-theme="dark"]{color-scheme:dark}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark}}.nav-tools{display:flex;align-items:center;gap:8px}.theme-toggle{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;padding:0;border:1px solid var(--rule);border-radius:999px;background:transparent;color:var(--dim);cursor:pointer;flex-shrink:0}.theme-toggle:hover,.theme-toggle:focus-visible{color:var(--ink);border-color:var(--gold,var(--accent,currentColor))}.theme-corner{float:right;margin:0 0 12px 12px}.theme-toggle svg{width:17px;height:17px}.theme-toggle .i-sun{display:none}:root[data-theme="dark"] .theme-toggle .i-sun{display:block}:root[data-theme="dark"] .theme-toggle .i-moon{display:none}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .theme-toggle .i-sun{display:block}:root:not([data-theme="light"]) .theme-toggle .i-moon{display:none}}</style>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <!-- Google tag (gtag.js), loaded only after consent (Basic Consent Mode; tools/consent.py) -->
 <script>
@@ -139,7 +139,7 @@
   <div class="links">
     <a href="/az/">Ana səhifə</a>
     <a href="/az/beledciler/">Bələdçilər</a>
-    <a href="/english-short-stories/">Hekayələr</a>
+    <a href="/az/ingilisce-hekayeler/">İngiliscə hekayələr</a>
     <a href="/az/pulsuz-kitablar/">Kitablar</a>
     <a href="/az/pulsuz-kitablar/sesli-kitablar/">Səsli kitablar</a>
   </div>
@@ -158,7 +158,7 @@
       <option value="/ko/muryo-wonseo/arabeo/">한국어</option>
   </select></div>
 </nav>
-<div class="mtabs"><a href="/az/beledciler/">Bələdçilər</a><a href="/english-short-stories/">Hekayələr</a><a href="/az/pulsuz-kitablar/" aria-current="page">Kitablar</a><a href="/az/pulsuz-kitablar/sesli-kitablar/">Səsli kitablar</a></div>
+<div class="mtabs"><a href="/az/beledciler/">Bələdçilər</a><a href="/az/ingilisce-hekayeler/">Hekayələr</a><a href="/az/pulsuz-kitablar/" aria-current="page">Kitablar</a><a href="/az/pulsuz-kitablar/sesli-kitablar/">Səsli kitablar</a></div>
 
 <main class="wrap article library-shelf">
   <article>
@@ -226,6 +226,7 @@
   <!-- build:foot-hub -->
   <nav class="foot-langs foot-hub" aria-label="Bələdçilər">
     <a href="/az/beledciler/">Bələdçilər</a>
+    <a href="/az/ingilisce-hekayeler/">İngiliscə hekayələr</a>
   </nav>
   <!-- /build:foot-hub -->
   <p class="foot-made">Azərbaycanda müstəqil tərtibatçı Galbinur Guliyev tərəfindən hazırlanıb.</p>

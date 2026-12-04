@@ -1,0 +1,70 @@
+{
+ "path": "uc-ayi-ve-qizilsac",
+ "local_title": "Üç ayı və Qızılsaç",
+ "title": "Üç ayı və Qızılsaç – ingiliscə hekayə (A1)",
+ "description": "Üç ayı və Qızılsaç ingiliscə hekayə kimi: sözə toxun, mənasını gör. Hər abzasın altında azərbaycanca tərcümə var. Səviyyə A1, 3 dəqiqə, səsli dinləmə.",
+ "intro": "Qızılsaç adlı qız meşədə balaca bir evə girir. Evdə üç ayı yaşayır və qız onların əşyalarını sınayır. Cümlələr qısa, sözlər sadə olduğu üçün hekayə yeni başlayanlara çox uyğundur.",
+ "translations": [
+  "Bir zamanlar iri bir meşədə balaca bir ev var idi. Orada üç ayı yaşayırdı: Ata Ayı, Ana Ayı və Bala Ayı.",
+  "Bir səhər Ana Ayı səhər yeməyi üçün sıyıq hazırladı. Sıyıq yemək üçün çox isti idi, ona görə də ayılar meşədə gəzintiyə çıxdılar.",
+  "Meşənin yaxınlığında Qızılsaç adlı bir qız tək gəzirdi. O, balaca evi gördü və sıyığın iyini hiss etdi. “Salam?” – dedi. Heç kim cavab vermədi, o da içəri girdi.",
+  "Stolun üstündə üç kasa sıyıq var idi. O, iri kasanı sınadı, amma çox isti idi. Ortadakı kasanı sınadı, amma çox soyuq idi. Sonra balaca kasanı sınadı. “Bu elə özümə görədir”, – dedi və hamısını yedi.",
+  "Sonra Qızılsaç üç stul gördü. İri stul çox bərk idi. Ortadakı stul çox yumşaq idi. Balaca stul elə özünə görə idi, amma sonra sındı və qız yerə yıxıldı.",
+  "Qızılsaç yorğun idi. Yuxarı qalxdı və üç çarpayı tapdı. İri çarpayı çox hündür idi, ortadakı çarpayı isə çox alçaq. Balaca çarpayı elə özünə görə idi və qız dərhal yuxuya getdi.",
+  "Çox keçmədən üç ayı evə gəldi. Onlar çox ac idilər. Ata Ayı stola baxdı və qalın səslə: “Kimsə mənim sıyığımı yeyib!” – dedi.",
+  "“Kimsə mənim sıyığımı da yeyib”, – dedi Ana Ayı. Bala Ayı ağladı: “Kimsə mənim sıyığımı yeyib, hamısı bitib!”",
+  "Sonra stullara baxdılar. “Kimsə mənim stulumda oturub”, – dedi Ata Ayı. “Kimsə də stulumu sındırıb!” – deyə ağladı Bala Ayı.",
+  "Ayılar yuxarı qalxdılar. “Kimsə mənim çarpayımda yatıb”, – dedi Ata Ayı. Ana Ayı da eyni sözləri dedi. Bala Ayı səsləndi: “Kimsə mənim çarpayımda yatır. Baxın, o buradadır!”",
+  "Qızılsaç oyandı və üç ayını gördü. Çox qorxdu. Çarpayıdan atılıb düşdü, pilləkənlərlə aşağı qaçdı və evdən çıxdı.",
+  "O, meşənin içindən evinə qədər qaçdı. Üç ayının evinə bir daha heç vaxt getmədi."
+ ],
+ "glosses": [
+  {
+   "m": "meşə"
+  },
+  {
+   "m": "sıyıq"
+  },
+  {
+   "m": "gəzintiyə çıxmaq",
+   "note": "Went – go felinin keçmiş zamanıdır."
+  },
+  {
+   "m": "iyini hiss etmək"
+  },
+  {
+   "m": "kasalar"
+  },
+  {
+   "m": "elə özünə görə, tam uyğun"
+  },
+  {
+   "m": "sınmaq",
+   "note": "Break felinin qeyri-requlyar keçmiş zamanı."
+  },
+  {
+   "m": "yıxılmaq",
+   "note": "Fall felinin qeyri-requlyar keçmiş zamanı."
+  },
+  {
+   "m": "yuxuya getmək",
+   "note": "Fell – fall felinin keçmiş zamanıdır."
+  },
+  {
+   "m": "dərhal"
+  },
+  {
+   "m": "qalın (səs)"
+  },
+  {
+   "m": "oyanmaq",
+   "note": "Woke – wake felinin keçmiş zamanıdır."
+  },
+  {
+   "m": "qorxmuş"
+  },
+  {
+   "m": "-dən atılıb çıxmaq"
+  }
+ ]
+}
