@@ -71,7 +71,12 @@
       set(v);
       bar.remove();
       if (v === "y") { window["ga-disable-" + GA] = false; if (window.bxGA) window.gtag("consent", "update", { analytics_storage: "granted" }); else if (window.bxLoadGA) window.bxLoadGA(); }
-      else stopGA();
+      else {
+        stopGA();
+        // Google's tag cannot be unloaded and can still send an automatic event (e.g. "scroll") from a page where it
+        // already ran (seen in the live test 2026-12-04), so a withdrawal reloads the page: after it the tag never loads.
+        if (window.bxGA) location.reload();
+      }
     });
     document.body.appendChild(bar);
   }
