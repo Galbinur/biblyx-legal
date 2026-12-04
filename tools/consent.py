@@ -102,7 +102,7 @@ def main():
         counts[kind] += 1
         if mode == "apply" and kind == "plain":
             t = t.replace(PLAIN, CONSENT, 1)
-            if t.count(EMAIL) == 1:  # the footer's link row; pages without the standard footer get only the bar
+            if t.count(EMAIL) == 1 and "data-consent-open" not in t:  # the footer's link row (once); pages without the standard footer get only the bar
                 t = t.replace(EMAIL, EMAIL + link(t), 1)
             p.write_text(t, encoding="utf-8"); changed += 1
         elif mode == "revert" and kind == "consent":

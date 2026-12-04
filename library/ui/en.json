@@ -79,5 +79,9 @@
  "legal_notice": [
   "About the books in this library.",
   "We chose these books with a strict rule: every author and translator of the original text died before 1926 and the work was first published before 1930, or the book is published under an open licence (Creative Commons CC BY or CC0, credited on its page). The easy versions marked “Adapted by Biblyx” are our own retellings of such works. Copyright rules differ between countries and can change; this is our assessment, not a legal guarantee. If you believe a book is still protected where you live, or that we have made a mistake, write to support@biblyx.com and we will take the book down at once while we check."
- ]
+ ],
+ "ab_listen": "Listen",
+ "ab_speed": "Speed",
+ "ab_quick": "Listen",
+ "ab_open": "All chapters, with the text"
 }

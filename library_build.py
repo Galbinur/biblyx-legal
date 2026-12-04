@@ -208,18 +208,40 @@ def run(B, emit, warnings, ui_lang="en"):
             payload = {"lang": b["lang"], "note": ui["demo_note"], "langs": {l: 1 for l in order if all(l in w["m"] for w in demo["words"])},
                        "words": [{"text": w["text"], "level": w["level"], "m": w["m"]} for w in demo["words"]]}
             demo_data = '<script type="application/json" id="demo-data">' + json.dumps(payload, ensure_ascii=False).replace("<", "\\u003c") + "</script>"
+        rtl = ' dir="rtl"' if b["lang"] == "ar" else ""
         listen = ""
         if b["audio"]:
-            rows = "".join(f'<li><span class="ch-title" lang="{b["lang"]}">{c["n"]}. {esc(c["title"])}</span> <span class="ch-min">{minutes(c["duration"])} min</span>'
-                           f'<audio controls preload="none" src="{c["mp3"]}"></audio></li>' for c in b["audio"]["chapters"])
-            listen = (f'<section class="listen" id="listen"><h2>{esc(ui["listen_head"])}</h2><p class="small">{esc(ui["listen_note"])}</p>'
-                      f'<ol class="ch-audio">{rows}</ol>'
-                      f'<button type="button" class="chip ch-more" hidden>{esc(ui["chapters_all"].format(n=len(b["audio"]["chapters"])))}</button></section>')
+            # One player for the whole book, like the story pages (owner 2026-12-04): chapter list, speed, the next
+            # chapter starts by itself, and the chapter text opens under the player with the sentence being read
+            # highlighted (library/read/<lang>/<id>/chNNN.json, written by tools/read_along.py; same origin, no CORS).
+            chs = b["audio"]["chapters"]
+            def read_url(c):
+                rel = f"library/read/{b['lang']}/{b['id']}/ch{c['n']:03d}.json"
+                return "/" + rel if (ROOT / rel).exists() else ""
+            rows = "".join(f'<li><button type="button" class="ab-ch" data-i="{k}" data-src="{c["mp3"]}" data-read="{read_url(c)}" '
+                           f'data-dur="{c["duration"]}"><span class="ch-title" lang="{b["lang"]}">{esc(c["title"])}</span></button> '
+                           f'<span class="ch-min">{minutes(c["duration"])} min</span></li>' for k, c in enumerate(chs))
+            m, sec = divmod(int(round(chs[0]["duration"])), 60)
+            speeds = "".join(f'<option value="{v}"{" selected" if v == "1" else ""}>{v}×</option>' for v in ("0.75", "1", "1.25"))
+            noscript = "".join(f'<li>{esc(c["title"])} <audio controls preload="none" src="{c["mp3"]}"></audio></li>' for c in chs)
+            listen = (f'<section class="ab" id="listen"><h2>{esc(ui["listen_head"])}</h2>'
+                      f'<div class="listen">'
+                      f'<button class="listen-play" id="ab-play" type="button" aria-pressed="false"><span class="ic" aria-hidden="true"></span>{esc(ui["ab_listen"])}</button>'
+                      f'<input class="listen-seek" id="ab-seek" type="range" min="0" max="{chs[0]["duration"]}" step="0.1" value="0" aria-label="{esc(ui["ab_listen"])}">'
+                      f'<span class="listen-time" id="ab-time">0:00 / {m}:{sec:02d}</span>'
+                      f'<label class="listen-speed">{esc(ui["ab_speed"])} <select id="ab-speed">{speeds}</select></label>'
+                      f'<p class="listen-note"><span id="ab-now" lang="{b["lang"]}">{esc(chs[0]["title"])}</span> · {esc(ui["listen_note"])}</p>'
+                      f'<audio id="ab-audio" preload="none" src="{chs[0]["mp3"]}"></audio></div>'
+                      f'<ol class="ab-list">{rows}</ol>'
+                      f'<button type="button" class="chip ch-more" hidden>{esc(ui["chapters_all"].format(n=len(chs)))}</button>'
+                      f'<div class="ab-read" id="ab-read" lang="{b["lang"]}"{rtl} hidden></div>'
+                      f'<noscript><ol class="ab-list">{noscript}</ol></noscript></section>')
         toc = "".join(f'<li lang="{b["lang"]}">{esc(c["title"])}</li>' for c in b["chapters"])
+        # an audiobook's chapter names are already in the player's list, so "Contents" only for the books without audio
+        contents = f'<section><h2>{esc(ui["chapters_head"])}</h2><ol class="toc">{toc}</ol></section>'
         rel_books = [x for x in by_lang[b["lang"]] if x["id"] != b["id"]]
         rel_books.sort(key=lambda x: (abs(LEVELS.index(x["level"]) - LEVELS.index(b["level"])), not x["audio"], x["title"]))
         related = "".join(card(x) for x in rel_books[:6])
-        rtl = ' dir="rtl"' if b["lang"] == "ar" else ""
         main = f"""<main class="wrap article library-book">
   <article>
     {crumbs([(ui["crumb_library"], hub_url), (L, shelf), (b["title"], None)])}
@@ -251,7 +273,7 @@ def run(B, emit, warnings, ui_lang="en"):
       <p class="small">{esc(ui["excerpt_more"])}</p>
     </section>
     {listen}
-    <section><h2>{esc(ui["chapters_head"])}</h2><ol class="toc">{toc}</ol></section>
+    {"" if b["audio"] else contents}
     <section class="about-book">{b["about_html"].replace("<h2>About this book</h2>", f"<h2>{esc(ui['about_head'])}</h2>", 1)}</section>
     <section><h2>{esc(ui["related_head"].format(Language=L))}</h2><div class="book-grid">{related}</div></section>
   {notice}</article>
@@ -337,12 +359,17 @@ def run(B, emit, warnings, ui_lang="en"):
     n_ab = sum(1 for b in books.values() if b["audio"])
 
     def ab_card(b):
-        return (f'<a class="book-card" href="{b["url"]}" data-lang="{b["lang"]}" data-level="{b["level"]}" data-audio="1">'
+        # a ▶ under each card plays chapter 1 right here, in a bar at the bottom of the screen (owner 2026-12-04:
+        # "Audiobooks" must play like the story pages); the bar links to the book page for all chapters and the text
+        ch = b["audio"]["chapters"][0]
+        return (f'<div class="ab-item"><a class="book-card" href="{b["url"]}" data-lang="{b["lang"]}" data-level="{b["level"]}" data-audio="1">'
                 f'<img src="{b["cover"]}" alt="" width="120" height="180" loading="lazy">'
                 f'<span class="bc-title" lang="{b["lang"]}">{esc(b["title"])}</span>'
                 f'<span class="bc-author">{esc(b["author"])}</span>'
                 f'<span class="chips"><span class="chip level">{b["level"]}</span>'
-                f'<span class="chip audio">{esc(ui["ab_minutes"].format(min=minutes(b["audio"]["duration"])))}</span></span></a>')
+                f'<span class="chip audio">{esc(ui["ab_minutes"].format(min=minutes(b["audio"]["duration"])))}</span></span></a>'
+                f'<button type="button" class="ab-quick" data-src="{ch["mp3"]}" data-title="{esc(b["title"])}" data-ch="{esc(ch["title"])}" '
+                f'data-lang="{b["lang"]}" data-url="{b["url"]}#listen"><span class="ic" aria-hidden="true"></span>{esc(ui["ab_quick"])}</button></div>')
     ab_sections = "".join(
         f'<h2 id="{slug_of[l]}">{esc(ui["ab_lang_head"].format(Language=LANGUAGE[l]))}</h2><div class="book-grid">'
         + "".join(ab_card(b) for b in by_lang[l] if b["audio"]) + "</div>" for l in ab_langs)
@@ -356,6 +383,7 @@ def run(B, emit, warnings, ui_lang="en"):
     <p class="lede">{esc(ui["ab_intro"].format(k=len(ab_langs)))}</p>
     <nav class="level-nav">{ab_nav}</nav>
     {ab_sections}
+    <div class="ab-bar" id="ab-bar" hidden><button class="listen-play" id="abq-play" type="button" aria-pressed="false" aria-label="{esc(ui["ab_quick"])}"><span class="ic" aria-hidden="true"></span></button><span class="ab-bar-text"><b id="abq-title"></b> <span id="abq-ch"></span></span><span class="listen-time" id="abq-time">0:00</span><a id="abq-open" href="#">{esc(ui["ab_open"])} →</a><audio id="abq-audio" preload="none"></audio></div>
   {notice}</article>
 </main>"""
     ld = [{"@type": "CollectionPage", "@id": ab_url, "name": title, "description": description, "inLanguage": "en",
@@ -363,7 +391,7 @@ def run(B, emit, warnings, ui_lang="en"):
                {"@type": "ListItem", "position": i + 1, "url": f"{SITE}{b['url']}#listen"}
                for i, b in enumerate(b for l in ab_langs for b in by_lang[l] if b["audio"])]}},
           crumbs_ld([(ui["crumb_library"], hub_url), (ui["crumb_audiobooks"], ab_url)])]
-    page = shell(title, description, ab_url, main, ld)
+    page = shell(title, description, ab_url, main, ld, scripts='<script defer src="/assets/library.js"></script>')
     B.check_html("library-audiobooks", page, title, description, warnings)
     emit(ab_url, page)
     sitemap.append(ab_url)
