@@ -97,3 +97,11 @@
 .ab-item .book-card{flex:1 1 auto;}
 .ab-item .ab-quick{margin-top:auto;}
 .ab-item .book-card .chips{margin-top:auto; padding-top:4px;}
+
+/* End of the excerpt: where the rest of the book is (owner 2026-12-04: "where is the rest of the text?") */
+.cont{margin:18px 0 6px; padding:16px 18px; border:1px solid var(--tint-rule); background:var(--tint); border-radius:14px;}
+.cont p{margin:0 0 8px;}
+.cont .cont-head{font-weight:700; color:var(--teal-deep); font-size:17px;}
+.cont .btn-epub{margin:4px 0 2px;}
+.cont .store-badges{margin:6px 0 0;}
+.cont.pf-ios .store-badges a[data-store="play"], .cont.pf-android .store-badges a[data-store="apple"]{display:none;}

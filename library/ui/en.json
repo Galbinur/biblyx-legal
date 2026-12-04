@@ -84,5 +84,7 @@
  "ab_speed": "Speed",
  "ab_quick": "Listen",
  "ab_open": "All chapters, with the text",
- "ab_follow": "Back to the reading"
+ "ab_follow": "Back to the reading",
+ "cont_head": "Keep reading: the whole book is in the free EPUB",
+ "cont_text": "Open it in Biblyx and tap any word to see what it means in that sentence, in your language. Save the new words and practise them later."
 }

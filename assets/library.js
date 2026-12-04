@@ -9,6 +9,7 @@
     var ua = navigator.userAgent;
     var pf = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && 'ontouchend' in document) ? 'ios' : /Android/.test(ua) ? 'android' : 'desktop';
     how.classList.add('pf-' + pf);
+    document.querySelectorAll('.cont').forEach(function (c) { c.classList.add('pf-' + pf); });
     var other = how.querySelector('.pf-other');
     if (other) {
       how.querySelectorAll('.pf-line').forEach(function (p) { if (p.getAttribute('data-pf') !== pf) other.appendChild(p); });

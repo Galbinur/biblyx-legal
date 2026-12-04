@@ -271,7 +271,9 @@ def run(B, emit, warnings, ui_lang="en"):
     <section class="excerpt"><h2>{esc(ui["excerpt_head"])}</h2>
       <h3 lang="{b["lang"]}"{rtl}>{esc(ex["chapter_title"])}</h3>
       {demo_bar}<div class="demo-text" lang="{b["lang"]}"{rtl}>{ex_html}</div>{demo_data}
-      <p class="small">{esc(ui["excerpt_more"])}</p>
+      <div class="cont"><p class="cont-head">{esc(ui["cont_head"])}</p><p>{esc(ui["cont_text"])}</p>
+        <p><a class="btn-epub" href="{b["epub"]["url"]}" download data-book="{b["id"]}">{esc(ui["download_epub"])}</a></p>
+        {B.store_badges("en", B.play_link("library"), 40, page="book", placement="excerpt_end")}</div>
     </section>
     {listen}
     {"" if b["audio"] else contents}
