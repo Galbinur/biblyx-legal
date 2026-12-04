@@ -125,9 +125,10 @@
       lit = k;
       if (k < 0 || !spans[k]) return;
       spans[k].forEach(function (e) { e.classList.add('reading'); });
-      var el = spans[k][0], r = el.getBoundingClientRect(), br = box.getBoundingClientRect();
-      if (!abAu.paused && (r.top < br.top + 8 || r.bottom > br.bottom - 8))
-        box.scrollTo({ top: box.scrollTop + (r.top - br.top) - box.clientHeight / 3, behavior: calm ? 'auto' : 'smooth' });
+      // the whole chapter is on the page (like the story pages); the page follows the sentence being read
+      var el = spans[k][0], r = el.getBoundingClientRect();
+      if (!abAu.paused && (r.top < 80 || r.bottom > window.innerHeight - 40))
+        el.scrollIntoView({ block: 'center', behavior: calm ? 'auto' : 'smooth' });
     }
     function select(i, autoplay) {
       cur = i;

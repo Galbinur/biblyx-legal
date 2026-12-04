@@ -75,7 +75,7 @@
 .ab-list li.current::marker{color:var(--teal-deep); font-weight:700;}
 .ab-list li.current .ab-ch{font-weight:700; color:var(--ink);}
 .ab-list .ch-min{font-size:13px;}
-.ab-read{max-height:min(60vh, 520px); overflow-y:auto; margin:12px 0 0; padding:14px 18px; background:var(--surface); border:1px solid var(--rule); border-radius:14px; line-height:1.75; overscroll-behavior:contain;}
+.ab-read{margin:12px 0 0; padding:14px 18px; background:var(--surface); border:1px solid var(--rule); border-radius:14px; line-height:1.75;}
 .ab-read p{margin:0 0 .8em;}
 .ab-read p.ab-h{font-weight:700; color:var(--teal-deep);}
 .ab-read .s{cursor:pointer; border-radius:4px; transition:background .25s, box-shadow .25s;}
@@ -93,3 +93,7 @@
 .ab-bar a{font-size:14px; font-weight:600; color:var(--teal-deep);}
 .ab-list li.ch-folded{display:none;}
 .ab-bar .listen-play[aria-pressed="true"] .ic{width:9px; height:12px; border:none; border-left:3px solid currentColor; border-right:3px solid currentColor;}
+.book-grid > .ab-item{align-self:stretch;}
+.ab-item .book-card{flex:1 1 auto;}
+.ab-item .ab-quick{margin-top:auto;}
+.ab-item .book-card .chips{margin-top:auto; padding-top:4px;}
