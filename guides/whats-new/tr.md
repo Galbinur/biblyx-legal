@@ -1,7 +1,7 @@
 ---
 title: Biblyx'teki yenilikler: sürüm geçmişi
 h1: Biblyx'teki yenilikler
-description: 1.1.0'dan bu yana her Biblyx güncellemesi, Google Play sürüm notlarının kendi sözleriyle ve kullanıcılara ulaştığı günle. Güncel sürüm: 1.6.0 (28 Kasım 2026).
+description: 1.1.0'dan bu yana her Biblyx güncellemesi, Google Play sürüm notlarının kendi sözleriyle ve kullanıcılara ulaştığı günle. Güncel sürüm: 1.6.2 (8 Aralık 2026).
 path: yenilikler
 date: 2026-11-09
 slogan: Kendi kitaplarını okuyarak dil öğren
@@ -9,7 +9,13 @@ cta: EPUB, PDF ya da TXT dosyanı aç veya bir metin yapıştır. Kelimeye dokun
 short: yes
 ---
 
-Biblyx yaklaşık ayda bir yeni sürüm çıkarır. Bu sayfa her sürümün ne getirdiğini Google Play sürüm notlarının kendi sözleriyle, herkese ulaştığı günle birlikte listeler. Güncel sürüm **1.6.0**, 28 Kasım 2026 tarihinden beri yayında. Uygulamanın amacı sürümden sürüme değişmez: **Kendi kitaplarını okuyarak dil öğren**.
+Biblyx yaklaşık ayda bir yeni sürüm çıkarır. Bu sayfa her sürümün ne getirdiğini Google Play sürüm notlarının kendi sözleriyle, herkese ulaştığı günle birlikte listeler. Güncel sürüm **1.6.2**, 8 Aralık 2026 tarihinden beri yayında. Uygulamanın amacı sürümden sürüme değişmez: **Kendi kitaplarını okuyarak dil öğren**.
+
+## Sürüm 1.6.2, 8 Aralık 2026
+
+- Yeni aboneler için aylık planda 3 gün ücretsiz deneme (sunulduğu ülkelerde)
+- Tüm dillerde daha anlaşılır abonelik ekranı
+- Giriş ve metin seçme düzeltmeleri, daha kararlı çalışma
 
 ## Sürüm 1.6.0, 28 Kasım 2026
 
@@ -86,4 +92,4 @@ support@biblyx.com adresine yaz. Her mesaj okunur, düzeltmeler genellikle bir s
 
 ### iPhone sürümü var mı?
 
-Evet. Biblyx iPhone için App Store'da, Android için Google Play'de.
+Henüz yok. Biblyx Google Play'de, Android için; iOS sürümü planlanıyor, tarih yok.

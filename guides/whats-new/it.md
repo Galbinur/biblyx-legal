@@ -1,7 +1,7 @@
 ---
 title: Novità di Biblyx: cronologia delle versioni
 h1: Novità di Biblyx
-description: Ogni aggiornamento di Biblyx dalla 1.1.0, con le sue note su Google Play e il giorno in cui è arrivato agli utenti. Versione attuale: 1.6.0 (28 novembre 2026).
+description: Ogni aggiornamento di Biblyx dalla 1.1.0, con le sue note su Google Play e il giorno in cui è arrivato agli utenti. Versione attuale: 1.6.2 (8 dicembre 2026).
 path: novita
 date: 2026-11-09
 slogan: Impara le lingue leggendo i tuoi libri
@@ -9,7 +9,13 @@ cta: Apri un EPUB, PDF o TXT, oppure incolla un testo. Tocca una parola, guarda 
 short: yes
 ---
 
-Biblyx esce con una versione nuova circa una volta al mese. Questa pagina elenca cosa ha portato ogni versione, con le parole delle sue note su Google Play e il giorno in cui è arrivata a tutti. La versione attuale è la **1.6.0**, in produzione dal 28 novembre 2026. A cosa serve l'app non cambia da una versione all'altra: **Impara le lingue leggendo i tuoi libri**.
+Biblyx esce con una versione nuova circa una volta al mese. Questa pagina elenca cosa ha portato ogni versione, con le parole delle sue note su Google Play e il giorno in cui è arrivata a tutti. La versione attuale è la **1.6.2**, in produzione dal 8 dicembre 2026. A cosa serve l'app non cambia da una versione all'altra: **Impara le lingue leggendo i tuoi libri**.
+
+## Versione 1.6.2, 8 dicembre 2026
+
+- Piano mensile con 3 giorni di prova gratuita per i nuovi abbonati, dove disponibile
+- Schermata dell'abbonamento più chiara in tutte le lingue
+- Correzioni per accesso e selezione del testo, maggiore stabilità
 
 ## Versione 1.6.0, 28 novembre 2026
 
@@ -86,4 +92,4 @@ Scrivi a support@biblyx.com. Ogni messaggio viene letto, e le correzioni di soli
 
 ### Esiste una versione per iPhone?
 
-Sì. Biblyx è sull'App Store per iPhone e su Google Play per Android.
+Non ancora. Biblyx è su Android tramite Google Play; la versione iOS è in programma, senza data.

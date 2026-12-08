@@ -2692,5 +2692,125 @@
   "field": "hreflang",
   "to": "[[\"ar\", \"https://biblyx.com/ar/qisas-ingliziyya-qasira/al-khanazir-al-thalatha/\"], [\"az\", \"https://biblyx.com/az/ingilisce-hekayeler/uc-balaca-donuz/\"], [\"de\", \"https://biblyx.com/de/englische-kurzgeschichten/die-drei-kleinen-schweinchen/\"], [\"en\", \"https://biblyx.com/english-short-stories/the-three-little-pigs/\"], [\"es\", \"https://biblyx.com/es/cuentos-en-ingles/los-tres-cerditos/\"], [\"fr\", \"https://biblyx.com/fr/histoires-en-anglais/les-trois-petits-cochons/\"], [\"it\", \"https://biblyx.com/it/storie-in-inglese/i-tre-porcellini/\"], [\"ja\", \"https://biblyx.com/ja/eigo-no-monogatari/sanbiki-no-kobuta/\"], [\"ko\", \"https://biblyx.com/ko/yeongeo-donghwa/agi-dwaeji-samhyeongje/\"], [\"pl\", \"https://biblyx.com/pl/opowiadania-po-angielsku/trzy-male-swinki/\"], [\"pt\", \"https://biblyx.com/pt/historias-em-ingles/os-tres-porquinhos/\"], [\"ru\", \"https://biblyx.com/ru/rasskazy-na-angliyskom/tri-porosenka/\"], [\"tr\", \"https://biblyx.com/tr/ingilizce-hikayeler/uc-kucuk-domuz/\"], [\"x-default\", \"https://biblyx.com/english-short-stories/the-three-little-pigs/\"]]",
   "why": "az English-story library, owner 2026-12-04 ('Azərbaycan dilində ayrıca hekayə kitabxanası hazırla'); adds ['az']"
+ },
+ {
+  "file": "az/yenilikler/index.html",
+  "field": "description",
+  "to": "1.1.0-dan bəri hər Biblyx yeniləməsi, Google Play buraxılış qeydlərinin öz sözləri ilə və istifadəçilərə çatdığı günlə. Hazırkı versiya: 1.6.2 (8 dekabr 2026).",
+  "why": "owner 2026-12-08: What's new adds 1.5.0, 1.6.0, 1.6.2; the description names the current version"
+ },
+ {
+  "file": "az/yenilikler/index.html",
+  "field": "og:description",
+  "to": "1.1.0-dan bəri hər Biblyx yeniləməsi, Google Play buraxılış qeydlərinin öz sözləri ilə və istifadəçilərə çatdığı günlə. Hazırkı versiya: 1.6.2 (8 dekabr 2026).",
+  "why": "owner 2026-12-08: What's new adds 1.5.0, 1.6.0, 1.6.2; the description names the current version"
+ },
+ {
+  "file": "de/neuigkeiten/index.html",
+  "field": "description",
+  "to": "Jedes Biblyx-Update seit 1.1.0 im Wortlaut der Google-Play-Versionshinweise, mit dem Tag, an dem es die Nutzer erreicht hat. Aktuell: 1.6.2 (8. Dezember 2026).",
+  "why": "owner 2026-12-08: What's new adds 1.5.0, 1.6.0, 1.6.2; the description names the current version"
+ },
+ {
+  "file": "de/neuigkeiten/index.html",
+  "field": "og:description",
+  "to": "Jedes Biblyx-Update seit 1.1.0 im Wortlaut der Google-Play-Versionshinweise, mit dem Tag, an dem es die Nutzer erreicht hat. Aktuell: 1.6.2 (8. Dezember 2026).",
+  "why": "owner 2026-12-08: What's new adds 1.5.0, 1.6.0, 1.6.2; the description names the current version"
+ },
+ {
+  "file": "es/novedades/index.html",
+  "field": "description",
+  "to": "Cada actualización de Biblyx desde la 1.1.0, con sus notas de Google Play y el día en que llegó. Versión actual: 1.6.2 (8 de diciembre de 2026).",
+  "why": "owner 2026-12-08: What's new adds 1.5.0, 1.6.0, 1.6.2; the description names the current version"
+ },
+ {
+  "file": "es/novedades/index.html",
+  "field": "og:description",
+  "to": "Cada actualización de Biblyx desde la 1.1.0, con sus notas de Google Play y el día en que llegó. Versión actual: 1.6.2 (8 de diciembre de 2026).",
+  "why": "owner 2026-12-08: What's new adds 1.5.0, 1.6.0, 1.6.2; the description names the current version"
+ },
+ {
+  "file": "fr/nouveautes/index.html",
+  "field": "description",
+  "to": "Chaque mise à jour de Biblyx depuis la 1.1.0, avec ses notes Google Play et sa date de sortie. Version actuelle : 1.6.2 (8 décembre 2026).",
+  "why": "owner 2026-12-08: What's new adds 1.5.0, 1.6.0, 1.6.2; the description names the current version"
+ },
+ {
+  "file": "fr/nouveautes/index.html",
+  "field": "og:description",
+  "to": "Chaque mise à jour de Biblyx depuis la 1.1.0, avec ses notes Google Play et sa date de sortie. Version actuelle : 1.6.2 (8 décembre 2026).",
+  "why": "owner 2026-12-08: What's new adds 1.5.0, 1.6.0, 1.6.2; the description names the current version"
+ },
+ {
+  "file": "it/novita/index.html",
+  "field": "description",
+  "to": "Ogni aggiornamento di Biblyx dalla 1.1.0, con le sue note su Google Play e il giorno in cui è arrivato agli utenti. Versione attuale: 1.6.2 (8 dicembre 2026).",
+  "why": "owner 2026-12-08: What's new adds 1.5.0, 1.6.0, 1.6.2; the description names the current version"
+ },
+ {
+  "file": "it/novita/index.html",
+  "field": "og:description",
+  "to": "Ogni aggiornamento di Biblyx dalla 1.1.0, con le sue note su Google Play e il giorno in cui è arrivato agli utenti. Versione attuale: 1.6.2 (8 dicembre 2026).",
+  "why": "owner 2026-12-08: What's new adds 1.5.0, 1.6.0, 1.6.2; the description names the current version"
+ },
+ {
+  "file": "pl/nowosci/index.html",
+  "field": "description",
+  "to": "Każda aktualizacja Biblyx od wersji 1.1.0, słowami opisu z Google Play i z dniem, w którym dotarła do użytkowników. Aktualna: 1.6.2 (8 grudnia 2026).",
+  "why": "owner 2026-12-08: What's new adds 1.5.0, 1.6.0, 1.6.2; the description names the current version"
+ },
+ {
+  "file": "pl/nowosci/index.html",
+  "field": "og:description",
+  "to": "Każda aktualizacja Biblyx od wersji 1.1.0, słowami opisu z Google Play i z dniem, w którym dotarła do użytkowników. Aktualna: 1.6.2 (8 grudnia 2026).",
+  "why": "owner 2026-12-08: What's new adds 1.5.0, 1.6.0, 1.6.2; the description names the current version"
+ },
+ {
+  "file": "pt/novidades/index.html",
+  "field": "description",
+  "to": "Cada atualização do Biblyx desde a 1.1.0, com as notas do Google Play e o dia em que chegou. Versão atual: 1.6.2 (8 de dezembro de 2026).",
+  "why": "owner 2026-12-08: What's new adds 1.5.0, 1.6.0, 1.6.2; the description names the current version"
+ },
+ {
+  "file": "pt/novidades/index.html",
+  "field": "og:description",
+  "to": "Cada atualização do Biblyx desde a 1.1.0, com as notas do Google Play e o dia em que chegou. Versão atual: 1.6.2 (8 de dezembro de 2026).",
+  "why": "owner 2026-12-08: What's new adds 1.5.0, 1.6.0, 1.6.2; the description names the current version"
+ },
+ {
+  "file": "ru/chto-novogo/index.html",
+  "field": "description",
+  "to": "Каждое обновление Biblyx начиная с 1.1.0 — словами его заметок в Google Play и с днём, когда оно дошло до пользователей. Текущая версия: 1.6.2 (8 декабря 2026).",
+  "why": "owner 2026-12-08: What's new adds 1.5.0, 1.6.0, 1.6.2; the description names the current version"
+ },
+ {
+  "file": "ru/chto-novogo/index.html",
+  "field": "og:description",
+  "to": "Каждое обновление Biblyx начиная с 1.1.0 — словами его заметок в Google Play и с днём, когда оно дошло до пользователей. Текущая версия: 1.6.2 (8 декабря 2026).",
+  "why": "owner 2026-12-08: What's new adds 1.5.0, 1.6.0, 1.6.2; the description names the current version"
+ },
+ {
+  "file": "tr/yenilikler/index.html",
+  "field": "description",
+  "to": "1.1.0'dan bu yana her Biblyx güncellemesi, Google Play sürüm notlarının kendi sözleriyle ve kullanıcılara ulaştığı günle. Güncel sürüm: 1.6.2 (8 Aralık 2026).",
+  "why": "owner 2026-12-08: What's new adds 1.5.0, 1.6.0, 1.6.2; the description names the current version"
+ },
+ {
+  "file": "tr/yenilikler/index.html",
+  "field": "og:description",
+  "to": "1.1.0'dan bu yana her Biblyx güncellemesi, Google Play sürüm notlarının kendi sözleriyle ve kullanıcılara ulaştığı günle. Güncel sürüm: 1.6.2 (8 Aralık 2026).",
+  "why": "owner 2026-12-08: What's new adds 1.5.0, 1.6.0, 1.6.2; the description names the current version"
+ },
+ {
+  "file": "whats-new/index.html",
+  "field": "description",
+  "to": "Every Biblyx update since 1.1.0, in the words of its Google Play release notes, with the day it reached users. Current version: 1.6.2 (8 December 2026).",
+  "why": "owner 2026-12-08: What's new adds 1.5.0, 1.6.0, 1.6.2; the description names the current version"
+ },
+ {
+  "file": "whats-new/index.html",
+  "field": "og:description",
+  "to": "Every Biblyx update since 1.1.0, in the words of its Google Play release notes, with the day it reached users. Current version: 1.6.2 (8 December 2026).",
+  "why": "owner 2026-12-08: What's new adds 1.5.0, 1.6.0, 1.6.2; the description names the current version"
  }
 ]

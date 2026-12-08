@@ -18,6 +18,9 @@ OUT = ROOT / "guides" / "whats-new"
 FIRST_PUBLISHED = "2026-11-09"  # the page's datePublished; dateModified comes from git
 
 RELEASES = [  # version name, release-notes file stem, production date
+    ("1.6.2", "1.6.2", "2026-12-08"),
+    ("1.6.0", "1.6.0", "2026-11-28"),
+    ("1.5.0", "1.5.0", "2026-11-19"),
     ("1.4.0", "1.4.0-production", "2026-11-11"),
     ("1.3.0", "1.3.0+42", "2026-11-07"),
     ("1.2.1", "1.2.1+40", "2026-11-01"),

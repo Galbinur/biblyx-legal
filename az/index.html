@@ -296,6 +296,28 @@
     .facts dl{grid-template-columns:1fr; gap:4px;}
     .facts dd{margin-bottom:14px;}
   }
+
+  /* Footer v2 (2026-12-08): centred, store badges, follow row */
+  footer.wrap{text-align:center; padding-top:48px; padding-bottom:36px;}
+  footer .foot-h{font-size:12.5px; font-weight:600; letter-spacing:.12em; text-transform:uppercase; color:var(--dim); margin:0 0 14px;}
+  footer .foot-social{justify-content:center; gap:22px; margin:0 0 28px;}
+  footer .foot-social svg{width:22px; height:22px;}
+  footer .foot-stores{display:flex; justify-content:center; flex-wrap:wrap; gap:12px; margin:0 0 30px;}
+  footer .foot-stores img{height:44px; width:auto; display:block;}
+  footer .foot-langs{justify-content:center; gap:8px 18px;}
+  footer .foot-legal{display:flex; flex-wrap:wrap; justify-content:center; gap:12px 30px; margin:26px 0 0; padding:26px 0 0; border-top:1px solid var(--rule); font-size:14.5px;}
+  footer .foot-legal a{color:var(--ink); text-decoration:none; opacity:.82;}
+  footer .foot-legal a:hover{opacity:1; text-decoration:underline;}
+  footer .foot-backed{justify-content:center; gap:10px 16px; padding:0; margin:28px 0 0; border:0;}
+  footer .foot-backed .el-mark{width:18px; height:18px;}
+  footer .foot-backed .el-word, footer .foot-backed .el-sub{font-size:16px;}
+  footer .foot-backed a.foot-badge{display:inline-flex; align-items:center; gap:6px; padding:5px 11px; border:1px solid var(--rule); border-radius:999px; font-size:13px; line-height:1; color:var(--dim); opacity:1;}
+  footer .foot-backed a.foot-badge svg{width:14px; height:14px;}
+  footer .foot-copy{margin:22px 0 0; font-size:13px; color:var(--dim);}
+  @media (max-width:720px){
+    footer .foot-legal{display:grid; grid-template-columns:1fr 1fr; justify-items:center; gap:16px 12px;}
+    footer .foot-legal a.foot-mail{grid-column:1 / -1;}
+  }
 </style>
 </head>
 <body>
@@ -644,13 +666,7 @@
 </section>
 
 <footer class="wrap">
-  <div class="foot-backed">
-    <span class="lbl">Dəstəkləyən</span>
-    <a href="https://elevenlabs.io/" target="_blank" rel="noopener" aria-label="ElevenLabs Grants">
-      <svg class="el-mark" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="3" width="3.6" height="18" rx="0.5"></rect><rect x="14.4" y="3" width="3.6" height="18" rx="0.5"></rect></svg>
-      <span class="el-word">ElevenLabs</span><span class="el-sub">Grants</span>
-    </a>
-  </div>
+  <p class="foot-h">Bizi izləyin</p>
   <div class="foot-social">
     <a href="https://instagram.com/biblyxapp" target="_blank" rel="noopener" aria-label="Instagram-da Biblyx">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
@@ -674,12 +690,10 @@
         <path d="M12.53.02C13.84 0 15.14.01 16.44 0c.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"></path>
       </svg>
     </a>
-    <a class="foot-badge" href="https://alternativeto.net/software/biblyx/about/" target="_blank" rel="noopener">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-        <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
-      </svg>
-      AlternativeTo-da Biblyx
-    </a>
+  </div>
+  <div class="foot-stores">
+    <a href="https://apps.apple.com/app/apple-store/id6835505938?pt=129813313&amp;ct=home_az_footer&amp;mt=8" target="_blank" rel="noopener" data-store="apple" data-placement="footer"><img src="/assets/badges/app-store-az.svg" alt="App Store-dan yükləyin" width="203" height="52"></a>
+    <a href="https://play.google.com/store/apps/details?id=com.biblyx.app&amp;referrer=utm_source%3Dbiblyx.com%26utm_medium%3Dwebsite%26utm_campaign%3Dlanding_az%26utm_content%3Dfooter" target="_blank" rel="noopener" data-store="play" data-placement="footer"><img src="/assets/badges/google-play-az.png" alt="Google Play-də əldə et" width="175" height="52"></a>
   </div>
   <nav class="foot-langs" aria-label="Bu sayt digər dillərdə">
     <a href="/" hreflang="en" lang="en">English</a>
@@ -702,17 +716,27 @@
     <a href="/az/ingilisce-hekayeler/">İngiliscə hekayələr</a>
   </nav>
   <!-- /build:foot-hub -->
-  <p class="foot-made">Azərbaycanda müstəqil tərtibatçı Galbinur Guliyev tərəfindən hazırlanıb.</p>
-  <div class="foot-row">
-    <div>© 2026 Biblyx. Bütün hüquqlar qorunur.</div>
-    <div class="foot-links">
+  <nav class="foot-legal">
       <a href="/privacy-policy">Məxfilik Siyasəti</a>
       <a href="/terms">İstifadə Şərtləri</a>
       <a href="/account-deletion">Hesabı Sil</a>
-      <a href="mailto:support@biblyx.com" id="contact" class="js-copy-email">support@biblyx.com</a>
       <a href="#cookie-settings" data-consent-open>Kuki ayarları</a>
-    </div>
+      <a href="mailto:support@biblyx.com" id="contact" class="js-copy-email foot-mail">support@biblyx.com</a>
+  </nav>
+  <div class="foot-backed">
+    <span class="lbl">Dəstəkləyən</span>
+    <a href="https://elevenlabs.io/" target="_blank" rel="noopener" aria-label="ElevenLabs Grants">
+      <svg class="el-mark" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="3" width="3.6" height="18" rx="0.5"></rect><rect x="14.4" y="3" width="3.6" height="18" rx="0.5"></rect></svg>
+      <span class="el-word">ElevenLabs</span><span class="el-sub">Grants</span>
+    </a>
+    <a class="foot-badge" href="https://alternativeto.net/software/biblyx/about/" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+      </svg>
+      AlternativeTo-da Biblyx
+    </a>
   </div>
+  <p class="foot-copy">© 2026 Biblyx. Bütün hüquqlar qorunur.</p>
 </footer>
 
 <script>

@@ -1,7 +1,7 @@
 ---
 title: Nouveautés de Biblyx : historique des versions
 h1: Nouveautés de Biblyx
-description: Chaque mise à jour de Biblyx depuis la 1.1.0, avec ses notes Google Play et sa date de sortie. Version actuelle : 1.6.0 (28 novembre 2026).
+description: Chaque mise à jour de Biblyx depuis la 1.1.0, avec ses notes Google Play et sa date de sortie. Version actuelle : 1.6.2 (8 décembre 2026).
 path: nouveautes
 date: 2026-11-09
 slogan: Apprenez les langues en lisant vos propres livres
@@ -9,7 +9,13 @@ cta: Ouvrez un EPUB, un PDF ou un TXT, ou collez un texte. Touchez un mot, voyez
 short: yes
 ---
 
-Biblyx sort une nouvelle version environ une fois par mois. Cette page liste ce que chaque version a apporté, dans les mots de ses notes de version sur Google Play, avec le jour où elle a atteint tout le monde. La version actuelle est la **1.6.0**, en production depuis le 28 novembre 2026. Ce à quoi sert l'application ne change pas d'une version à l'autre : **Apprenez les langues en lisant vos propres livres**.
+Biblyx sort une nouvelle version environ une fois par mois. Cette page liste ce que chaque version a apporté, dans les mots de ses notes de version sur Google Play, avec le jour où elle a atteint tout le monde. La version actuelle est la **1.6.2**, en production depuis le 8 décembre 2026. Ce à quoi sert l'application ne change pas d'une version à l'autre : **Apprenez les langues en lisant vos propres livres**.
+
+## Version 1.6.2, 8 décembre 2026
+
+- Abonnement mensuel avec 3 jours d'essai gratuit pour les nouveaux abonnés, selon disponibilité
+- Écran d'abonnement plus clair dans toutes les langues
+- Corrections de la connexion et de la sélection de texte, stabilité améliorée
 
 ## Version 1.6.0, 28 novembre 2026
 
@@ -86,4 +92,4 @@ Non. Mots enregistrés, cartes, progression des révisions, signets et surlignag
 
 ### Existe-t-il une version iPhone ?
 
-Oui. Biblyx est sur l'App Store pour iPhone et sur Google Play pour Android.
+Pas encore. Biblyx est sur Android via Google Play ; une version iOS est prévue, sans date.

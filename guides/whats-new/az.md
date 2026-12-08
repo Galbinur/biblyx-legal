@@ -1,7 +1,7 @@
 ---
 title: Biblyx-də yeniliklər: versiya tarixçəsi
 h1: Biblyx-də yeniliklər
-description: 1.1.0-dan bəri hər Biblyx yeniləməsi, Google Play buraxılış qeydlərinin öz sözləri ilə və istifadəçilərə çatdığı günlə. Hazırkı versiya: 1.6.0 (28 noyabr 2026).
+description: 1.1.0-dan bəri hər Biblyx yeniləməsi, Google Play buraxılış qeydlərinin öz sözləri ilə və istifadəçilərə çatdığı günlə. Hazırkı versiya: 1.6.2 (8 dekabr 2026).
 path: yenilikler
 date: 2026-11-09
 slogan: Öz kitablarını oxuyaraq dil öyrən
@@ -9,7 +9,13 @@ cta: EPUB, PDF və ya TXT faylını aç, ya da bir mətni yapışdır. Sözə to
 short: yes
 ---
 
-Biblyx təxminən ayda bir dəfə yeni versiya çıxarır. Bu səhifədə hər versiyanın nə gətirdiyi Google Play buraxılış qeydlərinin öz sözləri ilə, hamıya çatdığı günlə birlikdə yazılıb. Hazırkı versiya **1.6.0**-dır, 28 noyabr 2026 tarixindən istehsaldadır. Tətbiqin məqsədi versiyadan versiyaya dəyişmir: **Öz kitablarını oxuyaraq dil öyrən**.
+Biblyx təxminən ayda bir dəfə yeni versiya çıxarır. Bu səhifədə hər versiyanın nə gətirdiyi Google Play buraxılış qeydlərinin öz sözləri ilə, hamıya çatdığı günlə birlikdə yazılıb. Hazırkı versiya **1.6.2**-dır, 8 dekabr 2026 tarixindən istehsaldadır. Tətbiqin məqsədi versiyadan versiyaya dəyişmir: **Öz kitablarını oxuyaraq dil öyrən**.
+
+## Versiya 1.6.2, 8 dekabr 2026
+
+- Yeni abunəçilər üçün aylıq planda 3 gün pulsuz sınaq (mövcud olan ölkələrdə)
+- Bütün dillərdə daha aydın abunəlik ekranı
+- Giriş və mətn seçimi düzəlişləri, daha sabit iş
 
 ## Versiya 1.6.0, 28 noyabr 2026
 
@@ -86,4 +92,4 @@ support@biblyx.com ünvanına yaz. Hər məktub oxunur, düzəlişlər adətən 
 
 ### iPhone versiyası varmı?
 
-Bəli. Biblyx iPhone üçün App Store-da, Android üçün Google Play-dədir.
+Hələ yox. Biblyx Google Play-də, Android üçündür; iOS versiyası planlaşdırılır, tarix yoxdur.

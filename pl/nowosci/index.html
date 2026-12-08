@@ -2,25 +2,17 @@
 <html lang="pl">
 <head>
 <meta charset="UTF-8">
-<script id="bx-theme">(function(){var d=document.documentElement,k="bx-theme";try{var t=localStorage.getItem(k);if(t==="dark"||t==="light")d.setAttribute("data-theme",t)}catch(e){}document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".theme-toggle");if(!b)return;var c=d.getAttribute("data-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"),n=c==="dark"?"light":"dark";d.setAttribute("data-theme",n);try{localStorage.setItem(k,n)}catch(e){}})})();</script>
-<style id="bx-theme-css">:root{color-scheme:light}:root[data-theme="dark"]{color-scheme:dark}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark}}.nav-tools{display:flex;align-items:center;gap:8px}.theme-toggle{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;padding:0;border:1px solid var(--rule);border-radius:999px;background:transparent;color:var(--dim);cursor:pointer;flex-shrink:0}.theme-toggle:hover,.theme-toggle:focus-visible{color:var(--ink);border-color:var(--gold,var(--accent,currentColor))}.theme-corner{float:right;margin:0 0 12px 12px}.theme-toggle svg{width:17px;height:17px}.theme-toggle .i-sun{display:none}:root[data-theme="dark"] .theme-toggle .i-sun{display:block}:root[data-theme="dark"] .theme-toggle .i-moon{display:none}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .theme-toggle .i-sun{display:block}:root:not([data-theme="light"]) .theme-toggle .i-moon{display:none}}</style>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<!-- Google tag (gtag.js), loaded only after consent (Basic Consent Mode; tools/consent.py) -->
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-YLNHMNQKMY"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
-  gtag('consent', 'default', {'ad_storage': 'denied', 'ad_user_data': 'denied', 'ad_personalization': 'denied', 'analytics_storage': 'denied'});
-  window.bxLoadGA = function () {
-    if (window.bxGA) return; window.bxGA = 1;
-    gtag('consent', 'update', {'analytics_storage': 'granted'});
-    var s = document.createElement('script'); s.async = true; s.src = 'https://www.googletagmanager.com/gtag/js?id=G-YLNHMNQKMY';
-    document.head.appendChild(s); gtag('js', new Date()); gtag('config', 'G-YLNHMNQKMY');
-  };
-  try { if (localStorage.getItem('bx-consent') === 'y') window.bxLoadGA(); } catch (e) {}
+  gtag('js', new Date());
+  gtag('config', 'G-YLNHMNQKMY');
 </script>
-<script defer src="/assets/consent.js"></script>
 <title>Nowości w Biblyx: historia wersji</title>
-<meta name="description" content="Każda aktualizacja Biblyx od wersji 1.1.0, słowami opisu z Google Play i z dniem, w którym dotarła do użytkowników. Aktualna: 1.6.0 (28 listopada 2026).">
+<meta name="description" content="Każda aktualizacja Biblyx od wersji 1.1.0, słowami opisu z Google Play i z dniem, w którym dotarła do użytkowników. Aktualna: 1.6.2 (8 grudnia 2026).">
 <link rel="canonical" href="https://biblyx.com/pl/nowosci/">
 <link rel="alternate" hreflang="az" href="https://biblyx.com/az/yenilikler/">
 <link rel="alternate" hreflang="de" href="https://biblyx.com/de/neuigkeiten/">
@@ -42,11 +34,11 @@
 <meta property="og:locale" content="pl_PL">
 <meta property="og:url" content="https://biblyx.com/pl/nowosci/">
 <meta property="og:title" content="Nowości w Biblyx: historia wersji">
-<meta property="og:description" content="Każda aktualizacja Biblyx od wersji 1.1.0, słowami opisu z Google Play i z dniem, w którym dotarła do użytkowników. Aktualna: 1.6.0 (28 listopada 2026).">
+<meta property="og:description" content="Każda aktualizacja Biblyx od wersji 1.1.0, słowami opisu z Google Play i z dniem, w którym dotarła do użytkowników. Aktualna: 1.6.2 (8 grudnia 2026).">
 <meta property="og:image" content="https://biblyx.com/og-image-pl.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Nowości w Biblyx: historia wersji">
-<meta name="twitter:description" content="Każda aktualizacja Biblyx od wersji 1.1.0, słowami opisu z Google Play i z dniem, w którym dotarła do użytkowników. Aktualna: 1.6.0 (28 listopada 2026).">
+<meta name="twitter:description" content="Każda aktualizacja Biblyx od wersji 1.1.0, słowami opisu z Google Play i z dniem, w którym dotarła do użytkowników. Aktualna: 1.6.2 (8 grudnia 2026).">
 <meta name="twitter:image" content="https://biblyx.com/og-image-pl.png">
 <link rel="stylesheet" href="/assets/guide.css">
 <script type="application/ld+json">
@@ -57,10 +49,10 @@
    "@type": "Article",
    "@id": "https://biblyx.com/pl/nowosci/#article",
    "headline": "Nowości w Biblyx",
-   "description": "Każda aktualizacja Biblyx od wersji 1.1.0, słowami opisu z Google Play i z dniem, w którym dotarła do użytkowników. Aktualna: 1.6.0 (28 listopada 2026).",
+   "description": "Każda aktualizacja Biblyx od wersji 1.1.0, słowami opisu z Google Play i z dniem, w którym dotarła do użytkowników. Aktualna: 1.6.2 (8 grudnia 2026).",
    "inLanguage": "pl",
    "datePublished": "2026-11-09",
-   "dateModified": "2026-11-28",
+   "dateModified": "2026-12-08",
    "author": {
     "@type": "Person",
     "name": "Galbinur Guliyev"
@@ -132,7 +124,7 @@
      "name": "Czy jest wersja na iPhone'a?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Tak. Biblyx jest w App Store na iPhone'a i w Google Play na Androida."
+      "text": "Jeszcze nie. Biblyx jest na Androida w Google Play; wersja na iOS jest w planach, bez daty."
      }
     }
    ]
@@ -161,7 +153,7 @@
     <a href="/pl/darmowe-ksiazki/">Książki</a>
     <a href="/pl/darmowe-ksiazki/audiobooki/">Audiobooki</a>
   </div>
-  <div class="nav-tools"><button class="theme-toggle" type="button" aria-label="Tryb jasny lub ciemny" title="Tryb jasny lub ciemny"><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6l1.4 1.4M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4L6 18M18 6l1.4-1.4"/></svg></button><select class="lang-switch" aria-label="Language" onchange="location.href=this.value">
+  <select class="lang-switch" aria-label="Language" onchange="location.href=this.value">
       <option value="/whats-new/">English</option>
       <option value="/tr/yenilikler/">Türkçe</option>
       <option value="/az/yenilikler/">Azərbaycan</option>
@@ -172,7 +164,7 @@
       <option value="/ru/chto-novogo/">Русский</option>
       <option value="/pl/nowosci/" selected>Polski</option>
       <option value="/pt/novidades/">Português</option>
-  </select></div>
+  </select>
 </nav>
 <div class="mtabs"><a href="/pl/poradniki/">Poradniki</a><a href="/pl/opowiadania-po-angielsku/">Opowiadania</a><a href="/pl/darmowe-ksiazki/">Książki</a><a href="/pl/darmowe-ksiazki/audiobooki/">Audiobooki</a></div>
 
@@ -180,9 +172,11 @@
   <article>
     <header>
       <h1>Nowości w Biblyx</h1>
-      <p class="meta">Autor Galbinur Guliyev · Zaktualizowano: <time datetime="2026-11-28">2026-11-28</time></p>
+      <p class="meta">Autor Galbinur Guliyev · Zaktualizowano: <time datetime="2026-12-08">2026-12-08</time></p>
     </header>
-<p>Nowa wersja Biblyx wychodzi mniej więcej raz w miesiącu. Ta strona wymienia, co przyniosła każda wersja, słowami jej opisu w Google Play i z dniem, w którym dotarła do wszystkich. Aktualna wersja to <strong>1.6.0</strong>, w produkcji od 28 listopada 2026. To, do czego służy aplikacja, nie zmienia się z wersji na wersję: <strong>Ucz się języków, czytając własne książki</strong>.</p>
+<p>Nowa wersja Biblyx wychodzi mniej więcej raz w miesiącu. Ta strona wymienia, co przyniosła każda wersja, słowami jej opisu w Google Play i z dniem, w którym dotarła do wszystkich. Aktualna wersja to <strong>1.6.2</strong>, w produkcji od 8 grudnia 2026. To, do czego służy aplikacja, nie zmienia się z wersji na wersję: <strong>Ucz się języków, czytając własne książki</strong>.</p>
+<h2 id="wersja-162-8-grudnia-2026">Wersja 1.6.2, 8 grudnia 2026</h2>
+<ul><li>Plan miesięczny z 3-dniowym bezpłatnym okresem próbnym dla nowych subskrybentów, tam gdzie jest dostępny</li><li>Czytelniejszy ekran subskrypcji we wszystkich językach</li><li>Poprawki logowania i zaznaczania tekstu, większa stabilność</li></ul>
 <h2 id="wersja-160-28-listopada-2026">Wersja 1.6.0, 28 listopada 2026</h2>
 <ul><li>Japoński, chiński, koreański i arabski: aplikacja w tych językach i 12 nowych historii na start z narracją</li><li>Szybsze i dokładniejsze tłumaczenia słów</li><li>Popraw tłumaczenie podczas czytania i, jeśli chcesz, zgłoś nam błąd</li><li>Poprawki zakładek EPUB, importu TXT i podsumowania Word Lab</li></ul>
 <h2 id="wersja-150-19-listopada-2026">Wersja 1.5.0, 19 listopada 2026</h2>
@@ -207,7 +201,7 @@
 <h3 id="gdzie-zgłosić-problem-albo-poprosić-o-funkcję">Gdzie zgłosić problem albo poprosić o funkcję?</h3>
 <p>Napisz na support@biblyx.com. Każda wiadomość jest czytana, a poprawki zwykle trafiają do następnej wersji.</p>
 <h3 id="czy-jest-wersja-na-iphonea">Czy jest wersja na iPhone'a?</h3>
-<p>Tak. Biblyx jest w App Store na iPhone'a i w Google Play na Androida.</p>
+<p>Jeszcze nie. Biblyx jest na Androida w Google Play; wersja na iOS jest w planach, bez daty.</p>
   </article>
   <aside class="cta">
     <h2>Wypróbuj z własną książką</h2>
@@ -218,13 +212,7 @@
 </main>
 
 <footer class="wrap">
-  <div class="foot-backed">
-    <span class="lbl">Wspierane przez</span>
-    <a href="https://elevenlabs.io/" target="_blank" rel="noopener" aria-label="ElevenLabs Grants">
-      <svg class="el-mark" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="3" width="3.6" height="18" rx="0.5"></rect><rect x="14.4" y="3" width="3.6" height="18" rx="0.5"></rect></svg>
-      <span class="el-word">ElevenLabs</span><span class="el-sub">Grants</span>
-    </a>
-  </div>
+  <p class="foot-h">Obserwuj nas</p>
   <div class="foot-social">
     <a href="https://instagram.com/biblyxapp" target="_blank" rel="noopener" aria-label="Biblyx na Instagramie">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
@@ -248,12 +236,10 @@
         <path d="M12.53.02C13.84 0 15.14.01 16.44 0c.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"></path>
       </svg>
     </a>
-    <a class="foot-badge" href="https://alternativeto.net/software/biblyx/about/" target="_blank" rel="noopener">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-        <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
-      </svg>
-      Biblyx na AlternativeTo
-    </a>
+  </div>
+  <div class="foot-stores">
+    <a href="https://apps.apple.com/app/apple-store/id6835505938?pt=129813313&amp;ct=home_pl_footer&amp;mt=8" target="_blank" rel="noopener" data-store="apple" data-placement="footer"><img src="/assets/badges/app-store-pl.svg" alt="Pobierz z App Store" width="156" height="52"></a>
+    <a href="https://play.google.com/store/apps/details?id=com.biblyx.app&amp;referrer=utm_source%3Dbiblyx.com%26utm_medium%3Dwebsite%26utm_campaign%3Dlanding_pl%26utm_content%3Dfooter" target="_blank" rel="noopener" data-store="play" data-placement="footer"><img src="/assets/badges/google-play-pl.png" alt="Pobierz z Google Play" width="175" height="52"></a>
   </div>
   <nav class="foot-langs" aria-label="Ta strona w innych językach">
     <a href="/" hreflang="en" lang="en">English</a>
@@ -276,17 +262,27 @@
     <a href="/pl/opowiadania-po-angielsku/">Opowiadania po angielsku</a>
   </nav>
   <!-- /build:foot-hub -->
-  <p class="foot-made">Niezależny projekt: Galbinur Guliyev, Azerbejdżan.</p>
-  <div class="foot-row">
-    <div>© 2026 Biblyx. Wszelkie prawa zastrzeżone.</div>
-    <div class="foot-links">
+  <nav class="foot-legal">
       <a href="/privacy-policy">Polityka prywatności</a>
       <a href="/terms">Warunki korzystania</a>
       <a href="/account-deletion">Usuń konto</a>
-      <a href="mailto:support@biblyx.com" id="contact" class="js-copy-email">support@biblyx.com</a>
       <a href="#cookie-settings" data-consent-open>Ustawienia cookie</a>
-    </div>
+      <a href="mailto:support@biblyx.com" id="contact" class="js-copy-email foot-mail">support@biblyx.com</a>
+  </nav>
+  <div class="foot-backed">
+    <span class="lbl">Wspierane przez</span>
+    <a href="https://elevenlabs.io/" target="_blank" rel="noopener" aria-label="ElevenLabs Grants">
+      <svg class="el-mark" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="3" width="3.6" height="18" rx="0.5"></rect><rect x="14.4" y="3" width="3.6" height="18" rx="0.5"></rect></svg>
+      <span class="el-word">ElevenLabs</span><span class="el-sub">Grants</span>
+    </a>
+    <a class="foot-badge" href="https://alternativeto.net/software/biblyx/about/" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+      </svg>
+      Biblyx na AlternativeTo
+    </a>
   </div>
+  <p class="foot-copy">© 2026 Biblyx. Wszelkie prawa zastrzeżone.</p>
 </footer>
 
 <script>

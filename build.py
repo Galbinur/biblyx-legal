@@ -638,7 +638,7 @@ def home_with_rows(lang: str) -> str:
     else:
         m = re.search(r'\n  </div>\n  <select class="lang-switch"', page)
         page = page[:m.start()] + f"\n    {NAVBOOKS_MARK[0]}{books}{NAVBOOKS_MARK[1]}" + page[m.start():]
-    page = _put_block(page, FOOT_MARK, foot_html, '<p class="foot-made">')
+    page = _put_block(page, FOOT_MARK, foot_html, '<nav class="foot-legal">')
     sec = re.search(r'<section class="guides wrap" id="guides">.*?</section>', page, re.S)
     if sec:
         pops = []

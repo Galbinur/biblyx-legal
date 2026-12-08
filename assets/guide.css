@@ -224,3 +224,24 @@ article h1 .h1-local{display:block; font-size:.52em; font-weight:600; color:var(
 
 /* phone menu row under the header (owner 2026-12-03, option A) */
 .mtabs{display:none}@media (max-width:720px){.mtabs{display:flex;gap:15px;overflow-x:auto;padding:10px 16px 11px;border-bottom:1px solid var(--rule);font-size:14.5px;white-space:nowrap;scrollbar-width:none}.mtabs a{color:var(--dim);text-decoration:none;padding-bottom:3px}.mtabs a[aria-current]{color:var(--ink);font-weight:600;border-bottom:2px solid var(--gold)}}
+/* Footer v2 (2026-12-08): centred, store badges, follow row */
+footer.wrap{text-align:center; padding-top:48px; padding-bottom:36px;}
+footer .foot-h{font-size:12.5px; font-weight:600; letter-spacing:.12em; text-transform:uppercase; color:var(--dim); margin:0 0 14px;}
+footer .foot-social{justify-content:center; gap:22px; margin:0 0 28px;}
+footer .foot-social svg{width:22px; height:22px;}
+footer .foot-stores{display:flex; justify-content:center; flex-wrap:wrap; gap:12px; margin:0 0 30px;}
+footer .foot-stores img{height:44px; width:auto; display:block;}
+footer .foot-langs{justify-content:center; gap:8px 18px;}
+footer .foot-legal{display:flex; flex-wrap:wrap; justify-content:center; gap:12px 30px; margin:26px 0 0; padding:26px 0 0; border-top:1px solid var(--rule); font-size:14.5px;}
+footer .foot-legal a{color:var(--ink); text-decoration:none; opacity:.82;}
+footer .foot-legal a:hover{opacity:1; text-decoration:underline;}
+footer .foot-backed{justify-content:center; gap:10px 16px; padding:0; margin:28px 0 0; border:0;}
+footer .foot-backed .el-mark{width:18px; height:18px;}
+footer .foot-backed .el-word, footer .foot-backed .el-sub{font-size:16px;}
+footer .foot-backed a.foot-badge{display:inline-flex; align-items:center; gap:6px; padding:5px 11px; border:1px solid var(--rule); border-radius:999px; font-size:13px; line-height:1; color:var(--dim); opacity:1;}
+footer .foot-backed a.foot-badge svg{width:14px; height:14px;}
+footer .foot-copy{margin:22px 0 0; font-size:13px; color:var(--dim);}
+@media (max-width:720px){
+  footer .foot-legal{display:grid; grid-template-columns:1fr 1fr; justify-items:center; gap:16px 12px;}
+  footer .foot-legal a.foot-mail{grid-column:1 / -1;}
+}
