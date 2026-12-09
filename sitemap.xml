@@ -182,7 +182,7 @@
   </url>
   <url>
     <loc>https://biblyx.com/ja/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://biblyx.com/ar/"/>
     <xhtml:link rel="alternate" hreflang="az" href="https://biblyx.com/az/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://biblyx.com/de/"/>
@@ -200,7 +200,7 @@
   </url>
   <url>
     <loc>https://biblyx.com/ko/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://biblyx.com/ar/"/>
     <xhtml:link rel="alternate" hreflang="az" href="https://biblyx.com/az/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://biblyx.com/de/"/>
@@ -218,7 +218,7 @@
   </url>
   <url>
     <loc>https://biblyx.com/ar/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://biblyx.com/ar/"/>
     <xhtml:link rel="alternate" hreflang="az" href="https://biblyx.com/az/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://biblyx.com/de/"/>
@@ -1379,14 +1379,35 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://biblyx.com/epub-reader-with-translation/"/>
   </url>
   <url>
-    <loc>https://biblyx.com/az/yenilikler/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <loc>https://biblyx.com/ar/ma-aljadid/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://biblyx.com/ar/ma-aljadid/"/>
     <xhtml:link rel="alternate" hreflang="az" href="https://biblyx.com/az/yenilikler/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://biblyx.com/de/neuigkeiten/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://biblyx.com/whats-new/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://biblyx.com/es/novedades/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://biblyx.com/fr/nouveautes/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://biblyx.com/it/novita/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://biblyx.com/ja/shinchaku-joho/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://biblyx.com/ko/eopdeiteu-sosik/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://biblyx.com/pl/nowosci/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://biblyx.com/pt/novidades/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://biblyx.com/ru/chto-novogo/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://biblyx.com/tr/yenilikler/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://biblyx.com/whats-new/"/>
+  </url>
+  <url>
+    <loc>https://biblyx.com/az/yenilikler/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://biblyx.com/ar/ma-aljadid/"/>
+    <xhtml:link rel="alternate" hreflang="az" href="https://biblyx.com/az/yenilikler/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://biblyx.com/de/neuigkeiten/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://biblyx.com/whats-new/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://biblyx.com/es/novedades/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://biblyx.com/fr/nouveautes/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://biblyx.com/it/novita/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://biblyx.com/ja/shinchaku-joho/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://biblyx.com/ko/eopdeiteu-sosik/"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://biblyx.com/pl/nowosci/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://biblyx.com/pt/novidades/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://biblyx.com/ru/chto-novogo/"/>
@@ -1395,13 +1416,16 @@
   </url>
   <url>
     <loc>https://biblyx.com/de/neuigkeiten/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://biblyx.com/ar/ma-aljadid/"/>
     <xhtml:link rel="alternate" hreflang="az" href="https://biblyx.com/az/yenilikler/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://biblyx.com/de/neuigkeiten/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://biblyx.com/whats-new/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://biblyx.com/es/novedades/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://biblyx.com/fr/nouveautes/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://biblyx.com/it/novita/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://biblyx.com/ja/shinchaku-joho/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://biblyx.com/ko/eopdeiteu-sosik/"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://biblyx.com/pl/nowosci/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://biblyx.com/pt/novidades/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://biblyx.com/ru/chto-novogo/"/>
@@ -1410,13 +1434,16 @@
   </url>
   <url>
     <loc>https://biblyx.com/whats-new/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://biblyx.com/ar/ma-aljadid/"/>
     <xhtml:link rel="alternate" hreflang="az" href="https://biblyx.com/az/yenilikler/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://biblyx.com/de/neuigkeiten/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://biblyx.com/whats-new/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://biblyx.com/es/novedades/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://biblyx.com/fr/nouveautes/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://biblyx.com/it/novita/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://biblyx.com/ja/shinchaku-joho/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://biblyx.com/ko/eopdeiteu-sosik/"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://biblyx.com/pl/nowosci/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://biblyx.com/pt/novidades/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://biblyx.com/ru/chto-novogo/"/>
@@ -1425,13 +1452,16 @@
   </url>
   <url>
     <loc>https://biblyx.com/es/novedades/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://biblyx.com/ar/ma-aljadid/"/>
     <xhtml:link rel="alternate" hreflang="az" href="https://biblyx.com/az/yenilikler/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://biblyx.com/de/neuigkeiten/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://biblyx.com/whats-new/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://biblyx.com/es/novedades/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://biblyx.com/fr/nouveautes/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://biblyx.com/it/novita/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://biblyx.com/ja/shinchaku-joho/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://biblyx.com/ko/eopdeiteu-sosik/"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://biblyx.com/pl/nowosci/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://biblyx.com/pt/novidades/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://biblyx.com/ru/chto-novogo/"/>
@@ -1440,13 +1470,16 @@
   </url>
   <url>
     <loc>https://biblyx.com/fr/nouveautes/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://biblyx.com/ar/ma-aljadid/"/>
     <xhtml:link rel="alternate" hreflang="az" href="https://biblyx.com/az/yenilikler/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://biblyx.com/de/neuigkeiten/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://biblyx.com/whats-new/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://biblyx.com/es/novedades/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://biblyx.com/fr/nouveautes/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://biblyx.com/it/novita/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://biblyx.com/ja/shinchaku-joho/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://biblyx.com/ko/eopdeiteu-sosik/"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://biblyx.com/pl/nowosci/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://biblyx.com/pt/novidades/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://biblyx.com/ru/chto-novogo/"/>
@@ -1455,13 +1488,52 @@
   </url>
   <url>
     <loc>https://biblyx.com/it/novita/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://biblyx.com/ar/ma-aljadid/"/>
     <xhtml:link rel="alternate" hreflang="az" href="https://biblyx.com/az/yenilikler/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://biblyx.com/de/neuigkeiten/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://biblyx.com/whats-new/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://biblyx.com/es/novedades/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://biblyx.com/fr/nouveautes/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://biblyx.com/it/novita/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://biblyx.com/ja/shinchaku-joho/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://biblyx.com/ko/eopdeiteu-sosik/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://biblyx.com/pl/nowosci/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://biblyx.com/pt/novidades/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://biblyx.com/ru/chto-novogo/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://biblyx.com/tr/yenilikler/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://biblyx.com/whats-new/"/>
+  </url>
+  <url>
+    <loc>https://biblyx.com/ja/shinchaku-joho/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://biblyx.com/ar/ma-aljadid/"/>
+    <xhtml:link rel="alternate" hreflang="az" href="https://biblyx.com/az/yenilikler/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://biblyx.com/de/neuigkeiten/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://biblyx.com/whats-new/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://biblyx.com/es/novedades/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://biblyx.com/fr/nouveautes/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://biblyx.com/it/novita/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://biblyx.com/ja/shinchaku-joho/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://biblyx.com/ko/eopdeiteu-sosik/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://biblyx.com/pl/nowosci/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://biblyx.com/pt/novidades/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://biblyx.com/ru/chto-novogo/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://biblyx.com/tr/yenilikler/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://biblyx.com/whats-new/"/>
+  </url>
+  <url>
+    <loc>https://biblyx.com/ko/eopdeiteu-sosik/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://biblyx.com/ar/ma-aljadid/"/>
+    <xhtml:link rel="alternate" hreflang="az" href="https://biblyx.com/az/yenilikler/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://biblyx.com/de/neuigkeiten/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://biblyx.com/whats-new/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://biblyx.com/es/novedades/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://biblyx.com/fr/nouveautes/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://biblyx.com/it/novita/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://biblyx.com/ja/shinchaku-joho/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://biblyx.com/ko/eopdeiteu-sosik/"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://biblyx.com/pl/nowosci/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://biblyx.com/pt/novidades/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://biblyx.com/ru/chto-novogo/"/>
@@ -1470,13 +1542,16 @@
   </url>
   <url>
     <loc>https://biblyx.com/pl/nowosci/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://biblyx.com/ar/ma-aljadid/"/>
     <xhtml:link rel="alternate" hreflang="az" href="https://biblyx.com/az/yenilikler/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://biblyx.com/de/neuigkeiten/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://biblyx.com/whats-new/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://biblyx.com/es/novedades/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://biblyx.com/fr/nouveautes/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://biblyx.com/it/novita/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://biblyx.com/ja/shinchaku-joho/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://biblyx.com/ko/eopdeiteu-sosik/"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://biblyx.com/pl/nowosci/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://biblyx.com/pt/novidades/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://biblyx.com/ru/chto-novogo/"/>
@@ -1485,13 +1560,16 @@
   </url>
   <url>
     <loc>https://biblyx.com/pt/novidades/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://biblyx.com/ar/ma-aljadid/"/>
     <xhtml:link rel="alternate" hreflang="az" href="https://biblyx.com/az/yenilikler/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://biblyx.com/de/neuigkeiten/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://biblyx.com/whats-new/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://biblyx.com/es/novedades/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://biblyx.com/fr/nouveautes/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://biblyx.com/it/novita/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://biblyx.com/ja/shinchaku-joho/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://biblyx.com/ko/eopdeiteu-sosik/"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://biblyx.com/pl/nowosci/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://biblyx.com/pt/novidades/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://biblyx.com/ru/chto-novogo/"/>
@@ -1500,13 +1578,16 @@
   </url>
   <url>
     <loc>https://biblyx.com/ru/chto-novogo/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://biblyx.com/ar/ma-aljadid/"/>
     <xhtml:link rel="alternate" hreflang="az" href="https://biblyx.com/az/yenilikler/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://biblyx.com/de/neuigkeiten/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://biblyx.com/whats-new/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://biblyx.com/es/novedades/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://biblyx.com/fr/nouveautes/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://biblyx.com/it/novita/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://biblyx.com/ja/shinchaku-joho/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://biblyx.com/ko/eopdeiteu-sosik/"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://biblyx.com/pl/nowosci/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://biblyx.com/pt/novidades/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://biblyx.com/ru/chto-novogo/"/>
@@ -1515,13 +1596,16 @@
   </url>
   <url>
     <loc>https://biblyx.com/tr/yenilikler/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://biblyx.com/ar/ma-aljadid/"/>
     <xhtml:link rel="alternate" hreflang="az" href="https://biblyx.com/az/yenilikler/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://biblyx.com/de/neuigkeiten/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://biblyx.com/whats-new/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://biblyx.com/es/novedades/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://biblyx.com/fr/nouveautes/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://biblyx.com/it/novita/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://biblyx.com/ja/shinchaku-joho/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://biblyx.com/ko/eopdeiteu-sosik/"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://biblyx.com/pl/nowosci/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://biblyx.com/pt/novidades/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://biblyx.com/ru/chto-novogo/"/>
@@ -1530,7 +1614,7 @@
   </url>
   <url>
     <loc>https://biblyx.com/reading-guides/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://biblyx.com/ar/adillat-alqiraa/"/>
     <xhtml:link rel="alternate" hreflang="az" href="https://biblyx.com/az/beledciler/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://biblyx.com/de/ratgeber/"/>
@@ -1548,7 +1632,7 @@
   </url>
   <url>
     <loc>https://biblyx.com/tr/rehberler/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://biblyx.com/ar/adillat-alqiraa/"/>
     <xhtml:link rel="alternate" hreflang="az" href="https://biblyx.com/az/beledciler/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://biblyx.com/de/ratgeber/"/>
@@ -1566,7 +1650,7 @@
   </url>
   <url>
     <loc>https://biblyx.com/az/beledciler/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://biblyx.com/ar/adillat-alqiraa/"/>
     <xhtml:link rel="alternate" hreflang="az" href="https://biblyx.com/az/beledciler/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://biblyx.com/de/ratgeber/"/>
@@ -1584,7 +1668,7 @@
   </url>
   <url>
     <loc>https://biblyx.com/de/ratgeber/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://biblyx.com/ar/adillat-alqiraa/"/>
     <xhtml:link rel="alternate" hreflang="az" href="https://biblyx.com/az/beledciler/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://biblyx.com/de/ratgeber/"/>
@@ -1602,7 +1686,7 @@
   </url>
   <url>
     <loc>https://biblyx.com/es/guias/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://biblyx.com/ar/adillat-alqiraa/"/>
     <xhtml:link rel="alternate" hreflang="az" href="https://biblyx.com/az/beledciler/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://biblyx.com/de/ratgeber/"/>
@@ -1620,7 +1704,7 @@
   </url>
   <url>
     <loc>https://biblyx.com/fr/guides/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://biblyx.com/ar/adillat-alqiraa/"/>
     <xhtml:link rel="alternate" hreflang="az" href="https://biblyx.com/az/beledciler/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://biblyx.com/de/ratgeber/"/>
@@ -1638,7 +1722,7 @@
   </url>
   <url>
     <loc>https://biblyx.com/it/guide/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://biblyx.com/ar/adillat-alqiraa/"/>
     <xhtml:link rel="alternate" hreflang="az" href="https://biblyx.com/az/beledciler/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://biblyx.com/de/ratgeber/"/>
@@ -1656,7 +1740,7 @@
   </url>
   <url>
     <loc>https://biblyx.com/ru/rukovodstva/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://biblyx.com/ar/adillat-alqiraa/"/>
     <xhtml:link rel="alternate" hreflang="az" href="https://biblyx.com/az/beledciler/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://biblyx.com/de/ratgeber/"/>
@@ -1674,7 +1758,7 @@
   </url>
   <url>
     <loc>https://biblyx.com/pl/poradniki/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://biblyx.com/ar/adillat-alqiraa/"/>
     <xhtml:link rel="alternate" hreflang="az" href="https://biblyx.com/az/beledciler/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://biblyx.com/de/ratgeber/"/>
@@ -1692,7 +1776,7 @@
   </url>
   <url>
     <loc>https://biblyx.com/pt/guias/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://biblyx.com/ar/adillat-alqiraa/"/>
     <xhtml:link rel="alternate" hreflang="az" href="https://biblyx.com/az/beledciler/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://biblyx.com/de/ratgeber/"/>
@@ -1710,7 +1794,7 @@
   </url>
   <url>
     <loc>https://biblyx.com/ja/gaido/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://biblyx.com/ar/adillat-alqiraa/"/>
     <xhtml:link rel="alternate" hreflang="az" href="https://biblyx.com/az/beledciler/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://biblyx.com/de/ratgeber/"/>
@@ -1728,7 +1812,7 @@
   </url>
   <url>
     <loc>https://biblyx.com/ko/gaideu/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://biblyx.com/ar/adillat-alqiraa/"/>
     <xhtml:link rel="alternate" hreflang="az" href="https://biblyx.com/az/beledciler/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://biblyx.com/de/ratgeber/"/>
@@ -1746,7 +1830,7 @@
   </url>
   <url>
     <loc>https://biblyx.com/ar/adillat-alqiraa/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://biblyx.com/ar/adillat-alqiraa/"/>
     <xhtml:link rel="alternate" hreflang="az" href="https://biblyx.com/az/beledciler/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://biblyx.com/de/ratgeber/"/>

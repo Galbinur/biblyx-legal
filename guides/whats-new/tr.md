@@ -74,7 +74,7 @@ Biblyx yaklaşık ayda bir yeni sürüm çıkarır. Bu sayfa her sürümün ne g
 
 ## Güncellemeler nasıl gelir
 
-Otomatik güncelleme açıksa Google Play güncellemeyi kendisi kurar; değilse Biblyx'in Google Play sayfasında “Güncelle” düğmesi görünür. Telefonundaki sürüm, uygulamanın içindeki “Hakkında” ekranında yazar. Güncelleme kayıtlı kelimelerine, kartlarına, ilerlemene, yer imlerine ve vurgularına dokunmaz.
+Otomatik güncelleme açıksa App Store ve Google Play güncellemeyi kendileri kurar; değilse mağazadaki Biblyx sayfasında “Güncelle” düğmesi görünür. Telefonundaki sürüm, uygulamanın içindeki “Hakkında” ekranında yazar. Güncelleme kayıtlı kelimelerine, kartlarına, ilerlemene, yer imlerine ve vurgularına dokunmaz.
 
 ## Sık sorulan sorular
 
@@ -92,4 +92,4 @@ support@biblyx.com adresine yaz. Her mesaj okunur, düzeltmeler genellikle bir s
 
 ### iPhone sürümü var mı?
 
-Henüz yok. Biblyx Google Play'de, Android için; iOS sürümü planlanıyor, tarih yok.
+Evet. Biblyx iPhone için App Store'da, Android için Google Play'de.

@@ -2812,5 +2812,65 @@
   "field": "og:description",
   "to": "Every Biblyx update since 1.1.0, in the words of its Google Play release notes, with the day it reached users. Current version: 1.6.2 (8 December 2026).",
   "why": "owner 2026-12-08: What's new adds 1.5.0, 1.6.0, 1.6.2; the description names the current version"
+ },
+ {
+  "file": "az/yenilikler/index.html",
+  "field": "hreflang",
+  "to": "[[\"ar\", \"https://biblyx.com/ar/ma-aljadid/\"], [\"az\", \"https://biblyx.com/az/yenilikler/\"], [\"de\", \"https://biblyx.com/de/neuigkeiten/\"], [\"en\", \"https://biblyx.com/whats-new/\"], [\"es\", \"https://biblyx.com/es/novedades/\"], [\"fr\", \"https://biblyx.com/fr/nouveautes/\"], [\"it\", \"https://biblyx.com/it/novita/\"], [\"ja\", \"https://biblyx.com/ja/shinchaku-joho/\"], [\"ko\", \"https://biblyx.com/ko/eopdeiteu-sosik/\"], [\"pl\", \"https://biblyx.com/pl/nowosci/\"], [\"pt\", \"https://biblyx.com/pt/novidades/\"], [\"ru\", \"https://biblyx.com/ru/chto-novogo/\"], [\"tr\", \"https://biblyx.com/tr/yenilikler/\"], [\"x-default\", \"https://biblyx.com/whats-new/\"]]",
+  "why": "owner 2026-12-08: What's new in ja/ko/ar (rule: every live text in all languages); adds ['ar', 'ja', 'ko']"
+ },
+ {
+  "file": "de/neuigkeiten/index.html",
+  "field": "hreflang",
+  "to": "[[\"ar\", \"https://biblyx.com/ar/ma-aljadid/\"], [\"az\", \"https://biblyx.com/az/yenilikler/\"], [\"de\", \"https://biblyx.com/de/neuigkeiten/\"], [\"en\", \"https://biblyx.com/whats-new/\"], [\"es\", \"https://biblyx.com/es/novedades/\"], [\"fr\", \"https://biblyx.com/fr/nouveautes/\"], [\"it\", \"https://biblyx.com/it/novita/\"], [\"ja\", \"https://biblyx.com/ja/shinchaku-joho/\"], [\"ko\", \"https://biblyx.com/ko/eopdeiteu-sosik/\"], [\"pl\", \"https://biblyx.com/pl/nowosci/\"], [\"pt\", \"https://biblyx.com/pt/novidades/\"], [\"ru\", \"https://biblyx.com/ru/chto-novogo/\"], [\"tr\", \"https://biblyx.com/tr/yenilikler/\"], [\"x-default\", \"https://biblyx.com/whats-new/\"]]",
+  "why": "owner 2026-12-08: What's new in ja/ko/ar (rule: every live text in all languages); adds ['ar', 'ja', 'ko']"
+ },
+ {
+  "file": "es/novedades/index.html",
+  "field": "hreflang",
+  "to": "[[\"ar\", \"https://biblyx.com/ar/ma-aljadid/\"], [\"az\", \"https://biblyx.com/az/yenilikler/\"], [\"de\", \"https://biblyx.com/de/neuigkeiten/\"], [\"en\", \"https://biblyx.com/whats-new/\"], [\"es\", \"https://biblyx.com/es/novedades/\"], [\"fr\", \"https://biblyx.com/fr/nouveautes/\"], [\"it\", \"https://biblyx.com/it/novita/\"], [\"ja\", \"https://biblyx.com/ja/shinchaku-joho/\"], [\"ko\", \"https://biblyx.com/ko/eopdeiteu-sosik/\"], [\"pl\", \"https://biblyx.com/pl/nowosci/\"], [\"pt\", \"https://biblyx.com/pt/novidades/\"], [\"ru\", \"https://biblyx.com/ru/chto-novogo/\"], [\"tr\", \"https://biblyx.com/tr/yenilikler/\"], [\"x-default\", \"https://biblyx.com/whats-new/\"]]",
+  "why": "owner 2026-12-08: What's new in ja/ko/ar (rule: every live text in all languages); adds ['ar', 'ja', 'ko']"
+ },
+ {
+  "file": "fr/nouveautes/index.html",
+  "field": "hreflang",
+  "to": "[[\"ar\", \"https://biblyx.com/ar/ma-aljadid/\"], [\"az\", \"https://biblyx.com/az/yenilikler/\"], [\"de\", \"https://biblyx.com/de/neuigkeiten/\"], [\"en\", \"https://biblyx.com/whats-new/\"], [\"es\", \"https://biblyx.com/es/novedades/\"], [\"fr\", \"https://biblyx.com/fr/nouveautes/\"], [\"it\", \"https://biblyx.com/it/novita/\"], [\"ja\", \"https://biblyx.com/ja/shinchaku-joho/\"], [\"ko\", \"https://biblyx.com/ko/eopdeiteu-sosik/\"], [\"pl\", \"https://biblyx.com/pl/nowosci/\"], [\"pt\", \"https://biblyx.com/pt/novidades/\"], [\"ru\", \"https://biblyx.com/ru/chto-novogo/\"], [\"tr\", \"https://biblyx.com/tr/yenilikler/\"], [\"x-default\", \"https://biblyx.com/whats-new/\"]]",
+  "why": "owner 2026-12-08: What's new in ja/ko/ar (rule: every live text in all languages); adds ['ar', 'ja', 'ko']"
+ },
+ {
+  "file": "it/novita/index.html",
+  "field": "hreflang",
+  "to": "[[\"ar\", \"https://biblyx.com/ar/ma-aljadid/\"], [\"az\", \"https://biblyx.com/az/yenilikler/\"], [\"de\", \"https://biblyx.com/de/neuigkeiten/\"], [\"en\", \"https://biblyx.com/whats-new/\"], [\"es\", \"https://biblyx.com/es/novedades/\"], [\"fr\", \"https://biblyx.com/fr/nouveautes/\"], [\"it\", \"https://biblyx.com/it/novita/\"], [\"ja\", \"https://biblyx.com/ja/shinchaku-joho/\"], [\"ko\", \"https://biblyx.com/ko/eopdeiteu-sosik/\"], [\"pl\", \"https://biblyx.com/pl/nowosci/\"], [\"pt\", \"https://biblyx.com/pt/novidades/\"], [\"ru\", \"https://biblyx.com/ru/chto-novogo/\"], [\"tr\", \"https://biblyx.com/tr/yenilikler/\"], [\"x-default\", \"https://biblyx.com/whats-new/\"]]",
+  "why": "owner 2026-12-08: What's new in ja/ko/ar (rule: every live text in all languages); adds ['ar', 'ja', 'ko']"
+ },
+ {
+  "file": "pl/nowosci/index.html",
+  "field": "hreflang",
+  "to": "[[\"ar\", \"https://biblyx.com/ar/ma-aljadid/\"], [\"az\", \"https://biblyx.com/az/yenilikler/\"], [\"de\", \"https://biblyx.com/de/neuigkeiten/\"], [\"en\", \"https://biblyx.com/whats-new/\"], [\"es\", \"https://biblyx.com/es/novedades/\"], [\"fr\", \"https://biblyx.com/fr/nouveautes/\"], [\"it\", \"https://biblyx.com/it/novita/\"], [\"ja\", \"https://biblyx.com/ja/shinchaku-joho/\"], [\"ko\", \"https://biblyx.com/ko/eopdeiteu-sosik/\"], [\"pl\", \"https://biblyx.com/pl/nowosci/\"], [\"pt\", \"https://biblyx.com/pt/novidades/\"], [\"ru\", \"https://biblyx.com/ru/chto-novogo/\"], [\"tr\", \"https://biblyx.com/tr/yenilikler/\"], [\"x-default\", \"https://biblyx.com/whats-new/\"]]",
+  "why": "owner 2026-12-08: What's new in ja/ko/ar (rule: every live text in all languages); adds ['ar', 'ja', 'ko']"
+ },
+ {
+  "file": "pt/novidades/index.html",
+  "field": "hreflang",
+  "to": "[[\"ar\", \"https://biblyx.com/ar/ma-aljadid/\"], [\"az\", \"https://biblyx.com/az/yenilikler/\"], [\"de\", \"https://biblyx.com/de/neuigkeiten/\"], [\"en\", \"https://biblyx.com/whats-new/\"], [\"es\", \"https://biblyx.com/es/novedades/\"], [\"fr\", \"https://biblyx.com/fr/nouveautes/\"], [\"it\", \"https://biblyx.com/it/novita/\"], [\"ja\", \"https://biblyx.com/ja/shinchaku-joho/\"], [\"ko\", \"https://biblyx.com/ko/eopdeiteu-sosik/\"], [\"pl\", \"https://biblyx.com/pl/nowosci/\"], [\"pt\", \"https://biblyx.com/pt/novidades/\"], [\"ru\", \"https://biblyx.com/ru/chto-novogo/\"], [\"tr\", \"https://biblyx.com/tr/yenilikler/\"], [\"x-default\", \"https://biblyx.com/whats-new/\"]]",
+  "why": "owner 2026-12-08: What's new in ja/ko/ar (rule: every live text in all languages); adds ['ar', 'ja', 'ko']"
+ },
+ {
+  "file": "ru/chto-novogo/index.html",
+  "field": "hreflang",
+  "to": "[[\"ar\", \"https://biblyx.com/ar/ma-aljadid/\"], [\"az\", \"https://biblyx.com/az/yenilikler/\"], [\"de\", \"https://biblyx.com/de/neuigkeiten/\"], [\"en\", \"https://biblyx.com/whats-new/\"], [\"es\", \"https://biblyx.com/es/novedades/\"], [\"fr\", \"https://biblyx.com/fr/nouveautes/\"], [\"it\", \"https://biblyx.com/it/novita/\"], [\"ja\", \"https://biblyx.com/ja/shinchaku-joho/\"], [\"ko\", \"https://biblyx.com/ko/eopdeiteu-sosik/\"], [\"pl\", \"https://biblyx.com/pl/nowosci/\"], [\"pt\", \"https://biblyx.com/pt/novidades/\"], [\"ru\", \"https://biblyx.com/ru/chto-novogo/\"], [\"tr\", \"https://biblyx.com/tr/yenilikler/\"], [\"x-default\", \"https://biblyx.com/whats-new/\"]]",
+  "why": "owner 2026-12-08: What's new in ja/ko/ar (rule: every live text in all languages); adds ['ar', 'ja', 'ko']"
+ },
+ {
+  "file": "tr/yenilikler/index.html",
+  "field": "hreflang",
+  "to": "[[\"ar\", \"https://biblyx.com/ar/ma-aljadid/\"], [\"az\", \"https://biblyx.com/az/yenilikler/\"], [\"de\", \"https://biblyx.com/de/neuigkeiten/\"], [\"en\", \"https://biblyx.com/whats-new/\"], [\"es\", \"https://biblyx.com/es/novedades/\"], [\"fr\", \"https://biblyx.com/fr/nouveautes/\"], [\"it\", \"https://biblyx.com/it/novita/\"], [\"ja\", \"https://biblyx.com/ja/shinchaku-joho/\"], [\"ko\", \"https://biblyx.com/ko/eopdeiteu-sosik/\"], [\"pl\", \"https://biblyx.com/pl/nowosci/\"], [\"pt\", \"https://biblyx.com/pt/novidades/\"], [\"ru\", \"https://biblyx.com/ru/chto-novogo/\"], [\"tr\", \"https://biblyx.com/tr/yenilikler/\"], [\"x-default\", \"https://biblyx.com/whats-new/\"]]",
+  "why": "owner 2026-12-08: What's new in ja/ko/ar (rule: every live text in all languages); adds ['ar', 'ja', 'ko']"
+ },
+ {
+  "file": "whats-new/index.html",
+  "field": "hreflang",
+  "to": "[[\"ar\", \"https://biblyx.com/ar/ma-aljadid/\"], [\"az\", \"https://biblyx.com/az/yenilikler/\"], [\"de\", \"https://biblyx.com/de/neuigkeiten/\"], [\"en\", \"https://biblyx.com/whats-new/\"], [\"es\", \"https://biblyx.com/es/novedades/\"], [\"fr\", \"https://biblyx.com/fr/nouveautes/\"], [\"it\", \"https://biblyx.com/it/novita/\"], [\"ja\", \"https://biblyx.com/ja/shinchaku-joho/\"], [\"ko\", \"https://biblyx.com/ko/eopdeiteu-sosik/\"], [\"pl\", \"https://biblyx.com/pl/nowosci/\"], [\"pt\", \"https://biblyx.com/pt/novidades/\"], [\"ru\", \"https://biblyx.com/ru/chto-novogo/\"], [\"tr\", \"https://biblyx.com/tr/yenilikler/\"], [\"x-default\", \"https://biblyx.com/whats-new/\"]]",
+  "why": "owner 2026-12-08: What's new in ja/ko/ar (rule: every live text in all languages); adds ['ar', 'ja', 'ko']"
  }
 ]

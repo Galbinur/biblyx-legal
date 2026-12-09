@@ -74,7 +74,7 @@ Biblyx təxminən ayda bir dəfə yeni versiya çıxarır. Bu səhifədə hər v
 
 ## Yeniləmələr necə gəlir
 
-Avtomatik yeniləmə açıqdırsa, Google Play yeniləməni özü quraşdırır; deyilsə, Biblyx-in Google Play səhifəsində “Yenilə” düyməsi görünür. Telefonundakı versiya tətbiqin içindəki “Haqqında” ekranında yazılıb. Yeniləmə saxladığın sözlərə, kartlara, gedişata, əlfəcinlərə və işarələmələrə toxunmur.
+Avtomatik yeniləmə açıqdırsa, App Store və Google Play yeniləməni özləri quraşdırır; deyilsə, mağazadakı Biblyx səhifəsində “Yenilə” düyməsi görünür. Telefonundakı versiya tətbiqin içindəki “Haqqında” ekranında yazılıb. Yeniləmə saxladığın sözlərə, kartlara, gedişata, əlfəcinlərə və işarələmələrə toxunmur.
 
 ## Tez-tez verilən suallar
 
@@ -92,4 +92,4 @@ support@biblyx.com ünvanına yaz. Hər məktub oxunur, düzəlişlər adətən 
 
 ### iPhone versiyası varmı?
 
-Hələ yox. Biblyx Google Play-də, Android üçündür; iOS versiyası planlaşdırılır, tarix yoxdur.
+Bəli. Biblyx iPhone üçün App Store-da, Android üçün Google Play-də var.

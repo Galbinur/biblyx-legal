@@ -74,7 +74,7 @@ Biblyx ships a new version about once a month. This page lists what each version
 
 ## How updates arrive
 
-Google Play installs updates by itself when auto-update is on; otherwise the Biblyx page on Google Play shows an Update button. The version on your phone is shown on the About screen inside the app. Updating never touches your saved words, flashcards, progress, bookmarks or highlights.
+The App Store and Google Play install updates by themselves when automatic updates are on; otherwise the Biblyx page in the store shows an Update button. The version on your phone is shown on the About screen inside the app. Updating never touches your saved words, flashcards, progress, bookmarks or highlights.
 
 ## Frequently asked questions
 
@@ -92,4 +92,4 @@ Write to support@biblyx.com. Every message is read, and fixes usually go into th
 
 ### Is there an iPhone version?
 
-Not yet. Biblyx is on Android through Google Play; an iOS version is planned, with no date.
+Yes. Biblyx is on the App Store for iPhone and on Google Play for Android.

@@ -74,7 +74,7 @@ O Biblyx lança uma versão nova mais ou menos uma vez por mês. Esta página li
 
 ## Como as atualizações chegam
 
-O Google Play instala as atualizações sozinho quando a atualização automática está ligada; senão, a página do Biblyx no Google Play mostra o botão Atualizar. A versão no seu celular aparece na tela Sobre, dentro do app. Atualizar não mexe nas suas palavras salvas, cards, progresso, marcadores ou destaques.
+A App Store e o Google Play instalam as atualizações sozinhos quando a atualização automática está ligada; senão, a página do Biblyx na loja mostra o botão Atualizar. A versão no seu celular aparece na tela Sobre, dentro do app. Atualizar não mexe nas suas palavras salvas, cards, progresso, marcadores ou destaques.
 
 ## Perguntas frequentes
 
@@ -92,4 +92,4 @@ Escreva para support@biblyx.com. Toda mensagem é lida, e as correções costuma
 
 ### Tem versão para iPhone?
 
-Ainda não. O Biblyx está no Android pelo Google Play; a versão para iOS está planejada, sem data.
+Sim. O Biblyx está na App Store para iPhone e no Google Play para Android.
