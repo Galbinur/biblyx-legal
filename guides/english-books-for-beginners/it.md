@@ -34,6 +34,18 @@ Comincia da storie che conosci già in italiano. Sapere la trama ti aiuta a indo
 
 Storie popolari: [Cappuccetto Rosso in inglese](/it/storie-in-inglese/cappuccetto-rosso/), [Pinocchio in inglese](/it/storie-in-inglese/pinocchio/), [Riccioli d'Oro e i tre orsi in inglese](/it/storie-in-inglese/riccioli-d-oro-e-i-tre-orsi/).
 
+## Libri facili in inglese per adulti
+
+Molti libri «facili» in inglese sono pensati per bambini. Se sei un adulto e parti da zero, funzionano meglio i classici semplificati: la storia è da adulti, l'inglese è di livello A1–A2, con frasi brevi e parole di tutti i giorni. Questi sono gratis nella nostra biblioteca, in EPUB e senza registrazione:
+
+- **[Robinson Crusoe](/library/english/en-a1-robinson-crusoe/)**, Daniel Defoe. Livello A1, circa 6.300 parole, con audiolibro.
+- **[Rip Van Winkle](/library/english/en-a1-rip-van-winkle/)**, Washington Irving. A1, circa 4.900 parole, con audiolibro: si legge in un pomeriggio.
+- **[Gulliver in Lilliput](/library/english/en-a1-gulliver-in-lilliput/)**, Jonathan Swift. A1, circa 7.300 parole, con audiolibro.
+- **[The Call of the Wild](/library/english/en-a2-the-call-of-the-wild/)**, Jack London. A2, circa 17.000 parole, con audiolibro.
+- **[Dr Jekyll and Mr Hyde](/library/english/en-a2-dr-jekyll-and-mr-hyde/)**, Robert Louis Stevenson. A2, circa 18.400 parole.
+
+Un consiglio: finisci prima un libro A1 breve, anche se ti serve una settimana, e solo dopo passa all'A2. Il primo libro finito è quello che motiva di più. Sono file EPUB, non PDF: si aprono in qualsiasi lettore di ebook e in Biblyx, dove tocchi una parola e ne vedi il significato.
+
 ## B1: storie vere con capitoli brevi
 
 - **The Gift of the Magi**, O. Henry. Un racconto celebre con finale a sorpresa, circa 2.000 parole. Incluso in Biblyx.
@@ -108,3 +120,7 @@ Legalmente da Project Gutenberg, Standard Ebooks, Wikisource e Internet Archive:
 ### Quante parole nuove salvare al giorno?
 
 Da cinque a dieci. Di più, e la pila da ripassare cresce più in fretta di quanto riesci a smaltirla; le parole che nel libro tornano di continuo si fissano comunque.
+
+### Quali sono i libri in inglese più facili da leggere?
+
+I più facili sono le edizioni semplificate di livello A1, come *Robinson Crusoe* o *Rip Van Winkle* della nostra biblioteca: frasi brevi, parole frequenti e meno di 8.000 parole. Poi vengono favole e racconti brevi, e dall'A2 i classici semplificati come *A Christmas Carol* o *Treasure Island*.
