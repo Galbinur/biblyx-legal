@@ -66,5 +66,70 @@
   {
    "m": "saltar de"
   }
- ]
+ ],
+ "quick": {
+  "answer": "En inglés, Ricitos de Oro se llama **Goldilocks**, y el cuento se titula *Goldilocks and the Three Bears*. Aquí lo tienes en una versión corta y sencilla (nivel A1), con la traducción al español de cada párrafo y el audio en inglés.",
+  "names_h": "Los nombres del cuento en inglés",
+  "names_cols": [
+   "En español",
+   "En inglés"
+  ],
+  "names": [
+   [
+    "Ricitos de Oro",
+    "Goldilocks"
+   ],
+   [
+    "los tres osos",
+    "the three bears"
+   ],
+   [
+    "Papá Oso",
+    "Father Bear"
+   ],
+   [
+    "Mamá Osa",
+    "Mother Bear"
+   ],
+   [
+    "el osito",
+    "Baby Bear"
+   ],
+   [
+    "las gachas de avena",
+    "porridge"
+   ],
+   [
+    "«Esta está perfecta»",
+    "“This one is just right”"
+   ],
+   [
+    "«¡Alguien se ha comido mis gachas!»",
+    "“Someone has eaten my porridge!”"
+   ]
+  ],
+  "faq_h": "Preguntas frecuentes",
+  "faq": [
+   [
+    "¿Cómo se dice Ricitos de Oro en inglés?",
+    "*Goldilocks*. El nombre viene de *golden locks*, «rizos dorados». El título completo del cuento es *Goldilocks and the Three Bears*."
+   ],
+   [
+    "¿Qué significa «just right»?",
+    "«Justo como tiene que ser», «perfecto»: ni demasiado caliente ni demasiado frío. Ricitos de Oro lo dice cuando encuentra el cuenco, la silla y la cama que le van bien: *This one is just right*."
+   ],
+   [
+    "¿Quién escribió el cuento?",
+    "La primera versión publicada es de Robert Southey (1837), y en ella quien entra en la casa es una anciana; la niña aparece en versiones posteriores. Esta es una versión corta en inglés sencillo, escrita para principiantes."
+   ],
+   [
+    "¿Sirve para leer con niños?",
+    "Sí. Tiene frases cortas, palabras sencillas y muchas repeticiones (*too hot*, *too cold*, *just right*). Son 337 palabras de nivel A1, unos 3 minutos, y con el audio se puede escuchar mientras se lee."
+   ],
+   [
+    "¿Puedo descargar el cuento en PDF?",
+    "Sí. Pulsa «Imprimir o guardar en PDF» al principio del cuento: obtienes el texto en inglés con las preguntas y, al final, sus respuestas."
+   ]
+  ]
+ }
 }

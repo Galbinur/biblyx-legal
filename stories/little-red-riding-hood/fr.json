@@ -65,5 +65,66 @@
    "m": "sortit",
    "note": "Passé irrégulier de come : came."
   }
- ]
+ ],
+ "quick": {
+  "answer": "En anglais, le Petit Chaperon rouge se dit **Little Red Riding Hood**. Voici l'histoire en anglais dans une version courte et simple (niveau A1), avec la traduction française de chaque paragraphe et l'audio en anglais.",
+  "names_h": "Les noms de l'histoire en anglais",
+  "names_cols": [
+   "En français",
+   "En anglais"
+  ],
+  "names": [
+   [
+    "le Petit Chaperon rouge",
+    "Little Red Riding Hood"
+   ],
+   [
+    "le loup",
+    "the wolf"
+   ],
+   [
+    "la grand-mère",
+    "Grandmother"
+   ],
+   [
+    "le bûcheron",
+    "the woodcutter"
+   ],
+   [
+    "le panier",
+    "the basket"
+   ],
+   [
+    "« Que vous avez de grandes dents ! »",
+    "“What big teeth you have!”"
+   ],
+   [
+    "« C'est pour mieux te manger ! »",
+    "“All the better to eat you!”"
+   ]
+  ],
+  "faq_h": "Questions fréquentes",
+  "faq": [
+   [
+    "Comment dit-on « le Petit Chaperon rouge » en anglais ?",
+    "*Little Red Riding Hood*. Un *riding hood* est une cape à capuche que l'on portait pour monter à cheval : c'est le « chaperon » du titre français."
+   ],
+   [
+    "Comment dit-on « Grand-mère, que vous avez de grandes dents ! » ?",
+    "*Grandmother, what big teeth you have!* Et le loup répond : *All the better to eat you!*, « C'est pour mieux te manger ! »."
+   ],
+   [
+    "Est-ce la version de Perrault ?",
+    "Non. Chez Charles Perrault (1697), l'histoire s'arrête quand le loup a mangé la petite fille. Ici, la fin suit l'idée des frères Grimm (1812) : la grand-mère est sauvée. Chez les Grimm, c'est un chasseur ; dans cette version courte, écrite en anglais simple pour les débutants, c'est un bûcheron."
+   ],
+   [
+    "Quel niveau d'anglais faut-il ?",
+    "Le niveau A1 suffit : 364 mots, environ 3 minutes de lecture, des phrases courtes au passé (*lived*, *walked*, *met*). Touchez un mot souligné pour voir son sens."
+   ],
+   [
+    "Peut-on télécharger l'histoire en PDF ?",
+    "Oui. Cliquez sur « Imprimer ou enregistrer en PDF » au début de l'histoire : vous obtenez le texte anglais avec les questions et, à la fin, leurs réponses."
+   ]
+  ]
+ }
 }

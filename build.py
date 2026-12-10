@@ -1013,6 +1013,39 @@ def parts_attr(au: dict) -> str:
     return f' data-parts="{esc(json.dumps(au["parts"]))}"' if au.get("parts") else ""
 
 
+def mini_md(text: str) -> str:
+    """Escaped text with **bold**, *italic* and [label](/internal/url) for the story pages' "quick" block."""
+    out = esc(text)
+    out = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", out)
+    out = re.sub(r"\*(.+?)\*", r"<i>\1</i>", out)
+    out = re.sub(r"\[(.+?)\]\((/[^)\s]*)\)", r'<a href="\2">\1</a>', out)
+    return out
+
+
+def quick_answer(story: dict, lang: str) -> str:
+    """Optional one-paragraph answer under the lede (story language file "quick.answer"), written from the page's
+    real search queries (docs/seo/page-review-2026-12-10.md, step 1)."""
+    q = story["langs"][lang].get("quick")
+    return f'\n    <p class="answer">{mini_md(q["answer"])}</p>' if q and q.get("answer") else ""
+
+
+def quick_sections(story: dict, lang: str) -> str:
+    """Optional names table and FAQ after the questions (story language file "quick")."""
+    q = story["langs"][lang].get("quick")
+    if not q:
+        return ""
+    out = []
+    if q.get("names"):
+        head = "".join(f"<th>{esc(c)}</th>" for c in q["names_cols"])
+        rows = "".join(f'<tr><td>{mini_md(a)}</td><td lang="{story["src"]}">{mini_md(b)}</td></tr>' for a, b in q["names"])
+        out.append(f'<section class="names"><h2>{esc(q["names_h"])}</h2><div class="table-wrap"><table>'
+                   f'<thead><tr>{head}</tr></thead><tbody>{rows}</tbody></table></div></section>')
+    if q.get("faq"):
+        items = "".join(f"<h3>{mini_md(a)}</h3><p>{mini_md(b)}</p>" for a, b in q["faq"])
+        out.append(f'<section class="faq"><h2>{esc(q["faq_h"])}</h2>{items}</section>')
+    return "".join("\n    " + x for x in out)
+
+
 def questions_html(lang: str, story: dict) -> str:
     qs = story.get("questions") or []
     if not qs:
@@ -1099,14 +1132,14 @@ def render_story(lang: str, story: dict, stories: dict) -> str:
         <div class="chips">{chips(lang, story)}</div>
       </div>
     </header>
-    <p class="lede">{esc(loc["intro"])}</p>
+    <p class="lede">{esc(loc["intro"])}</p>{quick_answer(story, lang)}
     {audio_bar(lang, story)}
     <div class="howto"><p>{lib["howto"]}</p><div class="howto-actions">{show_all}<button class="print-btn" id="print-btn" type="button">{esc(lib["print"])}</button></div></div>
     <div class="story" lang="{src}"{' dir="rtl"' if src in RTL else ""}>
 {chr(10).join(paras)}
     </div>
     <p class="source">{source}</p>
-    {questions_html(lang, story)}
+    {questions_html(lang, story)}{quick_sections(story, lang)}
     <section class="app-cta" lang="{lang}">
       <img class="app-shot" src="/assets/app/starter-stories-{lang}.jpg" alt="{esc(lib["app_shot_alt"])}" width="216" height="384" loading="lazy">
       <div>

@@ -63,5 +63,62 @@
    "m": "despertarse",
    "note": "El pasado es irregular: woke up."
   }
- ]
+ ],
+ "quick": {
+  "answer": "En inglés, Pinocho se llama **Pinocchio**, igual que en el original italiano de Carlo Collodi. Aquí tienes el cuento en inglés en una versión corta y sencilla (nivel A1), con la traducción al español de cada párrafo y el audio en inglés.",
+  "names_h": "Los nombres del cuento en inglés",
+  "names_cols": [
+   "En español",
+   "En inglés"
+  ],
+  "names": [
+   [
+    "Pinocho",
+    "Pinocchio"
+   ],
+   [
+    "Gepeto",
+    "Geppetto"
+   ],
+   [
+    "el hada",
+    "the fairy"
+   ],
+   [
+    "el zorro y el gato",
+    "the fox and the cat"
+   ],
+   [
+    "la ballena",
+    "the whale"
+   ],
+   [
+    "una marioneta de madera",
+    "a wooden puppet"
+   ],
+   [
+    "un niño de verdad",
+    "a real boy"
+   ]
+  ],
+  "faq_h": "Preguntas frecuentes",
+  "faq": [
+   [
+    "¿Cómo se dice Pinocho en inglés?",
+    "*Pinocchio*. En inglés se usa el nombre original italiano, que se escribe con «cch». En el audio del cuento puedes oír cómo se pronuncia."
+   ],
+   [
+    "¿Es la novela original de Collodi?",
+    "No. Es una versión corta de *Las aventuras de Pinocho* (1883), escrita en inglés sencillo para quien empieza. Si lees italiano, la novela original está gratis en nuestra biblioteca: [Le avventure di Pinocchio](/library/italian/it-b1-le-avventure-di-pinocchio/)."
+   ],
+   [
+    "¿Qué nivel de inglés necesito?",
+    "Basta con un nivel A1: son 345 palabras, unos 3 minutos de lectura, frases cortas y casi todo en presente. Si no conoces una palabra subrayada, tócala para ver su significado."
+   ],
+   [
+    "¿Puedo descargar el cuento en PDF?",
+    "Sí. Pulsa «Imprimir o guardar en PDF» al principio del cuento: obtienes el texto en inglés con las preguntas y, al final, sus respuestas."
+   ]
+  ]
+ }
 }
