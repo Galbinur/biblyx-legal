@@ -532,5 +532,7 @@ def run(B, emit, warnings, ui_lang="en"):
 
 
 def sitemap_xml(urls, lastmod):
-    body = "\n".join(f"  <url>\n    <loc>{u}</loc>\n    <lastmod>{lastmod}</lastmod>\n  </url>" for u in urls)
+    """lastmod: one date for every URL, or a function url -> date (the page's real change date)."""
+    date = lastmod if callable(lastmod) else (lambda u: lastmod)
+    body = "\n".join(f"  <url>\n    <loc>{u}</loc>\n    <lastmod>{date(u)}</lastmod>\n  </url>" for u in urls)
     return ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + body + "\n</urlset>\n")

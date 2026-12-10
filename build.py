@@ -316,6 +316,15 @@ def git_date(path: Path) -> str:
     return out or dt.date.today().isoformat()
 
 
+
+def library_lastmod(url: str) -> str:
+    """A page's sitemap date (library pages and guides hubs): the last commit that changed its HTML (today only while it has uncommitted
+    changes). Before 2026-12-10 every build wrote today's date for all ~190 library URLs, re-dating unchanged pages."""
+    path = ROOT / url.replace(SITE + "/", "", 1).split("#")[0]
+    path = path / "index.html" if url.endswith("/") else path
+    return git_date(path) if path.exists() else dt.date.today().isoformat()
+
+
 # ----------------------------------------------------------------------------- guides
 
 def url_for(lang: str, path: str) -> str:
@@ -1269,8 +1278,8 @@ def build_sitemap(guides: dict) -> str:
             blocks.append(url_block(alts[l], m["updated"], alts, x_default))
     hubs = {l: hub_url(l) for l in LANGS}
     for l in LANGS:
-        dates = [m["updated"] for p in guides.values() for ll, (m, _) in p.items() if ll == l] or [dt.date.today().isoformat()]
-        blocks.append(url_block(hubs[l], max(dates), hubs, hubs["en"]))
+        # The hub's own HTML date, not the newest guide's: a guide's body edit leaves the hub unchanged (2026-12-10).
+        blocks.append(url_block(hubs[l], library_lastmod(hubs[l]), hubs, hubs["en"]))
     for lib, stories in CTX["colls"].values():
         if not lib:
             continue
@@ -1411,7 +1420,7 @@ def main():
         import library_build
         lib = library_build.run(sys.modules[__name__], emit, warnings)
         if not args.check:
-            (out_root / "sitemap-library.xml").write_text(library_build.sitemap_xml(lib["sitemap"], dt.date.today().isoformat()), encoding="utf-8")
+            (out_root / "sitemap-library.xml").write_text(library_build.sitemap_xml(lib["sitemap"], library_lastmod if out_root == ROOT else dt.date.today().isoformat()), encoding="utf-8")
             written.append("sitemap-library.xml")
         print(f"library: {lib['pages']} pages ({lib['books']} books, {lib['indexable_books']} indexable); sitemap-library URLs: {len(lib['sitemap'])}")
     sitemap = build_sitemap(guides)
