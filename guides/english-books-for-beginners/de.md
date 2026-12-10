@@ -39,12 +39,12 @@ Beliebte Geschichten: [Rotkäppchen auf Englisch](/de/englische-kurzgeschichten/
 Viele „leichte“ englische Bücher sind Kinderbücher. Wenn du erwachsen bist und bei null anfängst, passen vereinfachte Klassiker besser: Die Geschichte ist für Erwachsene, das Englisch auf A1–A2-Niveau, mit kurzen Sätzen und Alltagswörtern. Diese gibt es kostenlos in unserer Bibliothek, als EPUB und ohne Anmeldung:
 
 - **[Robinson Crusoe](/library/english/en-a1-robinson-crusoe/)** von Daniel Defoe. Niveau A1, etwa 6.300 Wörter, mit Hörbuch.
-- **[Rip Van Winkle](/library/english/en-a1-rip-van-winkle/)** von Washington Irving. A1, etwa 4.900 Wörter, mit Hörbuch; an einem Nachmittag gelesen.
+- **[Rip Van Winkle](/library/english/en-a1-rip-van-winkle/)** von Washington Irving. A1, etwa 4.900 Wörter, mit Hörbuch; lässt sich an einem Nachmittag lesen.
 - **[Gulliver in Lilliput](/library/english/en-a1-gulliver-in-lilliput/)** von Jonathan Swift. A1, etwa 7.300 Wörter, mit Hörbuch.
 - **[The Call of the Wild](/library/english/en-a2-the-call-of-the-wild/)** von Jack London. A2, etwa 17.000 Wörter, mit Hörbuch.
 - **[Dr Jekyll and Mr Hyde](/library/english/en-a2-dr-jekyll-and-mr-hyde/)** von Robert Louis Stevenson. A2, etwa 18.400 Wörter.
 
-Mit Übersetzung lesen: In der Biblyx-App tippst du auf ein Wort und siehst seine Bedeutung in genau diesem Satz. Die [englischen Kurzgeschichten](/de/englische-kurzgeschichten/) auf dieser Seite haben außerdem eine deutsche Übersetzung zu jedem Absatz. Ein Tipp: Lies zuerst ein kurzes A1-Buch ganz zu Ende, auch wenn es eine Woche dauert, und geh erst dann zu A2 weiter. Das erste fertige Buch motiviert am meisten.
+Das sind EPUB-Dateien, keine PDFs: sie lassen sich in jedem E-Book-Reader öffnen und in Biblyx, wo du mit Übersetzung liest. In der App tippst du auf ein Wort und siehst seine Bedeutung in genau diesem Satz. Die [englischen Kurzgeschichten](/de/englische-kurzgeschichten/) auf dieser Seite haben außerdem eine deutsche Übersetzung zu jedem Absatz. Ein Tipp: Lies zuerst ein kurzes A1-Buch ganz zu Ende, auch wenn es eine Woche dauert, und geh erst dann zu A2 weiter. Das erste fertige Buch motiviert am meisten.
 
 ## B1: echte Geschichten mit kurzen Kapiteln
 

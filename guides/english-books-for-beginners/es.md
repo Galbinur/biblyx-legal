@@ -36,7 +36,7 @@ Cuentos populares: [Caperucita Roja en inglés](/es/cuentos-en-ingles/caperucita
 
 ## Libros en inglés fáciles de leer para adultos
 
-Muchos libros «fáciles» en inglés son para niños. Si eres adulto y empiezas desde cero, funcionan mejor los clásicos adaptados: la historia es para adultos y el inglés es de nivel A1–A2, con frases cortas y palabras de todos los días. Estos están gratis en nuestra biblioteca, en EPUB y sin registro:
+Muchos libros «fáciles» en inglés son para niños. Si eres adulto y empiezas desde cero, funcionan mejor los clásicos adaptados: la historia es para adultos y el inglés es de nivel A1–A2, con frases cortas y palabras de todos los días. Los tienes gratis en nuestra biblioteca, en EPUB y sin registro:
 
 - **[Robinson Crusoe](/library/english/en-a1-robinson-crusoe/)**, Daniel Defoe. Nivel A1, unas 6.300 palabras, con audiolibro.
 - **[Rip Van Winkle](/library/english/en-a1-rip-van-winkle/)**, Washington Irving. A1, unas 4.900 palabras, con audiolibro: se lee en una tarde.
@@ -123,4 +123,4 @@ Entre cinco y diez. Con más, la pila de repaso crece más rápido de lo que la 
 
 ### ¿Qué libros en inglés son fáciles de leer?
 
-Los más fáciles son las ediciones adaptadas de nivel A1, como *Robinson Crusoe* o *Rip Van Winkle* de nuestra biblioteca: frases cortas, palabras frecuentes y menos de 8.000 palabras. Después vienen las fábulas y los cuentos cortos, y a partir del A2, clásicos adaptados como *A Christmas Carol* o *Treasure Island*.
+Los más fáciles son las ediciones adaptadas de nivel A1, como *Robinson Crusoe* o *Rip Van Winkle* de nuestra biblioteca: frases cortas, palabras frecuentes y menos de 8.000 en total. Después vienen las fábulas y los cuentos cortos, y a partir del A2, clásicos adaptados como *A Christmas Carol* o *Treasure Island*.
