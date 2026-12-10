@@ -20,7 +20,7 @@
   </url>
   <url>
     <loc>https://biblyx.com/tr/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://biblyx.com/ar/"/>
     <xhtml:link rel="alternate" hreflang="az" href="https://biblyx.com/az/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://biblyx.com/de/"/>
@@ -1632,7 +1632,7 @@
   </url>
   <url>
     <loc>https://biblyx.com/tr/rehberler/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://biblyx.com/ar/adillat-alqiraa/"/>
     <xhtml:link rel="alternate" hreflang="az" href="https://biblyx.com/az/beledciler/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://biblyx.com/de/ratgeber/"/>
@@ -4286,26 +4286,58 @@
   </url>
   <url>
     <loc>https://biblyx.com/spanish-short-stories/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://biblyx.com/spanish-short-stories/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://biblyx.com/tr/ispanyolca-hikayeler/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://biblyx.com/spanish-short-stories/"/>
+  </url>
+  <url>
+    <loc>https://biblyx.com/tr/ispanyolca-hikayeler/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://biblyx.com/spanish-short-stories/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://biblyx.com/tr/ispanyolca-hikayeler/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://biblyx.com/spanish-short-stories/"/>
   </url>
   <url>
     <loc>https://biblyx.com/spanish-short-stories/adriana/</loc>
     <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://biblyx.com/spanish-short-stories/adriana/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://biblyx.com/tr/ispanyolca-hikayeler/adriana/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://biblyx.com/spanish-short-stories/adriana/"/>
+  </url>
+  <url>
+    <loc>https://biblyx.com/tr/ispanyolca-hikayeler/adriana/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://biblyx.com/spanish-short-stories/adriana/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://biblyx.com/tr/ispanyolca-hikayeler/adriana/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://biblyx.com/spanish-short-stories/adriana/"/>
   </url>
   <url>
     <loc>https://biblyx.com/spanish-short-stories/el-monte-de-las-animas/</loc>
     <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://biblyx.com/spanish-short-stories/el-monte-de-las-animas/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://biblyx.com/tr/ispanyolca-hikayeler/ruhlar-dagi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://biblyx.com/spanish-short-stories/el-monte-de-las-animas/"/>
+  </url>
+  <url>
+    <loc>https://biblyx.com/tr/ispanyolca-hikayeler/ruhlar-dagi/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://biblyx.com/spanish-short-stories/el-monte-de-las-animas/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://biblyx.com/tr/ispanyolca-hikayeler/ruhlar-dagi/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://biblyx.com/spanish-short-stories/el-monte-de-las-animas/"/>
   </url>
   <url>
     <loc>https://biblyx.com/spanish-short-stories/adios-cordera/</loc>
     <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://biblyx.com/spanish-short-stories/adios-cordera/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://biblyx.com/tr/ispanyolca-hikayeler/elveda-cordera/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://biblyx.com/spanish-short-stories/adios-cordera/"/>
+  </url>
+  <url>
+    <loc>https://biblyx.com/tr/ispanyolca-hikayeler/elveda-cordera/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://biblyx.com/spanish-short-stories/adios-cordera/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://biblyx.com/tr/ispanyolca-hikayeler/elveda-cordera/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://biblyx.com/spanish-short-stories/adios-cordera/"/>
   </url>
   <url>

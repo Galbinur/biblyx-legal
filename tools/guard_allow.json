@@ -2872,5 +2872,29 @@
   "field": "hreflang",
   "to": "[[\"ar\", \"https://biblyx.com/ar/ma-aljadid/\"], [\"az\", \"https://biblyx.com/az/yenilikler/\"], [\"de\", \"https://biblyx.com/de/neuigkeiten/\"], [\"en\", \"https://biblyx.com/whats-new/\"], [\"es\", \"https://biblyx.com/es/novedades/\"], [\"fr\", \"https://biblyx.com/fr/nouveautes/\"], [\"it\", \"https://biblyx.com/it/novita/\"], [\"ja\", \"https://biblyx.com/ja/shinchaku-joho/\"], [\"ko\", \"https://biblyx.com/ko/eopdeiteu-sosik/\"], [\"pl\", \"https://biblyx.com/pl/nowosci/\"], [\"pt\", \"https://biblyx.com/pt/novidades/\"], [\"ru\", \"https://biblyx.com/ru/chto-novogo/\"], [\"tr\", \"https://biblyx.com/tr/yenilikler/\"], [\"x-default\", \"https://biblyx.com/whats-new/\"]]",
   "why": "owner 2026-12-08: What's new in ja/ko/ar (rule: every live text in all languages); adds ['ar', 'ja', 'ko']"
+ },
+ {
+  "file": "spanish-short-stories/adios-cordera/index.html",
+  "field": "hreflang",
+  "to": "[[\"en\", \"https://biblyx.com/spanish-short-stories/adios-cordera/\"], [\"tr\", \"https://biblyx.com/tr/ispanyolca-hikayeler/elveda-cordera/\"], [\"x-default\", \"https://biblyx.com/spanish-short-stories/adios-cordera/\"]]",
+  "why": "owner 2026-12-10: Turkish Spanish-story library (hreflang tr added to the real tr counterparts); adds ['tr']"
+ },
+ {
+  "file": "spanish-short-stories/adriana/index.html",
+  "field": "hreflang",
+  "to": "[[\"en\", \"https://biblyx.com/spanish-short-stories/adriana/\"], [\"tr\", \"https://biblyx.com/tr/ispanyolca-hikayeler/adriana/\"], [\"x-default\", \"https://biblyx.com/spanish-short-stories/adriana/\"]]",
+  "why": "owner 2026-12-10: Turkish Spanish-story library (hreflang tr added to the real tr counterparts); adds ['tr']"
+ },
+ {
+  "file": "spanish-short-stories/el-monte-de-las-animas/index.html",
+  "field": "hreflang",
+  "to": "[[\"en\", \"https://biblyx.com/spanish-short-stories/el-monte-de-las-animas/\"], [\"tr\", \"https://biblyx.com/tr/ispanyolca-hikayeler/ruhlar-dagi/\"], [\"x-default\", \"https://biblyx.com/spanish-short-stories/el-monte-de-las-animas/\"]]",
+  "why": "owner 2026-12-10: Turkish Spanish-story library (hreflang tr added to the real tr counterparts); adds ['tr']"
+ },
+ {
+  "file": "spanish-short-stories/index.html",
+  "field": "hreflang",
+  "to": "[[\"en\", \"https://biblyx.com/spanish-short-stories/\"], [\"tr\", \"https://biblyx.com/tr/ispanyolca-hikayeler/\"], [\"x-default\", \"https://biblyx.com/spanish-short-stories/\"]]",
+  "why": "owner 2026-12-10: Turkish Spanish-story library (hreflang tr added to the real tr counterparts); adds ['tr']"
  }
 ]
